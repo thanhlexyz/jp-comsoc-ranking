@@ -1,0 +1,348 @@
+slug,institution,from,to,role,eligible,source
+thanh-le,nict,2025,,Fixed Term Researcher,yes,"ORCID 0000-0003-4460-2225 (2025 on); thanhle.xyz (05/2025); ORCID role (National Institute of Information and Communications Technology, 2025)"
+jin-nakazato,tus,2024,,Assistant Professor (KAKEN: 助教),yes,"dblp signature affiliations 2024-2026; KAKEN researcher 20807060: 東京理科大学, 工学部電気工学科, 助教"
+jin-nakazato,utokyo,2023,2024,Project researcher,yes,dblp signature affiliations 2023-2025
+jin-nakazato,sciencetokyo,2019,2023,unknown,,dblp signature affiliations 2019-2024; role not known (student years do not count)
+bo-qian,utokyo,2026,,Assistant Professor (Special Appointment),yes,ORCID 0000-0002-6964-220X
+bo-qian,nii,2024,2026,Researcher / Assistant Professor (Special Appointment),yes,ORCID 0000-0002-6964-220X; Yusheng Ji lab page (Project Assistant Professor)
+bo-qian,pcl,2022,2024,Postdoctoral Fellow,no,ORCID 0000-0002-6964-220X
+yusheng-ji,nii,2010,,Emeritus Professor,yes,"dblp signature affiliations (NII on the papers 2003-2026); retired, now Emeritus Professor (the maintainer, 2026-12-01)"
+wencan-mao,nii,2024,,Postdoctoral researcher,yes,ORCID 0000-0002-3971-8314
+wencan-mao,aalto,2019,2024,Doctoral candidate,no,ORCID 0000-0002-3971-8314
+manabu-tsukada,utokyo,2013,,Associate Professor,yes,ORCID 0000-0001-8045-3939 (project associate professor 2013-2019)
+manabu-tsukada,inria,2007,2013,Researcher,no,ORCID 0000-0001-8045-3939
+kazuki-maruta,tus,2022,,"Professor (from April 2026, lab page)",yes,ORCID 0000-0001-9635-3182
+kazuki-maruta,sciencetokyo,2020,2022,Specially Appointed Associate Professor,yes,ORCID 0000-0001-9635-3182
+kazuki-maruta,chiba,2017,2020,Assistant Professor,yes,ORCID 0000-0001-9635-3182
+kazuki-maruta,ntt,2008,2017,Research Engineer,no,ORCID 0000-0001-9635-3182
+takeshi-matsumura,nict,2013,,Researcher,yes,dblp signature affiliations (NICT 2013-2026)
+takeshi-matsumura,ericsson,2009,2012,Researcher,no,dblp signature affiliations (Ericsson 2009-2013)
+kien-nguyen,chiba,2018,,Assistant Professor / Associate Professor (2022 on),yes,ORCID 0000-0003-0400-3084
+kien-nguyen,nict,2014,2018,Researcher,yes,ORCID 0000-0003-0400-3084
+kien-nguyen,nii,2012,2014,Project Researcher,yes,ORCID 0000-0003-0400-3084
+caijuan-chen,nagoya,2026,,unknown (to confirm),yes,"dblp signature affiliation 2026; at Nagoya University (the maintainer, 2026-12-01)"
+caijuan-chen,nii,2024,2025,Project Researcher,yes,dblp signature affiliations 2024-2025; Yusheng Ji lab page (Project Researcher)
+tomoaki-ohtsuki,keio,2005,,Professor,yes,ORCID 0000-0003-3961-1426
+yangfei-lin,uec,2023,,unknown (to confirm),yes,dblp signature affiliations 2022-2026
+yangfei-lin,tsukuba,2021,2022,unknown (doctoral study?),,dblp signature affiliations 2021-2022
+celimuge-wu,uec,2010,,Professor,yes,"ORCID 0000-0001-6853-5878 (role not given); KAKEN researcher 90596230: 電気通信大学, 大学院情報理工学研究科, 教授; title from the lab page (2026-12-01)"
+van-an-le,aist,2023,,"AIST Special Postdoctoral Researcher, Information Technology and Human Factors",yes,KAKEN researcher 90979121 (2023-2026); homepage sites.google.com/view/vananle
+yi-han-chiang,omu,2020,,Assistant Professor,yes,ORCID 0000-0003-2850-3120
+yi-han-chiang,nii,2018,2020,Project Assistant Professor,yes,ORCID 0000-0003-2850-3120
+xiaoyan-wang,ibaraki,2016,,Professor,yes,"dblp signature affiliations 2016-2026; KAKEN researcher 10725667: 茨城大学, 応用理工学野, 教授; title from the lab page (2026-12-01)"
+xiaoyan-wang,nii,2015,2016,unknown (to confirm),,dblp signature affiliations 2015-2016
+zhi-liu,uec,2020,,Associate Professor,yes,"dblp signature affiliations 2020-2026; Yusheng Ji lab alumni page; KAKEN researcher 90750240: 電気通信大学, 大学院情報理工学研究科, 准教授; title from the lab page (2026-12-01)"
+zhi-liu,shizuoka,2017,2020,unknown (to confirm),yes,dblp signature affiliations 2017-2021
+zhi-liu,waseda,2015,2017,unknown (to confirm),,dblp signature affiliations 2015-2019
+ryota-kawashima,nitech,2013,,Associate Professor (KAKEN: 准教授),yes,"ORCID 0000-0002-4025-6970 (role not given); KAKEN researcher 00710328: 名古屋工業大学, 工学(系)研究科(研究院), 准教授"
+ryota-kawashima,access,2010,2013,unknown,no,ORCID 0000-0002-4025-6970
+huan-bang-li,nict,2010,,Researcher,yes,posts from dblp signature affiliations (NICT 2014-2026)
+hirokazu-sawada,nict,2013,,Postdoc (KAKEN: ),yes,"posts from dblp signature affiliations (NICT 2014-2026; Tohoku 2012); KAKEN researcher 10360067: 国立研究開発法人情報通信研究機構, ネットワーク研究所ワイヤレスネットワーク研究センター, 研究マネージャー"
+takashi-matsuda,nict,2011,,Researcher,yes,posts from dblp signature affiliations (NICT 2011-2025)
+changwoo-pyo,nict,2013,,Researcher,yes,posts from dblp signature affiliations (NICT 2013-2025)
+homare-murakami,nict,2010,,Researcher,yes,posts from dblp signature affiliations (NICT 2012-2026)
+gabriel-villardi,nict,2010,,Researcher,yes,posts from dblp signature affiliations (NICT 2011-2023)
+hikaru-kawasaki,nict,2017,,Researcher,yes,"ORCID 0000-0002-9176-1969; ORCID role (NICT, 2017)"
+ryu-miura,nict,2010,,Researcher,yes,posts from dblp signature affiliations (NICT 2014-2025)
+azril-haniz,nict,2019,,Researcher,yes,"ORCID 0000-0002-8973-0848; ORCID role (National Institute of Information and Communications Technology, 2019)"
+azril-haniz,sciencetokyo,2016,2019,Adjunct Lecturer,yes,ORCID 0000-0002-8973-0848
+michiharu-nakamura,nict,2022,,Researcher,yes,posts from dblp signature affiliations (NICT 2022-2024)
+michiharu-nakamura,fujitsu,2006,2021,unknown,no,posts from dblp signature affiliations (Fujitsu 2006-2021)
+arif-dataesatu,nict,2024,,Researcher,yes,posts from dblp signature affiliations (NICT 2024-2026)
+arif-dataesatu,mie,2023,2024,unknown (doctoral study?),,posts from dblp signature affiliations (Mie University 2023-2024)
+hideshi-murai,nict,2022,,Researcher,yes,nict-rankings roster (NICT); start year unknown
+hideshi-murai,ericsson,2005,2021,unknown,no,posts from dblp signature affiliations (Ericsson 2005-2021)
+ou-zhao,nict,2026,,Postdoc (Wireless Systems Laboratory),yes,"the maintainer, 2026-12-01"
+ou-zhao,shinshu,2026,2026,unknown (to confirm),yes,posts from dblp signature affiliations (Shinshu University 2026)
+ou-zhao,ntu-sg,2024,2025,unknown,no,posts from dblp signature affiliations (NTU Singapore 2024-2026)
+ou-zhao,nict,2017,2023,Researcher,yes,posts from dblp signature affiliations (NICT 2017-2023)
+suyong-eum,nict,2026,,"Researcher, Wireless Systems Laboratory",yes,"the maintainer, 2026-12-01 (now at NICT's Wireless Systems Laboratory); start year to confirm"
+suyong-eum,osaka,2017,2026,unknown (to confirm),yes,posts from dblp signature affiliations (Osaka University 2018-2026)
+suyong-eum,nict,2011,2016,Researcher,yes,posts from dblp signature affiliations (NICT 2011-2016)
+atsushi-wakayama,nict,2024,,Researcher,yes,posts from dblp signature affiliations (NICT 2024-2026)
+masaaki-maruyama,nict,2010,,Researcher,yes,posts from dblp signature affiliations (NICT on the 2025 paper)
+kazuo-ibuka,nict,2010,,Researcher,yes,posts from dblp signature affiliations (NICT 2014-2026)
+keren-li,nict,2010,,Postdoc (KAKEN: ),yes,"posts from dblp signature affiliations (NICT 2010-2013, 2021, 2023); KAKEN researcher 30359062: 国立研究開発法人情報通信研究機構, ネットワーク研究所ワイヤレスネットワーク研究センター, 嘱託"
+phuc-duc-nguyen,nict,2024,,Researcher (Social ICT lab),yes,posts from dblp signature affiliations (NICT 2024-2026)
+junya-shiraishi,nict,2026,,Researcher,yes,nict-rankings roster (NICT); start year unknown
+junya-shiraishi,aalborg,2023,2026,unknown,no,posts from dblp signature affiliations (Aalborg University 2023-2026)
+kazuya-takashima,nict,2024,,Researcher,yes,posts from dblp signature affiliations (NICT 2024-2026)
+masafumi-moriyama,nict,2010,,Researcher,yes,"posts from dblp signature affiliations (NICT 2008, 2017-2026)"
+hiroo-sekiya,chiba,2001,,Professor,yes,ORCID 0000-0003-3557-1463; lab member page
+ayano-komanaka,chiba,2025,,Postdoctoral Researcher,yes,"lab member page (Postdoctoral Researcher, Ph.D.); start year unknown"
+thanh-le,nii,2021,2025,"Intern, then doctoral student (SOKENDAI); counted at the maintainer's request",yes,"thanhle.xyz dissertation (SOKENDAI/NII, Mar. 2025); internship at NII before the PhD (the maintainer, 2026-12-01); start year from the first NII papers (ICC and IM 2021)"
+megumi-kaneko,nii,2016,,Professor (also Professor at The University of Tokyo from 2024),yes,"ORCID 0000-0003-4943-4769 (NII and UTokyo, both 2024 on); dblp signature affiliations (NII 2016-2026)"
+kensuke-fukuda,nii,2010,,Professor,yes,"dblp signature affiliations (NII 2015-2026); KAKEN researcher 90435503: 国立情報学研究所, アーキテクチャ科学研究系, 教授; title from the lab page (2026-12-01)"
+shigeo-shioda,chiba,2010,,Professor,yes,"Sekiya lab collaborators list (Prof., Chiba University); dblp signature affiliations (Chiba 2015-2026)"
+tutomu-murase,nagoya,2016,,Professor,yes,"Sekiya lab collaborators list (Prof., Nagoya University); dblp signature affiliations (Nagoya 2015-2026)"
+tutomu-murase,nec,2010,2015,unknown,no,dblp signature affiliations (NEC to 2015)
+takayuki-nishio,sciencetokyo,2020,,Associate Professor,yes,ORCID 0000-0003-1026-319X
+takayuki-nishio,kyoto,2013,2020,Assistant Professor,yes,ORCID 0000-0003-1026-319X
+takeshi-hirai,osaka,2022,,Assistant Professor (KAKEN: 助教),yes,"dblp signature affiliations (Osaka 2022-2026); KAKEN researcher 30903554: 大阪大学, 大学院情報科学研究科, 助教"
+takeshi-hirai,nagoya,2019,2021,unknown (doctoral study?),,dblp signature affiliations (Nagoya 2019-2021)
+norisato-suga,shibaura,2022,,Associate Professor (KAKEN: 准教授),yes,"dblp signature affiliations (Shibaura 2022-2026); KAKEN researcher 10793763: 芝浦工業大学, 工学部, 准教授"
+norisato-suga,tus,2013,2022,unknown,,dblp signature affiliations (Tokyo University of Science 2013-2022)
+kentaro-saito,tottori,2024,,unknown (to confirm),yes,dblp signature affiliations (Tottori 2024-2026)
+kentaro-saito,sciencetokyo,2016,2024,unknown,yes,dblp signature affiliations (Tokyo Tech 2016-2024)
+kentaro-saito,ntt,2010,2016,unknown,no,dblp signature affiliations (NTT 2014-2016)
+yusuke-koda,kyoto,2023,,Assistant Professor (KAKEN: 助教),yes,"dblp signature affiliations (Kyoto 2023-2026); KAKEN researcher 40971601: 京都大学, 情報学研究科, 助教"
+yusuke-koda,oulu,2021,2023,unknown,no,dblp signature affiliations (University of Oulu 2021-2023)
+yusuke-koda,kyoto,2017,2021,unknown (doctoral study?),,dblp signature affiliations (Kyoto 2017-2021)
+yozo-shoji,nict,2010,,Researcher (Social ICT lab),yes,"the maintainer, 2026-12-01; dblp signature affiliations (NICT 2015-2026)"
+hideaki-furukawa,nict,2010,,Director,yes,https://www.nict.go.jp/en/photonic/member.html (2026); start year unknown
+ruben-s-luis,nict,2010,,Executive Researcher,yes,https://www.nict.go.jp/en/photonic/member.html (2026); start year unknown
+werner-klaus,nict,2010,,Chief Senior Researcher,yes,https://www.nict.go.jp/en/photonic/member.html (2026); start year unknown
+shoichiro-oda,nict,2010,,Chief Senior Researcher,yes,https://www.nict.go.jp/en/photonic/member.html (2026); start year unknown
+sugang-xu,nict,2010,,Research Manager,yes,https://www.nict.go.jp/en/photonic/member.html (2026); start year unknown
+jun-sakaguchi,nict,2010,,Senior Researcher,yes,https://www.nict.go.jp/en/photonic/member.html (2026); start year unknown
+satoshi-shimizu,nict,2010,,Senior Researcher,yes,https://www.nict.go.jp/en/photonic/member.html (2026); start year unknown
+yusuke-hirota,nict,2010,,Senior Researcher,yes,https://www.nict.go.jp/en/photonic/member.html (2026); start year unknown
+alberto-carrasco-casado,nict,2010,,Senior Researcher,yes,https://www.nict.go.jp/en/photonic/member.html (2026); start year unknown
+katsuyoshi-sakaime,nict,2010,,Researcher,yes,https://www.nict.go.jp/en/photonic/member.html (2026); start year unknown
+takumi-motomura,nict,2010,,Researcher,yes,https://www.nict.go.jp/en/photonic/member.html (2026); start year unknown
+stefano-gaiani,nict,2010,,Researcher,yes,https://www.nict.go.jp/en/photonic/member.html (2026); start year unknown
+yoshinari-awaji,nict,2010,,"Director General, Photonic ICT Research Center",yes,https://www.nict.go.jp/en/photonic/member.html (2026); start year unknown
+satoshi-shinada,nict,2010,,Director,yes,https://www.nict.go.jp/en/accesslab/members.html (2026); start year unknown
+kouichi-akahane,nict,2010,,Executive Researcher,yes,https://www.nict.go.jp/en/accesslab/members.html (2026); start year unknown
+atsushi-kanno,nict,2010,,Executive Researcher,yes,https://www.nict.go.jp/en/accesslab/members.html (2026); start year unknown
+toshiaki-kuri,nict,2010,,Chief Senior Researcher,yes,https://www.nict.go.jp/en/accesslab/members.html (2026); start year unknown
+yuya-yamaguchi,nict,2010,,Research Manager,yes,https://www.nict.go.jp/en/accesslab/members.html (2026); start year unknown
+yuki-yoshida,nict,2010,,Research Manager,yes,https://www.nict.go.jp/en/accesslab/members.html (2026); start year unknown
+keizo-inagaki,nict,2010,,Senior Researcher,yes,https://www.nict.go.jp/en/accesslab/members.html (2026); start year unknown
+toshimasa-umezawa,nict,2010,,Senior Researcher,yes,https://www.nict.go.jp/en/accesslab/members.html (2026); start year unknown
+pham-tien-dat,nict,2010,,Senior Researcher,yes,https://www.nict.go.jp/en/accesslab/members.html (2026); start year unknown
+atsushi-matsumoto,nict,2010,,Senior Researcher,yes,https://www.nict.go.jp/en/accesslab/members.html (2026); start year unknown
+paikun-zhu,nict,2010,,Researcher,yes,https://www.nict.go.jp/en/accesslab/members.html (2026); start year unknown
+chih-hsien-cheng,nict,2010,,Researcher,yes,https://www.nict.go.jp/en/accesslab/members.html (2026); start year unknown
+shenghong-ye,nict,2010,,Researcher,yes,https://www.nict.go.jp/en/accesslab/members.html (2026); start year unknown
+yuki-murata,nict,2010,,Researcher (Tenure-Track),yes,https://www.nict.go.jp/en/accesslab/members.html (2026); start year unknown
+kenichi-takizawa,nict,2010,,Director,yes,https://www.nict.go.jp/resil/suits/members/index.html (2026); start year unknown
+ryoichi-nishimura,nict,2010,,Deputy Director,yes,https://www.nict.go.jp/resil/suits/members/index.html (2026); start year unknown
+yasunori-owada,nict,2010,,Research Manager,yes,https://www.nict.go.jp/resil/suits/members/index.html (2026); start year unknown
+khanh-nam-nguyen,nict,2010,,Senior Researcher,yes,https://www.nict.go.jp/resil/suits/members/index.html (2026); start year unknown
+kouki-yonaga,nict,2010,,Senior Researcher,yes,https://www.nict.go.jp/resil/suits/members/index.html (2026); start year unknown
+goshi-sato,nict,2010,,Senior Research Engineer,yes,https://www.nict.go.jp/resil/suits/members/index.html (2026); start year unknown
+kazutaka-kikuta,nict,2010,,Postdoc (KAKEN: 研究員),yes,"https://www.nict.go.jp/resil/suits/members/index.html (2026); start year unknown; KAKEN researcher 70801249: 国立研究開発法人情報通信研究機構, レジリエントICT研究センター, 研究員"
+shinnosuke-sakaya,nict,2010,,Researcher,yes,https://www.nict.go.jp/resil/suits/members/index.html (2026); start year unknown
+nann-win-moe-thet,nict,2010,,Researcher,yes,https://www.nict.go.jp/resil/suits/members/index.html (2026); start year unknown
+cheikh-saliou-mbacke-babou,nict,2010,,Researcher,yes,https://www.nict.go.jp/resil/suits/members/index.html (2026); start year unknown
+amane-miura,nict,2010,,Director,yes,https://www2.nict.go.jp/spacelab/en/researcher.html (2026); start year unknown
+yuma-abe,nict,2010,,Researcher,yes,https://www2.nict.go.jp/spacelab/en/researcher.html (2026); start year unknown
+dimitar-kolev,nict,2010,,Researcher,yes,https://www2.nict.go.jp/spacelab/en/researcher.html (2026); start year unknown
+yoshimi-fujii,nict,2010,,Researcher,yes,https://www2.nict.go.jp/spacelab/en/researcher.html (2026); start year unknown
+byeongpyo-jeong,nict,2010,,Researcher,yes,https://www2.nict.go.jp/spacelab/en/researcher.html (2026); start year unknown
+kiyoshi-kobayashi,nict,2010,,Researcher,yes,https://www2.nict.go.jp/spacelab/en/researcher.html (2026); start year unknown
+hideaki-kotake,nict,2010,,Researcher,yes,https://www2.nict.go.jp/spacelab/en/researcher.html (2026); start year unknown
+toshihiro-kubo-oka,nict,2010,,Researcher,yes,https://www2.nict.go.jp/spacelab/en/researcher.html (2026); start year unknown
+yasushi-munemasa,nict,2010,,Researcher,yes,https://www2.nict.go.jp/spacelab/en/researcher.html (2026); start year unknown
+mitsuo-nohara,nict,2010,,Researcher,yes,https://www2.nict.go.jp/spacelab/en/researcher.html (2026); start year unknown
+takuya-okura,nict,2010,,Researcher,yes,https://www2.nict.go.jp/spacelab/en/researcher.html (2026); start year unknown
+go-otsuru,nict,2010,,Researcher,yes,https://www2.nict.go.jp/spacelab/en/researcher.html (2026); start year unknown
+yoshihiko-saito,nict,2010,,Researcher,yes,https://www2.nict.go.jp/spacelab/en/researcher.html (2026); start year unknown
+mariko-sekiguchi,nict,2010,,Researcher,yes,https://www2.nict.go.jp/spacelab/en/researcher.html (2026); start year unknown
+koichi-shiratama,nict,2010,,Researcher,yes,https://www2.nict.go.jp/spacelab/en/researcher.html (2026); start year unknown
+kenji-suzuki,nict,2010,,Researcher,yes,https://www2.nict.go.jp/spacelab/en/researcher.html (2026); start year unknown
+takashi-takahashi,nict,2010,,Researcher,yes,https://www2.nict.go.jp/spacelab/en/researcher.html (2026); start year unknown
+yasuhiro-takahashi,nict,2010,,Researcher,yes,https://www2.nict.go.jp/spacelab/en/researcher.html (2026); start year unknown
+makio-tsuchiya,nict,2010,,Researcher,yes,https://www2.nict.go.jp/spacelab/en/researcher.html (2026); start year unknown
+takayuki-usami,nict,2010,,Researcher,yes,https://www2.nict.go.jp/spacelab/en/researcher.html (2026); start year unknown
+hitoshi-asaeda,nict,2010,,Director (室長),yes,https://www.nict.go.jp/en/nalab/index.html (2026); start year unknown
+masugi-inoue,nict,2010,,"Director General, Network Research Institute",yes,https://www.nict.go.jp/en/nalab/index.html (2026); start year unknown
+hiroyuki-tsuji,nict,2010,,Director General,yes,https://www2.nict.go.jp/wireless/en/researcher.html (2026); start year unknown
+morio-toyoshima,nict,2010,,Distinguished Researcher,yes,https://www2.nict.go.jp/wireless/en/researcher.html (2026); start year unknown
+hiroshi-harada,nict,2010,,Research Executive Director,yes,https://www2.nict.go.jp/wireless/en/researcher.html (2026); start year unknown
+naoki-wakamiya,osaka,2010,,Professor,yes,dblp signature affiliations (Osaka 2015-2026)
+thanh-v-pham,shizuoka,2022,,Associate Professor,yes,dblp signature affiliations (Shizuoka 2022-2026); VietProfs profile vp-0919
+thanh-v-pham,aizu,2015,2021,unknown,,dblp signature affiliations (Aizu 2015-2022)
+susumu-ishihara,shizuoka,1999,,Professor,yes,ORCID 0000-0002-9609-6187
+gia-khanh-tran,sciencetokyo,2010,,Associate Professor,yes,VietProfs profile vp-0553; dblp signature affiliations (Tokyo Tech 2015-2026)
+anh-t-pham,aizu,2005,,Professor,yes,ORCID 0000-0002-5143-1498; VietProfs profile vp-0917
+truong-cong-thang,aizu,2010,,Associate Professor,yes,VietProfs profile vp-0921; dblp signature affiliations (Aizu 2015-2026)
+hoang-d-le,aizu,2018,,Associate Professor,yes,VietProfs profile vp-0923; dblp signature affiliations (Aizu 2018-2026)
+akihiro-nakao,utokyo,2010,,Professor,yes,nakao-lab.org
+wei-shun-liao,utokyo,2024,,Research Associate,yes,Nakao lab members page https://www.nakao-lab.org/members/ (as of April 2025)
+wei-shun-liao,nict,2016,2024,unknown,yes,dblp signature affiliations (NICT 2016-2023)
+shota-ono,utokyo,2021,,Research Associate,yes,Nakao lab members page https://www.nakao-lab.org/members/ (as of April 2025); dblp signature affiliations
+mikio-hasegawa,tus,2010,,Professor,yes,TUS researcher page; dblp signature affiliations (TUS 2015-2026)
+shigenobu-sasaki,niigata,2010,,Professor,yes,Niigata University researcher page; dblp signature affiliations (Niigata 2010-2026)
+michihiro-koibuchi,nii,2010,,Professor,yes,NII faculty page; dblp signature affiliations
+kien-trung-pham,aist,2025,,Postdoctoral researcher,yes,"the maintainer, 2026-12-01 (AIST, same lab as Truong Thao Nguyen and Van An Le)"
+truong-thao-nguyen,aist,2018,,Postdoctoral researcher / researcher,yes,ORCID 0000-0003-3641-374X (AIST); the maintainer (postdoc); dblp signature affiliations (AIST 2018-2026)
+takashi-kurimoto,nii,2010,,Professor (KAKEN: 教授),yes,"NII faculty page; dblp signature affiliations (NII 2017-2026); KAKEN researcher 80768185: 国立情報学研究所, アーキテクチャ科学研究系, 教授"
+xun-shao,tut,2022,,Associate Professor,yes,"dblp signature affiliations (TUT 2022-2026); KAKEN researcher 80774588: 豊橋技術科学大学, 工学(系)研究科(研究院), 准教授; title from the lab page (2026-12-01)"
+go-hasegawa,tohoku,2019,,Postdoc (KAKEN: ),yes,"dblp signature affiliations (Tohoku 2019-2026); KAKEN researcher 00294009: 東北大学, 電気通信研究所, 教授"
+go-hasegawa,osaka,2010,2019,unknown,yes,dblp signature affiliations (Osaka to 2019)
+fumihide-kojima,nict,2024,,unknown (to confirm),yes,dblp signature affiliation National Institute of Information and Communications Technology (NICT) (2025)
+mondher-bouazizi,keio,2024,,Project Associate Professor (Non-tenured) (特任准教授(有期)) per Keio researcher DB; lab page prints Specially Appointed Lecturer (特任講師),yes,"dblp signature affiliation Keio University (2026); KAKEN researcher 10867675: 慶應義塾大学, 理工学研究科(矢上), 特任准教授; title from the lab page (2026-12-01)"
+keiichi-mizutani,nagoya,2025,,Professor,yes,"dblp signature affiliation Nagoya University (2026); ORCID role (Nagoya University, 2025); corrected from the lab check (2026-12-01)"
+tetsuya-kawanishi,waseda,2024,,Professor (KAKEN: 教授),yes,"dblp signature affiliation Waseda University (2026); KAKEN researcher 40359063: 早稲田大学, 理工学術院, 教授 国立研究開発法人情報通信研究機構, ネットワーク研究所, 研究統括"
+masayuki-murata,osaka,2024,,Specially Appointed Professor (Professor Emeritus),yes,dblp signature affiliation The University of Osaka (2026); title from the lab page (2026-12-01)
+koji-yamamoto,kyoto-institute-of-technology,2024,,Professor,yes,"dblp signature affiliation Kyoto Institute of Technology (KIT) (2025); KAKEN researcher 30423015: 京都工芸繊維大学, 情報工学・人間科学系, 教授; title from the lab page (2026-12-01)"
+kentaro-ishizu,nict,2024,,unknown (to confirm),yes,dblp signature affiliation National Institute of Information and Communications Technology (NICT) (2026)
+kei-sakaguchi,sciencetokyo,2024,,Professor,yes,"dblp signature affiliation Tokyo Institute of Technology (東工大) (2025); KAKEN researcher 80323799: 東京科学大学, 工学院, 教授; title from the lab page (2026-12-01)"
+hiroshi-esaki,utokyo,2024,,Professor,yes,"dblp signature affiliation University of Tokyo (UT) (2026); KAKEN researcher 60311643: 東京大学, 大学院情報理工学系研究科, 教授; title from the lab page (2026-12-01)"
+naokatsu-yamamoto,nict,2024,,Postdoc (KAKEN: ),yes,"dblp signature affiliation National Institute of Information and Communications Technology (NICT) (2025); KAKEN researcher 60328523: 国立研究開発法人情報通信研究機構, ネットワーク研究所, 副研究所長"
+ehsan-javanmardi,utokyo,2024,,Project Lecturer,yes,dblp signature affiliation University of Tokyo (UT) (2026); title from the lab page (2026-12-01)
+tsutomu-yoshinaga,uec,2024,,Professor,yes,"dblp signature affiliation University of Electro-Communications (2025); KAKEN researcher 60210738: 電気通信大学, 大学院情報理工学研究科, 教授; title from the lab page (2026-12-01)"
+yu-nakayama,tokyo-university-of-agriculture-and-technology,2024,,unknown (to confirm),yes,dblp signature affiliation Tokyo University of Agriculture and Technology (TUAT) (2026)
+daisuke-hisano,keio,2026,,Associate Professor,yes,dblp signature affiliation The University of Osaka (2026); title from the lab page (2026-12-01); corrected from the lab check (2026-12-01)
+satoshi-ohzahata,uec,2024,,Professor,yes,"dblp signature affiliation University of Electro-Communications (2026); KAKEN researcher 30361744: 電気通信大学, 大学院情報理工学研究科, 教授; title from the lab page (2026-12-01)"
+hiroki-matsutani,keio,2024,,Professor (教授),yes,"dblp signature affiliation Keio University (2027); KAKEN researcher 70611135: 慶應義塾大学, 理工学部(矢上), 教授; title from the lab page (2026-12-01)"
+ken-ichi-kitayama,nict,2024,,unknown (to confirm),yes,dblp signature affiliation National Institute of Information and Communications Technology (NICT) (2025)
+yuki-sasaki,tus,2024,,unknown (to confirm),yes,dblp signature affiliation Tokyo University of Science (2026)
+masahiro-umehira,nanzan-university,2024,,Postdoc (KAKEN: 研究員),yes,"dblp signature affiliation Nanzan University (2026); KAKEN researcher 00436239: 南山大学, 理工学部, 研究員"
+ved-p-kafle,nict,2024,,Research Manager,yes,"dblp signature affiliation National Institute of Information and Communications Technology (NICT) (2026); ORCID role (National Institute of Information and Communications Technology, 2006)"
+nei-kato,tohoku,2024,,Professor,yes,"dblp signature affiliation Tohoku University (2026); ORCID role (Tohoku University, 2003)"
+jun-ichi-takada,sciencetokyo,2024,,Professor,yes,dblp signature affiliation Tokyo Institute of Technology (東工大) (2025); title from the lab page (2026-12-01)
+lin-shan,shinshu,2024,,Associate Professor,yes,"dblp signature affiliation Shinshu University (2026); ORCID role (Shinshu University, 2024)"
+masato-oguchi,ochanomizu-university,2024,,Professor,yes,"dblp signature affiliation Ochanomizu University (2026); KAKEN researcher 60328036: お茶の水女子大学, 基幹研究院, 教授; title from the lab page (2026-12-01)"
+hideya-so,kogakuin-university,2024,,Associate Professor,yes,"dblp signature affiliation Kogakuin University (2026); ORCID role (Kogakuin University, 2025)"
+kohei-yamamoto,utokyo,2024,,unknown (to confirm),yes,dblp signature affiliation University of Tokyo (UT) (2026)
+zhaoyang-du,uec,2024,,Postdoc (KAKEN: 特任研究員),yes,"dblp signature affiliation University of Electro-Communications (2026); KAKEN researcher 70938547: 電気通信大学, 大学院情報理工学研究科, 特任研究員"
+aohan-li,uec,2024,,Assistant Professor (KAKEN: 助教),yes,"dblp signature affiliation University of Electro-Communications (2026); KAKEN researcher 50876810: 電気通信大学, 大学院情報理工学研究科, 助教"
+yue-yin,keio,2024,,unknown (to confirm),yes,dblp signature affiliation Keio University (2026)
+xiuqin-wei,chiba-institute-of-technology,2024,,Professor (KAKEN: 教授),yes,"dblp signature affiliation Chiba Institute of Technology (CIT) (2026); KAKEN researcher 80632009: 千葉工業大学, 工学部, 教授"
+chang-jun-ahn,chiba,2024,,Professor (KAKEN: 教授),yes,"dblp signature affiliation Chiba University (2026); KAKEN researcher 90453208: 千葉大学, 大学院工学研究院, 教授"
+hiroaki-harai,nict,2024,,Postdoc (KAKEN: ジェネラルプロデューサー),yes,"dblp signature affiliation National Institute of Information and Communications Technology (NICT) (2025); KAKEN researcher 90358862: 国立研究開発法人情報通信研究機構, 役員・幹部, ジェネラルプロデューサー"
+ruidong-li,kanazawa-university,2024,,Associate Professor,yes,"dblp signature affiliation Kanazawa University (2026); KAKEN researcher 40536083: 金沢大学, 電子情報通信学系, 准教授; title from the lab page (2026-12-01)"
+mianxiong-dong,muroran-institute-of-technology,2024,,Vice President,yes,"dblp signature affiliation Muroran Institute of Technology (MuIT) (2027); ORCID role (Muroran Institute of Technology, 2020)"
+satoru-kobayashi,okayama-university,2024,,Assistant Professor,yes,dblp signature affiliation Okayama University (2026); title from the lab page (2026-12-01)
+saneyasu-yamaguchi,kogakuin-university,2024,,Professor,yes,"dblp signature affiliation Kogakuin University (2026); KAKEN researcher 50439262: 工学院大学, 情報学部, 教授; title from the lab page (2026-12-01)"
+maki-arai,shibaura,2024,,unknown (to confirm),yes,dblp signature affiliation Shibaura Institute of Technology (2026)
+wenqi-zhu,tus,2024,,unknown (to confirm),yes,dblp signature affiliation Tokyo University of Science (2026)
+duc-v-nguyen,tohoku-institute-of-technology,2024,,unknown (to confirm),yes,dblp signature affiliation Tohoku Institute of Technology (TIT) (2025)
+fumiyuki-adachi,tohoku,2024,,Professor/Professor Emeritus/Research Fellow,yes,"dblp signature affiliation Tohoku University (2026); ORCID role (Tohoku University, 2000)"
+shigeo-urushidani,nii,2024,,Professor (KAKEN: 特任教授),yes,"dblp signature affiliation National Institute of Informatics (NII) (2025); KAKEN researcher 70442522: 国立情報学研究所, 学術ネットワーク研究開発センター, 特任教授"
+nobuyoshi-komuro,chiba,2024,,Associate Professor (KAKEN: 准教授),yes,"dblp signature affiliation Chiba University (2026); KAKEN researcher 70409796: 千葉大学, 情報戦略機構, 准教授"
+huyen-t-t-tran,tohoku,2024,,unknown (to confirm),yes,dblp signature affiliation Tohoku University (2026)
+kazuhisa-matsuzono,nict,2024,,Postdoc (KAKEN: ),yes,"dblp signature affiliation National Institute of Information and Communications Technology (NICT) (2026); KAKEN researcher 90751074: 国立研究開発法人情報通信研究機構, ネットワーク研究所, 主任研究員"
+wugedele-bao,uec,2024,,unknown (to confirm),yes,dblp signature affiliation University of Electro-Communications (2024)
+shota-mori,kyoto,2024,,unknown (to confirm),yes,dblp signature affiliation Kyoto University (2026)
+pedro-martinez-julia,nict,2024,,Researcher,yes,"dblp signature affiliation National Institute of Information and Communications Technology (NICT) (2026); ORCID role (National Institute of Information and Communications Technology, 2016)"
+takahiro-matsuda,tokyo-metropolitan-university,2024,,Professor,yes,"dblp signature affiliation Tokyo Metropolitan University (2026); ORCID role (Tokyo Metropolitan University, 2018)"
+hai-lin,omu,2020,,Professor,yes,dblp signature affiliation Tokyo Metropolitan University (2026); title from the lab page (2026-12-01); corrected from the lab check (2026-12-01)
+peng-li,aizu,2024,,unknown (to confirm),yes,dblp signature affiliation University of Aizu (UoA) (2026)
+phuc-v-trinh,utokyo,2024,,Project Research Associate,yes,"dblp signature affiliation University of Tokyo (UT) (2026); ORCID role (The University of Tokyo, 2023)"
+ryoichi-shinkuma,shibaura,2024,,Professor,yes,"dblp signature affiliation Shibaura Institute of Technology (2026); KAKEN researcher 70362580: 芝浦工業大学, 工学部, 教授; title from the lab page (2026-12-01)"
+shun-kojima,chiba,2026,,Associate Professor,yes,"dblp signature affiliation University of Tokyo (UT) (2026); ORCID role (Chiba University, 2026)"
+norichika-ohmi,kyoto,2024,,unknown (to confirm),yes,dblp signature affiliation Kyoto University (2026)
+kosuke-sanada,mie,2024,,Assistant Professor (KAKEN: 助教),yes,"dblp signature affiliation Mie University (2026); KAKEN researcher 30777545: 三重大学, 工学研究科, 助教"
+yuichi-kawamoto,tohoku,2024,,Assistant Professor,yes,"dblp signature affiliation Tohoku University (2026); ORCID role (Tohoku University, 2016)"
+osamu-akashi,nii,2024,,Project Professor,yes,"dblp signature affiliation National Institute of Informatics (NII) (2026); KAKEN researcher 60841202: 国立情報学研究所, 学術ネットワーク研究開発センター, 特任教授; title from the lab page (2026-12-01)"
+mineo-takai,osaka,2024,,Associate Professor (KAKEN: 招へい准教授),yes,"dblp signature affiliation The University of Osaka (2026); KAKEN researcher 90277773: 大阪大学, 大学院情報科学研究科, 招へい准教授 立命館大学, OIC総合研究機構, 准教授 室蘭工業大学, 大学院工学研究科, 客員教授"
+osamu-takyu,shinshu,2024,,Professor,yes,"dblp signature affiliation Shinshu University (2026); KAKEN researcher 40453815: 信州大学, 学術研究院工学系, 教授; title from the lab page (2026-12-01)"
+eiji-oki,kyoto,2024,,Professor,yes,dblp signature affiliation Kyoto University (2026); title from the lab page (2026-12-01)
+keping-yu,hosei-university,2024,,Associate Professor,yes,"dblp signature affiliation Hosei University (2026); ORCID role (Hosei University, 2022)"
+yue-su,chiba,2024,,unknown (to confirm),yes,dblp signature affiliation Chiba University (2026)
+masaki-ogura,hiroshima-university,2024,,Professor,yes,"dblp signature affiliation Hiroshima University (2026); ORCID role (Hiroshima University, 2024)"
+satoshi-yasuda,nict,2024,,Postdoc (KAKEN: 主任研究技術員),yes,"dblp signature affiliation National Institute of Information and Communications Technology (NICT) (2026); KAKEN researcher 20820806: 国立研究開発法人情報通信研究機構, Beyond-Connectivity研究開発推進ユニット, 主任研究技術員"
+toshiyuki-miyachi,nict,2024,,unknown (to confirm),yes,dblp signature affiliation National Institute of Information and Communications Technology (NICT) (2026)
+yao-hu,utokyo,2024,,unknown (to confirm),yes,dblp signature affiliation University of Tokyo (UT) (2026)
+nobuyasu-shiga,nict,2024,,Postdoc (KAKEN: ),yes,"dblp signature affiliation National Institute of Information and Communications Technology (NICT) (2026); KAKEN researcher 50536050: 国立研究開発法人情報通信研究機構, 電磁波研究所電磁波先進・基盤研究センター, 主任研究員"
+yukinobu-fukushima,okayama-university,2024,,Associate Professor (KAKEN: 准教授),yes,"dblp signature affiliation Okayama University (2025); KAKEN researcher 00432625: 岡山大学, 環境生命自然科学学域, 准教授"
+akihito-taya,utokyo,2024,,Assistant Professor,yes,"dblp signature affiliation University of Tokyo (UT) (2026); ORCID role (University of Tokyo, 2022)"
+tadahide-kunitachi,aichi-university-of-technology,2024,,unknown (to confirm),yes,dblp signature affiliation Aichi University of Technology (AUT) (2025)
+kenji-leibnitz,nict,2024,,Postdoc (KAKEN: ),yes,"dblp signature affiliation National Institute of Information and Communications Technology (NICT) (2026); KAKEN researcher 70437432: 国立研究開発法人情報通信研究機構, 未来ICT研究所脳情報通信融合研究センター, 主任研究員"
+hiroshi-masui,tokyo-university-of-information-sciences,2024,,unknown (to confirm),yes,dblp signature affiliation Tokyo University of Information Sciences (TUIS) (2026)
+hideya-ochiai,utokyo,2024,,Associate Professor,yes,"dblp signature affiliation University of Tokyo (UT) (2026); KAKEN researcher 10615652: 東京大学, 大学院情報理工学系研究科, 准教授; title from the lab page (2026-12-01)"
+yohei-shibata,keio,2024,,unknown (to confirm),yes,dblp signature affiliation Keio University (2024)
+kaoru-sezaki,utokyo,2024,,Professor,yes,"dblp signature affiliation University of Tokyo (UT) (2026); KAKEN researcher 10216541: 東京大学, 空間情報科学研究センター, 教授; title from the lab page (2026-12-01)"
+yusaku-hayamizu,nict,2024,,unknown (to confirm),yes,dblp signature affiliation National Institute of Information and Communications Technology (NICT) (2026)
+satoko-itaya,nict,2024,,"Research Manager, Wireless Systems Laboratory; Chief Planning Manager, Strategic Planning Office",yes,dblp signature affiliation National Institute of Information and Communications Technology (NICT) (2026); NICT researcher page itaya-satoko (2026-12-01)
+ye-tao,utokyo,2024,,unknown (to confirm),yes,dblp signature affiliation University of Tokyo (UT) (2026)
+yuko-hara,sciencetokyo,2024,,Postdoc (KAKEN: 特定教員),yes,"dblp signature affiliation Tokyo Institute of Technology (東工大) (2025); KAKEN researcher 20640999: 東京科学大学, 工学院, 特定教員"
+ferdinand-peper,nict,2024,,Associate Director,yes,"dblp signature affiliation National Institute of Information and Communications Technology (NICT) (2026); ORCID role (National Institute of Information and Communications Technology, 1993)"
+fumiko-ohori,nict,2024,,unknown (to confirm),yes,dblp signature affiliation National Institute of Information and Communications Technology (NICT) (2026)
+tao-yu,sciencetokyo,2024,,"Researcher (School of Engineering); Specially Appointed Associate Professor, Academy of Super Smart Society",yes,dblp signature affiliation Tokyo Institute of Technology (東工大) (2025); title from the lab page (2026-12-01)
+yoshiaki-inoue,osaka,2024,,Associate Professor,yes,"dblp signature affiliation The University of Osaka (2026); KAKEN researcher 40779914: 大阪大学, 大学院工学研究科, 准教授; title from the lab page (2026-12-01)"
+jun-hwan-huh,tus,2024,,unknown (to confirm),yes,dblp signature affiliation Tokyo University of Science (2026)
+arata-kato,ritsumeikan-university,2024,,unknown (to confirm),yes,dblp signature affiliation Ritsumeikan University (2024)
+yousef-n-shnaiwer,nii,2024,,unknown (to confirm),yes,dblp signature affiliation National Institute of Informatics (NII) (2026)
+vishal-chauhan,utokyo,2024,,unknown (to confirm),yes,dblp signature affiliation University of Tokyo (UT) (2026)
+toru-osuga,nict,2024,,unknown (to confirm),yes,dblp signature affiliation National Institute of Information and Communications Technology (NICT) (2026)
+kenji-kanai,waseda,2024,,"Junior Researcher (Assistant Professor) [次席研究員(研究院講師)], per researchmap; the lab page lists him as 理工学術院総合研究所・研究員",yes,dblp signature affiliation Waseda University (2026); title from the lab page (2026-12-01)
+shigeki-takeda,ibaraki,2024,,Professor (KAKEN: 教授),yes,"dblp signature affiliation Ibaraki University (2024); KAKEN researcher 50323209: 茨城大学, 応用理工学野, 教授"
+satoru-okamoto,keio,2024,,Assistant Professor (KAKEN: 講師),yes,"dblp signature affiliation Keio University (2025); KAKEN researcher 10449027: 慶應義塾大学, 理工学研究科(矢上), 講師"
+naoaki-yamanaka,keio,2024,,Professor,yes,"dblp signature affiliation Keio University (2025); ORCID role (Keio University, 2004)"
+shinya-nakajima,nict,2024,,unknown (to confirm),yes,dblp signature affiliation National Institute of Information and Communications Technology (NICT) (2025)
+taku-yamazaki,shibaura,2024,,Associate Professor (KAKEN: 准教授),yes,"dblp signature affiliation Shibaura Institute of Technology (2026); KAKEN researcher 40775243: 芝浦工業大学, システム理工学部, 准教授"
+takumi-miyoshi,shibaura,2024,,Professor (KAKEN: 教授),yes,"dblp signature affiliation Shibaura Institute of Technology (2026); KAKEN researcher 40318861: 芝浦工業大学, システム理工学部, 教授"
+keitarou-kondou,nict,2024,,unknown (to confirm),yes,dblp signature affiliation National Institute of Information and Communications Technology (NICT) (2026)
+ryota-yasudo,kyoto,2024,,Assistant Professor,yes,"dblp signature affiliation Kyoto University (2025); ORCID role (Kyoto University, 2021)"
+hiroyasu-obata,hiroshima-city-university,2024,,Professor (KAKEN: 教授),yes,"dblp signature affiliation Hiroshima City University (HCU) (2026); KAKEN researcher 30364110: 広島市立大学, 情報科学研究科, 教授"
+shin-ichi-arakawa,osaka,2024,,Associate Professor,yes,dblp signature affiliation The University of Osaka (2026); title from the lab page (2026-12-01)
+isao-morohashi,nict,2024,,Postdoc (KAKEN: 研究マネージャー),yes,"dblp signature affiliation National Institute of Information and Communications Technology (NICT) (2025); KAKEN researcher 40470059: 国立研究開発法人情報通信研究機構, テラヘルツ研究センター, 研究マネージャー"
+norio-shiratori,chuo-university,2024,,Professor,yes,dblp signature affiliation Chuo University (2026); title from the lab page (2026-12-01)
+yang-xiang,chiba,2024,,unknown (to confirm),yes,dblp signature affiliation Chiba University (2026)
+yoshito-okada,tohoku,2024,,Associate Professor (KAKEN: 准教授),yes,"dblp signature affiliation Tohoku University (2026); KAKEN researcher 10713000: 東北大学, タフ・サイバーフィジカルAI研究センター, 准教授"
+atsushi-ooka,nict,2024,,Postdoc (KAKEN: 研究技術員),yes,"dblp signature affiliation National Institute of Information and Communications Technology (NICT) (2024); KAKEN researcher 20816152: 国立研究開発法人情報通信研究機構, テストベッド研究開発推進センター, 研究技術員"
+qianqian-pan,utokyo,2024,,Project Assistant Professor,yes,Nakao lab members page (April 2025); dblp UTokyo 2026
+yuuichi-teranishi,nict,2024,,Postdoc (KAKEN: ),yes,"dblp signature affiliation National Institute of Information and Communications Technology (NICT) (2026); KAKEN researcher 30403009: 国立研究開発法人情報通信研究機構, ネットワーク研究所, 室長 国立研究開発法人情報通信研究機構, 総合テストベッド研究開発推進センター, 主管研究員"
+kaoru-ota,tohoku,2024,,"Distinguished Professor, Graduate School of Information Sciences, Tohoku University; Professor, Muroran Institute of Technology",yes,"dblp signature affiliation Tohoku University (2027); KAKEN researcher 50713971: 東北大学, 情報科学研究科, 教授 室蘭工業大学, 大学院工学研究科, 教授; title from the lab page (2026-12-01)"
+yasushi-fuwa,shinshu,2024,,Professor (KAKEN: 特任教授),yes,"dblp signature affiliation Shinshu University (2026); KAKEN researcher 00165507: 信州大学, 学術研究院総合人間科学系, 特任教授"
+shinsuke-miwa,nict,2024,,Chief Senior Researcher,yes,"dblp signature affiliation National Institute of Information and Communications Technology (NICT) (2026); ORCID role (National Institute of Information and Communications Technology, 2021)"
+nopphon-keerativoranan,sciencetokyo,2024,,unknown (to confirm),yes,dblp signature affiliation Tokyo Institute of Technology (東工大) (2024)
+hiroyuki-yasuda,utokyo,2024,,unknown (to confirm),yes,dblp signature affiliation University of Tokyo (UT) (2026)
+kohei-shiomoto,tokyo-city-university,2024,,Professor,yes,"dblp signature affiliation Tokyo City University (2026); KAKEN researcher 00535750: 東京都市大学, 情報工学部, 教授; title from the lab page (2026-12-01)"
+zhiqiang-he,uec,2024,,unknown (to confirm),yes,dblp signature affiliation University of Electro-Communications (2026)
+suhua-tang,uec,2024,,Professor,yes,"dblp signature affiliation University of Electro-Communications (2026); KAKEN researcher 80395053: 電気通信大学, 大学院情報理工学研究科, 教授; title from the lab page (2026-12-01)"
+shoichi-hirasawa,nii,2024,,Assistant Professor (KAKEN: 特任助教),yes,"dblp signature affiliation National Institute of Informatics (NII) (2026); KAKEN researcher 30436737: 国立情報学研究所, アーキテクチャ科学研究系, 特任助教"
+rodrigo-matos-carnier,nii,2024,,Postdoctoral Researcher,yes,"dblp signature affiliation National Institute of Informatics (NII) (2026); ORCID role (National Institute of Informatics, 2023)"
+takaya-miyazawa,nict,2024,,Postdoc (KAKEN: ),yes,"dblp signature affiliation National Institute of Information and Communications Technology (NICT) (2026); KAKEN researcher 10826366: 国立研究開発法人情報通信研究機構, ネットワーク研究所, 研究マネージャー"
+naoya-niwa,tokyo-university-of-agriculture-and-technology,2024,,Program-Specific Assistant Professor,yes,"dblp signature affiliation Tokyo University of Agriculture and Technology (TUAT) (2026); ORCID role (Kyoto University, 2026)"
+katsuya-suto,hokkaido-university,2024,,Associate Professor,yes,"dblp signature affiliation Hokkaido University (2026); KAKEN researcher 70821867: 北海道大学, 情報科学研究院, 准教授; title from the lab page (2026-12-01)"
+yusuke-ito,university-of-kitakyushu,2024,,Associate Professor (KAKEN: 准教授),yes,"dblp signature affiliation University of Kitakyushu (2024); KAKEN researcher 00846537: 北九州市立大学, 国際環境工学部, 准教授"
+koki-ito,mie,2024,,unknown (to confirm),yes,dblp signature affiliation Mie University (2026)
+daiki-nobayashi,kyushu-institute-of-technology,2024,,Associate Professor (KAKEN: 准教授),yes,"dblp signature affiliation Kyushu Institute of Technology (KIT) (2026); KAKEN researcher 40632906: 九州工業大学, 大学院工学研究院, 准教授"
+kazuya-tsukamoto,kyushu-institute-of-technology,2024,,Professor (教授),yes,"dblp signature affiliation Kyushu Institute of Technology (KIT) (2026); KAKEN researcher 20452823: 九州工業大学, 大学院情報工学研究院, 教授; title from the lab page (2026-12-01)"
+takeshi-ikenaga,waseda,2024,,Professor,yes,"dblp signature affiliation Waseda University (2026); KAKEN researcher 90367178: 早稲田大学, 理工学術院(情報生産システム研究科・センター), 教授; title from the lab page (2026-12-01)"
+yudai-suzuki,ibaraki,2024,,unknown (to confirm),yes,dblp signature affiliation Ibaraki University (2026)
+satoshi-utsumi,fukushima-university,2024,,Professor (KAKEN: 教授),yes,"dblp signature affiliation Fukushima University (Fukudai) (2026); KAKEN researcher 60605971: 福島大学, 共生システム理工学類, 教授"
+hugo-de-oliveira,nii,2024,,unknown (to confirm),yes,dblp signature affiliation National Institute of Informatics (NII) (2026)
+ryo-iwaki,utokyo,2024,,unknown (to confirm),yes,dblp signature affiliation University of Tokyo (UT) (2026)
+yutaro-komiyama,chiba,2024,,unknown (to confirm),yes,dblp signature affiliation Chiba University (2026)
+pengfei-lin,utokyo,2024,,unknown (to confirm),yes,dblp signature affiliation University of Tokyo (UT) (2026)
+siyuan-yang,keio,2024,,unknown (to confirm),yes,dblp signature affiliation Keio University (2025)
+akihiro-konishi,chiba,2024,,unknown (to confirm),yes,dblp signature affiliation Chiba University (2025)
+salah-berra,nii,2024,,unknown (to confirm),yes,dblp signature affiliation National Institute of Informatics (NII) (2026)
+yuanhao-feng,uec,2024,,unknown (to confirm),yes,dblp signature affiliation University of Electro-Communications (2026)
+yuze-jiang,utokyo,2024,,unknown (to confirm),yes,dblp signature affiliation University of Tokyo (UT) (2026)
+xintong-shi,keio,2024,,unknown (to confirm),yes,dblp signature affiliation Keio University (2026)
+wataru-takabatake,keio,2024,,unknown (to confirm),yes,dblp signature affiliation Keio University (2026)
+naren-bao,utokyo,2024,,Assistant Professor (KAKEN: 特任助教),yes,"dblp signature affiliation University of Tokyo (UT) (2026); KAKEN researcher 10979024: 東京大学, 大学院情報理工学系研究科, 特任助教"
+zhengran-he,keio,2024,,unknown (to confirm),yes,dblp signature affiliation Keio University (2026)
+trung-thanh-nguyen,nagoya,2024,,Student Researcher,yes,"dblp signature affiliation Nagoya University (2026); ORCID role (RIKEN, 2024)"
+aerman-turxun,utokyo,2024,,Research Associate,yes,Nakao lab members page (April 2025); dblp UTokyo 2026
+ryosuke-isogai,nict,2024,,unknown (to confirm),yes,dblp signature affiliation NICT (2024-2026)
+htet-htet-hlaing,nict,2024,,Postdoc (KAKEN: ),yes,"dblp signature affiliation NICT (2024-2026); KAKEN researcher 90968140: 国立研究開発法人情報通信研究機構, ネットワーク研究所, 研究員"
+koji-oshima,nict,2024,,unknown (to confirm),yes,dblp signature affiliation NICT (2024-2026)
+miho-koshikawa,nict,2024,,unknown (to confirm),yes,dblp signature affiliation NICT (2024-2026)
+aire-suzuki,nict,2024,,unknown (to confirm),yes,dblp signature affiliation NICT (2024-2026)
+takehiro-sato,kyoto,2024,,Associate Professor,yes,lab page https://icn.cce.i.kyoto-u.ac.jp/english/english_member (2026-12-01)
+ryuta-shiraki,kyoto,2024,,Assistant Professor (助教),yes,lab page https://icn.cce.i.kyoto-u.ac.jp/english/english_member (2026-12-01)
+ryusei-shiiba,nii,2024,,Project postdoc researcher (2026.04- ),yes,lab page http://www.fukuda-lab.org/en/members.html (2026-12-01)
+wang-kui,sciencetokyo,2024,,Assistant Professor (助理教授),yes,lab page https://sakaguchi-lab.net/members/ (2026-12-01)
+xia-sijie,sciencetokyo,2024,,Assistant Professor (助理教授),yes,lab page https://sakaguchi-lab.net/members/ (2026-12-01)
+kazuhiro-katoh,utokyo,2024,,Assistant Professor,yes,lab page https://www.hongo.wide.ad.jp/en/members/ (2026-12-01)
+alex-orsholits,utokyo,2024,,Project Researcher,yes,lab page https://www.hongo.wide.ad.jp/en/members/ (2026-12-01)
+hiroaki-hashida,tohoku,2024,,Assistant Professor (Frontier Research Institute for Interdisciplinary Sciences (FRIS)),yes,lab page http://www.it.is.tohoku.ac.jp/member/index-en.html (2026-12-01)
+reham-wafaee-ibrahim,tohoku,2024,,Research Assistant Professor,yes,lab page http://www.it.is.tohoku.ac.jp/member/index-en.html (2026-12-01)
+tan-yawen,tohoku,2024,,Assistant Professor (International Excellence),yes,lab page http://www.it.is.tohoku.ac.jp/member/index-en.html (2026-12-01)
+tiago-koketsu-rodrigues,tohoku,2024,,Associate Professor (Collaborating Laboratory Faculty),yes,lab page http://www.it.is.tohoku.ac.jp/member/index-en.html (2026-12-01)
+jianwen-xu,muroran-institute-of-technology,2024,,Assistant Professor,yes,lab page https://u.muroran-it.ac.jp/enes/people.html (2026-12-01)
+hill-hiroki-kobayashi,utokyo,2024,,Professor,yes,lab page https://www.mcl.iis.u-tokyo.ac.jp/member/ (2026-12-01)
+yuuki-nishiyama,utokyo,2024,,Associate Professor,yes,lab page https://www.mcl.iis.u-tokyo.ac.jp/member/ (2026-12-01)
+helinyi-peng,utokyo,2024,,Project Researcher,yes,lab page https://www.mcl.iis.u-tokyo.ac.jp/member/ (2026-12-01)
+shunsuke-aoki,utokyo,2024,,Associate Research Fellow,yes,lab page https://www.mcl.iis.u-tokyo.ac.jp/member/ (2026-12-01)
+suxing-lyu,utokyo,2024,,Associate Research Fellow,yes,lab page https://www.mcl.iis.u-tokyo.ac.jp/member/ (2026-12-01)
+song-hang,sciencetokyo,2024,,Assistant Professor,yes,lab page http://www.ap.ide.titech.ac.jp/members.html (2026-12-01)
+ryo-yamamoto,uec,2024,,Associate Professor (准教授),yes,lab page https://www.net.lab.uec.ac.jp/member.html (2026-12-01)
+jiro-katto,waseda,2024,,Professor (教授),yes,lab page https://www.katto.comm.waseda.ac.jp/members/ (2026-12-01)
+heming-sun,waseda,2024,,"Researcher, Waseda Research Institute for Science and Engineering (理工学術院総合研究所・研究員)",yes,lab page https://www.katto.comm.waseda.ac.jp/members/ (2026-12-01)
+wei-bo,waseda,2024,,"Researcher, Waseda Research Institute for Science and Engineering (理工学術院総合研究所・研究員)",yes,lab page https://www.katto.comm.waseda.ac.jp/members/ (2026-12-01)
+yuki-koizumi,osaka,2024,,教授 (Professor),yes,lab page https://www-mura.ist.osaka-u.ac.jp/members/?lang=en (2026-12-01)
+daichi-kominami,osaka,2024,,"准教授（兼任） (Associate Professor, concurrent)",yes,lab page https://www-mura.ist.osaka-u.ac.jp/members/?lang=en (2026-12-01)
+tatsuya-otoshi,osaka,2024,,"助教（兼任） (Assistant Professor, concurrent)",yes,lab page https://www-mura.ist.osaka-u.ac.jp/members/?lang=en (2026-12-01)
+masaaki-yamauchi,osaka,2024,,特任助教 (Specially Appointed Assistant Professor),yes,lab page https://www-mura.ist.osaka-u.ac.jp/members/?lang=en (2026-12-01)
+toshihiko-nishimura,hokkaido-university,2024,,教授 (Professor),yes,lab page https://www.ist.hokudai.ac.jp/labo/w-icl/ (2026-12-01)
+tetsuya-takine,osaka,2024,,教授 (Professor),yes,lab page http://www2b.comm.eng.osaka-u.ac.jp/member.html (2026-12-01)

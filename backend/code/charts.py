@@ -1,0 +1,160 @@
+import html
+
+WIDTH = 640
+
+
+def _esc(text):
+    return html.escape(str(text))
+
+
+def _fmt(value):
+    return f"{value:.1f}".rstrip("0").rstrip(".") if isinstance(value, float) else str(value)
+
+
+def _step(peak, limit=5):
+    return next(s for s in (1, 2, 5, 10, 20, 25, 50, 100, 200, 250, 500, 1000, 2000, 5000) if peak / s <= limit)
+
+
+def _legend(series, y=16, x=0):
+    out = []
+    for cls, name in series:
+        w = 18 + 6.4 * len(name)
+        out.append(f'<g class="key" data-series="{_esc(cls)}" tabindex="0">'
+                   f'<rect class="key-hit" x="{x - 3}" y="{y - 13}" width="{w + 6:.1f}" height="18"/>'
+                   f'<rect class="{cls}" x="{x}" y="{y - 10}" width="12" height="12"/>'
+                   f'<text x="{x + 18}" y="{y}">{_esc(name)}</text></g>')
+        x += 30 + 6.4 * len(name)
+    return "".join(out)
+
+
+def stacked_columns(label, years, series, tip_word="papers", plot_h=180):
+    left, right, top, bottom = 34, 10, 34, 24
+    totals = [sum(values[k] for _, _, values in series) for k in range(len(years))]
+    peak = max(totals + [4])
+    step = _step(peak)
+    top_value = step * -(-peak // step)
+    base, plot_w = top + plot_h, WIDTH - left - right
+    band = plot_w / max(len(years), 1)
+    bar = min(30, band * 0.62)
+    out = [f'<svg class="chart" viewBox="0 0 {WIDTH} {base + bottom}" role="img" aria-label="{_esc(label)}">',
+           _legend([(cls, name) for cls, name, _ in series], x=left)]
+    value = 0
+    while value <= top_value:
+        y = base - value / top_value * plot_h
+        out.append(f'<line class="{"axis" if value == 0 else "grid"}" x1="{left}" y1="{y:.1f}" x2="{WIDTH - right}" '
+                   f'y2="{y:.1f}"/><text x="{left - 6}" y="{y + 4:.1f}" text-anchor="end">{value}</text>')
+        value += step
+    for k, year in enumerate(years):
+        cx = left + band * (k + 0.5)
+        lower = 0
+        for cls, name, values in series:
+            v = values[k]
+            if not v:
+                continue
+            h = v / top_value * plot_h
+            y = base - (lower + v) / top_value * plot_h
+            out.append(f'<rect class="{cls} seg" x="{cx - bar / 2:.1f}" y="{y:.1f}" width="{bar:.1f}" height="{h:.1f}">'
+                       f'<title>{_esc(f"{year}, {name}: {v} {tip_word}")}</title></rect>')
+            lower += v
+        if totals[k]:
+            y = base - totals[k] / top_value * plot_h
+            out.append(f'<text class="value" x="{cx:.1f}" y="{y - 5:.1f}" text-anchor="middle">{totals[k]}</text>')
+        out.append(f'<text x="{cx:.1f}" y="{base + 17}" text-anchor="middle">{year}</text>')
+    out.append("</svg>")
+    return "".join(out)
+
+
+def _wrap(text, width=30):
+    lines, cur = [], ""
+    for w in text.split():
+        if cur and len(cur) + 1 + len(w) > width:
+            lines.append(cur)
+            cur = w
+        else:
+            cur = f"{cur} {w}".strip()
+    return lines + [cur]
+
+
+def pie(label, rows, unit="papers", cx=320, cy=200, r=112, link="{key}", cls=None):
+    cls = cls or {}
+    import math
+    rows = sorted([r for r in rows if r[2]], key=lambda x: (x[0] == "rest", -x[2]))
+    total = sum(r[2] for r in rows) or 1
+    out = [f'<svg class="chart pie" viewBox="0 0 {WIDTH} {2 * cy}" role="img" aria-label="{_esc(label)}">']
+    labels, start, slices = [], 0.0, {}
+    for k, (key, name, value, *href) in enumerate(rows):
+        sweep = 2 * math.pi * value / total
+        a0, a1 = start, start + sweep
+        p0 = (cx + r * math.sin(a0), cy - r * math.cos(a0))
+        p1 = (cx + r * math.sin(a1), cy - r * math.cos(a1))
+        share = 100 * value / total
+        tip = _esc(f"{name}: {_fmt(value)} {unit} ({share:.0f}%)")
+        if len(rows) == 1:
+            slices[key] = (f'<circle class="slice" cx="{cx}" cy="{cy}" r="{r}"><title>{tip}</title></circle>', tip)
+        else:
+            slices[key] = (f'<path class="slice" d="M{cx},{cy} L{p0[0]:.1f},{p0[1]:.1f} A{r},{r} 0 '
+                           f'{1 if sweep > math.pi else 0} 1 {p1[0]:.1f},{p1[1]:.1f} Z"><title>{tip}</title></path>', tip)
+        mid = (a0 + a1) / 2
+        count = f"{_fmt(value)} ({share:.0f}%)"
+        lines = _wrap(name, 34)
+        if len(lines[-1]) + 1 + len(count) > 34:
+            lines.append(count)
+        else:
+            lines[-1] = f"{lines[-1]} {count}"
+        labels.append({"key": key, "cls": cls.get(key, "hue0"), "href": href[0] if href else link.format(key=key), "mid": mid, "lines": lines, "value": count, "h": 12 * len(lines) + 3,
+                       "right": math.sin(mid) >= 0, "y": cy - (r + 18) * math.cos(mid)})
+        start = a1
+    top, bottom = 8, 2 * cy - 8
+    for side in (True, False):
+        group = sorted((l for l in labels if l["right"] == side), key=lambda l: l["y"])
+        for i, l in enumerate(group):  # centre y of each label: push apart top to bottom, then back inside the box
+            low = top + l["h"] / 2 if i == 0 else group[i - 1]["ly"] + (group[i - 1]["h"] + l["h"]) / 2
+            l["ly"] = max(l["y"], low)
+        for i in range(len(group) - 1, -1, -1):
+            high = bottom - group[i]["h"] / 2 if i == len(group) - 1 else group[i + 1]["ly"] - (group[i + 1]["h"] + group[i]["h"]) / 2
+            group[i]["ly"] = min(group[i]["ly"], high)
+    for l in labels:
+        ex, ey = cx + (r + 2) * math.sin(l["mid"]), cy - (r + 2) * math.cos(l["mid"])
+        side = 1 if l["right"] else -1
+        kx = cx + side * (r + 30)
+        tx = kx + side * 4
+        leader = (f'<polyline class="leader" points="{ex:.1f},{ey:.1f} {kx - side * 10:.1f},{l["ly"]:.1f} {kx:.1f},{l["ly"]:.1f}"/>')
+        y0 = l["ly"] - 6 * (len(l["lines"]) - 1) + 4
+        spans = []
+        for i, t in enumerate(l["lines"]):
+            if i == len(l["lines"]) - 1 and t.endswith(l["value"]):  # the count, in bold, at the end of the last line
+                head = t[: -len(l["value"])].strip()
+                t = (f'{_esc(head)} ' if head else "") + f'<tspan class="value">{_esc(l["value"])}</tspan>'
+            else:
+                t = _esc(t)
+            spans.append(f'<tspan x="{tx:.1f}" y="{y0 + 12 * i:.1f}">{t}</tspan>')
+        hit_x = tx if l["right"] else tx - 200
+        path, tip = slices[l["key"]]
+        out.append(f'<a class="pie-item {l["cls"]}" href="{l["href"]}" aria-label="{tip}">{path}{leader}'
+                   f'<rect class="pie-hit" x="{hit_x:.1f}" y="{l["ly"] - l["h"] / 2:.1f}" width="200" height="{l["h"]:.1f}"/>'
+                   f'<text class="pie-label" text-anchor="{"start" if l["right"] else "end"}">{"".join(spans)}</text></a>')
+    out.append("</svg>")
+    return "".join(out)
+
+
+def hstack(label, rows, series, unit="papers"):
+    name_w, right, row_h, bar_h, top = 230, 52, 24, 14, 26
+    peak = max((sum(v) for _, _, v in rows), default=0) or 1
+    height = top + row_h * len(rows) + 4
+    scale = (WIDTH - name_w - right) / peak
+    out = [f'<svg class="chart bars" viewBox="0 0 {WIDTH} {height}" role="img" aria-label="{_esc(label)}">',
+           _legend(series, x=name_w)]
+    for k, (name, href, values) in enumerate(rows):
+        y = top + k * row_h
+        out.append(f'<a href="{href}"><text x="{name_w - 8}" y="{y + bar_h - 2}" text-anchor="end">{_esc(name)}</text></a>')
+        x = name_w
+        for (cls, sname), v in zip(series, values):
+            if not v:
+                continue
+            w = v * scale
+            out.append(f'<rect class="{cls} seg" x="{x:.1f}" y="{y}" width="{max(w - 1, 0.5):.1f}" height="{bar_h}">'
+                       f'<title>{_esc(f"{name}, {sname}: {_fmt(v)} {unit}")}</title></rect>')
+            x += w
+        out.append(f'<text class="value" x="{x + 6:.1f}" y="{y + bar_h - 2}">{_fmt(round(sum(values), 2))}</text>')
+    out.append("</svg>")
+    return "".join(out)

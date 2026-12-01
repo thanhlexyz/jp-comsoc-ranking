@@ -1,0 +1,4 @@
+{{ define "main" }}
+{{ .Content }}
+{{ partial "paper-list.html" (dict "papers" hugo.Data.papers) }}
+{{ end }}

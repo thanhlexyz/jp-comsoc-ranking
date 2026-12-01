@@ -1,0 +1,55 @@
+baseURL = '/'
+locale = 'en-us'
+defaultContentLanguage = 'en'
+title = 'JP ComSoc Ranking'
+disableKinds = ['taxonomy', 'term', 'rss']
+
+[params]
+  description = 'Communications researchers at universities and public research institutes in Japan, ranked by Q1 journal and CORE B-or-above conference papers since 2010.'
+  local = true
+
+[[menus.main]]
+  name = 'Researchers'
+  identifier = 'researchers'
+  pageRef = '/'
+  weight = 1
+[[menus.main]]
+  name = 'Labs'
+  identifier = 'labs'
+  pageRef = '/labs'
+  weight = 2
+[[menus.main]]
+  name = 'Institutions'
+  identifier = 'institutions'
+  pageRef = '/institutions'
+  weight = 3
+[[menus.main]]
+  name = 'Collaboration'
+  identifier = 'collaboration'
+  pageRef = '/collaboration'
+  weight = 4
+[[menus.main]]
+  name = 'Venues'
+  identifier = 'venues'
+  pageRef = '/venues'
+  weight = 4
+[[menus.main]]
+  name = 'Analysis'
+  identifier = 'analysis'
+  pageRef = '/analysis'
+  weight = 6
+[[menus.main]]
+  name = 'Nationalities'
+  identifier = 'nationalities'
+  pageRef = '/nationalities'
+  weight = 7
+[[menus.main]]
+  name = 'Papers'
+  identifier = 'papers'
+  pageRef = '/papers'
+  weight = 8
+[[menus.main]]
+  name = 'About'
+  identifier = 'about'
+  pageRef = '/about'
+  weight = 9

@@ -1,0 +1,59 @@
+key,name,leader,institution,url,notes
+ji-lab,Yusheng Ji Lab,yusheng-ji,nii,https://klab-nii.github.io/,members from the lab's member page (2026-12-01)
+nict-wsl,Wireless Systems Laboratory,takeshi-matsumura,nict,https://www.nict.go.jp/en/,"Takeshi Matsumura is Director (Scholar profile as quoted in nict-rankings); Thanh Le's post (thanhle.xyz); NICT people from the nict-rankings roster placed here, to confirm"
+tsukada-lab,Tsukada Lab,manabu-tsukada,utokyo,,
+maruta-lab,Maruta Lab,kazuki-maruta,tus,,
+sekiya-lab,Sekiya & Nguyen Laboratory,hiroo-sekiya,chiba,https://www.s-lab.nd.chiba-u.jp/,members from the lab's member page (2026-12-01)
+ohtsuki-lab,Ohtsuki Lab,tomoaki-ohtsuki,keio,,
+wu-lab,Celimuge Wu Lab,celimuge-wu,uec,,Yangfei Lin placed here as a frequent co-author: to confirm
+liu-lab,Zhi Liu Lab,zhi-liu,uec,https://liuzhiabc.github.io/,
+kaneko-lab,Megumi Kaneko Lab,megumi-kaneko,nii,,
+fukuda-lab,Kensuke Fukuda Lab,kensuke-fukuda,nii,,
+shioda-lab,Shioda Lab,shigeo-shioda,chiba,,
+murase-lab,Murase Lab,tutomu-murase,nagoya,,
+nishio-lab,Nishio Lab,takayuki-nishio,sciencetokyo,,
+aist-ithf,Truong Lab,truong-thao-nguyen,aist,,"the maintainer's fallback name (2026-12-01): the AIST team name is not published (KAKEN: 情報・人間工学領域); members Truong Thao Nguyen, Van An Le, Pham Trung Kien"
+nict-social-ict,Social ICT System Laboratory,yozo-shoji,nict,https://www.nict.go.jp/social-ict/lab-top/index.html,"official name (ソーシャルICTシステム研究室, Advanced Connectivity Co-creation Center); NICT publishes no member list; Yozo Shoji and Nguyen Duc Phuc per the maintainer, 2026-12-01"
+nict-photonic,Photonic Network Laboratory,hideaki-furukawa,nict,https://www.nict.go.jp/en/photonic/member.html,"official NICT member list, read 2026-12-01"
+nict-access,Optical Access Technology Laboratory,satoshi-shinada,nict,https://www.nict.go.jp/en/accesslab/members.html,"official NICT member list, read 2026-12-01"
+nict-suits,Sustainable ICT Systems Laboratory,kenichi-takizawa,nict,https://www.nict.go.jp/resil/suits/members/index.html,"official NICT member list, read 2026-12-01"
+nict-space,Space Communication Systems Laboratory,amane-miura,nict,https://www2.nict.go.jp/spacelab/en/researcher.html,"official NICT member list, read 2026-12-01"
+nict-nalab,Network Architecture Laboratory,hitoshi-asaeda,nict,https://www.nict.go.jp/en/nalab/index.html,"NICT publishes no member list: head only (news item 2024.3); Masugi Inoue (Director General, Network Research Institute) placed here"
+wakamiya-lab,Wakamiya Lab,naoki-wakamiya,osaka,,"Takeshi Hirai is a member (the maintainer, 2026-12-01)"
+ishihara-lab,Ishihara Lab,susumu-ishihara,shizuoka,,
+aizu-cnl,Anh T. Pham Lab,anh-t-pham,aizu,,"Hoang D. Le placed here: frequent co-author, same research area (VietProfs); to confirm"
+nakao-lab,Nakao Lab,akihiro-nakao,utokyo,https://www.nakao-lab.org/,
+hasegawa-lab,Hasegawa Lab,mikio-hasegawa,tus,,
+koibuchi-lab,Koibuchi Lab,michihiro-koibuchi,nii,https://www.nii.ac.jp/en/faculty/architecture/koibuchi_michihiro/,
+chen-lab-nagoya,Chen Lab,caijuan-chen,nagoya,,"the maintainer, 2026-12-01: Caijuan Chen at Nagoya University on her own until her supervisor or group is known"
+nict-itaya,Itaya Lab,satoko-itaya,nict,https://www2.nict.go.jp/employment/researcher/en/itaya-satoko.html,"the maintainer, 2026-12-01: Satoko Itaya's own lab with Fumiko Ohori; her NICT page lists her as Research Manager, Wireless Systems Laboratory (also Chief Planning Manager, Strategic Planning Office), so this is a group inside that lab"
+oki-laboratory,Oki Laboratory,eiji-oki,kyoto,https://icn.cce.i.kyoto-u.ac.jp/english/english_member,"from the lab's page, read 2026-12-01 (top-100 lab check); head Eiji Oki"
+sakaguchi-lab,Sakaguchi Lab,kei-sakaguchi,sciencetokyo,https://sakaguchi-lab.net/members/,"from the lab's page, read 2026-12-01 (top-100 lab check); head Kei Sakaguchi"
+mizutani-laboratory,Mizutani Laboratory,keiichi-mizutani,nagoya,https://www.nuee.nagoya-u.ac.jp/labs/mizutani/members.html,"from the lab's page, read 2026-12-01 (top-100 lab check); head Keiichi Mizutani"
+network-engineering-research-laboratory,Network Engineering Research Laboratory,takeshi-ikenaga,waseda,https://www.net.ecs.kyutech.ac.jp/?page_id=1560,"from the lab's page, read 2026-12-01 (top-100 lab check); head Takeshi Ikenaga"
+esaki-ochiai-lab,Esaki & Ochiai Lab,hiroshi-esaki,utokyo,https://www.hongo.wide.ad.jp/en/members/,"from the lab's page, read 2026-12-01 (top-100 lab check); head Hiroshi Esaki"
+kojima-lab,Kojima Lab.,shun-kojima,chiba,https://sites.google.com/faculty.gs.chiba-u.jp/kojimalab/members,"from the lab's page, read 2026-12-01 (top-100 lab check); head Shun Kojima"
+kato-laboratory,Kato Laboratory,nei-kato,tohoku,http://www.it.is.tohoku.ac.jp/member/index-en.html,"from the lab's page, read 2026-12-01 (top-100 lab check); head Nei Kato"
+emerging-networks-and-systems-laboratory,Emerging Networks and Systems Laboratory,mianxiong-dong,muroran-institute-of-technology,https://u.muroran-it.ac.jp/enes/people.html,"from the lab's page, read 2026-12-01 (top-100 lab check); head Mianxiong Dong"
+sezaki-nishiyama-laboratory,Sezaki & Nishiyama Laboratory,kaoru-sezaki,utokyo,https://www.mcl.iis.u-tokyo.ac.jp/member/,"from the lab's page, read 2026-12-01 (top-100 lab check); head Kaoru Sezaki"
+smart-systems-laboratory,Smart Systems Laboratory,xun-shao,tut,https://ss-lab-tut.github.io/en/people/,"from the lab's page, read 2026-12-01 (top-100 lab check); head Xun Shao"
+oguchi-laboratory,Oguchi Laboratory,masato-oguchi,ochanomizu-university,http://ogl.is.ocha.ac.jp/member.html,"from the lab's page, read 2026-12-01 (top-100 lab check); head Masato Oguchi"
+matsutani-lab,Matsutani Lab,hiroki-matsutani,keio,https://www.arc.ics.keio.ac.jp/member,"from the lab's page, read 2026-12-01 (top-100 lab check); head Hiroki Matsutani"
+tsukamoto-lab,Tsukamoto Lab.,kazuya-tsukamoto,kyushu-institute-of-technology,https://tsuka-lab.csn.kyutech.ac.jp/?page_id=7,"from the lab's page, read 2026-12-01 (top-100 lab check); head Kazuya Tsukamoto"
+takada-laboratory,Takada Laboratory,jun-ichi-takada,sciencetokyo,http://www.ap.ide.titech.ac.jp/members.html,"from the lab's page, read 2026-12-01 (top-100 lab check); head Jun-ichi Takada"
+wireless-signal-processing-research-group,Wireless Signal Processing Research Group,fumiyuki-adachi,tohoku,https://adachifumiyuki.jp/home-en/,"from the lab's page, read 2026-12-01 (top-100 lab check); head Fumiyuki Adachi"
+intelligent-computation-and-network-laboratory,Intelligent Computation and Network Laboratory,ruidong-li,kanazawa-university,http://www.li-nlab.org/?page_id=171,"from the lab's page, read 2026-12-01 (top-100 lab check); head Ruidong Li"
+network-intelligence-and-security-laboratory,Network Intelligence and Security Laboratory,keping-yu,hosei-university,https://iist.hosei.ac.jp/?p=1535,"from the lab's page, read 2026-12-01 (top-100 lab check); head Keping Yu"
+tang-laboratory,Tang Laboratory,suhua-tang,uec,http://www.tang.cs.uec.ac.jp/members.html,"from the lab's page, read 2026-12-01 (top-100 lab check); head Suhua Tang"
+network-systems-laboratory,Network Systems Laboratory,satoshi-ohzahata,uec,https://www.net.lab.uec.ac.jp/member.html,"from the lab's page, read 2026-12-01 (top-100 lab check); head Satoshi Ohzahata"
+tran-lab,Tran Lab,gia-khanh-tran,sciencetokyo,https://sakaguchi-lab.net/members/tran-lab/,"from the lab's page, read 2026-12-01 (top-100 lab check); head Gia Khanh Tran"
+katto-laboratory,Katto Laboratory,,waseda,https://www.katto.comm.waseda.ac.jp/members/,"from the lab's page, read 2026-12-01 (top-100 lab check); head Jiro Katto"
+yoshinaga-lab,Yoshinaga Lab.,tsutomu-yoshinaga,uec,https://comp.lab.uec.ac.jp/wp/members,"from the lab's page, read 2026-12-01 (top-100 lab check); head Tsutomu Yoshinaga"
+advanced-network-architecture-research-laboratory,Advanced Network Architecture Research Laboratory,,osaka,https://www-mura.ist.osaka-u.ac.jp/members/?lang=en,"from the lab's page, read 2026-12-01 (top-100 lab check); head Yuki Koizumi"
+wireless-communications-laboratory,Wireless Communications Laboratory,koji-yamamoto,kyoto-institute-of-technology,https://www.wcs.is.kit.ac.jp/,"from the lab's page, read 2026-12-01 (top-100 lab check); head Koji Yamamoto"
+xiaoyan-wang-s-lab,Xiaoyan Wang's lab,xiaoyan-wang,ibaraki,https://sites.google.com/site/xiaoyanshawn/member,"from the lab's page, read 2026-12-01 (top-100 lab check); head Xiaoyan Wang"
+intelligent-communications-laboratory,Intelligent Communications Laboratory,,hokkaido-university,https://www.ist.hokudai.ac.jp/labo/w-icl/,"from the lab's page, read 2026-12-01 (top-100 lab check); head Toshihiko Nishimura"
+ryoichi-shinkuma-laboratory,Ryoichi Shinkuma Laboratory,ryoichi-shinkuma,shibaura,https://sites.google.com/view/shinkumalab/shinkuma-lab-eng,"from the lab's page, read 2026-12-01 (top-100 lab check); head Ryoichi Shinkuma"
+takine-laboratory,Takine Laboratory,,osaka,http://www2b.comm.eng.osaka-u.ac.jp/member.html,"from the lab's page, read 2026-12-01 (top-100 lab check); head Tetsuya Takine"
+takyulab,TakyuLab,osamu-takyu,shinshu,https://www.shinshu-u.ac.jp/guidance/publication/summary/2019/engin-research-en/pageindices/index31.html,"from the lab's page, read 2026-12-01 (top-100 lab check); head Osamu Takyu"
+wireless-networking-laboratory,Wireless Networking Laboratory,takahiro-matsuda,tokyo-metropolitan-university,https://matsuda-lab.fpark.tmu.ac.jp/,"from the lab's page, read 2026-12-01 (top-100 lab check); head Takahiro Matsuda"

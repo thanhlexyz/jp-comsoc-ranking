@@ -1,0 +1,16 @@
+{{ define "main" -}}{{ $a := hugo.Data.analysis }}
+{{ .Content }}
+<section>
+<table id="origins">
+	<thead><tr><th class="l">Country of origin</th><th>Researchers</th><th>Prof.</th><th>Assoc.</th><th>Asst.</th><th>Postdoc</th><th>?</th><th>Papers</th><th>Score</th></tr></thead>
+	<tbody>
+	{{- range $a.origins }}
+	<tr id="{{ lower .origin }}"><td class="l">{{ .origin }}</td><td>{{ .researchers }}</td><td>{{ .professors }}</td><td>{{ .associate }}</td><td>{{ .assistant }}</td><td>{{ .postdoc }}</td><td>{{ .unknown }}</td><td>{{ .papers }}</td><td>{{ printf "%.2f" .score }}</td></tr>
+	{{- end }}
+	</tbody>
+</table>
+</section>
+<figure class="pie-block">{{ $a.origin_pie | safeHTML }}</figure>
+<p class="graph-view origin-view" role="group" aria-label="Country of origin" data-for="researchers"><button type="button" data-o="" aria-pressed="true">All</button>{{ range $a.origins }}<button type="button" data-o="{{ .origin }}" aria-pressed="false">{{ .origin }}</button>{{ end }}</p>
+{{ partial "researcher-table.html" (dict "id" "researchers" "rows" (where hugo.Data.researchers "papers" "gt" 0)) }}
+{{- end }}

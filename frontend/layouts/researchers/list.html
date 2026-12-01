@@ -1,0 +1,3 @@
+{{ define "main" }}
+{{ partial "researcher-table.html" (dict "id" "researchers" "rows" (where hugo.Data.researchers "papers" "gt" 0)) }}
+{{ end }}

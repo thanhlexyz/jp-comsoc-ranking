@@ -1,0 +1,35 @@
+{{- $id := .id }}{{ $rows := .rows }}
+<div class="table-box">
+{{ partial "period-tools.html" $id }}
+<div class="scroll pinned top">
+<table class="podium" id="{{ $id }}" data-mix>
+	<thead>
+	<tr>
+		<th rowspan="2" class="pin0 rank" data-nosort>#</th>
+		<th rowspan="2" class="l pin1">Researcher</th>
+		{{- if $.lab }}<th rowspan="2" class="l">Lab</th>{{ else }}<th rowspan="2" class="l">Institution</th>{{ end }}
+		<th colspan="2" class="period">Total</th>
+		{{- if not $.lab }}<th colspan="2">All years</th>{{ end }}
+	</tr>
+	<tr>
+		<th class="good" data-podium title="Score: each counted paper gives 1 / (number of authors) to every listed author (CSRankings' adjusted count), over the period chosen above.">Score</th>
+		<th title="Counted papers in the period chosen above.">Papers</th>
+		{{- if not $.lab }}<th title="Q1 journal papers (SJR), all years.">Journal</th>
+		<th title="Conference papers (CORE B or above, or a CSRankings venue), all years.">Conf.</th>{{ end }}
+	</tr>
+	</thead>
+	<tbody>
+	{{- range $n, $r := $rows }}
+	<tr data-origin="{{ .origin }}" data-lab="{{ .lab }}">
+		<td class="pin0 rank"><span class="cup"></span><span class="n">{{ add $n 1 }}</span></td>
+		<td class="l pin1"><a href="{{ printf "researchers/%s/" .slug | relURL }}">{{ .name }}</a> <span class="rank-tag">{{ .rank | default "?" }}</span></td>
+		{{- if $.lab }}<td class="l">{{ with .lab }}{{ $ln := (index (where hugo.Data.labs "slug" .) 0).name }}<a class="lab-tag" href="{{ printf "labs/%s/" . | relURL }}" title="{{ $ln }}">{{ replace (replace $ln "Laboratory" "Lab") "Communication" "Comm." }}</a>{{ else }}<span class="note">No lab recorded</span>{{ end }}</td>{{ else }}<td class="l"><a href="{{ printf "institutions/%s/" .institution | relURL }}" title="{{ .institution_name }}">{{ .institution_short }}</a></td>{{ end }}
+		{{ partial "period-cells.html" . }}
+		{{- if not $.lab }}<td>{{ .journal }}</td>
+		<td>{{ .conference }}</td>{{ end }}
+	</tr>
+	{{- end }}
+	</tbody>
+</table>
+</div>
+</div>

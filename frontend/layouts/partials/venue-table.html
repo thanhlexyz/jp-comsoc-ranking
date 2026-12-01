@@ -1,0 +1,17 @@
+{{- $rows := .rows }}
+<div class="scroll">
+<table id="{{ .id }}">
+	<thead><tr><th class="l">Venue</th><th class="l">Rank</th><th>Papers</th><th>Score</th><th>Researchers</th></tr></thead>
+	<tbody>
+	{{- range $rows }}{{ $x := . }}
+	<tr>
+		<td class="l"><a href="{{ printf "venues/%s/" .slug | relURL }}" title="{{ .title }}">{{ .name }}</a></td>
+		<td class="l">{{ with .core_rank }}CORE {{ . }}{{ end }}{{ with .sjr_quartile }}SJR {{ . }}{{ end }}{{ with .csrankings }}{{ if or $x.core_rank $x.sjr_quartile }} &middot; {{ end }}CSRankings{{ end }}</td>
+		<td>{{ .papers }}</td>
+		<td>{{ printf "%.2f" .score }}</td>
+		<td>{{ len .people }}</td>
+	</tr>
+	{{- end }}
+	</tbody>
+</table>
+</div>

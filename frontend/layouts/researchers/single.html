@@ -1,0 +1,53 @@
+{{ define "main" -}}
+{{- $r := index (where hugo.Data.researchers "slug" .Params.key) 0 }}
+<p>{{ with $r.lab }}<a href="{{ printf "labs/%s/" . | relURL }}">{{ (index (where hugo.Data.labs "slug" .) 0).name }}</a> &middot; {{ end }}{{ with $r.role }}{{ if not (hasPrefix . "unknown") }}{{ . }}, {{ end }}{{ end }}<a href="{{ printf "institutions/%s/" $r.institution | relURL }}">{{ $r.institution_name }}</a>.</p>
+<p class="links">{{ with $r.homepage }}<a href="{{ . }}">Homepage</a> &middot; {{ end }}{{ range $k, $d := $r.dblp }}{{ if $k }} &middot; {{ end }}<a href="{{ $d }}">dblp</a>{{ end }}{{ with $r.orcid }} &middot; <a href="https://orcid.org/{{ . }}">ORCID</a>{{ end }}</p>
+{{- with $r.lab_inferred }}<p class="note">Lab inferred from co-authorship with its members ({{ . }}), as NICT publishes no lab for this researcher.</p>{{ end }}
+<p class="rank-line"><strong>{{ $r.rank | default "Rank not known" }}</strong>{{ with $r.origin }} &middot; <span class="note">country of origin: {{ . }}{{ if hasPrefix $r.origin_source "name" }} (estimate from the name){{ end }}</span>{{ end }}</p>
+<p>{{ $r.name }} has {{ $r.papers }} counted paper{{ if ne (int $r.papers) 1 }}s{{ end }} ({{ $r.journal }} in Q1 journals, {{ $r.conference }} at ranked conferences) with an adjusted score of {{ printf "%.2f" $r.score }}.</p>
+{{- with $r.pct }}
+<h2>Standing</h2>
+<p>Where {{ $r.name }} stands among the {{ $r.pct_n }} listed researchers by score (top 1% is the best). A dash means no counted paper of that kind in the period.</p>
+<table class="pct-table">
+	<thead><tr><th class="l">Score from</th><th>This year</th><th>Total</th></tr></thead>
+	<tbody>
+	{{- range (slice (slice "all" "All counted papers") (slice "journal" "Q1 journals") (slice "astar" "A* conferences") (slice "other" "A/B conferences")) }}
+	<tr><td class="l">{{ index . 1 }}</td>
+		<td>{{ with index $r.pct.recent (index . 0) }}top {{ . }}%{{ else }}&ndash;{{ end }}</td>
+		<td>{{ with index $r.pct.total (index . 0) }}top {{ . }}%{{ else }}&ndash;{{ end }}</td></tr>
+	{{- end }}
+	</tbody>
+</table>
+{{- end }}
+{{- if and site.Params.local $r.to_confirm }}<p class="flags">To confirm: {{ $r.to_confirm }}</p>{{ end }}
+<h2>Posts</h2>
+<ul>
+{{- range $r.posts }}
+	<li>{{ .from }}&ndash;{{ .to | default "now" }}: {{ .role }}, {{ .institution }}{{ if site.Params.local }} <span class="note">({{ .source }})</span>{{ end }}</li>
+{{- end }}
+</ul>
+{{- with $r.years }}
+<div class="scroll">
+<table>
+	<thead><tr>{{ range $y, $n := . }}<th>{{ $y }}</th>{{ end }}<th>Total</th></tr></thead>
+	<tbody><tr>{{ range $y, $n := . }}<td>{{ $n }}</td>{{ end }}<td class="total">{{ $r.papers }}</td></tr></tbody>
+</table>
+</div>
+{{- end }}
+{{- with $r.coauthors }}
+<h2>Listed co-authors</h2>
+<p>{{ range $k, $c := . }}{{ if $k }}, {{ end }}<a href="{{ printf "researchers/%s/" $c.slug | relURL }}">{{ $c.name }}</a> ({{ $c.papers }}){{ end }}</p>
+{{- end }}
+{{- with $r.iclr }}{{ if .submitted }}
+<h2>ICLR record</h2>
+<p>From the public OpenReview record{{ with .profile }} (<a href="https://openreview.net/profile?id={{ . }}">{{ . }}</a>){{ end }}: {{ .submitted }} ICLR main-track submission{{ if ne (int .submitted) 1 }}s{{ end }}, {{ .accepted }} accepted. Submissions that were not accepted are listed for reference and never counted.</p>
+{{- with .not_accepted }}
+<ul class="iclr-list">
+{{- range . }}<li><span class="year">{{ .year }}</span> ICLR <span class="tag">{{ .status }}</span> <a href="{{ .url }}">{{ .title }}</a></li>{{ end }}
+</ul>
+{{- end }}
+{{- end }}{{ end }}
+<h2>Papers</h2>
+{{ partial "period-tools.html" "papers-only" }}
+{{ partial "paper-list.html" (dict "papers" (where hugo.Data.papers "listed" "intersect" (slice $r.slug))) }}
+{{- end }}

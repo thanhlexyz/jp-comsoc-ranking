@@ -1,0 +1,26 @@
+{{ define "main" }}
+<p>A lab is a tracked researcher with the tracked researchers who work with them. Its score adds its members' 1/N shares; a paper shared by two members counts once in its paper count. All of a member's counted papers count for their current lab.</p>
+<div class="table-box">
+{{ partial "period-tools.html" "labs" }}
+<div class="scroll pinned top">
+<table class="podium" id="labs" data-mix>
+	<thead>
+	<tr><th rowspan="2" class="pin0 rank" data-nosort>#</th><th rowspan="2" class="l pin1">Lab</th><th rowspan="2" class="l">Institution</th><th rowspan="2">Researchers</th><th colspan="2" class="period">Total</th><th colspan="2">All years</th></tr>
+	<tr><th class="good" data-podium>Score</th><th>Papers</th><th>Journal</th><th>Conf.</th></tr>
+	</thead>
+	<tbody>
+	{{- range $n, $i := hugo.Data.labs }}
+	<tr>
+		<td class="pin0 rank"><span class="cup"></span><span class="n">{{ add $n 1 }}</span></td>
+		<td class="l pin1"><a href="{{ printf "labs/%s/" .slug | relURL }}">{{ .name }}</a></td>
+		<td class="l"><a href="{{ printf "institutions/%s/" .institution | relURL }}" title="{{ .institution_name }}">{{ .institution_short }}</a></td>
+		<td>{{ len .members }}</td>
+		{{ partial "period-cells.html" . }}
+		<td>{{ .journal }}</td><td>{{ .conference }}</td>
+	</tr>
+	{{- end }}
+	</tbody>
+</table>
+</div>
+</div>
+{{ end }}
