@@ -1,4 +1,4 @@
 ---
-title: "Tottori University"
+title: "鳥取大学"
 key: "tottori"
 ---

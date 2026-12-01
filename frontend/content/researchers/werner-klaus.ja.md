@@ -1,4 +1,4 @@
 ---
-title: "Werner Klaus"
+title: "クラウス ヴェルナー"
 key: "werner-klaus"
 ---

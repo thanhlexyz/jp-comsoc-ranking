@@ -1,4 +1,4 @@
 ---
-title: "Tadahiro Wada"
+title: "和田 忠浩"
 key: "tadahiro-wada"
 ---

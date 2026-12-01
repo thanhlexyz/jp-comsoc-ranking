@@ -3271,7 +3271,17 @@
   ],
   "insts": [
    "sciencetokyo"
-  ]
+  ],
+  "session": {
+   "flag": "🇧🇷",
+   "city": "Rio de Janeiro",
+   "session": "Poster Session 2 Pavilion 3",
+   "room": "Pavilion 3",
+   "poster": "P3-#807",
+   "day": "Thu 23 Apr",
+   "time": "15:15–17:45",
+   "zone": "-03"
+  }
  },
  {
   "key": "conf/iclr/OkoshiOFM26",
@@ -3310,7 +3320,17 @@
   ],
   "insts": [
    "sciencetokyo"
-  ]
+  ],
+  "session": {
+   "flag": "🇧🇷",
+   "city": "Rio de Janeiro",
+   "session": "Poster Session 6 Pavilion 3",
+   "room": "Pavilion 3",
+   "poster": "P3-#518",
+   "day": "Sat 25 Apr",
+   "time": "15:15–17:45",
+   "zone": "-03"
+  }
  },
  {
   "key": "conf/iclr/LiZEW26",
@@ -3349,7 +3369,17 @@
   ],
   "insts": [
    "sciencetokyo"
-  ]
+  ],
+  "session": {
+   "flag": "🇧🇷",
+   "city": "Rio de Janeiro",
+   "session": "Poster Session 3 Pavilion 4",
+   "room": "Pavilion 4",
+   "poster": "P4-#4015",
+   "day": "Fri 24 Apr",
+   "time": "10:30–13:00",
+   "zone": "-03"
+  }
  },
  {
   "key": "conf/icra/WuLJBQST26",
@@ -20457,7 +20487,17 @@
   "insts": [
    "keio",
    "uec"
-  ]
+  ],
+  "session": {
+   "flag": "🇺🇸",
+   "city": "Atlanta",
+   "session": "Atlanta Poster Session 5",
+   "room": "Hall C1",
+   "poster": "#A1115",
+   "day": "Fri 11 Dec",
+   "time": "10:00–13:00",
+   "zone": "EST"
+  }
  },
  {
   "key": "accepted/conf/nips/2026/selection-not-fusion-radar-modulated-state-space-models-for-radar-camera-depth-estimation",
@@ -20488,7 +20528,17 @@
   ],
   "insts": [
    "keio"
-  ]
+  ],
+  "session": {
+   "flag": "🇦🇺",
+   "city": "Sydney",
+   "session": "Sydney Poster Session 2",
+   "room": "Hall 1 - 4",
+   "poster": "#S3906",
+   "day": "Tue 08 Dec",
+   "time": "17:00–20:00",
+   "zone": "AEDT"
+  }
  },
  {
   "key": "accepted/conf/nips/2026/trident-post-selection-evidence-accountability-for-token-efficient-rag",
@@ -20547,7 +20597,17 @@
   ],
   "insts": [
    "uec"
-  ]
+  ],
+  "session": {
+   "flag": "🇦🇺",
+   "city": "Sydney",
+   "session": "Sydney Poster Session 1",
+   "room": "Hall 1 - 4",
+   "poster": "#S1614",
+   "day": "Tue 08 Dec",
+   "time": "10:00–13:00",
+   "zone": "AEDT"
+  }
  },
  {
   "key": "accepted/conf/nips/2026/verifying-neural-networks-with-reinforcement-learning",
@@ -20582,7 +20642,17 @@
   ],
   "insts": [
    "nict"
-  ]
+  ],
+  "session": {
+   "flag": "🇺🇸",
+   "city": "Atlanta",
+   "session": "Atlanta Poster Session 6",
+   "room": "Hall C1",
+   "poster": "#A412",
+   "day": "Fri 11 Dec",
+   "time": "16:30–19:30",
+   "zone": "EST"
+  }
  },
  {
   "key": "conf/percom/OnishiMNHS26",

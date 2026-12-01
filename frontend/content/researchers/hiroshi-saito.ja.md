@@ -1,4 +1,4 @@
 ---
-title: "Hiroshi Saito"
+title: "齋藤 寛"
 key: "hiroshi-saito"
 ---

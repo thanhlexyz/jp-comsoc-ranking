@@ -1,4 +1,4 @@
 ---
-title: "The University of Aizu"
+title: "会津大学"
 key: "aizu"
 ---

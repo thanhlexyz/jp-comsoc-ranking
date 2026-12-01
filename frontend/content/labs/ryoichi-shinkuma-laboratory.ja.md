@@ -1,4 +1,4 @@
 ---
-title: "Ryoichi Shinkuma Laboratory"
+title: "新熊研究室"
 key: "ryoichi-shinkuma-laboratory"
 ---

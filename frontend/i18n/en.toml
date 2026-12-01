@@ -366,3 +366,27 @@ other = "Hide the {n} with no counted paper in this view"
 
 [pages]
 other = "Pages"
+
+[lang_switch]
+other = "Language"
+
+[sessions_title]
+other = "Find us at the {{ .Y }} conference"
+
+[sessions_intro]
+other = "Poster and oral sessions of this year's papers by listed researchers, from the conference's own schedule, in each site's local time."
+
+[when]
+other = "When"
+
+[where]
+other = "Where"
+
+[poster]
+other = "Poster"
+
+[paper]
+other = "Paper"
+
+[where_tip]
+other = "Where to find this paper at the conference (official schedule, local time)"

@@ -1,4 +1,4 @@
 ---
-title: "Gia Khanh Tran"
+title: "タン ザカン"
 key: "gia-khanh-tran"
 ---

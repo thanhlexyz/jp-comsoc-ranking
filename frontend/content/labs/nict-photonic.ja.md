@@ -1,4 +1,4 @@
 ---
-title: "Photonic Network Laboratory"
+title: "フォトニックネットワーク研究室"
 key: "nict-photonic"
 ---

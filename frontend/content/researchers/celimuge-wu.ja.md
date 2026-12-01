@@ -1,4 +1,4 @@
 ---
-title: "Celimuge Wu"
+title: "策力 木格"
 key: "celimuge-wu"
 ---

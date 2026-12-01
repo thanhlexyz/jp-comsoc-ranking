@@ -1,4 +1,4 @@
 ---
-title: "The University of Osaka"
+title: "大阪大学"
 key: "osaka"
 ---

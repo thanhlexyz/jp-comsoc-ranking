@@ -15,7 +15,10 @@
 </head>
 <body>
 <nav>
-	<span class="lang">{{ range .Translations }}<a class="lang-link" href="{{ .RelPermalink }}" hreflang="{{ .Language.Lang }}" lang="{{ .Language.Lang }}">{{ .Language.Label }}</a> {{ end }}<button class="theme" type="button" title="{{ T "theme" }}" aria-label="{{ T "theme" }}">🌙</button></span>
+	{{- $page := . }}<span class="lang" aria-label="{{ T "lang_switch" }}">
+	{{- range site.Home.AllTranslations }}{{ $lang := .Language.Lang }}{{ $target := . }}{{ range $page.AllTranslations }}{{ if eq .Language.Lang $lang }}{{ $target = . }}{{ end }}{{ end }}
+	<a class="lang-link{{ if eq $lang site.Language.Lang }} current{{ end }}" href="{{ $target.RelPermalink }}" hreflang="{{ $lang }}" lang="{{ $lang }}"{{ if eq $lang site.Language.Lang }} aria-current="true"{{ end }}>{{ if eq $lang "ja" }}🇯🇵 JA{{ else }}🇬🇧 EN{{ end }}</a>
+	{{- end }} <button class="theme" type="button" title="{{ T "theme" }}" aria-label="{{ T "theme" }}">🌙</button></span>
 	<a class="site" href="{{ "" | relLangURL }}"><img class="site-logo" src="{{ "favicon.svg" | relURL }}" alt="" width="22" height="22">{{ site.Title }}</a>
 	<span class="links">
 	{{- range site.Menus.main }}

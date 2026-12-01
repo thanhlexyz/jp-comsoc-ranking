@@ -1,63 +1,63 @@
-key,name,short,kind,eligible,url,notes
-utokyo,The University of Tokyo,UTokyo,university,yes,https://www.u-tokyo.ac.jp/en/,national university
-nii,National Institute of Informatics,NII,institute,yes,https://www.nii.ac.jp/en/,inter-university research institute (ROIS)
-nict,National Institute of Information and Communications Technology,NICT,institute,yes,https://www.nict.go.jp/en/,national research and development agency
-tus,Tokyo University of Science,TUS,university,yes,https://www.tus.ac.jp/en/,private university
-sciencetokyo,Institute of Science Tokyo (formerly Tokyo Tech),Science Tokyo,university,yes,https://www.isct.ac.jp/en,national university; Tokyo Institute of Technology until 2024-09
-chiba,Chiba University,Chiba U,university,yes,https://www.chiba-u.ac.jp/e/,national university
-ntt,Nippon Telegraph and Telephone,NTT,company,no,https://group.ntt/en/,industry: not counted
-pcl,Peng Cheng Laboratory,PCL,institute,no,https://www.pcl.ac.cn/,outside Japan
-inria,Inria,Inria,institute,no,https://www.inria.fr/en,outside Japan
-aalto,Aalto University,Aalto,university,no,https://www.aalto.fi/en,outside Japan
-ericsson,Ericsson,Ericsson,company,no,https://www.ericsson.com/,industry: not counted
-nagoya,Nagoya University,Nagoya U,university,yes,https://en.nagoya-u.ac.jp/,national university
-keio,Keio University,Keio,university,yes,https://www.keio.ac.jp/en/,private university
-uec,The University of Electro-Communications,UEC,university,yes,https://www.uec.ac.jp/eng/,national university
-aist,National Institute of Advanced Industrial Science and Technology,AIST,institute,yes,https://www.aist.go.jp/index_en.html,national research and development agency
-omu,Osaka Metropolitan University (formerly Osaka Prefecture University),OMU,university,yes,https://www.omu.ac.jp/en/,public university; Osaka Prefecture University until 2022-03
-ibaraki,Ibaraki University,Ibaraki U,university,yes,https://www.ibaraki.ac.jp/en/,national university
-shizuoka,Shizuoka University,Shizuoka U,university,yes,https://www.shizuoka.ac.jp/english/,national university
-waseda,Waseda University,Waseda,university,yes,https://www.waseda.jp/top/en/,private university
-nitech,Nagoya Institute of Technology,NITech,university,yes,https://www.nitech.ac.jp/eng/,national university
-tsukuba,University of Tsukuba,Tsukuba,university,yes,https://www.tsukuba.ac.jp/en/,national university
-toyota,Toyota Motor Corporation,Toyota,company,no,https://global.toyota/en/,industry: not counted
-access,"ACCESS Co., Ltd.",ACCESS,company,no,https://www.access-company.com/en/,industry: not counted
-fujitsu,Fujitsu,Fujitsu,company,no,https://www.fujitsu.com/,industry: not counted
-osaka,The University of Osaka,Osaka U,university,yes,https://www.osaka-u.ac.jp/en,national university
-shinshu,Shinshu University,Shinshu U,university,yes,https://www.shinshu-u.ac.jp/english/,national university
-ntu-sg,Nanyang Technological University,NTU,university,no,https://www.ntu.edu.sg/,outside Japan
-aalborg,Aalborg University,AAU,university,no,https://www.en.aau.dk/,outside Japan
-mie,Mie University,Mie U,university,yes,https://www.mie-u.ac.jp/en/,national university
-kyoto,Kyoto University,Kyoto U,university,yes,https://www.kyoto-u.ac.jp/en,national university
-nec,NEC Corporation,NEC,company,no,https://www.nec.com/,industry
-shibaura,Shibaura Institute of Technology,SIT,university,yes,https://www.shibaura-it.ac.jp/en/,private university
-tottori,Tottori University,Tottori U,university,yes,https://www.tottori-u.ac.jp/english/,national university
-oulu,University of Oulu,Oulu,university,no,https://www.oulu.fi/en,outside Japan
-aizu,The University of Aizu,Aizu,university,yes,https://u-aizu.ac.jp/en/,public university
-mcmaster,McMaster University,McMaster,university,no,https://www.mcmaster.ca/,outside Japan
-niigata,Niigata University,Niigata U,university,yes,https://www.niigata-u.ac.jp/en/,national university
-tut,Toyohashi University of Technology,TUT,university,yes,https://www.tut.ac.jp/english/,national university
-tohoku,Tohoku University,Tohoku U,university,yes,https://www.tohoku.ac.jp/en/,national university
-kyoto-institute-of-technology,Kyoto Institute of Technology,KIT,university,yes,,added 2026-12-01 from dblp affiliation (growth from the largest collaboration cluster); check public/private and the name
-tokyo-university-of-agriculture-and-technology,Tokyo University of Agriculture and Technology,TUAT,university,yes,,added 2026-12-01 from dblp affiliation (growth from the largest collaboration cluster); check public/private and the name
-nanzan-university,Nanzan University,Nanzan Univers,university,yes,,added 2026-12-01 from dblp affiliation (growth from the largest collaboration cluster); check public/private and the name
-ochanomizu-university,Ochanomizu University,Ochanomizu Uni,university,yes,,added 2026-12-01 from dblp affiliation (growth from the largest collaboration cluster); check public/private and the name
-kogakuin-university,Kogakuin University,Kogakuin Unive,university,yes,,added 2026-12-01 from dblp affiliation (growth from the largest collaboration cluster); check public/private and the name
-chiba-institute-of-technology,Chiba Institute of Technology,CIT,university,yes,,added 2026-12-01 from dblp affiliation (growth from the largest collaboration cluster); check public/private and the name
-kanazawa-university,Kanazawa University,Kanazawa Unive,university,yes,,added 2026-12-01 from dblp affiliation (growth from the largest collaboration cluster); check public/private and the name
-muroran-institute-of-technology,Muroran Institute of Technology,MuIT,university,yes,,added 2026-12-01 from dblp affiliation (growth from the largest collaboration cluster); check public/private and the name
-okayama-university,Okayama University,Okayama Univer,university,yes,,added 2026-12-01 from dblp affiliation (growth from the largest collaboration cluster); check public/private and the name
-tohoku-institute-of-technology,Tohoku Institute of Technology,TIT,university,yes,,added 2026-12-01 from dblp affiliation (growth from the largest collaboration cluster); check public/private and the name
-tokyo-metropolitan-university,Tokyo Metropolitan University,Tokyo Metropol,university,yes,,added 2026-12-01 from dblp affiliation (growth from the largest collaboration cluster); check public/private and the name
-hosei-university,Hosei University,Hosei Universi,university,yes,,added 2026-12-01 from dblp affiliation (growth from the largest collaboration cluster); check public/private and the name
-hiroshima-university,Hiroshima University,Hiroshima Univ,university,yes,,added 2026-12-01 from dblp affiliation (growth from the largest collaboration cluster); check public/private and the name
-aichi-university-of-technology,Aichi University of Technology,AUT,university,yes,,added 2026-12-01 from dblp affiliation (growth from the largest collaboration cluster); check public/private and the name
-tokyo-university-of-information-sciences,Tokyo University of Information Sciences,TUIS,university,yes,,added 2026-12-01 from dblp affiliation (growth from the largest collaboration cluster); check public/private and the name
-ritsumeikan-university,Ritsumeikan University,Ritsumeikan Un,university,yes,,added 2026-12-01 from dblp affiliation (growth from the largest collaboration cluster); check public/private and the name
-hiroshima-city-university,Hiroshima City University,HCU,university,yes,,added 2026-12-01 from dblp affiliation (growth from the largest collaboration cluster); check public/private and the name
-chuo-university,Chuo University,Chuo Universit,university,yes,,added 2026-12-01 from dblp affiliation (growth from the largest collaboration cluster); check public/private and the name
-tokyo-city-university,Tokyo City University,Tokyo City Uni,university,yes,,added 2026-12-01 from dblp affiliation (growth from the largest collaboration cluster); check public/private and the name
-hokkaido-university,Hokkaido University,Hokkaido Unive,university,yes,,added 2026-12-01 from dblp affiliation (growth from the largest collaboration cluster); check public/private and the name
-university-of-kitakyushu,University of Kitakyushu,University of ,university,yes,,added 2026-12-01 from dblp affiliation (growth from the largest collaboration cluster); check public/private and the name
-kyushu-institute-of-technology,Kyushu Institute of Technology,KIT,university,yes,,added 2026-12-01 from dblp affiliation (growth from the largest collaboration cluster); check public/private and the name
-fukushima-university,Fukushima University,Fukudai,university,yes,,added 2026-12-01 from dblp affiliation (growth from the largest collaboration cluster); check public/private and the name
+key,name,name_ja,short,short_ja,kind,eligible,url,notes
+utokyo,The University of Tokyo,東京大学,UTokyo,東大,university,yes,https://www.u-tokyo.ac.jp/en/,national university
+nii,National Institute of Informatics,国立情報学研究所,NII,NII,institute,yes,https://www.nii.ac.jp/en/,inter-university research institute (ROIS)
+nict,National Institute of Information and Communications Technology,情報通信研究機構,NICT,NICT,institute,yes,https://www.nict.go.jp/en/,national research and development agency
+tus,Tokyo University of Science,東京理科大学,TUS,東京理科大,university,yes,https://www.tus.ac.jp/en/,private university
+sciencetokyo,Institute of Science Tokyo (formerly Tokyo Tech),東京科学大学（旧 東京工業大学）,Science Tokyo,科学大,university,yes,https://www.isct.ac.jp/en,national university; Tokyo Institute of Technology until 2024-09
+chiba,Chiba University,千葉大学,Chiba U,千葉大,university,yes,https://www.chiba-u.ac.jp/e/,national university
+ntt,Nippon Telegraph and Telephone,,NTT,,company,no,https://group.ntt/en/,industry: not counted
+pcl,Peng Cheng Laboratory,,PCL,,institute,no,https://www.pcl.ac.cn/,outside Japan
+inria,Inria,,Inria,,institute,no,https://www.inria.fr/en,outside Japan
+aalto,Aalto University,,Aalto,,university,no,https://www.aalto.fi/en,outside Japan
+ericsson,Ericsson,,Ericsson,,company,no,https://www.ericsson.com/,industry: not counted
+nagoya,Nagoya University,名古屋大学,Nagoya U,名大,university,yes,https://en.nagoya-u.ac.jp/,national university
+keio,Keio University,慶應義塾大学,Keio,慶應,university,yes,https://www.keio.ac.jp/en/,private university
+uec,The University of Electro-Communications,電気通信大学,UEC,電通大,university,yes,https://www.uec.ac.jp/eng/,national university
+aist,National Institute of Advanced Industrial Science and Technology,産業技術総合研究所,AIST,産総研,institute,yes,https://www.aist.go.jp/index_en.html,national research and development agency
+omu,Osaka Metropolitan University (formerly Osaka Prefecture University),大阪公立大学（旧 大阪府立大学）,OMU,大阪公大,university,yes,https://www.omu.ac.jp/en/,public university; Osaka Prefecture University until 2022-03
+ibaraki,Ibaraki University,茨城大学,Ibaraki U,茨城大,university,yes,https://www.ibaraki.ac.jp/en/,national university
+shizuoka,Shizuoka University,静岡大学,Shizuoka U,静岡大,university,yes,https://www.shizuoka.ac.jp/english/,national university
+waseda,Waseda University,早稲田大学,Waseda,早稲田,university,yes,https://www.waseda.jp/top/en/,private university
+nitech,Nagoya Institute of Technology,名古屋工業大学,NITech,名工大,university,yes,https://www.nitech.ac.jp/eng/,national university
+tsukuba,University of Tsukuba,筑波大学,Tsukuba,筑波大,university,yes,https://www.tsukuba.ac.jp/en/,national university
+toyota,Toyota Motor Corporation,,Toyota,,company,no,https://global.toyota/en/,industry: not counted
+access,"ACCESS Co., Ltd.",,ACCESS,,company,no,https://www.access-company.com/en/,industry: not counted
+fujitsu,Fujitsu,,Fujitsu,,company,no,https://www.fujitsu.com/,industry: not counted
+osaka,The University of Osaka,大阪大学,Osaka U,阪大,university,yes,https://www.osaka-u.ac.jp/en,national university
+shinshu,Shinshu University,信州大学,Shinshu U,信州大,university,yes,https://www.shinshu-u.ac.jp/english/,national university
+ntu-sg,Nanyang Technological University,,NTU,,university,no,https://www.ntu.edu.sg/,outside Japan
+aalborg,Aalborg University,,AAU,,university,no,https://www.en.aau.dk/,outside Japan
+mie,Mie University,三重大学,Mie U,三重大,university,yes,https://www.mie-u.ac.jp/en/,national university
+kyoto,Kyoto University,京都大学,Kyoto U,京大,university,yes,https://www.kyoto-u.ac.jp/en,national university
+nec,NEC Corporation,,NEC,,company,no,https://www.nec.com/,industry
+shibaura,Shibaura Institute of Technology,芝浦工業大学,SIT,芝浦工大,university,yes,https://www.shibaura-it.ac.jp/en/,private university
+tottori,Tottori University,鳥取大学,Tottori U,鳥取大,university,yes,https://www.tottori-u.ac.jp/english/,national university
+oulu,University of Oulu,,Oulu,,university,no,https://www.oulu.fi/en,outside Japan
+aizu,The University of Aizu,会津大学,Aizu,会津大,university,yes,https://u-aizu.ac.jp/en/,public university
+mcmaster,McMaster University,,McMaster,,university,no,https://www.mcmaster.ca/,outside Japan
+niigata,Niigata University,新潟大学,Niigata U,新潟大,university,yes,https://www.niigata-u.ac.jp/en/,national university
+tut,Toyohashi University of Technology,豊橋技術科学大学,TUT,豊橋技科大,university,yes,https://www.tut.ac.jp/english/,national university
+tohoku,Tohoku University,東北大学,Tohoku U,東北大,university,yes,https://www.tohoku.ac.jp/en/,national university
+kyoto-institute-of-technology,Kyoto Institute of Technology,京都工芸繊維大学,KIT,京都工繊大,university,yes,,added 2026-12-01 from dblp affiliation (growth from the largest collaboration cluster); check public/private and the name
+tokyo-university-of-agriculture-and-technology,Tokyo University of Agriculture and Technology,東京農工大学,TUAT,農工大,university,yes,,added 2026-12-01 from dblp affiliation (growth from the largest collaboration cluster); check public/private and the name
+nanzan-university,Nanzan University,南山大学,Nanzan Univers,南山大,university,yes,,added 2026-12-01 from dblp affiliation (growth from the largest collaboration cluster); check public/private and the name
+ochanomizu-university,Ochanomizu University,お茶の水女子大学,Ochanomizu Uni,お茶大,university,yes,,added 2026-12-01 from dblp affiliation (growth from the largest collaboration cluster); check public/private and the name
+kogakuin-university,Kogakuin University,工学院大学,Kogakuin Unive,工学院大,university,yes,,added 2026-12-01 from dblp affiliation (growth from the largest collaboration cluster); check public/private and the name
+chiba-institute-of-technology,Chiba Institute of Technology,千葉工業大学,CIT,千葉工大,university,yes,,added 2026-12-01 from dblp affiliation (growth from the largest collaboration cluster); check public/private and the name
+kanazawa-university,Kanazawa University,金沢大学,Kanazawa Unive,金沢大,university,yes,,added 2026-12-01 from dblp affiliation (growth from the largest collaboration cluster); check public/private and the name
+muroran-institute-of-technology,Muroran Institute of Technology,室蘭工業大学,MuIT,室蘭工大,university,yes,,added 2026-12-01 from dblp affiliation (growth from the largest collaboration cluster); check public/private and the name
+okayama-university,Okayama University,岡山大学,Okayama Univer,岡山大,university,yes,,added 2026-12-01 from dblp affiliation (growth from the largest collaboration cluster); check public/private and the name
+tohoku-institute-of-technology,Tohoku Institute of Technology,東北工業大学,TIT,東北工大,university,yes,,added 2026-12-01 from dblp affiliation (growth from the largest collaboration cluster); check public/private and the name
+tokyo-metropolitan-university,Tokyo Metropolitan University,東京都立大学,Tokyo Metropol,都立大,university,yes,,added 2026-12-01 from dblp affiliation (growth from the largest collaboration cluster); check public/private and the name
+hosei-university,Hosei University,法政大学,Hosei Universi,法政大,university,yes,,added 2026-12-01 from dblp affiliation (growth from the largest collaboration cluster); check public/private and the name
+hiroshima-university,Hiroshima University,広島大学,Hiroshima Univ,広島大,university,yes,,added 2026-12-01 from dblp affiliation (growth from the largest collaboration cluster); check public/private and the name
+aichi-university-of-technology,Aichi University of Technology,愛知工科大学,AUT,愛知工科大,university,yes,,added 2026-12-01 from dblp affiliation (growth from the largest collaboration cluster); check public/private and the name
+tokyo-university-of-information-sciences,Tokyo University of Information Sciences,東京情報大学,TUIS,東京情報大,university,yes,,added 2026-12-01 from dblp affiliation (growth from the largest collaboration cluster); check public/private and the name
+ritsumeikan-university,Ritsumeikan University,立命館大学,Ritsumeikan Un,立命館大,university,yes,,added 2026-12-01 from dblp affiliation (growth from the largest collaboration cluster); check public/private and the name
+hiroshima-city-university,Hiroshima City University,広島市立大学,HCU,広島市大,university,yes,,added 2026-12-01 from dblp affiliation (growth from the largest collaboration cluster); check public/private and the name
+chuo-university,Chuo University,中央大学,Chuo Universit,中央大,university,yes,,added 2026-12-01 from dblp affiliation (growth from the largest collaboration cluster); check public/private and the name
+tokyo-city-university,Tokyo City University,東京都市大学,Tokyo City Uni,都市大,university,yes,,added 2026-12-01 from dblp affiliation (growth from the largest collaboration cluster); check public/private and the name
+hokkaido-university,Hokkaido University,北海道大学,Hokkaido Unive,北大,university,yes,,added 2026-12-01 from dblp affiliation (growth from the largest collaboration cluster); check public/private and the name
+university-of-kitakyushu,University of Kitakyushu,北九州市立大学,University of ,北九大,university,yes,,added 2026-12-01 from dblp affiliation (growth from the largest collaboration cluster); check public/private and the name
+kyushu-institute-of-technology,Kyushu Institute of Technology,九州工業大学,KIT,九工大,university,yes,,added 2026-12-01 from dblp affiliation (growth from the largest collaboration cluster); check public/private and the name
+fukushima-university,Fukushima University,福島大学,Fukudai,福島大,university,yes,,added 2026-12-01 from dblp affiliation (growth from the largest collaboration cluster); check public/private and the name

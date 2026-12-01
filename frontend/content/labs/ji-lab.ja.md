@@ -1,4 +1,4 @@
 ---
-title: "Yusheng Ji Lab"
+title: "計研究室"
 key: "ji-lab"
 ---

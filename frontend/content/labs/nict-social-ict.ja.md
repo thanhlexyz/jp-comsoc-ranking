@@ -1,4 +1,4 @@
 ---
-title: "Social ICT System Laboratory"
+title: "ソーシャルICTシステム研究室"
 key: "nict-social-ict"
 ---

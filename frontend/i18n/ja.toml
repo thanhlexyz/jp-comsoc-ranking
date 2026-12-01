@@ -366,3 +366,27 @@ other = "対象論文のない {n} 件を隠す"
 
 [pages]
 other = "ページ"
+
+[lang_switch]
+other = "言語"
+
+[sessions_title]
+other = "{{ .Y }} 年の会場で会いましょう"
+
+[sessions_intro]
+other = "掲載研究者の今年の論文のポスター・口頭発表セッション（会議公式のスケジュールより、各会場の現地時刻）。"
+
+[when]
+other = "日時"
+
+[where]
+other = "会場"
+
+[poster]
+other = "ポスター"
+
+[paper]
+other = "論文"
+
+[where_tip]
+other = "会議での発表場所（公式スケジュール、現地時刻）"

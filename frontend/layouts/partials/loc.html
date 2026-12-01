@@ -1,0 +1,1 @@
+{{- $en := index . 0 }}{{ $ja := index . 1 }}{{ if and (eq site.Language.Lang "ja") $ja }}{{ $ja }}{{ else }}{{ $en }}{{ end -}}

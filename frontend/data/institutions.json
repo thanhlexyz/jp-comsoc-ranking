@@ -5,6 +5,8 @@
   "name": "Tohoku University",
   "short": "Tohoku U",
   "kind": "university",
+  "name_ja": "東北大学",
+  "short_ja": "東北大",
   "url": "https://www.tohoku.ac.jp/en/",
   "members": [
    "fumiyuki-adachi",
@@ -94,6 +96,7 @@
    {
     "key": "kato-laboratory",
     "name": "Kato Laboratory",
+    "name_ja": "加藤研究室",
     "members": 6,
     "score": 124.53,
     "papers": 381
@@ -101,6 +104,7 @@
    {
     "key": "wireless-signal-processing-research-group",
     "name": "Wireless Signal Processing Research Group",
+    "name_ja": "安達研究室",
     "members": 1,
     "score": 85.7,
     "papers": 305
@@ -108,6 +112,7 @@
    {
     "key": "emerging-networks-and-systems-laboratory",
     "name": "Emerging Networks and Systems Laboratory",
+    "name_ja": "董研究室",
     "members": 1,
     "score": 33.64,
     "papers": 154
@@ -115,6 +120,7 @@
    {
     "key": "",
     "name": "No lab recorded",
+    "name_ja": "",
     "members": 4,
     "score": 37.2,
     "papers": 156
@@ -132,6 +138,8 @@
   "name": "Keio University",
   "short": "Keio",
   "kind": "university",
+  "name_ja": "慶應義塾大学",
+  "short_ja": "慶應",
   "url": "https://www.keio.ac.jp/en/",
   "members": [
    "daisuke-hisano",
@@ -225,6 +233,7 @@
    {
     "key": "ohtsuki-lab",
     "name": "Ohtsuki Lab",
+    "name_ja": "大槻研究室",
     "members": 2,
     "score": 149.78,
     "papers": 406
@@ -232,6 +241,7 @@
    {
     "key": "matsutani-lab",
     "name": "Matsutani Lab",
+    "name_ja": "松谷研究室",
     "members": 1,
     "score": 5.53,
     "papers": 23
@@ -239,6 +249,7 @@
    {
     "key": "",
     "name": "No lab recorded",
+    "name_ja": "",
     "members": 13,
     "score": 99.84,
     "papers": 316
@@ -256,6 +267,8 @@
   "name": "National Institute of Information and Communications Technology",
   "short": "NICT",
   "kind": "institute",
+  "name_ja": "情報通信研究機構",
+  "short_ja": "NICT",
   "url": "https://www.nict.go.jp/en/",
   "members": [
    "aire-suzuki",
@@ -429,6 +442,7 @@
    {
     "key": "nict-wsl",
     "name": "Wireless Systems Laboratory",
+    "name_ja": "ワイヤレスシステム研究室",
     "members": 24,
     "score": 77.61,
     "papers": 228
@@ -436,6 +450,7 @@
    {
     "key": "nict-nalab",
     "name": "Network Architecture Laboratory",
+    "name_ja": "ネットワークアーキテクチャ研究室",
     "members": 8,
     "score": 46.41,
     "papers": 95
@@ -443,6 +458,7 @@
    {
     "key": "nict-photonic",
     "name": "Photonic Network Laboratory",
+    "name_ja": "フォトニックネットワーク研究室",
     "members": 12,
     "score": 35.45,
     "papers": 115
@@ -450,6 +466,7 @@
    {
     "key": "nict-space",
     "name": "Space Communication Systems Laboratory",
+    "name_ja": "宇宙通信システム研究室",
     "members": 15,
     "score": 20.39,
     "papers": 72
@@ -457,6 +474,7 @@
    {
     "key": "nict-suits",
     "name": "Sustainable ICT Systems Laboratory",
+    "name_ja": "サステナブルICTシステム研究室",
     "members": 6,
     "score": 17.75,
     "papers": 49
@@ -464,6 +482,7 @@
    {
     "key": "nict-access",
     "name": "Optical Access Technology Laboratory",
+    "name_ja": "光アクセス基盤研究室",
     "members": 13,
     "score": 15.62,
     "papers": 40
@@ -471,6 +490,7 @@
    {
     "key": "nict-social-ict",
     "name": "Social ICT System Laboratory",
+    "name_ja": "ソーシャルICTシステム研究室",
     "members": 7,
     "score": 10.34,
     "papers": 27
@@ -478,6 +498,7 @@
    {
     "key": "nict-b5g",
     "name": "Beyond 5G R&D Promotion Unit",
+    "name_ja": "Beyond 5G研究開発推進ユニット",
     "members": 2,
     "score": 8.26,
     "papers": 38
@@ -485,6 +506,7 @@
    {
     "key": "nict-itaya",
     "name": "Itaya Lab",
+    "name_ja": "板谷研究室",
     "members": 3,
     "score": 2.82,
     "papers": 9
@@ -492,6 +514,7 @@
    {
     "key": "nict-starbed",
     "name": "StarBED Technology Center",
+    "name_ja": "北陸StarBED技術センター",
     "members": 2,
     "score": 1.52,
     "papers": 7
@@ -499,6 +522,7 @@
    {
     "key": "nict-idi",
     "name": "Innovation Design Initiative",
+    "name_ja": "イノベーションデザインイニシアティブ",
     "members": 1,
     "score": 0.25,
     "papers": 2
@@ -506,6 +530,7 @@
    {
     "key": "",
     "name": "No lab recorded",
+    "name_ja": "",
     "members": 3,
     "score": 10.13,
     "papers": 36
@@ -523,6 +548,8 @@
   "name": "The University of Electro-Communications",
   "short": "UEC",
   "kind": "university",
+  "name_ja": "電気通信大学",
+  "short_ja": "電通大",
   "url": "https://www.uec.ac.jp/eng/",
   "members": [
    "aohan-li",
@@ -615,6 +642,7 @@
    {
     "key": "wu-lab",
     "name": "Celimuge Wu Lab",
+    "name_ja": "策力研究室",
     "members": 3,
     "score": 37.06,
     "papers": 186
@@ -622,6 +650,7 @@
    {
     "key": "liu-lab",
     "name": "Zhi Liu Lab",
+    "name_ja": "劉研究室",
     "members": 1,
     "score": 29.26,
     "papers": 162
@@ -629,6 +658,7 @@
    {
     "key": "tang-laboratory",
     "name": "Tang Laboratory",
+    "name_ja": "湯研究室",
     "members": 1,
     "score": 13.11,
     "papers": 45
@@ -636,6 +666,7 @@
    {
     "key": "network-systems-laboratory",
     "name": "Network Systems Laboratory",
+    "name_ja": "大坐畠研究室",
     "members": 2,
     "score": 9.91,
     "papers": 31
@@ -643,6 +674,7 @@
    {
     "key": "yoshinaga-lab",
     "name": "Yoshinaga Lab.",
+    "name_ja": "吉永研究室",
     "members": 1,
     "score": 3.35,
     "papers": 14
@@ -650,6 +682,7 @@
    {
     "key": "",
     "name": "No lab recorded",
+    "name_ja": "",
     "members": 7,
     "score": 67.84,
     "papers": 214
@@ -667,6 +700,8 @@
   "name": "Kyoto University",
   "short": "Kyoto U",
   "kind": "university",
+  "name_ja": "京都大学",
+  "short_ja": "京大",
   "url": "https://www.kyoto-u.ac.jp/en",
   "members": [
    "eiji-oki",
@@ -752,6 +787,7 @@
    {
     "key": "oki-laboratory",
     "name": "Oki Laboratory",
+    "name_ja": "大木研究室",
     "members": 3,
     "score": 72.64,
     "papers": 204
@@ -759,6 +795,7 @@
    {
     "key": "",
     "name": "No lab recorded",
+    "name_ja": "",
     "members": 5,
     "score": 73.51,
     "papers": 258
@@ -776,6 +813,8 @@
   "name": "The University of Tokyo",
   "short": "UTokyo",
   "kind": "university",
+  "name_ja": "東京大学",
+  "short_ja": "東大",
   "url": "https://www.u-tokyo.ac.jp/en/",
   "members": [
    "aerman-turxun",
@@ -884,6 +923,7 @@
    {
     "key": "nakao-lab",
     "name": "Nakao Lab",
+    "name_ja": "中尾研究室",
     "members": 5,
     "score": 45.5,
     "papers": 116
@@ -891,6 +931,7 @@
    {
     "key": "tsukada-lab",
     "name": "Tsukada Lab",
+    "name_ja": "塚田研究室",
     "members": 8,
     "score": 21.85,
     "papers": 75
@@ -898,6 +939,7 @@
    {
     "key": "sezaki-nishiyama-laboratory",
     "name": "Sezaki & Nishiyama Laboratory",
+    "name_ja": "瀬崎研究室",
     "members": 6,
     "score": 18.01,
     "papers": 55
@@ -905,6 +947,7 @@
    {
     "key": "esaki-ochiai-lab",
     "name": "Esaki & Ochiai Lab",
+    "name_ja": "江崎・落合研究室",
     "members": 2,
     "score": 11.99,
     "papers": 41
@@ -912,6 +955,7 @@
    {
     "key": "",
     "name": "No lab recorded",
+    "name_ja": "",
     "members": 10,
     "score": 44.86,
     "papers": 150
@@ -929,6 +973,8 @@
   "name": "National Institute of Informatics",
   "short": "NII",
   "kind": "institute",
+  "name_ja": "国立情報学研究所",
+  "short_ja": "NII",
   "url": "https://www.nii.ac.jp/en/",
   "members": [
    "hikofumi-suzuki",
@@ -1023,6 +1069,7 @@
    {
     "key": "ji-lab",
     "name": "Yusheng Ji Lab",
+    "name_ja": "計研究室",
     "members": 1,
     "score": 57.42,
     "papers": 245
@@ -1030,6 +1077,7 @@
    {
     "key": "fukuda-lab",
     "name": "Kensuke Fukuda Lab",
+    "name_ja": "福田研究室",
     "members": 4,
     "score": 24.63,
     "papers": 82
@@ -1037,6 +1085,7 @@
    {
     "key": "kaneko-lab",
     "name": "Megumi Kaneko Lab",
+    "name_ja": "金子研究室",
     "members": 2,
     "score": 18.51,
     "papers": 65
@@ -1044,6 +1093,7 @@
    {
     "key": "koibuchi-lab",
     "name": "Koibuchi Lab",
+    "name_ja": "鯉渕研究室",
     "members": 2,
     "score": 9.75,
     "papers": 42
@@ -1051,6 +1101,7 @@
    {
     "key": "",
     "name": "No lab recorded",
+    "name_ja": "",
     "members": 8,
     "score": 29.13,
     "papers": 125
@@ -1068,6 +1119,8 @@
   "name": "Institute of Science Tokyo (formerly Tokyo Tech)",
   "short": "Science Tokyo",
   "kind": "university",
+  "name_ja": "東京科学大学（旧 東京工業大学）",
+  "short_ja": "科学大",
   "url": "https://www.isct.ac.jp/en",
   "members": [
    "daichi-fujiki",
@@ -1159,6 +1212,7 @@
    {
     "key": "sakaguchi-lab",
     "name": "Sakaguchi Lab",
+    "name_ja": "阪口研究室",
     "members": 3,
     "score": 21.91,
     "papers": 86
@@ -1166,6 +1220,7 @@
    {
     "key": "nishio-lab",
     "name": "Nishio Lab",
+    "name_ja": "西尾研究室",
     "members": 1,
     "score": 15.02,
     "papers": 70
@@ -1173,6 +1228,7 @@
    {
     "key": "takada-laboratory",
     "name": "Takada Laboratory",
+    "name_ja": "",
     "members": 3,
     "score": 12.47,
     "papers": 43
@@ -1180,6 +1236,7 @@
    {
     "key": "tran-lab",
     "name": "Tran Lab",
+    "name_ja": "タン研究室",
     "members": 1,
     "score": 7.07,
     "papers": 30
@@ -1187,6 +1244,7 @@
    {
     "key": "",
     "name": "No lab recorded",
+    "name_ja": "",
     "members": 6,
     "score": 44.55,
     "papers": 159
@@ -1195,7 +1253,7 @@
   "charts": {
    "years": "<svg class=\"chart\" viewBox=\"0 0 640 238\" role=\"img\" aria-label=\"Institute of Science Tokyo (formerly Tokyo Tech): counted papers of current members per year\"><g class=\"key\" data-series=\"hue1 cat\" tabindex=\"0\"><rect class=\"key-hit\" x=\"31\" y=\"3\" width=\"88.0\" height=\"18\"/><rect class=\"hue1 cat\" x=\"34\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"52\" y=\"16\">Q1 journal</text></g><g class=\"key\" data-series=\"hue2 cat\" tabindex=\"0\"><rect class=\"key-hit\" x=\"125.0\" y=\"3\" width=\"107.2\" height=\"18\"/><rect class=\"hue2 cat\" x=\"128.0\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"146.0\" y=\"16\">A* conference</text></g><g class=\"key\" data-series=\"hue3 cat\" tabindex=\"0\"><rect class=\"key-hit\" x=\"238.2\" y=\"3\" width=\"113.6\" height=\"18\"/><rect class=\"hue3 cat\" x=\"241.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"259.2\" y=\"16\">A/B conference</text></g><line class=\"axis\" x1=\"34\" y1=\"214.0\" x2=\"630\" y2=\"214.0\"/><text x=\"28\" y=\"218.0\" text-anchor=\"end\">0</text><line class=\"grid\" x1=\"34\" y1=\"154.0\" x2=\"630\" y2=\"154.0\"/><text x=\"28\" y=\"158.0\" text-anchor=\"end\">10</text><line class=\"grid\" x1=\"34\" y1=\"94.0\" x2=\"630\" y2=\"94.0\"/><text x=\"28\" y=\"98.0\" text-anchor=\"end\">20</text><line class=\"grid\" x1=\"34\" y1=\"34.0\" x2=\"630\" y2=\"34.0\"/><text x=\"28\" y=\"38.0\" text-anchor=\"end\">30</text><rect class=\"hue3 cat seg\" x=\"37.8\" y=\"202.0\" width=\"12.3\" height=\"12.0\"><title>1997, A/B conference: 2 papers</title></rect><text class=\"value\" x=\"43.9\" y=\"197.0\" text-anchor=\"middle\">2</text><rect class=\"hue1 cat seg\" x=\"97.4\" y=\"202.0\" width=\"12.3\" height=\"12.0\"><title>2000, Q1 journal: 2 papers</title></rect><rect class=\"hue3 cat seg\" x=\"97.4\" y=\"196.0\" width=\"12.3\" height=\"6.0\"><title>2000, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"103.5\" y=\"191.0\" text-anchor=\"middle\">3</text><text x=\"103.5\" y=\"231\" text-anchor=\"middle\">2000</text><rect class=\"hue3 cat seg\" x=\"117.2\" y=\"202.0\" width=\"12.3\" height=\"12.0\"><title>2001, A/B conference: 2 papers</title></rect><text class=\"value\" x=\"123.4\" y=\"197.0\" text-anchor=\"middle\">2</text><rect class=\"hue1 cat seg\" x=\"137.1\" y=\"208.0\" width=\"12.3\" height=\"6.0\"><title>2002, Q1 journal: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"137.1\" y=\"184.0\" width=\"12.3\" height=\"24.0\"><title>2002, A/B conference: 4 papers</title></rect><text class=\"value\" x=\"143.3\" y=\"179.0\" text-anchor=\"middle\">5</text><rect class=\"hue2 cat seg\" x=\"157.0\" y=\"208.0\" width=\"12.3\" height=\"6.0\"><title>2003, A* conference: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"157.0\" y=\"184.0\" width=\"12.3\" height=\"24.0\"><title>2003, A/B conference: 4 papers</title></rect><text class=\"value\" x=\"163.1\" y=\"179.0\" text-anchor=\"middle\">5</text><rect class=\"hue3 cat seg\" x=\"176.8\" y=\"196.0\" width=\"12.3\" height=\"18.0\"><title>2004, A/B conference: 3 papers</title></rect><text class=\"value\" x=\"183.0\" y=\"191.0\" text-anchor=\"middle\">3</text><rect class=\"hue1 cat seg\" x=\"196.7\" y=\"202.0\" width=\"12.3\" height=\"12.0\"><title>2005, Q1 journal: 2 papers</title></rect><rect class=\"hue3 cat seg\" x=\"196.7\" y=\"190.0\" width=\"12.3\" height=\"12.0\"><title>2005, A/B conference: 2 papers</title></rect><text class=\"value\" x=\"202.9\" y=\"185.0\" text-anchor=\"middle\">4</text><text x=\"202.9\" y=\"231\" text-anchor=\"middle\">2005</text><rect class=\"hue1 cat seg\" x=\"216.6\" y=\"202.0\" width=\"12.3\" height=\"12.0\"><title>2006, Q1 journal: 2 papers</title></rect><rect class=\"hue3 cat seg\" x=\"216.6\" y=\"130.0\" width=\"12.3\" height=\"72.0\"><title>2006, A/B conference: 12 papers</title></rect><text class=\"value\" x=\"222.7\" y=\"125.0\" text-anchor=\"middle\">14</text><rect class=\"hue1 cat seg\" x=\"236.4\" y=\"208.0\" width=\"12.3\" height=\"6.0\"><title>2007, Q1 journal: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"236.4\" y=\"118.0\" width=\"12.3\" height=\"90.0\"><title>2007, A/B conference: 15 papers</title></rect><text class=\"value\" x=\"242.6\" y=\"113.0\" text-anchor=\"middle\">16</text><rect class=\"hue1 cat seg\" x=\"256.3\" y=\"208.0\" width=\"12.3\" height=\"6.0\"><title>2008, Q1 journal: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"256.3\" y=\"154.0\" width=\"12.3\" height=\"54.0\"><title>2008, A/B conference: 9 papers</title></rect><text class=\"value\" x=\"262.5\" y=\"149.0\" text-anchor=\"middle\">10</text><rect class=\"hue1 cat seg\" x=\"276.2\" y=\"208.0\" width=\"12.3\" height=\"6.0\"><title>2009, Q1 journal: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"276.2\" y=\"142.0\" width=\"12.3\" height=\"66.0\"><title>2009, A/B conference: 11 papers</title></rect><text class=\"value\" x=\"282.3\" y=\"137.0\" text-anchor=\"middle\">12</text><rect class=\"hue3 cat seg\" x=\"296.0\" y=\"136.0\" width=\"12.3\" height=\"78.0\"><title>2010, A/B conference: 13 papers</title></rect><text class=\"value\" x=\"302.2\" y=\"131.0\" text-anchor=\"middle\">13</text><text x=\"302.2\" y=\"231\" text-anchor=\"middle\">2010</text><rect class=\"hue3 cat seg\" x=\"315.9\" y=\"172.0\" width=\"12.3\" height=\"42.0\"><title>2011, A/B conference: 7 papers</title></rect><text class=\"value\" x=\"322.1\" y=\"167.0\" text-anchor=\"middle\">7</text><rect class=\"hue1 cat seg\" x=\"335.8\" y=\"208.0\" width=\"12.3\" height=\"6.0\"><title>2012, Q1 journal: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"335.8\" y=\"148.0\" width=\"12.3\" height=\"60.0\"><title>2012, A/B conference: 10 papers</title></rect><text class=\"value\" x=\"341.9\" y=\"143.0\" text-anchor=\"middle\">11</text><rect class=\"hue1 cat seg\" x=\"355.6\" y=\"208.0\" width=\"12.3\" height=\"6.0\"><title>2013, Q1 journal: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"355.6\" y=\"166.0\" width=\"12.3\" height=\"42.0\"><title>2013, A/B conference: 7 papers</title></rect><text class=\"value\" x=\"361.8\" y=\"161.0\" text-anchor=\"middle\">8</text><rect class=\"hue3 cat seg\" x=\"375.5\" y=\"142.0\" width=\"12.3\" height=\"72.0\"><title>2014, A/B conference: 12 papers</title></rect><text class=\"value\" x=\"381.7\" y=\"137.0\" text-anchor=\"middle\">12</text><rect class=\"hue3 cat seg\" x=\"395.4\" y=\"136.0\" width=\"12.3\" height=\"78.0\"><title>2015, A/B conference: 13 papers</title></rect><text class=\"value\" x=\"401.5\" y=\"131.0\" text-anchor=\"middle\">13</text><text x=\"401.5\" y=\"231\" text-anchor=\"middle\">2015</text><rect class=\"hue3 cat seg\" x=\"415.2\" y=\"148.0\" width=\"12.3\" height=\"66.0\"><title>2016, A/B conference: 11 papers</title></rect><text class=\"value\" x=\"421.4\" y=\"143.0\" text-anchor=\"middle\">11</text><rect class=\"hue1 cat seg\" x=\"435.1\" y=\"202.0\" width=\"12.3\" height=\"12.0\"><title>2017, Q1 journal: 2 papers</title></rect><rect class=\"hue2 cat seg\" x=\"435.1\" y=\"196.0\" width=\"12.3\" height=\"6.0\"><title>2017, A* conference: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"435.1\" y=\"100.0\" width=\"12.3\" height=\"96.0\"><title>2017, A/B conference: 16 papers</title></rect><text class=\"value\" x=\"441.3\" y=\"95.0\" text-anchor=\"middle\">19</text><rect class=\"hue1 cat seg\" x=\"455.0\" y=\"202.0\" width=\"12.3\" height=\"12.0\"><title>2018, Q1 journal: 2 papers</title></rect><rect class=\"hue2 cat seg\" x=\"455.0\" y=\"190.0\" width=\"12.3\" height=\"12.0\"><title>2018, A* conference: 2 papers</title></rect><rect class=\"hue3 cat seg\" x=\"455.0\" y=\"130.0\" width=\"12.3\" height=\"60.0\"><title>2018, A/B conference: 10 papers</title></rect><text class=\"value\" x=\"461.1\" y=\"125.0\" text-anchor=\"middle\">14</text><rect class=\"hue1 cat seg\" x=\"474.8\" y=\"202.0\" width=\"12.3\" height=\"12.0\"><title>2019, Q1 journal: 2 papers</title></rect><rect class=\"hue2 cat seg\" x=\"474.8\" y=\"196.0\" width=\"12.3\" height=\"6.0\"><title>2019, A* conference: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"474.8\" y=\"100.0\" width=\"12.3\" height=\"96.0\"><title>2019, A/B conference: 16 papers</title></rect><text class=\"value\" x=\"481.0\" y=\"95.0\" text-anchor=\"middle\">19</text><rect class=\"hue1 cat seg\" x=\"494.7\" y=\"184.0\" width=\"12.3\" height=\"30.0\"><title>2020, Q1 journal: 5 papers</title></rect><rect class=\"hue2 cat seg\" x=\"494.7\" y=\"178.0\" width=\"12.3\" height=\"6.0\"><title>2020, A* conference: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"494.7\" y=\"82.0\" width=\"12.3\" height=\"96.0\"><title>2020, A/B conference: 16 papers</title></rect><text class=\"value\" x=\"500.9\" y=\"77.0\" text-anchor=\"middle\">22</text><text x=\"500.9\" y=\"231\" text-anchor=\"middle\">2020</text><rect class=\"hue1 cat seg\" x=\"514.6\" y=\"208.0\" width=\"12.3\" height=\"6.0\"><title>2021, Q1 journal: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"514.6\" y=\"124.0\" width=\"12.3\" height=\"84.0\"><title>2021, A/B conference: 14 papers</title></rect><text class=\"value\" x=\"520.7\" y=\"119.0\" text-anchor=\"middle\">15</text><rect class=\"hue1 cat seg\" x=\"534.4\" y=\"196.0\" width=\"12.3\" height=\"18.0\"><title>2022, Q1 journal: 3 papers</title></rect><rect class=\"hue2 cat seg\" x=\"534.4\" y=\"190.0\" width=\"12.3\" height=\"6.0\"><title>2022, A* conference: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"534.4\" y=\"52.0\" width=\"12.3\" height=\"138.0\"><title>2022, A/B conference: 23 papers</title></rect><text class=\"value\" x=\"540.6\" y=\"47.0\" text-anchor=\"middle\">27</text><rect class=\"hue1 cat seg\" x=\"554.3\" y=\"196.0\" width=\"12.3\" height=\"18.0\"><title>2023, Q1 journal: 3 papers</title></rect><rect class=\"hue2 cat seg\" x=\"554.3\" y=\"190.0\" width=\"12.3\" height=\"6.0\"><title>2023, A* conference: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"554.3\" y=\"82.0\" width=\"12.3\" height=\"108.0\"><title>2023, A/B conference: 18 papers</title></rect><text class=\"value\" x=\"560.5\" y=\"77.0\" text-anchor=\"middle\">22</text><rect class=\"hue1 cat seg\" x=\"574.2\" y=\"184.0\" width=\"12.3\" height=\"30.0\"><title>2024, Q1 journal: 5 papers</title></rect><rect class=\"hue3 cat seg\" x=\"574.2\" y=\"142.0\" width=\"12.3\" height=\"42.0\"><title>2024, A/B conference: 7 papers</title></rect><text class=\"value\" x=\"580.3\" y=\"137.0\" text-anchor=\"middle\">12</text><rect class=\"hue1 cat seg\" x=\"594.0\" y=\"184.0\" width=\"12.3\" height=\"30.0\"><title>2025, Q1 journal: 5 papers</title></rect><rect class=\"hue2 cat seg\" x=\"594.0\" y=\"166.0\" width=\"12.3\" height=\"18.0\"><title>2025, A* conference: 3 papers</title></rect><rect class=\"hue3 cat seg\" x=\"594.0\" y=\"106.0\" width=\"12.3\" height=\"60.0\"><title>2025, A/B conference: 10 papers</title></rect><text class=\"value\" x=\"600.2\" y=\"101.0\" text-anchor=\"middle\">18</text><text x=\"600.2\" y=\"231\" text-anchor=\"middle\">2025</text><rect class=\"hue1 cat seg\" x=\"613.9\" y=\"196.0\" width=\"12.3\" height=\"18.0\"><title>2026, Q1 journal: 3 papers</title></rect><rect class=\"hue2 cat seg\" x=\"613.9\" y=\"166.0\" width=\"12.3\" height=\"30.0\"><title>2026, A* conference: 5 papers</title></rect><rect class=\"hue3 cat seg\" x=\"613.9\" y=\"100.0\" width=\"12.3\" height=\"66.0\"><title>2026, A/B conference: 11 papers</title></rect><text class=\"value\" x=\"620.1\" y=\"95.0\" text-anchor=\"middle\">19</text></svg>",
    "labs": "<svg class=\"chart pie\" viewBox=\"0 0 640 400\" role=\"img\" aria-label=\"Institute of Science Tokyo (formerly Tokyo Tech): score by lab\"><a class=\"pie-item hue0\" href=\"#people\" aria-label=\"No lab recorded: 44.5 score (44%)\"><path class=\"slice\" d=\"M320,200 L320.0,88.0 A112,112 0 0 1 360.6,304.4 Z\"><title>No lab recorded: 44.5 score (44%)</title></path><polyline class=\"leader\" points=\"432.0,179.0 452.0,176.0 462.0,176.0\"/><rect class=\"pie-hit\" x=\"466.0\" y=\"168.5\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"start\"><tspan x=\"466.0\" y=\"180.0\">No lab recorded <tspan class=\"value\">44.5 (44%)</tspan></tspan></text></a><a class=\"pie-item hue1\" href=\"/labs/sakaguchi-lab/\" aria-label=\"Sakaguchi Lab: 21.9 score (22%)\"><path class=\"slice\" d=\"M320,200 L360.6,304.4 A112,112 0 0 1 226.2,261.3 Z\"><title>Sakaguchi Lab: 21.9 score (22%)</title></path><polyline class=\"leader\" points=\"285.1,308.5 188.0,323.8 178.0,323.8\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"316.3\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"327.8\">Sakaguchi Lab <tspan class=\"value\">21.9 (22%)</tspan></tspan></text></a><a class=\"pie-item hue2\" href=\"/labs/nishio-lab/\" aria-label=\"Nishio Lab: 15 score (15%)\"><path class=\"slice\" d=\"M320,200 L226.2,261.3 A112,112 0 0 1 215.0,161.0 Z\"><title>Nishio Lab: 15 score (15%)</title></path><polyline class=\"leader\" points=\"206.7,212.7 188.0,214.5 178.0,214.5\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"207.0\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"218.5\">Nishio Lab <tspan class=\"value\">15 (15%)</tspan></tspan></text></a><a class=\"pie-item hue3\" href=\"/labs/takada-laboratory/\" aria-label=\"Takada Lab: 12.5 score (12%)\"><path class=\"slice\" d=\"M320,200 L215.0,161.0 A112,112 0 0 1 272.3,98.7 Z\"><title>Takada Lab: 12.5 score (12%)</title></path><polyline class=\"leader\" points=\"236.1,122.9 188.0,112.0 178.0,112.0\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"104.5\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"116.0\">Takada Lab <tspan class=\"value\">12.5 (12%)</tspan></tspan></text></a><a class=\"pie-item hue4\" href=\"/labs/tran-lab/\" aria-label=\"Tran Lab: 7.1 score (7%)\"><path class=\"slice\" d=\"M320,200 L272.3,98.7 A112,112 0 0 1 320.0,88.0 Z\"><title>Tran Lab: 7.1 score (7%)</title></path><polyline class=\"leader\" points=\"295.1,88.7 188.0,73.1 178.0,73.1\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"65.6\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"77.1\">Tran Lab <tspan class=\"value\">7.1 (7%)</tspan></tspan></text></a></svg>",
-   "partners": "<svg class=\"chart bars\" viewBox=\"0 0 640 270\" role=\"img\" aria-label=\"Institute of Science Tokyo (formerly Tokyo Tech): papers shared with other institutions&#x27; researchers\"><g class=\"key\" data-series=\"hue7 cat\" tabindex=\"0\"><rect class=\"key-hit\" x=\"227\" y=\"3\" width=\"158.4\" height=\"18\"/><rect class=\"hue7 cat\" x=\"230\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"248\" y=\"16\">Shared counted papers</text></g><a href=\"/institutions/kyoto-institute-of-technology/\"><text x=\"222\" y=\"38\" text-anchor=\"end\">KIT</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"26\" width=\"357.0\" height=\"14\"><title>KIT, Shared counted papers: 53 papers</title></rect><text class=\"value\" x=\"594.0\" y=\"38\">53</text><a href=\"/institutions/tus/\"><text x=\"222\" y=\"62\" text-anchor=\"end\">TUS</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"50\" width=\"107.1\" height=\"14\"><title>TUS, Shared counted papers: 16 papers</title></rect><text class=\"value\" x=\"344.1\" y=\"62\">16</text><a href=\"/institutions/kyoto/\"><text x=\"222\" y=\"86\" text-anchor=\"end\">Kyoto U</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"74\" width=\"107.1\" height=\"14\"><title>Kyoto U, Shared counted papers: 16 papers</title></rect><text class=\"value\" x=\"344.1\" y=\"86\">16</text><a href=\"/institutions/osaka/\"><text x=\"222\" y=\"110\" text-anchor=\"end\">Osaka U</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"98\" width=\"66.5\" height=\"14\"><title>Osaka U, Shared counted papers: 10 papers</title></rect><text class=\"value\" x=\"303.5\" y=\"110\">10</text><a href=\"/institutions/keio/\"><text x=\"222\" y=\"134\" text-anchor=\"end\">Keio</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"122\" width=\"66.5\" height=\"14\"><title>Keio, Shared counted papers: 10 papers</title></rect><text class=\"value\" x=\"303.5\" y=\"134\">10</text><a href=\"/institutions/utokyo/\"><text x=\"222\" y=\"158\" text-anchor=\"end\">UTokyo</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"146\" width=\"59.8\" height=\"14\"><title>UTokyo, Shared counted papers: 9 papers</title></rect><text class=\"value\" x=\"296.8\" y=\"158\">9</text><a href=\"/institutions/niigata/\"><text x=\"222\" y=\"182\" text-anchor=\"end\">Niigata U</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"170\" width=\"53.0\" height=\"14\"><title>Niigata U, Shared counted papers: 8 papers</title></rect><text class=\"value\" x=\"290.0\" y=\"182\">8</text><a href=\"/institutions/waseda/\"><text x=\"222\" y=\"206\" text-anchor=\"end\">Waseda</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"194\" width=\"46.3\" height=\"14\"><title>Waseda, Shared counted papers: 7 papers</title></rect><text class=\"value\" x=\"283.3\" y=\"206\">7</text><a href=\"/institutions/tohoku/\"><text x=\"222\" y=\"230\" text-anchor=\"end\">Tohoku U</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"218\" width=\"39.5\" height=\"14\"><title>Tohoku U, Shared counted papers: 6 papers</title></rect><text class=\"value\" x=\"276.5\" y=\"230\">6</text><a href=\"/institutions/tottori/\"><text x=\"222\" y=\"254\" text-anchor=\"end\">Tottori U</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"242\" width=\"39.5\" height=\"14\"><title>Tottori U, Shared counted papers: 6 papers</title></rect><text class=\"value\" x=\"276.5\" y=\"254\">6</text></svg>"
+   "partners": "<svg class=\"chart bars\" viewBox=\"0 0 640 270\" role=\"img\" aria-label=\"Institute of Science Tokyo (formerly Tokyo Tech): papers shared with other institutions&#x27; researchers\"><g class=\"key\" data-series=\"hue7 cat\" tabindex=\"0\"><rect class=\"key-hit\" x=\"227\" y=\"3\" width=\"158.4\" height=\"18\"/><rect class=\"hue7 cat\" x=\"230\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"248\" y=\"16\">Shared counted papers</text></g><a href=\"/institutions/kyoto-institute-of-technology/\"><text x=\"222\" y=\"38\" text-anchor=\"end\">KIT</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"26\" width=\"357.0\" height=\"14\"><title>KIT, Shared counted papers: 53 papers</title></rect><text class=\"value\" x=\"594.0\" y=\"38\">53</text><a href=\"/institutions/tus/\"><text x=\"222\" y=\"62\" text-anchor=\"end\">TUS</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"50\" width=\"107.1\" height=\"14\"><title>TUS, Shared counted papers: 16 papers</title></rect><text class=\"value\" x=\"344.1\" y=\"62\">16</text><a href=\"/institutions/kyoto/\"><text x=\"222\" y=\"86\" text-anchor=\"end\">Kyoto U</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"74\" width=\"107.1\" height=\"14\"><title>Kyoto U, Shared counted papers: 16 papers</title></rect><text class=\"value\" x=\"344.1\" y=\"86\">16</text><a href=\"/institutions/keio/\"><text x=\"222\" y=\"110\" text-anchor=\"end\">Keio</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"98\" width=\"66.5\" height=\"14\"><title>Keio, Shared counted papers: 10 papers</title></rect><text class=\"value\" x=\"303.5\" y=\"110\">10</text><a href=\"/institutions/osaka/\"><text x=\"222\" y=\"134\" text-anchor=\"end\">Osaka U</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"122\" width=\"66.5\" height=\"14\"><title>Osaka U, Shared counted papers: 10 papers</title></rect><text class=\"value\" x=\"303.5\" y=\"134\">10</text><a href=\"/institutions/utokyo/\"><text x=\"222\" y=\"158\" text-anchor=\"end\">UTokyo</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"146\" width=\"59.8\" height=\"14\"><title>UTokyo, Shared counted papers: 9 papers</title></rect><text class=\"value\" x=\"296.8\" y=\"158\">9</text><a href=\"/institutions/niigata/\"><text x=\"222\" y=\"182\" text-anchor=\"end\">Niigata U</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"170\" width=\"53.0\" height=\"14\"><title>Niigata U, Shared counted papers: 8 papers</title></rect><text class=\"value\" x=\"290.0\" y=\"182\">8</text><a href=\"/institutions/waseda/\"><text x=\"222\" y=\"206\" text-anchor=\"end\">Waseda</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"194\" width=\"46.3\" height=\"14\"><title>Waseda, Shared counted papers: 7 papers</title></rect><text class=\"value\" x=\"283.3\" y=\"206\">7</text><a href=\"/institutions/tohoku/\"><text x=\"222\" y=\"230\" text-anchor=\"end\">Tohoku U</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"218\" width=\"39.5\" height=\"14\"><title>Tohoku U, Shared counted papers: 6 papers</title></rect><text class=\"value\" x=\"276.5\" y=\"230\">6</text><a href=\"/institutions/tottori/\"><text x=\"222\" y=\"254\" text-anchor=\"end\">Tottori U</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"242\" width=\"39.5\" height=\"14\"><title>Tottori U, Shared counted papers: 6 papers</title></rect><text class=\"value\" x=\"276.5\" y=\"254\">6</text></svg>"
   }
  },
  {
@@ -1204,6 +1262,8 @@
   "name": "The University of Osaka",
   "short": "Osaka U",
   "kind": "university",
+  "name_ja": "大阪大学",
+  "short_ja": "阪大",
   "url": "https://www.osaka-u.ac.jp/en",
   "members": [
    "daichi-kominami",
@@ -1294,6 +1354,7 @@
    {
     "key": "advanced-network-architecture-research-laboratory",
     "name": "Advanced Network Architecture Research Laboratory",
+    "name_ja": "",
     "members": 6,
     "score": 60.18,
     "papers": 166
@@ -1301,6 +1362,7 @@
    {
     "key": "wakamiya-lab",
     "name": "Wakamiya Lab",
+    "name_ja": "若宮研究室",
     "members": 2,
     "score": 14.75,
     "papers": 37
@@ -1308,6 +1370,7 @@
    {
     "key": "takine-laboratory",
     "name": "Takine Laboratory",
+    "name_ja": "",
     "members": 2,
     "score": 14.54,
     "papers": 48
@@ -1315,6 +1378,7 @@
    {
     "key": "",
     "name": "No lab recorded",
+    "name_ja": "",
     "members": 3,
     "score": 9.25,
     "papers": 45
@@ -1332,6 +1396,8 @@
   "name": "Waseda University",
   "short": "Waseda",
   "kind": "university",
+  "name_ja": "早稲田大学",
+  "short_ja": "早稲田",
   "url": "https://www.waseda.jp/top/en/",
   "members": [
    "fumiaki-maehara",
@@ -1421,6 +1487,7 @@
    {
     "key": "katto-laboratory",
     "name": "Katto Laboratory",
+    "name_ja": "",
     "members": 4,
     "score": 22.71,
     "papers": 57
@@ -1428,6 +1495,7 @@
    {
     "key": "",
     "name": "No lab recorded",
+    "name_ja": "",
     "members": 8,
     "score": 71.39,
     "papers": 165
@@ -1445,6 +1513,8 @@
   "name": "Tokyo University of Science",
   "short": "TUS",
   "kind": "university",
+  "name_ja": "東京理科大学",
+  "short_ja": "東京理科大",
   "url": "https://www.tus.ac.jp/en/",
   "members": [
    "jin-nakazato",
@@ -1529,6 +1599,7 @@
    {
     "key": "maruta-lab",
     "name": "Maruta Lab",
+    "name_ja": "丸田研究室",
     "members": 1,
     "score": 19.09,
     "papers": 78
@@ -1536,6 +1607,7 @@
    {
     "key": "hasegawa-lab",
     "name": "Hasegawa Lab",
+    "name_ja": "長谷川研究室",
     "members": 3,
     "score": 15.8,
     "papers": 69
@@ -1543,6 +1615,7 @@
    {
     "key": "",
     "name": "No lab recorded",
+    "name_ja": "",
     "members": 3,
     "score": 40.29,
     "papers": 145
@@ -1560,6 +1633,8 @@
   "name": "Muroran Institute of Technology",
   "short": "MuIT",
   "kind": "university",
+  "name_ja": "室蘭工業大学",
+  "short_ja": "室蘭工大",
   "url": "",
   "members": [
    "jianwen-xu",
@@ -1639,6 +1714,7 @@
    {
     "key": "emerging-networks-and-systems-laboratory",
     "name": "Emerging Networks and Systems Laboratory",
+    "name_ja": "董研究室",
     "members": 2,
     "score": 50.27,
     "papers": 243
@@ -1655,6 +1731,8 @@
   "name": "Nagoya University",
   "short": "Nagoya U",
   "kind": "university",
+  "name_ja": "名古屋大学",
+  "short_ja": "名大",
   "url": "https://en.nagoya-u.ac.jp/",
   "members": [
    "caijuan-chen",
@@ -1737,6 +1815,7 @@
    {
     "key": "murase-lab",
     "name": "Murase Lab",
+    "name_ja": "村瀬研究室",
     "members": 1,
     "score": 13.63,
     "papers": 43
@@ -1744,6 +1823,7 @@
    {
     "key": "mizutani-laboratory",
     "name": "Mizutani Laboratory",
+    "name_ja": "水谷研究室",
     "members": 1,
     "score": 13.55,
     "papers": 51
@@ -1751,6 +1831,7 @@
    {
     "key": "chen-lab-nagoya",
     "name": "Chen Lab",
+    "name_ja": "",
     "members": 1,
     "score": 1.5,
     "papers": 7
@@ -1758,6 +1839,7 @@
    {
     "key": "",
     "name": "No lab recorded",
+    "name_ja": "",
     "members": 2,
     "score": 21.02,
     "papers": 90
@@ -1775,6 +1857,8 @@
   "name": "The University of Aizu",
   "short": "Aizu",
   "kind": "university",
+  "name_ja": "会津大学",
+  "short_ja": "会津大",
   "url": "https://u-aizu.ac.jp/en/",
   "members": [
    "anh-t-pham",
@@ -1856,6 +1940,7 @@
    {
     "key": "aizu-cnl",
     "name": "Anh T. Pham Lab",
+    "name_ja": "",
     "members": 2,
     "score": 21.71,
     "papers": 56
@@ -1863,6 +1948,7 @@
    {
     "key": "",
     "name": "No lab recorded",
+    "name_ja": "",
     "members": 2,
     "score": 24.68,
     "papers": 57
@@ -1880,6 +1966,8 @@
   "name": "Chiba University",
   "short": "Chiba U",
   "kind": "university",
+  "name_ja": "千葉大学",
+  "short_ja": "千葉大",
   "url": "https://www.chiba-u.ac.jp/e/",
   "members": [
    "chang-jun-ahn",
@@ -1963,6 +2051,7 @@
    {
     "key": "shioda-lab",
     "name": "Shioda Lab",
+    "name_ja": "塩田研究室",
     "members": 1,
     "score": 14.27,
     "papers": 32
@@ -1970,6 +2059,7 @@
    {
     "key": "sekiya-lab",
     "name": "Sekiya & Nguyen Laboratory",
+    "name_ja": "関屋・グエン研究室",
     "members": 2,
     "score": 12.52,
     "papers": 44
@@ -1977,6 +2067,7 @@
    {
     "key": "kojima-lab",
     "name": "Kojima Lab.",
+    "name_ja": "小島研究室",
     "members": 1,
     "score": 5.12,
     "papers": 17
@@ -1984,6 +2075,7 @@
    {
     "key": "",
     "name": "No lab recorded",
+    "name_ja": "",
     "members": 2,
     "score": 10.14,
     "papers": 28
@@ -2001,6 +2093,8 @@
   "name": "Osaka Metropolitan University (formerly Osaka Prefecture University)",
   "short": "OMU",
   "kind": "university",
+  "name_ja": "大阪公立大学（旧 大阪府立大学）",
+  "short_ja": "大阪公大",
   "url": "https://www.omu.ac.jp/en/",
   "members": [
    "hai-lin",
@@ -2080,6 +2174,7 @@
    {
     "key": "",
     "name": "No lab recorded",
+    "name_ja": "",
     "members": 2,
     "score": 40.37,
     "papers": 143
@@ -2096,6 +2191,8 @@
   "name": "Ritsumeikan University",
   "short": "Ritsumeikan Un",
   "kind": "university",
+  "name_ja": "立命館大学",
+  "short_ja": "立命館大",
   "url": "",
   "members": [
    "arata-kato",
@@ -2175,6 +2272,7 @@
    {
     "key": "",
     "name": "No lab recorded",
+    "name_ja": "",
     "members": 2,
     "score": 35.84,
     "papers": 76
@@ -2182,7 +2280,7 @@
   ],
   "charts": {
    "years": "<svg class=\"chart\" viewBox=\"0 0 640 238\" role=\"img\" aria-label=\"Ritsumeikan University: counted papers of current members per year\"><g class=\"key\" data-series=\"hue1 cat\" tabindex=\"0\"><rect class=\"key-hit\" x=\"31\" y=\"3\" width=\"88.0\" height=\"18\"/><rect class=\"hue1 cat\" x=\"34\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"52\" y=\"16\">Q1 journal</text></g><g class=\"key\" data-series=\"hue2 cat\" tabindex=\"0\"><rect class=\"key-hit\" x=\"125.0\" y=\"3\" width=\"107.2\" height=\"18\"/><rect class=\"hue2 cat\" x=\"128.0\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"146.0\" y=\"16\">A* conference</text></g><g class=\"key\" data-series=\"hue3 cat\" tabindex=\"0\"><rect class=\"key-hit\" x=\"238.2\" y=\"3\" width=\"113.6\" height=\"18\"/><rect class=\"hue3 cat\" x=\"241.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"259.2\" y=\"16\">A/B conference</text></g><line class=\"axis\" x1=\"34\" y1=\"214.0\" x2=\"630\" y2=\"214.0\"/><text x=\"28\" y=\"218.0\" text-anchor=\"end\">0</text><line class=\"grid\" x1=\"34\" y1=\"169.0\" x2=\"630\" y2=\"169.0\"/><text x=\"28\" y=\"173.0\" text-anchor=\"end\">2</text><line class=\"grid\" x1=\"34\" y1=\"124.0\" x2=\"630\" y2=\"124.0\"/><text x=\"28\" y=\"128.0\" text-anchor=\"end\">4</text><line class=\"grid\" x1=\"34\" y1=\"79.0\" x2=\"630\" y2=\"79.0\"/><text x=\"28\" y=\"83.0\" text-anchor=\"end\">6</text><line class=\"grid\" x1=\"34\" y1=\"34.0\" x2=\"630\" y2=\"34.0\"/><text x=\"28\" y=\"38.0\" text-anchor=\"end\">8</text><rect class=\"hue2 cat seg\" x=\"39.4\" y=\"169.0\" width=\"17.6\" height=\"45.0\"><title>2006, A* conference: 2 papers</title></rect><rect class=\"hue3 cat seg\" x=\"39.4\" y=\"101.5\" width=\"17.6\" height=\"67.5\"><title>2006, A/B conference: 3 papers</title></rect><text class=\"value\" x=\"48.2\" y=\"96.5\" text-anchor=\"middle\">5</text><rect class=\"hue3 cat seg\" x=\"67.8\" y=\"146.5\" width=\"17.6\" height=\"67.5\"><title>2007, A/B conference: 3 papers</title></rect><text class=\"value\" x=\"76.6\" y=\"141.5\" text-anchor=\"middle\">3</text><rect class=\"hue3 cat seg\" x=\"96.2\" y=\"101.5\" width=\"17.6\" height=\"112.5\"><title>2008, A/B conference: 5 papers</title></rect><text class=\"value\" x=\"105.0\" y=\"96.5\" text-anchor=\"middle\">5</text><rect class=\"hue3 cat seg\" x=\"124.5\" y=\"79.0\" width=\"17.6\" height=\"135.0\"><title>2009, A/B conference: 6 papers</title></rect><text class=\"value\" x=\"133.3\" y=\"74.0\" text-anchor=\"middle\">6</text><rect class=\"hue3 cat seg\" x=\"152.9\" y=\"101.5\" width=\"17.6\" height=\"112.5\"><title>2010, A/B conference: 5 papers</title></rect><text class=\"value\" x=\"161.7\" y=\"96.5\" text-anchor=\"middle\">5</text><text x=\"161.7\" y=\"231\" text-anchor=\"middle\">2010</text><rect class=\"hue1 cat seg\" x=\"181.3\" y=\"191.5\" width=\"17.6\" height=\"22.5\"><title>2011, Q1 journal: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"181.3\" y=\"124.0\" width=\"17.6\" height=\"67.5\"><title>2011, A/B conference: 3 papers</title></rect><text class=\"value\" x=\"190.1\" y=\"119.0\" text-anchor=\"middle\">4</text><rect class=\"hue3 cat seg\" x=\"209.7\" y=\"191.5\" width=\"17.6\" height=\"22.5\"><title>2012, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"218.5\" y=\"186.5\" text-anchor=\"middle\">1</text><rect class=\"hue3 cat seg\" x=\"238.1\" y=\"191.5\" width=\"17.6\" height=\"22.5\"><title>2013, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"246.9\" y=\"186.5\" text-anchor=\"middle\">1</text><rect class=\"hue3 cat seg\" x=\"266.4\" y=\"146.5\" width=\"17.6\" height=\"67.5\"><title>2014, A/B conference: 3 papers</title></rect><text class=\"value\" x=\"275.2\" y=\"141.5\" text-anchor=\"middle\">3</text><rect class=\"hue1 cat seg\" x=\"294.8\" y=\"191.5\" width=\"17.6\" height=\"22.5\"><title>2015, Q1 journal: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"294.8\" y=\"169.0\" width=\"17.6\" height=\"22.5\"><title>2015, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"303.6\" y=\"164.0\" text-anchor=\"middle\">2</text><text x=\"303.6\" y=\"231\" text-anchor=\"middle\">2015</text><rect class=\"hue1 cat seg\" x=\"323.2\" y=\"169.0\" width=\"17.6\" height=\"45.0\"><title>2016, Q1 journal: 2 papers</title></rect><rect class=\"hue3 cat seg\" x=\"323.2\" y=\"124.0\" width=\"17.6\" height=\"45.0\"><title>2016, A/B conference: 2 papers</title></rect><text class=\"value\" x=\"332.0\" y=\"119.0\" text-anchor=\"middle\">4</text><rect class=\"hue3 cat seg\" x=\"380.0\" y=\"146.5\" width=\"17.6\" height=\"67.5\"><title>2018, A/B conference: 3 papers</title></rect><text class=\"value\" x=\"388.8\" y=\"141.5\" text-anchor=\"middle\">3</text><rect class=\"hue1 cat seg\" x=\"408.3\" y=\"146.5\" width=\"17.6\" height=\"67.5\"><title>2019, Q1 journal: 3 papers</title></rect><rect class=\"hue3 cat seg\" x=\"408.3\" y=\"56.5\" width=\"17.6\" height=\"90.0\"><title>2019, A/B conference: 4 papers</title></rect><text class=\"value\" x=\"417.1\" y=\"51.5\" text-anchor=\"middle\">7</text><rect class=\"hue1 cat seg\" x=\"436.7\" y=\"191.5\" width=\"17.6\" height=\"22.5\"><title>2020, Q1 journal: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"436.7\" y=\"101.5\" width=\"17.6\" height=\"90.0\"><title>2020, A/B conference: 4 papers</title></rect><text class=\"value\" x=\"445.5\" y=\"96.5\" text-anchor=\"middle\">5</text><text x=\"445.5\" y=\"231\" text-anchor=\"middle\">2020</text><rect class=\"hue1 cat seg\" x=\"465.1\" y=\"169.0\" width=\"17.6\" height=\"45.0\"><title>2021, Q1 journal: 2 papers</title></rect><rect class=\"hue3 cat seg\" x=\"465.1\" y=\"101.5\" width=\"17.6\" height=\"67.5\"><title>2021, A/B conference: 3 papers</title></rect><text class=\"value\" x=\"473.9\" y=\"96.5\" text-anchor=\"middle\">5</text><rect class=\"hue1 cat seg\" x=\"493.5\" y=\"191.5\" width=\"17.6\" height=\"22.5\"><title>2022, Q1 journal: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"493.5\" y=\"146.5\" width=\"17.6\" height=\"45.0\"><title>2022, A/B conference: 2 papers</title></rect><text class=\"value\" x=\"502.3\" y=\"141.5\" text-anchor=\"middle\">3</text><rect class=\"hue3 cat seg\" x=\"521.9\" y=\"191.5\" width=\"17.6\" height=\"22.5\"><title>2023, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"530.7\" y=\"186.5\" text-anchor=\"middle\">1</text><rect class=\"hue3 cat seg\" x=\"550.2\" y=\"56.5\" width=\"17.6\" height=\"157.5\"><title>2024, A/B conference: 7 papers</title></rect><text class=\"value\" x=\"559.0\" y=\"51.5\" text-anchor=\"middle\">7</text><rect class=\"hue3 cat seg\" x=\"578.6\" y=\"191.5\" width=\"17.6\" height=\"22.5\"><title>2025, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"587.4\" y=\"186.5\" text-anchor=\"middle\">1</text><text x=\"587.4\" y=\"231\" text-anchor=\"middle\">2025</text><rect class=\"hue3 cat seg\" x=\"607.0\" y=\"101.5\" width=\"17.6\" height=\"112.5\"><title>2026, A/B conference: 5 papers</title></rect><text class=\"value\" x=\"615.8\" y=\"96.5\" text-anchor=\"middle\">5</text></svg>",
-   "partners": "<svg class=\"chart bars\" viewBox=\"0 0 640 270\" role=\"img\" aria-label=\"Ritsumeikan University: papers shared with other institutions&#x27; researchers\"><g class=\"key\" data-series=\"hue7 cat\" tabindex=\"0\"><rect class=\"key-hit\" x=\"227\" y=\"3\" width=\"158.4\" height=\"18\"/><rect class=\"hue7 cat\" x=\"230\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"248\" y=\"16\">Shared counted papers</text></g><a href=\"/institutions/osaka/\"><text x=\"222\" y=\"38\" text-anchor=\"end\">Osaka U</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"26\" width=\"357.0\" height=\"14\"><title>Osaka U, Shared counted papers: 10 papers</title></rect><text class=\"value\" x=\"594.0\" y=\"38\">10</text><a href=\"/institutions/tokyo-city-university/\"><text x=\"222\" y=\"62\" text-anchor=\"end\">Tokyo City Uni</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"50\" width=\"178.0\" height=\"14\"><title>Tokyo City Uni, Shared counted papers: 5 papers</title></rect><text class=\"value\" x=\"415.0\" y=\"62\">5</text><a href=\"/institutions/utokyo/\"><text x=\"222\" y=\"86\" text-anchor=\"end\">UTokyo</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"74\" width=\"106.4\" height=\"14\"><title>UTokyo, Shared counted papers: 3 papers</title></rect><text class=\"value\" x=\"343.4\" y=\"86\">3</text><a href=\"/institutions/shizuoka/\"><text x=\"222\" y=\"110\" text-anchor=\"end\">Shizuoka U</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"98\" width=\"70.6\" height=\"14\"><title>Shizuoka U, Shared counted papers: 2 papers</title></rect><text class=\"value\" x=\"307.6\" y=\"110\">2</text><a href=\"/institutions/tohoku/\"><text x=\"222\" y=\"134\" text-anchor=\"end\">Tohoku U</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"122\" width=\"70.6\" height=\"14\"><title>Tohoku U, Shared counted papers: 2 papers</title></rect><text class=\"value\" x=\"307.6\" y=\"134\">2</text><a href=\"/institutions/hokkaido-university/\"><text x=\"222\" y=\"158\" text-anchor=\"end\">Hokkaido Unive</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"146\" width=\"34.8\" height=\"14\"><title>Hokkaido Unive, Shared counted papers: 1 papers</title></rect><text class=\"value\" x=\"271.8\" y=\"158\">1</text><a href=\"/institutions/nict/\"><text x=\"222\" y=\"182\" text-anchor=\"end\">NICT</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"170\" width=\"34.8\" height=\"14\"><title>NICT, Shared counted papers: 1 papers</title></rect><text class=\"value\" x=\"271.8\" y=\"182\">1</text><a href=\"/institutions/nii/\"><text x=\"222\" y=\"206\" text-anchor=\"end\">NII</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"194\" width=\"34.8\" height=\"14\"><title>NII, Shared counted papers: 1 papers</title></rect><text class=\"value\" x=\"271.8\" y=\"206\">1</text><a href=\"/institutions/uec/\"><text x=\"222\" y=\"230\" text-anchor=\"end\">UEC</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"218\" width=\"34.8\" height=\"14\"><title>UEC, Shared counted papers: 1 papers</title></rect><text class=\"value\" x=\"271.8\" y=\"230\">1</text><a href=\"/institutions/tokyo-university-of-information-sciences/\"><text x=\"222\" y=\"254\" text-anchor=\"end\">TUIS</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"242\" width=\"34.8\" height=\"14\"><title>TUIS, Shared counted papers: 1 papers</title></rect><text class=\"value\" x=\"271.8\" y=\"254\">1</text></svg>"
+   "partners": "<svg class=\"chart bars\" viewBox=\"0 0 640 270\" role=\"img\" aria-label=\"Ritsumeikan University: papers shared with other institutions&#x27; researchers\"><g class=\"key\" data-series=\"hue7 cat\" tabindex=\"0\"><rect class=\"key-hit\" x=\"227\" y=\"3\" width=\"158.4\" height=\"18\"/><rect class=\"hue7 cat\" x=\"230\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"248\" y=\"16\">Shared counted papers</text></g><a href=\"/institutions/osaka/\"><text x=\"222\" y=\"38\" text-anchor=\"end\">Osaka U</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"26\" width=\"357.0\" height=\"14\"><title>Osaka U, Shared counted papers: 10 papers</title></rect><text class=\"value\" x=\"594.0\" y=\"38\">10</text><a href=\"/institutions/tokyo-city-university/\"><text x=\"222\" y=\"62\" text-anchor=\"end\">Tokyo City Uni</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"50\" width=\"178.0\" height=\"14\"><title>Tokyo City Uni, Shared counted papers: 5 papers</title></rect><text class=\"value\" x=\"415.0\" y=\"62\">5</text><a href=\"/institutions/utokyo/\"><text x=\"222\" y=\"86\" text-anchor=\"end\">UTokyo</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"74\" width=\"106.4\" height=\"14\"><title>UTokyo, Shared counted papers: 3 papers</title></rect><text class=\"value\" x=\"343.4\" y=\"86\">3</text><a href=\"/institutions/shizuoka/\"><text x=\"222\" y=\"110\" text-anchor=\"end\">Shizuoka U</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"98\" width=\"70.6\" height=\"14\"><title>Shizuoka U, Shared counted papers: 2 papers</title></rect><text class=\"value\" x=\"307.6\" y=\"110\">2</text><a href=\"/institutions/tohoku/\"><text x=\"222\" y=\"134\" text-anchor=\"end\">Tohoku U</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"122\" width=\"70.6\" height=\"14\"><title>Tohoku U, Shared counted papers: 2 papers</title></rect><text class=\"value\" x=\"307.6\" y=\"134\">2</text><a href=\"/institutions/hokkaido-university/\"><text x=\"222\" y=\"158\" text-anchor=\"end\">Hokkaido Unive</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"146\" width=\"34.8\" height=\"14\"><title>Hokkaido Unive, Shared counted papers: 1 papers</title></rect><text class=\"value\" x=\"271.8\" y=\"158\">1</text><a href=\"/institutions/nict/\"><text x=\"222\" y=\"182\" text-anchor=\"end\">NICT</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"170\" width=\"34.8\" height=\"14\"><title>NICT, Shared counted papers: 1 papers</title></rect><text class=\"value\" x=\"271.8\" y=\"182\">1</text><a href=\"/institutions/uec/\"><text x=\"222\" y=\"206\" text-anchor=\"end\">UEC</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"194\" width=\"34.8\" height=\"14\"><title>UEC, Shared counted papers: 1 papers</title></rect><text class=\"value\" x=\"271.8\" y=\"206\">1</text><a href=\"/institutions/tut/\"><text x=\"222\" y=\"230\" text-anchor=\"end\">TUT</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"218\" width=\"34.8\" height=\"14\"><title>TUT, Shared counted papers: 1 papers</title></rect><text class=\"value\" x=\"271.8\" y=\"230\">1</text><a href=\"/institutions/nii/\"><text x=\"222\" y=\"254\" text-anchor=\"end\">NII</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"242\" width=\"34.8\" height=\"14\"><title>NII, Shared counted papers: 1 papers</title></rect><text class=\"value\" x=\"271.8\" y=\"254\">1</text></svg>"
   }
  },
  {
@@ -2191,6 +2289,8 @@
   "name": "Kyoto Institute of Technology",
   "short": "KIT",
   "kind": "university",
+  "name_ja": "京都工芸繊維大学",
+  "short_ja": "京都工繊大",
   "url": "",
   "members": [
    "daisuke-umehara",
@@ -2270,6 +2370,7 @@
    {
     "key": "wireless-communications-laboratory",
     "name": "Wireless Communications Laboratory",
+    "name_ja": "山本研究室",
     "members": 1,
     "score": 23.31,
     "papers": 104
@@ -2277,6 +2378,7 @@
    {
     "key": "",
     "name": "No lab recorded",
+    "name_ja": "",
     "members": 1,
     "score": 4.93,
     "papers": 20
@@ -2294,6 +2396,8 @@
   "name": "Kanazawa University",
   "short": "Kanazawa Unive",
   "kind": "university",
+  "name_ja": "金沢大学",
+  "short_ja": "金沢大",
   "url": "",
   "members": [
    "ruidong-li"
@@ -2372,6 +2476,7 @@
    {
     "key": "intelligent-computation-and-network-laboratory",
     "name": "Intelligent Computation and Network Laboratory",
+    "name_ja": "李研究室",
     "members": 1,
     "score": 27.38,
     "papers": 136
@@ -2385,6 +2490,8 @@
   "name": "Hosei University",
   "short": "Hosei Universi",
   "kind": "university",
+  "name_ja": "法政大学",
+  "short_ja": "法政大",
   "url": "",
   "members": [
    "keping-yu"
@@ -2463,6 +2570,7 @@
    {
     "key": "network-intelligence-and-security-laboratory",
     "name": "Network Intelligence and Security Laboratory",
+    "name_ja": "余研究室",
     "members": 1,
     "score": 25.63,
     "papers": 158
@@ -2476,6 +2584,8 @@
   "name": "Hokkaido University",
   "short": "Hokkaido Unive",
   "kind": "university",
+  "name_ja": "北海道大学",
+  "short_ja": "北大",
   "url": "",
   "members": [
    "katsuya-suto",
@@ -2556,6 +2666,7 @@
    {
     "key": "intelligent-communications-laboratory",
     "name": "Intelligent Communications Laboratory",
+    "name_ja": "",
     "members": 2,
     "score": 15.07,
     "papers": 65
@@ -2563,6 +2674,7 @@
    {
     "key": "",
     "name": "No lab recorded",
+    "name_ja": "",
     "members": 1,
     "score": 9.85,
     "papers": 42
@@ -2580,6 +2692,8 @@
   "name": "Shizuoka University",
   "short": "Shizuoka U",
   "kind": "university",
+  "name_ja": "静岡大学",
+  "short_ja": "静岡大",
   "url": "https://www.shizuoka.ac.jp/english/",
   "members": [
    "susumu-ishihara",
@@ -2660,6 +2774,7 @@
    {
     "key": "ishihara-lab",
     "name": "Ishihara Lab",
+    "name_ja": "石原研究室",
     "members": 2,
     "score": 16.4,
     "papers": 43
@@ -2667,6 +2782,7 @@
    {
     "key": "",
     "name": "No lab recorded",
+    "name_ja": "",
     "members": 1,
     "score": 5.9,
     "papers": 17
@@ -2675,7 +2791,7 @@
   "charts": {
    "years": "<svg class=\"chart\" viewBox=\"0 0 640 238\" role=\"img\" aria-label=\"Shizuoka University: counted papers of current members per year\"><g class=\"key\" data-series=\"hue1 cat\" tabindex=\"0\"><rect class=\"key-hit\" x=\"31\" y=\"3\" width=\"88.0\" height=\"18\"/><rect class=\"hue1 cat\" x=\"34\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"52\" y=\"16\">Q1 journal</text></g><g class=\"key\" data-series=\"hue2 cat\" tabindex=\"0\"><rect class=\"key-hit\" x=\"125.0\" y=\"3\" width=\"107.2\" height=\"18\"/><rect class=\"hue2 cat\" x=\"128.0\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"146.0\" y=\"16\">A* conference</text></g><g class=\"key\" data-series=\"hue3 cat\" tabindex=\"0\"><rect class=\"key-hit\" x=\"238.2\" y=\"3\" width=\"113.6\" height=\"18\"/><rect class=\"hue3 cat\" x=\"241.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"259.2\" y=\"16\">A/B conference</text></g><line class=\"axis\" x1=\"34\" y1=\"214.0\" x2=\"630\" y2=\"214.0\"/><text x=\"28\" y=\"218.0\" text-anchor=\"end\">0</text><line class=\"grid\" x1=\"34\" y1=\"178.0\" x2=\"630\" y2=\"178.0\"/><text x=\"28\" y=\"182.0\" text-anchor=\"end\">1</text><line class=\"grid\" x1=\"34\" y1=\"142.0\" x2=\"630\" y2=\"142.0\"/><text x=\"28\" y=\"146.0\" text-anchor=\"end\">2</text><line class=\"grid\" x1=\"34\" y1=\"106.0\" x2=\"630\" y2=\"106.0\"/><text x=\"28\" y=\"110.0\" text-anchor=\"end\">3</text><line class=\"grid\" x1=\"34\" y1=\"70.0\" x2=\"630\" y2=\"70.0\"/><text x=\"28\" y=\"74.0\" text-anchor=\"end\">4</text><line class=\"grid\" x1=\"34\" y1=\"34.0\" x2=\"630\" y2=\"34.0\"/><text x=\"28\" y=\"38.0\" text-anchor=\"end\">5</text><rect class=\"hue3 cat seg\" x=\"37.7\" y=\"178.0\" width=\"11.9\" height=\"36.0\"><title>1996, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"43.6\" y=\"173.0\" text-anchor=\"middle\">1</text><text x=\"120.5\" y=\"231\" text-anchor=\"middle\">2000</text><rect class=\"hue3 cat seg\" x=\"133.8\" y=\"178.0\" width=\"11.9\" height=\"36.0\"><title>2001, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"139.7\" y=\"173.0\" text-anchor=\"middle\">1</text><rect class=\"hue3 cat seg\" x=\"153.0\" y=\"178.0\" width=\"11.9\" height=\"36.0\"><title>2002, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"159.0\" y=\"173.0\" text-anchor=\"middle\">1</text><rect class=\"hue3 cat seg\" x=\"172.2\" y=\"106.0\" width=\"11.9\" height=\"108.0\"><title>2003, A/B conference: 3 papers</title></rect><text class=\"value\" x=\"178.2\" y=\"101.0\" text-anchor=\"middle\">3</text><rect class=\"hue3 cat seg\" x=\"191.5\" y=\"142.0\" width=\"11.9\" height=\"72.0\"><title>2004, A/B conference: 2 papers</title></rect><text class=\"value\" x=\"197.4\" y=\"137.0\" text-anchor=\"middle\">2</text><rect class=\"hue3 cat seg\" x=\"210.7\" y=\"106.0\" width=\"11.9\" height=\"108.0\"><title>2005, A/B conference: 3 papers</title></rect><text class=\"value\" x=\"216.6\" y=\"101.0\" text-anchor=\"middle\">3</text><text x=\"216.6\" y=\"231\" text-anchor=\"middle\">2005</text><rect class=\"hue3 cat seg\" x=\"229.9\" y=\"34.0\" width=\"11.9\" height=\"180.0\"><title>2006, A/B conference: 5 papers</title></rect><text class=\"value\" x=\"235.9\" y=\"29.0\" text-anchor=\"middle\">5</text><rect class=\"hue3 cat seg\" x=\"249.1\" y=\"178.0\" width=\"11.9\" height=\"36.0\"><title>2007, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"255.1\" y=\"173.0\" text-anchor=\"middle\">1</text><rect class=\"hue3 cat seg\" x=\"287.6\" y=\"70.0\" width=\"11.9\" height=\"144.0\"><title>2009, A/B conference: 4 papers</title></rect><text class=\"value\" x=\"293.5\" y=\"65.0\" text-anchor=\"middle\">4</text><text x=\"312.8\" y=\"231\" text-anchor=\"middle\">2010</text><rect class=\"hue3 cat seg\" x=\"326.0\" y=\"142.0\" width=\"11.9\" height=\"72.0\"><title>2011, A/B conference: 2 papers</title></rect><text class=\"value\" x=\"332.0\" y=\"137.0\" text-anchor=\"middle\">2</text><rect class=\"hue1 cat seg\" x=\"345.3\" y=\"178.0\" width=\"11.9\" height=\"36.0\"><title>2012, Q1 journal: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"345.3\" y=\"142.0\" width=\"11.9\" height=\"36.0\"><title>2012, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"351.2\" y=\"137.0\" text-anchor=\"middle\">2</text><rect class=\"hue2 cat seg\" x=\"364.5\" y=\"178.0\" width=\"11.9\" height=\"36.0\"><title>2013, A* conference: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"364.5\" y=\"142.0\" width=\"11.9\" height=\"36.0\"><title>2013, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"370.5\" y=\"137.0\" text-anchor=\"middle\">2</text><rect class=\"hue1 cat seg\" x=\"383.7\" y=\"178.0\" width=\"11.9\" height=\"36.0\"><title>2014, Q1 journal: 1 papers</title></rect><text class=\"value\" x=\"389.7\" y=\"173.0\" text-anchor=\"middle\">1</text><rect class=\"hue3 cat seg\" x=\"402.9\" y=\"142.0\" width=\"11.9\" height=\"72.0\"><title>2015, A/B conference: 2 papers</title></rect><text class=\"value\" x=\"408.9\" y=\"137.0\" text-anchor=\"middle\">2</text><text x=\"408.9\" y=\"231\" text-anchor=\"middle\">2015</text><rect class=\"hue1 cat seg\" x=\"441.4\" y=\"178.0\" width=\"11.9\" height=\"36.0\"><title>2017, Q1 journal: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"441.4\" y=\"106.0\" width=\"11.9\" height=\"72.0\"><title>2017, A/B conference: 2 papers</title></rect><text class=\"value\" x=\"447.4\" y=\"101.0\" text-anchor=\"middle\">3</text><rect class=\"hue1 cat seg\" x=\"460.6\" y=\"178.0\" width=\"11.9\" height=\"36.0\"><title>2018, Q1 journal: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"460.6\" y=\"142.0\" width=\"11.9\" height=\"36.0\"><title>2018, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"466.6\" y=\"137.0\" text-anchor=\"middle\">2</text><rect class=\"hue1 cat seg\" x=\"479.8\" y=\"178.0\" width=\"11.9\" height=\"36.0\"><title>2019, Q1 journal: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"479.8\" y=\"142.0\" width=\"11.9\" height=\"36.0\"><title>2019, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"485.8\" y=\"137.0\" text-anchor=\"middle\">2</text><rect class=\"hue3 cat seg\" x=\"499.1\" y=\"106.0\" width=\"11.9\" height=\"108.0\"><title>2020, A/B conference: 3 papers</title></rect><text class=\"value\" x=\"505.0\" y=\"101.0\" text-anchor=\"middle\">3</text><text x=\"505.0\" y=\"231\" text-anchor=\"middle\">2020</text><rect class=\"hue1 cat seg\" x=\"518.3\" y=\"142.0\" width=\"11.9\" height=\"72.0\"><title>2021, Q1 journal: 2 papers</title></rect><rect class=\"hue3 cat seg\" x=\"518.3\" y=\"70.0\" width=\"11.9\" height=\"72.0\"><title>2021, A/B conference: 2 papers</title></rect><text class=\"value\" x=\"524.3\" y=\"65.0\" text-anchor=\"middle\">4</text><rect class=\"hue1 cat seg\" x=\"537.5\" y=\"178.0\" width=\"11.9\" height=\"36.0\"><title>2022, Q1 journal: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"537.5\" y=\"142.0\" width=\"11.9\" height=\"36.0\"><title>2022, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"543.5\" y=\"137.0\" text-anchor=\"middle\">2</text><rect class=\"hue3 cat seg\" x=\"556.7\" y=\"142.0\" width=\"11.9\" height=\"72.0\"><title>2023, A/B conference: 2 papers</title></rect><text class=\"value\" x=\"562.7\" y=\"137.0\" text-anchor=\"middle\">2</text><rect class=\"hue1 cat seg\" x=\"576.0\" y=\"142.0\" width=\"11.9\" height=\"72.0\"><title>2024, Q1 journal: 2 papers</title></rect><rect class=\"hue3 cat seg\" x=\"576.0\" y=\"34.0\" width=\"11.9\" height=\"108.0\"><title>2024, A/B conference: 3 papers</title></rect><text class=\"value\" x=\"581.9\" y=\"29.0\" text-anchor=\"middle\">5</text><rect class=\"hue1 cat seg\" x=\"595.2\" y=\"142.0\" width=\"11.9\" height=\"72.0\"><title>2025, Q1 journal: 2 papers</title></rect><rect class=\"hue3 cat seg\" x=\"595.2\" y=\"70.0\" width=\"11.9\" height=\"72.0\"><title>2025, A/B conference: 2 papers</title></rect><text class=\"value\" x=\"601.2\" y=\"65.0\" text-anchor=\"middle\">4</text><text x=\"601.2\" y=\"231\" text-anchor=\"middle\">2025</text><rect class=\"hue1 cat seg\" x=\"614.4\" y=\"178.0\" width=\"11.9\" height=\"36.0\"><title>2026, Q1 journal: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"614.4\" y=\"106.0\" width=\"11.9\" height=\"72.0\"><title>2026, A/B conference: 2 papers</title></rect><text class=\"value\" x=\"620.4\" y=\"101.0\" text-anchor=\"middle\">3</text></svg>",
    "labs": "<svg class=\"chart pie\" viewBox=\"0 0 640 400\" role=\"img\" aria-label=\"Shizuoka University: score by lab\"><a class=\"pie-item hue1\" href=\"/labs/ishihara-lab/\" aria-label=\"Ishihara Lab: 16.4 score (74%)\"><path class=\"slice\" d=\"M320,200 L320.0,88.0 A112,112 0 1 1 208.5,210.2 Z\"><title>Ishihara Lab: 16.4 score (74%)</title></path><polyline class=\"leader\" points=\"404.2,276.8 452.0,287.6 462.0,287.6\"/><rect class=\"pie-hit\" x=\"466.0\" y=\"280.1\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"start\"><tspan x=\"466.0\" y=\"291.6\">Ishihara Lab <tspan class=\"value\">16.4 (74%)</tspan></tspan></text></a><a class=\"pie-item hue0\" href=\"#people\" aria-label=\"No lab recorded: 5.9 score (26%)\"><path class=\"slice\" d=\"M320,200 L208.5,210.2 A112,112 0 0 1 320.0,88.0 Z\"><title>No lab recorded: 5.9 score (26%)</title></path><polyline class=\"leader\" points=\"235.8,123.2 188.0,112.4 178.0,112.4\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"104.9\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"116.4\">No lab recorded <tspan class=\"value\">5.9 (26%)</tspan></tspan></text></a></svg>",
-   "partners": "<svg class=\"chart bars\" viewBox=\"0 0 640 270\" role=\"img\" aria-label=\"Shizuoka University: papers shared with other institutions&#x27; researchers\"><g class=\"key\" data-series=\"hue7 cat\" tabindex=\"0\"><rect class=\"key-hit\" x=\"227\" y=\"3\" width=\"158.4\" height=\"18\"/><rect class=\"hue7 cat\" x=\"230\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"248\" y=\"16\">Shared counted papers</text></g><a href=\"/institutions/aizu/\"><text x=\"222\" y=\"38\" text-anchor=\"end\">Aizu</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"26\" width=\"357.0\" height=\"14\"><title>Aizu, Shared counted papers: 17 papers</title></rect><text class=\"value\" x=\"594.0\" y=\"38\">17</text><a href=\"/institutions/uec/\"><text x=\"222\" y=\"62\" text-anchor=\"end\">UEC</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"50\" width=\"146.4\" height=\"14\"><title>UEC, Shared counted papers: 7 papers</title></rect><text class=\"value\" x=\"383.4\" y=\"62\">7</text><a href=\"/institutions/ritsumeikan-university/\"><text x=\"222\" y=\"86\" text-anchor=\"end\">Ritsumeikan Un</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"74\" width=\"41.1\" height=\"14\"><title>Ritsumeikan Un, Shared counted papers: 2 papers</title></rect><text class=\"value\" x=\"278.1\" y=\"86\">2</text><a href=\"/institutions/osaka/\"><text x=\"222\" y=\"110\" text-anchor=\"end\">Osaka U</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"98\" width=\"41.1\" height=\"14\"><title>Osaka U, Shared counted papers: 2 papers</title></rect><text class=\"value\" x=\"278.1\" y=\"110\">2</text><a href=\"/institutions/nict/\"><text x=\"222\" y=\"134\" text-anchor=\"end\">NICT</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"122\" width=\"41.1\" height=\"14\"><title>NICT, Shared counted papers: 2 papers</title></rect><text class=\"value\" x=\"278.1\" y=\"134\">2</text><a href=\"/institutions/nagoya/\"><text x=\"222\" y=\"158\" text-anchor=\"end\">Nagoya U</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"146\" width=\"41.1\" height=\"14\"><title>Nagoya U, Shared counted papers: 2 papers</title></rect><text class=\"value\" x=\"278.1\" y=\"158\">2</text><a href=\"/institutions/utokyo/\"><text x=\"222\" y=\"182\" text-anchor=\"end\">UTokyo</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"170\" width=\"20.1\" height=\"14\"><title>UTokyo, Shared counted papers: 1 papers</title></rect><text class=\"value\" x=\"257.1\" y=\"182\">1</text><a href=\"/institutions/tut/\"><text x=\"222\" y=\"206\" text-anchor=\"end\">TUT</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"194\" width=\"20.1\" height=\"14\"><title>TUT, Shared counted papers: 1 papers</title></rect><text class=\"value\" x=\"257.1\" y=\"206\">1</text><a href=\"/institutions/nii/\"><text x=\"222\" y=\"230\" text-anchor=\"end\">NII</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"218\" width=\"20.1\" height=\"14\"><title>NII, Shared counted papers: 1 papers</title></rect><text class=\"value\" x=\"257.1\" y=\"230\">1</text><a href=\"/institutions/muroran-institute-of-technology/\"><text x=\"222\" y=\"254\" text-anchor=\"end\">MuIT</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"242\" width=\"20.1\" height=\"14\"><title>MuIT, Shared counted papers: 1 papers</title></rect><text class=\"value\" x=\"257.1\" y=\"254\">1</text></svg>"
+   "partners": "<svg class=\"chart bars\" viewBox=\"0 0 640 270\" role=\"img\" aria-label=\"Shizuoka University: papers shared with other institutions&#x27; researchers\"><g class=\"key\" data-series=\"hue7 cat\" tabindex=\"0\"><rect class=\"key-hit\" x=\"227\" y=\"3\" width=\"158.4\" height=\"18\"/><rect class=\"hue7 cat\" x=\"230\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"248\" y=\"16\">Shared counted papers</text></g><a href=\"/institutions/aizu/\"><text x=\"222\" y=\"38\" text-anchor=\"end\">Aizu</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"26\" width=\"357.0\" height=\"14\"><title>Aizu, Shared counted papers: 17 papers</title></rect><text class=\"value\" x=\"594.0\" y=\"38\">17</text><a href=\"/institutions/uec/\"><text x=\"222\" y=\"62\" text-anchor=\"end\">UEC</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"50\" width=\"146.4\" height=\"14\"><title>UEC, Shared counted papers: 7 papers</title></rect><text class=\"value\" x=\"383.4\" y=\"62\">7</text><a href=\"/institutions/osaka/\"><text x=\"222\" y=\"86\" text-anchor=\"end\">Osaka U</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"74\" width=\"41.1\" height=\"14\"><title>Osaka U, Shared counted papers: 2 papers</title></rect><text class=\"value\" x=\"278.1\" y=\"86\">2</text><a href=\"/institutions/ritsumeikan-university/\"><text x=\"222\" y=\"110\" text-anchor=\"end\">Ritsumeikan Un</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"98\" width=\"41.1\" height=\"14\"><title>Ritsumeikan Un, Shared counted papers: 2 papers</title></rect><text class=\"value\" x=\"278.1\" y=\"110\">2</text><a href=\"/institutions/nict/\"><text x=\"222\" y=\"134\" text-anchor=\"end\">NICT</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"122\" width=\"41.1\" height=\"14\"><title>NICT, Shared counted papers: 2 papers</title></rect><text class=\"value\" x=\"278.1\" y=\"134\">2</text><a href=\"/institutions/nagoya/\"><text x=\"222\" y=\"158\" text-anchor=\"end\">Nagoya U</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"146\" width=\"41.1\" height=\"14\"><title>Nagoya U, Shared counted papers: 2 papers</title></rect><text class=\"value\" x=\"278.1\" y=\"158\">2</text><a href=\"/institutions/utokyo/\"><text x=\"222\" y=\"182\" text-anchor=\"end\">UTokyo</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"170\" width=\"20.1\" height=\"14\"><title>UTokyo, Shared counted papers: 1 papers</title></rect><text class=\"value\" x=\"257.1\" y=\"182\">1</text><a href=\"/institutions/tut/\"><text x=\"222\" y=\"206\" text-anchor=\"end\">TUT</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"194\" width=\"20.1\" height=\"14\"><title>TUT, Shared counted papers: 1 papers</title></rect><text class=\"value\" x=\"257.1\" y=\"206\">1</text><a href=\"/institutions/muroran-institute-of-technology/\"><text x=\"222\" y=\"230\" text-anchor=\"end\">MuIT</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"218\" width=\"20.1\" height=\"14\"><title>MuIT, Shared counted papers: 1 papers</title></rect><text class=\"value\" x=\"257.1\" y=\"230\">1</text><a href=\"/institutions/nii/\"><text x=\"222\" y=\"254\" text-anchor=\"end\">NII</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"242\" width=\"20.1\" height=\"14\"><title>NII, Shared counted papers: 1 papers</title></rect><text class=\"value\" x=\"257.1\" y=\"254\">1</text></svg>"
   }
  },
  {
@@ -2684,6 +2800,8 @@
   "name": "Chiba Institute of Technology",
   "short": "CIT",
   "kind": "university",
+  "name_ja": "千葉工業大学",
+  "short_ja": "千葉工大",
   "url": "",
   "members": [
    "koji-kamakura",
@@ -2765,6 +2883,7 @@
    {
     "key": "",
     "name": "No lab recorded",
+    "name_ja": "",
     "members": 4,
     "score": 22.08,
     "papers": 69
@@ -2781,6 +2900,8 @@
   "name": "Kyushu Institute of Technology",
   "short": "KIT",
   "kind": "university",
+  "name_ja": "九州工業大学",
+  "short_ja": "九工大",
   "url": "",
   "members": [
    "daiki-nobayashi",
@@ -2863,6 +2984,7 @@
    {
     "key": "tsukamoto-lab",
     "name": "Tsukamoto Lab.",
+    "name_ja": "塚本研究室",
     "members": 1,
     "score": 4.79,
     "papers": 19
@@ -2870,6 +2992,7 @@
    {
     "key": "",
     "name": "No lab recorded",
+    "name_ja": "",
     "members": 4,
     "score": 16.06,
     "papers": 43
@@ -2887,6 +3010,8 @@
   "name": "Tokyo City University",
   "short": "Tokyo City Uni",
   "kind": "university",
+  "name_ja": "東京都市大学",
+  "short_ja": "都市大",
   "url": "",
   "members": [
    "kohei-shiomoto",
@@ -2967,6 +3092,7 @@
    {
     "key": "",
     "name": "No lab recorded",
+    "name_ja": "",
     "members": 3,
     "score": 20.18,
     "papers": 73
@@ -2983,6 +3109,8 @@
   "name": "Okayama University",
   "short": "Okayama Univer",
   "kind": "university",
+  "name_ja": "岡山大学",
+  "short_ja": "岡山大",
   "url": "",
   "members": [
    "satoru-kobayashi",
@@ -3064,6 +3192,7 @@
    {
     "key": "",
     "name": "No lab recorded",
+    "name_ja": "",
     "members": 4,
     "score": 19.61,
     "papers": 65
@@ -3080,6 +3209,8 @@
   "name": "Chuo University",
   "short": "Chuo Universit",
   "kind": "university",
+  "name_ja": "中央大学",
+  "short_ja": "中央大",
   "url": "",
   "members": [
    "norio-shiratori"
@@ -3158,6 +3289,7 @@
    {
     "key": "",
     "name": "No lab recorded",
+    "name_ja": "",
     "members": 1,
     "score": 18.27,
     "papers": 72
@@ -3171,6 +3303,8 @@
   "name": "Shibaura Institute of Technology",
   "short": "SIT",
   "kind": "university",
+  "name_ja": "芝浦工業大学",
+  "short_ja": "芝浦工大",
   "url": "https://www.shibaura-it.ac.jp/en/",
   "members": [
    "maki-arai",
@@ -3253,6 +3387,7 @@
    {
     "key": "ryoichi-shinkuma-laboratory",
     "name": "Ryoichi Shinkuma Laboratory",
+    "name_ja": "新熊研究室",
     "members": 1,
     "score": 10.41,
     "papers": 37
@@ -3260,6 +3395,7 @@
    {
     "key": "",
     "name": "No lab recorded",
+    "name_ja": "",
     "members": 4,
     "score": 7.47,
     "papers": 22
@@ -3277,6 +3413,8 @@
   "name": "Shinshu University",
   "short": "Shinshu U",
   "kind": "university",
+  "name_ja": "信州大学",
+  "short_ja": "信州大",
   "url": "https://www.shinshu-u.ac.jp/english/",
   "members": [
    "lin-shan",
@@ -3358,6 +3496,7 @@
    {
     "key": "takyulab",
     "name": "TakyuLab",
+    "name_ja": "田久研究室",
     "members": 1,
     "score": 7.76,
     "papers": 34
@@ -3365,6 +3504,7 @@
    {
     "key": "",
     "name": "No lab recorded",
+    "name_ja": "",
     "members": 3,
     "score": 7.73,
     "papers": 32
@@ -3382,6 +3522,8 @@
   "name": "Mie University",
   "short": "Mie U",
   "kind": "university",
+  "name_ja": "三重大学",
+  "short_ja": "三重大",
   "url": "https://www.mie-u.ac.jp/en/",
   "members": [
    "kazuo-mori",
@@ -3462,6 +3604,7 @@
    {
     "key": "",
     "name": "No lab recorded",
+    "name_ja": "",
     "members": 3,
     "score": 14.3,
     "papers": 39
@@ -3478,6 +3621,8 @@
   "name": "Tokyo Metropolitan University",
   "short": "Tokyo Metropol",
   "kind": "university",
+  "name_ja": "東京都立大学",
+  "short_ja": "都立大",
   "url": "",
   "members": [
    "kazuya-sakai",
@@ -3557,6 +3702,7 @@
    {
     "key": "wireless-networking-laboratory",
     "name": "Wireless Networking Laboratory",
+    "name_ja": "松田研究室",
     "members": 1,
     "score": 6.56,
     "papers": 23
@@ -3564,6 +3710,7 @@
    {
     "key": "",
     "name": "No lab recorded",
+    "name_ja": "",
     "members": 1,
     "score": 7.44,
     "papers": 32
@@ -3581,6 +3728,8 @@
   "name": "Ibaraki University",
   "short": "Ibaraki U",
   "kind": "university",
+  "name_ja": "茨城大学",
+  "short_ja": "茨城大",
   "url": "https://www.ibaraki.ac.jp/en/",
   "members": [
    "shigeki-takeda",
@@ -3661,6 +3810,7 @@
    {
     "key": "xiaoyan-wang-s-lab",
     "name": "Xiaoyan Wang's lab",
+    "name_ja": "王研究室",
     "members": 1,
     "score": 12.49,
     "papers": 61
@@ -3668,6 +3818,7 @@
    {
     "key": "",
     "name": "No lab recorded",
+    "name_ja": "",
     "members": 2,
     "score": 1.43,
     "papers": 6
@@ -3685,6 +3836,8 @@
   "name": "Toyohashi University of Technology",
   "short": "TUT",
   "kind": "university",
+  "name_ja": "豊橋技術科学大学",
+  "short_ja": "豊橋技科大",
   "url": "https://www.tut.ac.jp/english/",
   "members": [
    "akio-kawabata",
@@ -3765,6 +3918,7 @@
    {
     "key": "smart-systems-laboratory",
     "name": "Smart Systems Laboratory",
+    "name_ja": "",
     "members": 1,
     "score": 7.77,
     "papers": 36
@@ -3772,6 +3926,7 @@
    {
     "key": "",
     "name": "No lab recorded",
+    "name_ja": "",
     "members": 2,
     "score": 6.0,
     "papers": 20
@@ -3780,7 +3935,7 @@
   "charts": {
    "years": "<svg class=\"chart\" viewBox=\"0 0 640 238\" role=\"img\" aria-label=\"Toyohashi University of Technology: counted papers of current members per year\"><g class=\"key\" data-series=\"hue1 cat\" tabindex=\"0\"><rect class=\"key-hit\" x=\"31\" y=\"3\" width=\"88.0\" height=\"18\"/><rect class=\"hue1 cat\" x=\"34\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"52\" y=\"16\">Q1 journal</text></g><g class=\"key\" data-series=\"hue2 cat\" tabindex=\"0\"><rect class=\"key-hit\" x=\"125.0\" y=\"3\" width=\"107.2\" height=\"18\"/><rect class=\"hue2 cat\" x=\"128.0\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"146.0\" y=\"16\">A* conference</text></g><g class=\"key\" data-series=\"hue3 cat\" tabindex=\"0\"><rect class=\"key-hit\" x=\"238.2\" y=\"3\" width=\"113.6\" height=\"18\"/><rect class=\"hue3 cat\" x=\"241.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"259.2\" y=\"16\">A/B conference</text></g><line class=\"axis\" x1=\"34\" y1=\"214.0\" x2=\"630\" y2=\"214.0\"/><text x=\"28\" y=\"218.0\" text-anchor=\"end\">0</text><line class=\"grid\" x1=\"34\" y1=\"154.0\" x2=\"630\" y2=\"154.0\"/><text x=\"28\" y=\"158.0\" text-anchor=\"end\">5</text><line class=\"grid\" x1=\"34\" y1=\"94.0\" x2=\"630\" y2=\"94.0\"/><text x=\"28\" y=\"98.0\" text-anchor=\"end\">10</text><line class=\"grid\" x1=\"34\" y1=\"34.0\" x2=\"630\" y2=\"34.0\"/><text x=\"28\" y=\"38.0\" text-anchor=\"end\">15</text><rect class=\"hue3 cat seg\" x=\"38.7\" y=\"190.0\" width=\"15.4\" height=\"24.0\"><title>2003, A/B conference: 2 papers</title></rect><text class=\"value\" x=\"46.4\" y=\"185.0\" text-anchor=\"middle\">2</text><rect class=\"hue3 cat seg\" x=\"63.6\" y=\"202.0\" width=\"15.4\" height=\"12.0\"><title>2004, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"71.2\" y=\"197.0\" text-anchor=\"middle\">1</text><rect class=\"hue3 cat seg\" x=\"88.4\" y=\"202.0\" width=\"15.4\" height=\"12.0\"><title>2005, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"96.1\" y=\"197.0\" text-anchor=\"middle\">1</text><text x=\"96.1\" y=\"231\" text-anchor=\"middle\">2005</text><rect class=\"hue3 cat seg\" x=\"212.6\" y=\"202.0\" width=\"15.4\" height=\"12.0\"><title>2010, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"220.2\" y=\"197.0\" text-anchor=\"middle\">1</text><text x=\"220.2\" y=\"231\" text-anchor=\"middle\">2010</text><rect class=\"hue3 cat seg\" x=\"262.2\" y=\"202.0\" width=\"15.4\" height=\"12.0\"><title>2012, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"269.9\" y=\"197.0\" text-anchor=\"middle\">1</text><text x=\"344.4\" y=\"231\" text-anchor=\"middle\">2015</text><rect class=\"hue1 cat seg\" x=\"361.6\" y=\"202.0\" width=\"15.4\" height=\"12.0\"><title>2016, Q1 journal: 1 papers</title></rect><text class=\"value\" x=\"369.2\" y=\"197.0\" text-anchor=\"middle\">1</text><rect class=\"hue3 cat seg\" x=\"386.4\" y=\"190.0\" width=\"15.4\" height=\"24.0\"><title>2017, A/B conference: 2 papers</title></rect><text class=\"value\" x=\"394.1\" y=\"185.0\" text-anchor=\"middle\">2</text><rect class=\"hue1 cat seg\" x=\"411.2\" y=\"202.0\" width=\"15.4\" height=\"12.0\"><title>2018, Q1 journal: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"411.2\" y=\"190.0\" width=\"15.4\" height=\"12.0\"><title>2018, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"418.9\" y=\"185.0\" text-anchor=\"middle\">2</text><rect class=\"hue1 cat seg\" x=\"436.1\" y=\"202.0\" width=\"15.4\" height=\"12.0\"><title>2019, Q1 journal: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"436.1\" y=\"130.0\" width=\"15.4\" height=\"72.0\"><title>2019, A/B conference: 6 papers</title></rect><text class=\"value\" x=\"443.8\" y=\"125.0\" text-anchor=\"middle\">7</text><rect class=\"hue1 cat seg\" x=\"460.9\" y=\"190.0\" width=\"15.4\" height=\"24.0\"><title>2020, Q1 journal: 2 papers</title></rect><text class=\"value\" x=\"468.6\" y=\"185.0\" text-anchor=\"middle\">2</text><text x=\"468.6\" y=\"231\" text-anchor=\"middle\">2020</text><rect class=\"hue1 cat seg\" x=\"485.7\" y=\"202.0\" width=\"15.4\" height=\"12.0\"><title>2021, Q1 journal: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"485.7\" y=\"166.0\" width=\"15.4\" height=\"36.0\"><title>2021, A/B conference: 3 papers</title></rect><text class=\"value\" x=\"493.4\" y=\"161.0\" text-anchor=\"middle\">4</text><rect class=\"hue1 cat seg\" x=\"510.6\" y=\"190.0\" width=\"15.4\" height=\"24.0\"><title>2022, Q1 journal: 2 papers</title></rect><text class=\"value\" x=\"518.2\" y=\"185.0\" text-anchor=\"middle\">2</text><rect class=\"hue1 cat seg\" x=\"535.4\" y=\"142.0\" width=\"15.4\" height=\"72.0\"><title>2023, Q1 journal: 6 papers</title></rect><rect class=\"hue3 cat seg\" x=\"535.4\" y=\"34.0\" width=\"15.4\" height=\"108.0\"><title>2023, A/B conference: 9 papers</title></rect><text class=\"value\" x=\"543.1\" y=\"29.0\" text-anchor=\"middle\">15</text><rect class=\"hue1 cat seg\" x=\"560.2\" y=\"190.0\" width=\"15.4\" height=\"24.0\"><title>2024, Q1 journal: 2 papers</title></rect><rect class=\"hue3 cat seg\" x=\"560.2\" y=\"166.0\" width=\"15.4\" height=\"24.0\"><title>2024, A/B conference: 2 papers</title></rect><text class=\"value\" x=\"567.9\" y=\"161.0\" text-anchor=\"middle\">4</text><rect class=\"hue1 cat seg\" x=\"585.1\" y=\"166.0\" width=\"15.4\" height=\"48.0\"><title>2025, Q1 journal: 4 papers</title></rect><rect class=\"hue2 cat seg\" x=\"585.1\" y=\"154.0\" width=\"15.4\" height=\"12.0\"><title>2025, A* conference: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"585.1\" y=\"142.0\" width=\"15.4\" height=\"12.0\"><title>2025, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"592.8\" y=\"137.0\" text-anchor=\"middle\">6</text><text x=\"592.8\" y=\"231\" text-anchor=\"middle\">2025</text><rect class=\"hue1 cat seg\" x=\"609.9\" y=\"154.0\" width=\"15.4\" height=\"60.0\"><title>2026, Q1 journal: 5 papers</title></rect><text class=\"value\" x=\"617.6\" y=\"149.0\" text-anchor=\"middle\">5</text></svg>",
    "labs": "<svg class=\"chart pie\" viewBox=\"0 0 640 400\" role=\"img\" aria-label=\"Toyohashi University of Technology: score by lab\"><a class=\"pie-item hue1\" href=\"/labs/smart-systems-laboratory/\" aria-label=\"Smart Systems Lab: 7.8 score (56%)\"><path class=\"slice\" d=\"M320,200 L320.0,88.0 A112,112 0 1 1 276.0,303.0 Z\"><title>Smart Systems Lab: 7.8 score (56%)</title></path><polyline class=\"leader\" points=\"431.7,222.9 452.0,226.1 462.0,226.1\"/><rect class=\"pie-hit\" x=\"466.0\" y=\"218.6\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"start\"><tspan x=\"466.0\" y=\"230.1\">Smart Systems Lab <tspan class=\"value\">7.8 (56%)</tspan></tspan></text></a><a class=\"pie-item hue0\" href=\"#people\" aria-label=\"No lab recorded: 6 score (44%)\"><path class=\"slice\" d=\"M320,200 L276.0,303.0 A112,112 0 0 1 320.0,88.0 Z\"><title>No lab recorded: 6 score (44%)</title></path><polyline class=\"leader\" points=\"208.3,177.1 188.0,173.9 178.0,173.9\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"166.4\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"177.9\">No lab recorded <tspan class=\"value\">6 (44%)</tspan></tspan></text></a></svg>",
-   "partners": "<svg class=\"chart bars\" viewBox=\"0 0 640 270\" role=\"img\" aria-label=\"Toyohashi University of Technology: papers shared with other institutions&#x27; researchers\"><g class=\"key\" data-series=\"hue7 cat\" tabindex=\"0\"><rect class=\"key-hit\" x=\"227\" y=\"3\" width=\"158.4\" height=\"18\"/><rect class=\"hue7 cat\" x=\"230\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"248\" y=\"16\">Shared counted papers</text></g><a href=\"/institutions/kyoto/\"><text x=\"222\" y=\"38\" text-anchor=\"end\">Kyoto U</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"26\" width=\"357.0\" height=\"14\"><title>Kyoto U, Shared counted papers: 13 papers</title></rect><text class=\"value\" x=\"594.0\" y=\"38\">13</text><a href=\"/institutions/uec/\"><text x=\"222\" y=\"62\" text-anchor=\"end\">UEC</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"50\" width=\"246.8\" height=\"14\"><title>UEC, Shared counted papers: 9 papers</title></rect><text class=\"value\" x=\"483.8\" y=\"62\">9</text><a href=\"/institutions/muroran-institute-of-technology/\"><text x=\"222\" y=\"86\" text-anchor=\"end\">MuIT</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"74\" width=\"136.7\" height=\"14\"><title>MuIT, Shared counted papers: 5 papers</title></rect><text class=\"value\" x=\"373.7\" y=\"86\">5</text><a href=\"/institutions/tohoku/\"><text x=\"222\" y=\"110\" text-anchor=\"end\">Tohoku U</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"98\" width=\"136.7\" height=\"14\"><title>Tohoku U, Shared counted papers: 5 papers</title></rect><text class=\"value\" x=\"373.7\" y=\"110\">5</text><a href=\"/institutions/hosei-university/\"><text x=\"222\" y=\"134\" text-anchor=\"end\">Hosei Universi</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"122\" width=\"109.2\" height=\"14\"><title>Hosei Universi, Shared counted papers: 4 papers</title></rect><text class=\"value\" x=\"346.2\" y=\"134\">4</text><a href=\"/institutions/nii/\"><text x=\"222\" y=\"158\" text-anchor=\"end\">NII</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"146\" width=\"109.2\" height=\"14\"><title>NII, Shared counted papers: 4 papers</title></rect><text class=\"value\" x=\"346.2\" y=\"158\">4</text><a href=\"/institutions/nict/\"><text x=\"222\" y=\"182\" text-anchor=\"end\">NICT</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"170\" width=\"109.2\" height=\"14\"><title>NICT, Shared counted papers: 4 papers</title></rect><text class=\"value\" x=\"346.2\" y=\"182\">4</text><a href=\"/institutions/tokyo-university-of-information-sciences/\"><text x=\"222\" y=\"206\" text-anchor=\"end\">TUIS</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"194\" width=\"81.6\" height=\"14\"><title>TUIS, Shared counted papers: 3 papers</title></rect><text class=\"value\" x=\"318.6\" y=\"206\">3</text><a href=\"/institutions/chiba/\"><text x=\"222\" y=\"230\" text-anchor=\"end\">Chiba U</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"218\" width=\"26.5\" height=\"14\"><title>Chiba U, Shared counted papers: 1 papers</title></rect><text class=\"value\" x=\"263.5\" y=\"230\">1</text><a href=\"/institutions/shizuoka/\"><text x=\"222\" y=\"254\" text-anchor=\"end\">Shizuoka U</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"242\" width=\"26.5\" height=\"14\"><title>Shizuoka U, Shared counted papers: 1 papers</title></rect><text class=\"value\" x=\"263.5\" y=\"254\">1</text></svg>"
+   "partners": "<svg class=\"chart bars\" viewBox=\"0 0 640 270\" role=\"img\" aria-label=\"Toyohashi University of Technology: papers shared with other institutions&#x27; researchers\"><g class=\"key\" data-series=\"hue7 cat\" tabindex=\"0\"><rect class=\"key-hit\" x=\"227\" y=\"3\" width=\"158.4\" height=\"18\"/><rect class=\"hue7 cat\" x=\"230\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"248\" y=\"16\">Shared counted papers</text></g><a href=\"/institutions/kyoto/\"><text x=\"222\" y=\"38\" text-anchor=\"end\">Kyoto U</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"26\" width=\"357.0\" height=\"14\"><title>Kyoto U, Shared counted papers: 13 papers</title></rect><text class=\"value\" x=\"594.0\" y=\"38\">13</text><a href=\"/institutions/uec/\"><text x=\"222\" y=\"62\" text-anchor=\"end\">UEC</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"50\" width=\"246.8\" height=\"14\"><title>UEC, Shared counted papers: 9 papers</title></rect><text class=\"value\" x=\"483.8\" y=\"62\">9</text><a href=\"/institutions/tohoku/\"><text x=\"222\" y=\"86\" text-anchor=\"end\">Tohoku U</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"74\" width=\"136.7\" height=\"14\"><title>Tohoku U, Shared counted papers: 5 papers</title></rect><text class=\"value\" x=\"373.7\" y=\"86\">5</text><a href=\"/institutions/muroran-institute-of-technology/\"><text x=\"222\" y=\"110\" text-anchor=\"end\">MuIT</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"98\" width=\"136.7\" height=\"14\"><title>MuIT, Shared counted papers: 5 papers</title></rect><text class=\"value\" x=\"373.7\" y=\"110\">5</text><a href=\"/institutions/hosei-university/\"><text x=\"222\" y=\"134\" text-anchor=\"end\">Hosei Universi</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"122\" width=\"109.2\" height=\"14\"><title>Hosei Universi, Shared counted papers: 4 papers</title></rect><text class=\"value\" x=\"346.2\" y=\"134\">4</text><a href=\"/institutions/nii/\"><text x=\"222\" y=\"158\" text-anchor=\"end\">NII</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"146\" width=\"109.2\" height=\"14\"><title>NII, Shared counted papers: 4 papers</title></rect><text class=\"value\" x=\"346.2\" y=\"158\">4</text><a href=\"/institutions/nict/\"><text x=\"222\" y=\"182\" text-anchor=\"end\">NICT</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"170\" width=\"109.2\" height=\"14\"><title>NICT, Shared counted papers: 4 papers</title></rect><text class=\"value\" x=\"346.2\" y=\"182\">4</text><a href=\"/institutions/tokyo-university-of-information-sciences/\"><text x=\"222\" y=\"206\" text-anchor=\"end\">TUIS</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"194\" width=\"81.6\" height=\"14\"><title>TUIS, Shared counted papers: 3 papers</title></rect><text class=\"value\" x=\"318.6\" y=\"206\">3</text><a href=\"/institutions/chiba/\"><text x=\"222\" y=\"230\" text-anchor=\"end\">Chiba U</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"218\" width=\"26.5\" height=\"14\"><title>Chiba U, Shared counted papers: 1 papers</title></rect><text class=\"value\" x=\"263.5\" y=\"230\">1</text><a href=\"/institutions/shizuoka/\"><text x=\"222\" y=\"254\" text-anchor=\"end\">Shizuoka U</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"242\" width=\"26.5\" height=\"14\"><title>Shizuoka U, Shared counted papers: 1 papers</title></rect><text class=\"value\" x=\"263.5\" y=\"254\">1</text></svg>"
   }
  },
  {
@@ -3789,6 +3944,8 @@
   "name": "Tokyo University of Agriculture and Technology",
   "short": "TUAT",
   "kind": "university",
+  "name_ja": "東京農工大学",
+  "short_ja": "農工大",
   "url": "",
   "members": [
    "kenta-umebayashi",
@@ -3868,6 +4025,7 @@
    {
     "key": "",
     "name": "No lab recorded",
+    "name_ja": "",
     "members": 2,
     "score": 13.0,
     "papers": 48
@@ -3884,6 +4042,8 @@
   "name": "University of Tsukuba",
   "short": "Tsukuba",
   "kind": "university",
+  "name_ja": "筑波大学",
+  "short_ja": "筑波大",
   "url": "https://www.tsukuba.ac.jp/en/",
   "members": [
    "osamu-tatebe",
@@ -3963,6 +4123,7 @@
    {
     "key": "",
     "name": "No lab recorded",
+    "name_ja": "",
     "members": 2,
     "score": 10.62,
     "papers": 37
@@ -3979,6 +4140,8 @@
   "name": "National Institute of Advanced Industrial Science and Technology",
   "short": "AIST",
   "kind": "institute",
+  "name_ja": "産業技術総合研究所",
+  "short_ja": "産総研",
   "url": "https://www.aist.go.jp/index_en.html",
   "members": [
    "kien-trung-pham",
@@ -4060,6 +4223,7 @@
    {
     "key": "aist-ithf",
     "name": "Truong Lab",
+    "name_ja": "",
     "members": 3,
     "score": 6.51,
     "papers": 28
@@ -4067,6 +4231,7 @@
    {
     "key": "",
     "name": "No lab recorded",
+    "name_ja": "",
     "members": 1,
     "score": 3.86,
     "papers": 16
@@ -4084,6 +4249,8 @@
   "name": "Kogakuin University",
   "short": "Kogakuin Unive",
   "kind": "university",
+  "name_ja": "工学院大学",
+  "short_ja": "工学院大",
   "url": "",
   "members": [
    "hideya-so",
@@ -4164,6 +4331,7 @@
    {
     "key": "",
     "name": "No lab recorded",
+    "name_ja": "",
     "members": 3,
     "score": 8.75,
     "papers": 30
@@ -4180,6 +4348,8 @@
   "name": "Nanzan University",
   "short": "Nanzan Univers",
   "kind": "university",
+  "name_ja": "南山大学",
+  "short_ja": "南山大",
   "url": "",
   "members": [
    "masahiro-umehira"
@@ -4258,6 +4428,7 @@
    {
     "key": "",
     "name": "No lab recorded",
+    "name_ja": "",
     "members": 1,
     "score": 8.61,
     "papers": 38
@@ -4271,6 +4442,8 @@
   "name": "Hiroshima University",
   "short": "Hiroshima Univ",
   "kind": "university",
+  "name_ja": "広島大学",
+  "short_ja": "広島大",
   "url": "",
   "members": [
    "masaki-ogura",
@@ -4350,6 +4523,7 @@
    {
     "key": "",
     "name": "No lab recorded",
+    "name_ja": "",
     "members": 2,
     "score": 8.25,
     "papers": 39
@@ -4366,6 +4540,8 @@
   "name": "Niigata University",
   "short": "Niigata U",
   "kind": "university",
+  "name_ja": "新潟大学",
+  "short_ja": "新潟大",
   "url": "https://www.niigata-u.ac.jp/en/",
   "members": [
    "minseok-kim",
@@ -4445,6 +4621,7 @@
    {
     "key": "",
     "name": "No lab recorded",
+    "name_ja": "",
     "members": 2,
     "score": 7.75,
     "papers": 31
@@ -4461,6 +4638,8 @@
   "name": "Ochanomizu University",
   "short": "Ochanomizu Uni",
   "kind": "university",
+  "name_ja": "お茶の水女子大学",
+  "short_ja": "お茶大",
   "url": "",
   "members": [
    "masato-oguchi"
@@ -4539,6 +4718,7 @@
    {
     "key": "oguchi-laboratory",
     "name": "Oguchi Laboratory",
+    "name_ja": "小口研究室",
     "members": 1,
     "score": 7.12,
     "papers": 21
@@ -4552,6 +4732,8 @@
   "name": "Fukushima University",
   "short": "Fukudai",
   "kind": "university",
+  "name_ja": "福島大学",
+  "short_ja": "福島大",
   "url": "",
   "members": [
    "salahuddin-muhammad-salim-zabir",
@@ -4631,6 +4813,7 @@
    {
     "key": "",
     "name": "No lab recorded",
+    "name_ja": "",
     "members": 2,
     "score": 5.25,
     "papers": 9
@@ -4644,6 +4827,8 @@
   "name": "Tottori University",
   "short": "Tottori U",
   "kind": "university",
+  "name_ja": "鳥取大学",
+  "short_ja": "鳥取大",
   "url": "https://www.tottori-u.ac.jp/english/",
   "members": [
    "kentaro-saito",
@@ -4723,6 +4908,7 @@
    {
     "key": "",
     "name": "No lab recorded",
+    "name_ja": "",
     "members": 2,
     "score": 4.36,
     "papers": 16
@@ -4739,6 +4925,8 @@
   "name": "Hiroshima City University",
   "short": "HCU",
   "kind": "university",
+  "name_ja": "広島市立大学",
+  "short_ja": "広島市大",
   "url": "",
   "members": [
    "hiroyasu-obata",
@@ -4818,6 +5006,7 @@
    {
     "key": "",
     "name": "No lab recorded",
+    "name_ja": "",
     "members": 2,
     "score": 2.16,
     "papers": 10
@@ -4834,6 +5023,8 @@
   "name": "Nagoya Institute of Technology",
   "short": "NITech",
   "kind": "university",
+  "name_ja": "名古屋工業大学",
+  "short_ja": "名工大",
   "url": "https://www.nitech.ac.jp/eng/",
   "members": [
    "ryota-kawashima"
@@ -4912,6 +5103,7 @@
    {
     "key": "",
     "name": "No lab recorded",
+    "name_ja": "",
     "members": 1,
     "score": 2.15,
     "papers": 6
@@ -4925,6 +5117,8 @@
   "name": "Tokyo University of Information Sciences",
   "short": "TUIS",
   "kind": "university",
+  "name_ja": "東京情報大学",
+  "short_ja": "東京情報大",
   "url": "",
   "members": [
    "hiroshi-masui"
@@ -5003,6 +5197,7 @@
    {
     "key": "",
     "name": "No lab recorded",
+    "name_ja": "",
     "members": 1,
     "score": 0.98,
     "papers": 5
@@ -5016,6 +5211,8 @@
   "name": "Tohoku Institute of Technology",
   "short": "TIT",
   "kind": "university",
+  "name_ja": "東北工業大学",
+  "short_ja": "東北工大",
   "url": "",
   "members": [
    "duc-v-nguyen"
@@ -5094,6 +5291,7 @@
    {
     "key": "",
     "name": "No lab recorded",
+    "name_ja": "",
     "members": 1,
     "score": 0.83,
     "papers": 3
@@ -5107,6 +5305,8 @@
   "name": "Aichi University of Technology",
   "short": "AUT",
   "kind": "university",
+  "name_ja": "愛知工科大学",
+  "short_ja": "愛知工科大",
   "url": "",
   "members": [
    "tadahide-kunitachi"
@@ -5185,6 +5385,7 @@
    {
     "key": "",
     "name": "No lab recorded",
+    "name_ja": "",
     "members": 1,
     "score": 0.6,
     "papers": 5
@@ -5198,6 +5399,8 @@
   "name": "University of Kitakyushu",
   "short": "University of ",
   "kind": "university",
+  "name_ja": "北九州市立大学",
+  "short_ja": "北九大",
   "url": "",
   "members": [
    "hiroyuki-koga"
@@ -5276,6 +5479,7 @@
    {
     "key": "",
     "name": "No lab recorded",
+    "name_ja": "",
     "members": 1,
     "score": 0.45,
     "papers": 2

@@ -1,6 +1,6 @@
 {{ define "main" -}}
 {{- $i := index (where hugo.Data.institutions "slug" .Params.key) 0 }}
-<p>{{ T "inst_summary" (dict "Url" $i.url "Name" $i.name "Kind" (T (printf "kind_%s" $i.kind)) "R" (len $i.members) "P" $i.papers "S" (printf "%.2f" $i.score)) | safeHTML }}</p>
+<p>{{ T "inst_summary" (dict "Url" $i.url "Name" (partial "loc.html" (slice $i.name $i.name_ja)) "Kind" (T (printf "kind_%s" $i.kind)) "R" (len $i.members) "P" $i.papers "S" (printf "%.2f" $i.score)) | safeHTML }}</p>
 {{ partial "chart-set.html" (dict "c" $i.charts) }}
 {{- $two := gt (len $i.lab_table) 1 }}
 <div class="{{ if $two }}lab-split{{ end }}">
@@ -12,7 +12,7 @@
 	<thead><tr><th class="l">{{ T "lab" }}</th><th>{{ T "people" }}</th><th>{{ T "score" }}</th></tr></thead>
 	<tbody>
 	{{- range $i.lab_table }}
-	<tr data-lab="{{ .key }}" tabindex="0"><td class="l">{{ if .key }}<a href="{{ printf "labs/%s/" .key | relLangURL }}">{{ .name }}</a>{{ else }}<span class="note">{{ T "no_lab" }}</span>{{ end }}</td><td>{{ .members }}</td><td>{{ printf "%.2f" .score }}</td></tr>
+	<tr data-lab="{{ .key }}" tabindex="0"><td class="l">{{ if .key }}<a href="{{ printf "labs/%s/" .key | relLangURL }}">{{ partial "loc.html" (slice .name .name_ja) }}</a>{{ else }}<span class="note">{{ T "no_lab" }}</span>{{ end }}</td><td>{{ .members }}</td><td>{{ printf "%.2f" .score }}</td></tr>
 	{{- end }}
 	</tbody>
 </table>

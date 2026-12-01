@@ -1,4 +1,4 @@
 ---
-title: "Ferdinand Peper"
+title: "ペパー フェルディナンド"
 key: "ferdinand-peper"
 ---

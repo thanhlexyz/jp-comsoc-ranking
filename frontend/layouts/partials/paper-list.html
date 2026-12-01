@@ -2,6 +2,6 @@
 {{- range .papers }}
 	<li id="{{ .key | anchorize }}" data-year="{{ .year }}" data-group="{{ .group }}"><span class="year">{{ .year }}</span> <a href="{{ printf "venues/%s/" .venue_slug | relLangURL }}">{{ .venue }}</a> <span class="tag" title="{{ if eq .rank "Q1" }}{{ T "tag_q1" }}{{ else if eq .rank "CSRankings" }}{{ T "tag_csr" }}{{ else }}CORE {{ .rank }}{{ end }}">{{ .rank }}</span>
 	<cite>{{ if .doi }}<a href="https://doi.org/{{ .doi }}">{{ .title }}</a>{{ else if .url }}<a href="{{ .url }}">{{ .title }}</a>{{ else }}<a href="https://dblp.org/rec/{{ .key }}.html">{{ .title }}</a>{{ end }}</cite><br>
-	<span class="note">{{ range $i, $a := .authors }}{{ if $i }}, {{ end }}{{ if $a.slug }}<a href="{{ printf "researchers/%s/" $a.slug | relLangURL }}"><strong>{{ $a.name }}</strong></a>{{ else }}{{ $a.name }}{{ end }}{{ end }} &middot; 1/{{ .n }}</span></li>
+	<span class="note">{{ range $i, $a := .authors }}{{ if $i }}, {{ end }}{{ if $a.slug }}<a href="{{ printf "researchers/%s/" $a.slug | relLangURL }}"><strong>{{ $a.name }}</strong></a>{{ else }}{{ $a.name }}{{ end }}{{ end }} &middot; 1/{{ .n }}</span>{{ with .session }}<br><span class="where" title="{{ T "where_tip" }}">{{ .flag }} <strong>{{ .city }}</strong> &middot; {{ .session }}{{ with .room }} &middot; {{ . }}{{ end }}{{ with .poster }} &middot; {{ . }}{{ end }} &middot; {{ .day }} {{ .time }} {{ .zone }}</span>{{ end }}</li>
 {{- end }}
 </ol>

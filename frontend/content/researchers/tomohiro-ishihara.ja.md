@@ -1,4 +1,4 @@
 ---
-title: "Tomohiro Ishihara"
+title: "石原 知洋"
 key: "tomohiro-ishihara"
 ---

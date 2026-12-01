@@ -7,6 +7,7 @@ import shutil
 
 import analysis
 import graph
+import schedule
 import weights
 
 from common import (accepted_papers, openreview_papers, openreview_records, norm, CONTENT, CORE_EDITION, FIRST_YEAR, JSON_DIR, LAST_YEAR, SHORT_TITLE, SITE_DATA, WORK, WORKSHOP,
@@ -263,19 +264,22 @@ def main():
                 inst_people[c["inst"]].add(c["slug"])
 
     orx = openreview_records()
+    names_ja = {r["slug"]: r["name_ja"] for r in read_csv("names_ja.csv")}
     researchers = []
     for r in people:
         s = r["slug"]
         cur = current(s)
         researchers.append({
-            "slug": s, "name": r["name"], "lab": lab_of[s], "lab_inferred": lab_inferred.get(s, ""),
+            "slug": s, "name": r["name"], "name_ja": names_ja.get(s, ""), "lab": lab_of[s], "lab_inferred": lab_inferred.get(s, ""),
             "institution": cur["institution"] if cur else "",
             "institution_name": insts[cur["institution"]]["name"] if cur else "",
             "institution_short": insts[cur["institution"]]["short"] if cur else "",
+            "institution_name_ja": insts[cur["institution"]].get("name_ja", "") if cur else "",
+            "institution_short_ja": insts[cur["institution"]].get("short_ja", "") if cur else "",
             "role": cur["role"] if cur else "",
             "rank": rank_of(cur["role"] if cur else ""),
             "iclr": iclr_of(orx.get(s)),
-            "posts": [{"institution": insts[p["institution"]]["name"], "key": p["institution"], "from": p["from"],
+            "posts": [{"institution": insts[p["institution"]]["name"], "institution_ja": insts[p["institution"]].get("name_ja", ""), "key": p["institution"], "from": p["from"],
                        "to": p["to"], "role": p["role"], "counted": p["eligible"] == "yes"
                        and insts[p["institution"]]["eligible"] == "yes", "source": p["source"]}
                       for p in sorted(all_posts.get(s, []), key=lambda p: -int(p["from"]))],
@@ -304,8 +308,11 @@ def main():
         cur_ = current(lead) if lead else None
         inst_ = d.get("institution") or (cur_["institution"] if cur_ else "")
         name = d.get("name") or (by_slug[lead]["name"] + " Lab" if lead else k)
-        lab_rows.append({"key": k, "slug": k, "name": name, "institution": inst_,
+        name_ja = d.get("name_ja") or (names_ja[lead].split()[0] + "研究室" if lead and names_ja.get(lead) else "")
+        lab_rows.append({"key": k, "slug": k, "name": name, "name_ja": name_ja, "institution": inst_,
                          "institution_short": insts.get(inst_, {}).get("short", ""),
+                         "institution_short_ja": insts.get(inst_, {}).get("short_ja", ""),
+                         "institution_name_ja": insts.get(inst_, {}).get("name_ja", ""),
                          "institution_name": insts.get(inst_, {}).get("name", ""), "url": d.get("url", ""),
                          "leader": lead, "members": sorted(lab_people[k]), **rounded(t)})
     lab_rows.sort(key=lambda x: (-x["score"], -x["papers"], x["name"]))
@@ -314,6 +321,7 @@ def main():
     for k, t in inst_stats.items():
         i = insts[k]
         inst_rows.append({"key": k, "slug": k, "name": i["name"], "short": i["short"], "kind": i["kind"],
+                          "name_ja": i.get("name_ja", ""), "short_ja": i.get("short_ja", ""),
                           "url": i["url"], "members": sorted(inst_people[k]), **rounded(t)})
     inst_rows.sort(key=lambda x: (-x["score"], -x["papers"], x["name"]))
 
@@ -331,6 +339,12 @@ def main():
                                       for s, n in venue_people[k].most_common()],
                            **rounded(venue_stats[k])})
     venue_rows.sort(key=lambda x: (-x["papers"], x["name"]))
+    sched = schedule.sessions(paper_rows, {r["slug"]: r for r in researchers})
+    by_key = {r["key"]: r for v in sched.values() for r in v["rows"]}
+    for pr in paper_rows:
+        r = by_key.get(pr["key"])
+        if r:
+            pr["session"] = {k: r[k] for k in ("flag", "city", "session", "room", "poster", "day", "time", "zone")}
 
     ranked_out = sorted(((int(v["papers"]), v["stream"], v["title"]) for v in venues.values()
                          if v["counted"] != "yes"), reverse=True)
@@ -373,8 +387,9 @@ def main():
         (d / "_index.ja.md").write_text(f"---\ntitle: \"{JA_TITLES[title]}\"\n---\n")
         for x in rows:
             name = x["name"].replace('"', '\\"')
-            for suffix in ("", ".ja"):
-                (d / f"{x['slug']}{suffix}.md").write_text(f"---\ntitle: \"{name}\"\nkey: \"{x['slug']}\"\n---\n")
+            ja = (x.get("name_ja") or x["name"]).replace('"', '\\"')
+            for suffix, title in (("", name), (".ja", ja)):
+                (d / f"{x['slug']}{suffix}.md").write_text(f"---\ntitle: \"{title}\"\nkey: \"{x['slug']}\"\n---\n")
 
     stubs("researchers", [x for x in researchers if x["papers"]], "Researchers")
     stubs("institutions", inst_rows, "Institutions")

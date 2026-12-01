@@ -22,8 +22,8 @@
 	{{- range $n, $r := $rows }}
 	<tr data-origin="{{ .origin }}" data-lab="{{ .lab }}">
 		<td class="pin0 rank"><span class="cup"></span><span class="n">{{ add $n 1 }}</span></td>
-		<td class="l pin1"><a href="{{ printf "researchers/%s/" .slug | relLangURL }}">{{ .name }}</a> <span class="rank-tag">{{ T (printf "rank_%s" (.rank | default "Postdoc" | urlize)) }}</span></td>
-		{{- if $.lab }}<td class="l">{{ with .lab }}{{ $ln := (index (where hugo.Data.labs "slug" .) 0).name }}<a class="lab-tag" href="{{ printf "labs/%s/" . | relLangURL }}" title="{{ $ln }}">{{ replace (replace $ln "Laboratory" "Lab") "Communication" "Comm." }}</a>{{ else }}<span class="note">{{ T "no_lab" }}</span>{{ end }}</td>{{ else }}<td class="l"><a href="{{ printf "institutions/%s/" .institution | relLangURL }}" title="{{ .institution_name }}">{{ .institution_short }}</a></td>{{ end }}
+		<td class="l pin1"><a href="{{ printf "researchers/%s/" .slug | relLangURL }}">{{ partial "loc.html" (slice .name .name_ja) }}</a> <span class="rank-tag">{{ T (printf "rank_%s" (.rank | default "Postdoc" | urlize)) }}</span></td>
+		{{- if $.lab }}<td class="l">{{ with .lab }}{{ $lb := index (where hugo.Data.labs "slug" .) 0 }}{{ $ln := partial "loc.html" (slice $lb.name $lb.name_ja) }}<a class="lab-tag" href="{{ printf "labs/%s/" . | relLangURL }}" title="{{ $ln }}">{{ replace (replace $ln "Laboratory" "Lab") "Communication" "Comm." }}</a>{{ else }}<span class="note">{{ T "no_lab" }}</span>{{ end }}</td>{{ else }}<td class="l"><a href="{{ printf "institutions/%s/" .institution | relLangURL }}" title="{{ partial "loc.html" (slice .institution_name .institution_name_ja) }}">{{ partial "loc.html" (slice .institution_short .institution_short_ja) }}</a></td>{{ end }}
 		{{ partial "period-cells.html" . }}
 		{{- if not $.lab }}<td>{{ .journal }}</td>
 		<td>{{ .conference }}</td>{{ end }}

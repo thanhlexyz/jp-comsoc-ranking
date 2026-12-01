@@ -1,4 +1,4 @@
 ---
-title: "Tsukada Lab"
+title: "塚田研究室"
 key: "tsukada-lab"
 ---

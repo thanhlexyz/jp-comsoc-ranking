@@ -1,4 +1,4 @@
 ---
-title: "Hideya Ochiai"
+title: "落合 秀也"
 key: "hideya-ochiai"
 ---

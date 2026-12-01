@@ -1,4 +1,4 @@
 ---
-title: "Innovation Design Initiative"
+title: "イノベーションデザインイニシアティブ"
 key: "nict-idi"
 ---

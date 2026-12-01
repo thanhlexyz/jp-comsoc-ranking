@@ -1,4 +1,4 @@
 ---
-title: "Norisato Suga"
+title: "菅 宣理"
 key: "norisato-suga"
 ---

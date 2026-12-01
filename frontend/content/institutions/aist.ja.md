@@ -1,4 +1,4 @@
 ---
-title: "National Institute of Advanced Industrial Science and Technology"
+title: "産業技術総合研究所"
 key: "aist"
 ---

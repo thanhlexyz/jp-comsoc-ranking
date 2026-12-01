@@ -943,3 +943,8 @@ nav.paper-pager button { font: inherit ; font-size: 0.9em ; padding: 0.15em 0.6e
 nav.paper-pager button[aria-current="page"] { background: var(--th) ; color: var(--fg) ; font-weight: 600 ; }
 .more-rows-box { margin: 0.4em 0 1em ; }
 button.more-rows { font: inherit ; background: none ; border: none ; color: var(--link) ; cursor: pointer ; padding: 0 ; }
+nav .lang .lang-link { margin-left: 0.6em ; text-decoration: none ; white-space: nowrap ; }
+nav .lang .lang-link.current { font-weight: 600 ; color: var(--fg) ; }
+nav .lang .theme { margin-left: 0.6em ; }
+td.nowrap { white-space: nowrap ; }
+.papers .where { font-size: 0.9em ; color: var(--fg) ; }

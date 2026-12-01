@@ -8,7 +8,7 @@
 {{- range $k, $v := dict "all" $g "five" $f }}
 <ul class="graph-legend" data-view="{{ $k }}"{{ if eq $k "five" }} hidden{{ end }}>
 	{{- range $v.legend }}
-	<li data-color="{{ if .hue }}hue{{ .hue }}{{ else }}other{{ end }}" data-group="{{ .slug }}">{{ partial "swatch.html" . }}{{ if eq .name "" }}{{ T "other_institutions" }}{{ else }}<a href="{{ printf "institutions/%s/" .slug | relLangURL }}">{{ .name }}</a>{{ end }}</li>
+	<li data-color="{{ if .hue }}hue{{ .hue }}{{ else }}other{{ end }}" data-group="{{ .slug }}">{{ partial "swatch.html" . }}{{ if eq .name "" }}{{ T "other_institutions" }}{{ else }}<a href="{{ printf "institutions/%s/" .slug | relLangURL }}">{{ $in := index (where hugo.Data.institutions "slug" .slug) 0 }}{{ partial "loc.html" (slice .name $in.name_ja) }}</a>{{ end }}</li>
 	{{- end }}
 	<li class="edge-key"><span class="line-key"></span>{{ T "shared_papers" }}</li>
 </ul>

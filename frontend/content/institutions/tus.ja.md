@@ -1,4 +1,4 @@
 ---
-title: "Tokyo University of Science"
+title: "東京理科大学"
 key: "tus"
 ---

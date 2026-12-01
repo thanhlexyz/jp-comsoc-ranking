@@ -1,4 +1,4 @@
 ---
-title: "Mikio Hasegawa"
+title: "長谷川 幹雄"
 key: "mikio-hasegawa"
 ---

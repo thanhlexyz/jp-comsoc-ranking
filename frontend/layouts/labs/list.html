@@ -12,8 +12,8 @@
 	{{- range $n, $i := hugo.Data.labs }}
 	<tr>
 		<td class="pin0 rank"><span class="cup"></span><span class="n">{{ add $n 1 }}</span></td>
-		<td class="l pin1"><a href="{{ printf "labs/%s/" .slug | relLangURL }}">{{ .name }}</a></td>
-		<td class="l"><a href="{{ printf "institutions/%s/" .institution | relLangURL }}" title="{{ .institution_name }}">{{ .institution_short }}</a></td>
+		<td class="l pin1"><a href="{{ printf "labs/%s/" .slug | relLangURL }}">{{ partial "loc.html" (slice .name .name_ja) }}</a></td>
+		<td class="l"><a href="{{ printf "institutions/%s/" .institution | relLangURL }}" title="{{ partial "loc.html" (slice .institution_name .institution_name_ja) }}">{{ partial "loc.html" (slice .institution_short .institution_short_ja) }}</a></td>
 		<td>{{ len .members }}</td>
 		{{ partial "period-cells.html" . }}
 		<td>{{ .journal }}</td><td>{{ .conference }}</td>

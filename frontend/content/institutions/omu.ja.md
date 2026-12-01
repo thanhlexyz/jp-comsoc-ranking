@@ -1,4 +1,4 @@
 ---
-title: "Osaka Metropolitan University (formerly Osaka Prefecture University)"
+title: "大阪公立大学（旧 大阪府立大学）"
 key: "omu"
 ---

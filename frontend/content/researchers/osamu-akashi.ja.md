@@ -1,4 +1,4 @@
 ---
-title: "Osamu Akashi"
+title: "明石 修"
 key: "osamu-akashi"
 ---

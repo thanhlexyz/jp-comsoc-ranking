@@ -1,4 +1,4 @@
 ---
-title: "Kouki Yonaga"
+title: "世永 公輝"
 key: "kouki-yonaga"
 ---

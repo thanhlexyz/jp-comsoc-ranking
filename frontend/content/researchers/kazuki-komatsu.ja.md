@@ -1,4 +1,4 @@
 ---
-title: "Kazuki Komatsu"
+title: "小松 和暉"
 key: "kazuki-komatsu"
 ---

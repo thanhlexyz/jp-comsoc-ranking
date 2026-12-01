@@ -1,4 +1,4 @@
 ---
-title: "Akio Kawabata"
+title: "川端 明生"
 key: "akio-kawabata"
 ---

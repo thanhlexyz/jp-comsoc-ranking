@@ -299,3 +299,17 @@ results; NOMS/CNSM/NetSoft/IM count full papers only), several venues have only 
   go through `partials/svg.html`, which prefixes their root links with the base path.
 - The Nationalities tab is public (the maintainer's decision, 2026-12-01), with its "estimate from the name" caveat.
 - The repository is public: no private files, local paths, e-mails or credentials in commits.
+
+## Japanese names, language flags and conference sessions (2026-12-01)
+
+- Japanese names (the maintainer's request): `institutions.csv` `name_ja`, `short_ja` (official names, usual short forms such
+  as 東大, 阪大); `labs.csv` `name_ja` (official NICT unit names; other labs default to "<leader's surname>研究室");
+  researchers in `names_ja.csv` (`slug,name_ja,source`), filled by `fetch_names_ja.py` from KAKEN (romanized name
+  and current institution must match, exactly one hit; long vowels ou/oo/oh/uu folded) and the nict-rankings roster.
+  Names KAKEN cannot settle are added by hand with the reason in `source` ("to confirm" when not from a record).
+  `/ja/` pages show the Japanese name when there is one (`partials/loc.html`), the romanized name under the title.
+- The header language switch is 🇬🇧 EN / 🇯🇵 JA (as vn-ai-ranking), each linking to the same page in that language.
+- Conference sessions (`schedule.py`): for this year's NeurIPS, ICML and ICLR papers, the official virtual-site schedule
+  (`<site>/static/virtual/data/<conf>-<year>-orals-posters.json`, cached 7 days) gives a line under the paper in every
+  paper list: city flag, city, session, room, poster number and local time (multi-site NeurIPS 2026: Sydney, Atlanta,
+  Paris). Matched by normalized title.

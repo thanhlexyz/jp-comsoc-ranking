@@ -1,4 +1,4 @@
 ---
-title: "Salahuddin Muhammad Salim Zabir"
+title: "サラウッディン ザビル"
 key: "salahuddin-muhammad-salim-zabir"
 ---

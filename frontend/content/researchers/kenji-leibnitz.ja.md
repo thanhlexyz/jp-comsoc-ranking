@@ -1,4 +1,4 @@
 ---
-title: "Kenji Leibnitz"
+title: "ライプニッツ ケンジ"
 key: "kenji-leibnitz"
 ---

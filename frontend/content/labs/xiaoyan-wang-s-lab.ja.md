@@ -1,4 +1,4 @@
 ---
-title: "Xiaoyan Wang's lab"
+title: "王研究室"
 key: "xiaoyan-wang-s-lab"
 ---

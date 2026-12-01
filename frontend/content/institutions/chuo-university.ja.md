@@ -1,4 +1,4 @@
 ---
-title: "Chuo University"
+title: "中央大学"
 key: "chuo-university"
 ---

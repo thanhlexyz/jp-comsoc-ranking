@@ -1,4 +1,4 @@
 ---
-title: "Shibaura Institute of Technology"
+title: "芝浦工業大学"
 key: "shibaura"
 ---

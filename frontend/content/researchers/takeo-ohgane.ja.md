@@ -1,4 +1,4 @@
 ---
-title: "Takeo Ohgane"
+title: "大鐘 武雄"
 key: "takeo-ohgane"
 ---

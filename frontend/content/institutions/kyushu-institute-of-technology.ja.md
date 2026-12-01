@@ -1,4 +1,4 @@
 ---
-title: "Kyushu Institute of Technology"
+title: "九州工業大学"
 key: "kyushu-institute-of-technology"
 ---

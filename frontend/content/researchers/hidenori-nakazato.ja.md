@@ -1,4 +1,4 @@
 ---
-title: "Hidenori Nakazato"
+title: "中里 秀則"
 key: "hidenori-nakazato"
 ---

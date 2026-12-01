@@ -83,6 +83,7 @@ def year_series(papers):
 
 
 def enrich(researchers, inst_rows, lab_rows, paper_rows, lab_names):
+    lab_ja_names = {l["key"]: l.get("name_ja", "") for l in lab_rows}
     shown = [r for r in researchers if r["papers"]]
     overrides = {norm(r["name"]): r["origin"] for r in read_csv("origin.csv")}
     for r in researchers:
@@ -133,7 +134,7 @@ def enrich(researchers, inst_rows, lab_rows, paper_rows, lab_names):
         groups = collections.defaultdict(list)
         for r in members:
             groups[r["lab"]].append(r)
-        i["lab_table"] = sorted(({"key": k, "name": lab_names.get(k, "No lab recorded"), "members": len(v),
+        i["lab_table"] = sorted(({"key": k, "name": lab_names.get(k, "No lab recorded"), "name_ja": lab_ja_names.get(k, ""), "members": len(v),
                                   "score": round(sum(r["score"] for r in v), 2),
                                   "papers": len({p["key"] for p in paper_rows if set(p["listed"]) & {r["slug"] for r in v}})}
                                  for k, v in groups.items()), key=lambda x: (x["key"] == "", -x["score"]))

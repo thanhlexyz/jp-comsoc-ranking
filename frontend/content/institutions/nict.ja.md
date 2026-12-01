@@ -1,4 +1,4 @@
 ---
-title: "National Institute of Information and Communications Technology"
+title: "情報通信研究機構"
 key: "nict"
 ---

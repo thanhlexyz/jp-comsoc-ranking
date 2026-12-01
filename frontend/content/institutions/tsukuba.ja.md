@@ -1,4 +1,4 @@
 ---
-title: "University of Tsukuba"
+title: "筑波大学"
 key: "tsukuba"
 ---

@@ -1,4 +1,4 @@
 ---
-title: "Koji Yamamoto"
+title: "山本 高至"
 key: "koji-yamamoto"
 ---

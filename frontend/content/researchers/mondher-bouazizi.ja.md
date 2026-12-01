@@ -1,4 +1,4 @@
 ---
-title: "Mondher Bouazizi"
+title: "ブーアジジ モンデル"
 key: "mondher-bouazizi"
 ---

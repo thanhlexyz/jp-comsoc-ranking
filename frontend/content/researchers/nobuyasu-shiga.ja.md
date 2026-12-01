@@ -1,4 +1,4 @@
 ---
-title: "Nobuyasu Shiga"
+title: "志賀 信泰"
 key: "nobuyasu-shiga"
 ---

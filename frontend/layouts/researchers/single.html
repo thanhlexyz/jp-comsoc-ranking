@@ -1,13 +1,13 @@
 {{ define "main" -}}
 {{- $r := index (where hugo.Data.researchers "slug" .Params.key) 0 }}
-<p>{{ with $r.lab }}<a href="{{ printf "labs/%s/" . | relLangURL }}">{{ (index (where hugo.Data.labs "slug" .) 0).name }}</a> &middot; {{ end }}{{ with $r.role }}{{ if not (hasPrefix . "unknown") }}{{ . }}, {{ end }}{{ end }}<a href="{{ printf "institutions/%s/" $r.institution | relLangURL }}">{{ $r.institution_name }}</a>.</p>
+<p>{{ with $r.lab }}{{ $lb := index (where hugo.Data.labs "slug" .) 0 }}<a href="{{ printf "labs/%s/" . | relLangURL }}">{{ partial "loc.html" (slice $lb.name $lb.name_ja) }}</a> &middot; {{ end }}{{ with $r.role }}{{ if not (hasPrefix . "unknown") }}{{ . }}, {{ end }}{{ end }}<a href="{{ printf "institutions/%s/" $r.institution | relLangURL }}">{{ partial "loc.html" (slice $r.institution_name $r.institution_name_ja) }}</a>.</p>{{ if and (eq site.Language.Lang "ja") $r.name_ja }}<p class="note">{{ $r.name }}</p>{{ end }}
 <p class="links">{{ with $r.homepage }}<a href="{{ . }}">{{ T "homepage" }}</a> &middot; {{ end }}{{ range $k, $d := $r.dblp }}{{ if $k }} &middot; {{ end }}<a href="{{ $d }}">dblp</a>{{ end }}{{ with $r.orcid }} &middot; <a href="https://orcid.org/{{ . }}">ORCID</a>{{ end }}{{ with $r.openreview }} &middot; <a href="https://openreview.net/profile?id={{ . }}">OpenReview</a>{{ end }}</p>
 {{- with $r.lab_inferred }}<p class="note">{{ T "lab_inferred" (dict "Why" .) }}</p>{{ end }}
 <p class="rank-line"><strong>{{ T (printf "rank_%s" ($r.rank | default "Postdoc" | urlize)) }}</strong>{{ with $r.origin }} &middot; <span class="note">{{ T "origin_label" }}: {{ T (printf "origin_%s" (lower .)) }}{{ if hasPrefix $r.origin_source "name" }} ({{ T "origin_estimate" }}){{ end }}</span>{{ end }}</p>
-<p>{{ T "person_summary" (dict "Name" $r.name "P" $r.papers "J" $r.journal "C" $r.conference "S" (printf "%.2f" $r.score)) }}</p>
+<p>{{ T "person_summary" (dict "Name" (partial "loc.html" (slice $r.name $r.name_ja)) "P" $r.papers "J" $r.journal "C" $r.conference "S" (printf "%.2f" $r.score)) }}</p>
 {{- with $r.pct }}
 <h2>{{ T "standing" }}</h2>
-<p>{{ T "standing_intro" (dict "Name" $r.name "N" $r.pct_n) }}</p>
+<p>{{ T "standing_intro" (dict "Name" (partial "loc.html" (slice $r.name $r.name_ja)) "N" $r.pct_n) }}</p>
 <table class="pct-table">
 	<thead><tr><th class="l">{{ T "score_from" }}</th><th>{{ T "this_year" }}</th><th>{{ T "total" }}</th></tr></thead>
 	<tbody>
@@ -23,7 +23,7 @@
 <h2>{{ T "posts" }}</h2>
 <ul>
 {{- range $r.posts }}
-	<li>{{ .from }}&ndash;{{ .to | default (T "now") }}: {{ .role }}, {{ .institution }}{{ if site.Params.local }} <span class="note">({{ .source }})</span>{{ end }}</li>
+	<li>{{ .from }}&ndash;{{ .to | default (T "now") }}: {{ .role }}, {{ partial "loc.html" (slice .institution .institution_ja) }}{{ if site.Params.local }} <span class="note">({{ .source }})</span>{{ end }}</li>
 {{- end }}
 </ul>
 {{- with $r.years }}
@@ -36,7 +36,7 @@
 {{- end }}
 {{- with $r.coauthors }}
 <h2>{{ T "coauthors" }}</h2>
-<p>{{ range $k, $c := . }}{{ if $k }}, {{ end }}<a href="{{ printf "researchers/%s/" $c.slug | relLangURL }}">{{ $c.name }}</a> ({{ $c.papers }}){{ end }}</p>
+<p>{{ range $k, $c := . }}{{ if $k }}, {{ end }}<a href="{{ printf "researchers/%s/" $c.slug | relLangURL }}">{{ $p := index (where hugo.Data.researchers "slug" $c.slug) 0 }}{{ partial "loc.html" (slice $c.name $p.name_ja) }}</a> ({{ $c.papers }}){{ end }}</p>
 {{- end }}
 {{- with $r.iclr }}{{ if .submitted }}
 <h2>{{ T "iclr_record" }}</h2>

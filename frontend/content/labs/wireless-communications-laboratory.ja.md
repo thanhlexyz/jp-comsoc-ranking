@@ -1,4 +1,4 @@
 ---
-title: "Wireless Communications Laboratory"
+title: "山本研究室"
 key: "wireless-communications-laboratory"
 ---

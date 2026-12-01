@@ -1,4 +1,4 @@
 ---
-title: "Kosuke Sanada"
+title: "眞田 耕輔"
 key: "kosuke-sanada"
 ---

@@ -1,4 +1,4 @@
 ---
-title: "Naoki Wakamiya"
+title: "若宮 直紀"
 key: "naoki-wakamiya"
 ---

@@ -1,4 +1,4 @@
 ---
-title: "Shizuoka University"
+title: "静岡大学"
 key: "shizuoka"
 ---
