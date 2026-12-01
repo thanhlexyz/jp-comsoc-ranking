@@ -30,6 +30,18 @@ researcher's score adds these shares. An institution's or a lab's score adds the
 there now; its paper count counts a shared paper once. The tables can show this year, the last 5 or 10 years, or all
 years, and any mix of Q1 journals, A\* conferences and A/B conferences.
 
+## Weighted score
+
+The tables can also show a **weighted** score, which accounts for how selective a venue is. Each paper's 1 / N share
+is multiplied by its venue's weight, min(1, 0.20 / acceptance rate), so a venue accepting 20% of submissions or fewer
+weighs 1 and one accepting 40% weighs 0.5. Acceptance rates are pooled over the years with a published figure (2015
+on where possible), from the conferences' own programmes and proceedings or from Kevin Almeroth's networking
+conference statistics; the Venues page shows each weight and its basis. A conference with no published rate takes the
+average rate of its peers (same CORE rank in networking; CSRankings venues count as A\*; A-rank conferences take the
+midpoint of the A\* and B averages). Journals publish no acceptance rates: IEEE JSAC, TWC, TCOM, IEEE/ACM ToN and
+TMC weigh 1, other Q1 journals take the weight of a typical B conference. Rates are per venue, not per year, and some
+published rates mix paper types, so the weights are approximate. The plain CSRankings score stays the default.
+
 ## ICLR records
 
 For researchers with a public OpenReview profile, their page shows their ICLR main-track submissions that are public

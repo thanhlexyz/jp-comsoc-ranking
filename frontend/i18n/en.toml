@@ -324,3 +324,24 @@ other = ": {{ .P }} counted papers, {{ .D }} co-authors on the list"
 
 [kind]
 other = "Kind"
+
+[weighting]
+other = "Score weighting"
+
+[plain]
+other = "Plain"
+
+[weighted]
+other = "Weighted"
+
+[weight]
+other = "Weight"
+
+[acceptance]
+other = "acceptance"
+
+[plain_tip]
+other = "CSRankings score: every counted paper is worth 1 / (number of authors)."
+
+[weighted_tip]
+other = "Each paper's 1/N share times its venue's weight, min(1, 0.20 / acceptance rate); see About."

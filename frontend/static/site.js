@@ -148,16 +148,19 @@
 		var h = t && t.tHead.querySelector("th.period");
 		var col = t && leafHeadings(t.tHead).filter(function (x) { return x[0].hasAttribute("data-podium"); })[0];
 		var pb = pv.querySelectorAll("button"), cb = cv.querySelectorAll("button");
+		var wv = document.querySelector('.weight-view[data-for="' + id + '"]'), wb = wv ? wv.querySelectorAll("button") : [];
 		function apply() {
 			var p = 3, from = 0, cats = [];
 			pb.forEach(function (b) { if (b.getAttribute("aria-pressed") === "true") { p = +b.dataset.p; from = +b.dataset.from; if (h) h.textContent = b.textContent; } });
 			cb.forEach(function (b) { if (b.getAttribute("aria-pressed") === "true") cats.push(b.dataset.c); });
+			var sk = "s";
+			wb.forEach(function (b) { if (b.getAttribute("aria-pressed") === "true") sk = b.dataset.w; });
 			document.querySelectorAll("ol.papers > li[data-year]").forEach(function (li) {
 				li.hidden = +li.dataset.year < from || cats.indexOf(li.dataset.group) < 0;
 			});
 			if (!t) return;
 			t.querySelectorAll("td[data-m]").forEach(function (td) {
-				var m = JSON.parse(td.dataset.m)[td.dataset.k], v = 0;
+				var m = JSON.parse(td.dataset.m)[td.dataset.k === "s" ? sk : td.dataset.k], v = 0;
 				cats.forEach(function (c) { v += (m[c] || [0, 0, 0, 0])[p]; });
 				if (td.dataset.k === "s") { td.textContent = v.toFixed(2); td.dataset.sort = (v + 1e6).toFixed(4); }
 				else { td.textContent = v; td.parentNode.classList.toggle("filtered", v === 0); }
@@ -167,6 +170,9 @@
 		}
 		pb.forEach(function (b) {
 			b.addEventListener("click", function () { pb.forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); }); apply(); });
+		});
+		wb.forEach(function (b) {
+			b.addEventListener("click", function () { wb.forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); }); apply(); });
 		});
 		cb.forEach(function (b) {
 			b.addEventListener("click", function () {

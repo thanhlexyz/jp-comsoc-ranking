@@ -10,6 +10,17 @@ from fetch_kaken import JA, search, title_of
 MIN_PAPERS = 5
 
 
+def inst_key(label, insts):
+    base = norm(re.sub(r"\s*\(.*\)$", "", label))
+    for k, v in insts.items():
+        if norm(v["name"]) == base or norm(re.sub(r"\s*\(.*\)$", "", v["name"])) == base:
+            return k
+    alias = {"university of tokyo": "utokyo", "tokyo institute of technology": "sciencetokyo", "national institute of informatics": "nii",
+             "national institute of information and communications technology": "nict", "the university of osaka": "osaka",
+             "university of electro communications": "uec", "university of aizu": "aizu", "keio university": "keio"}
+    return alias.get(base)
+
+
 def batched(xs, n):
     for i in range(0, len(xs), n):
         yield xs[i:i + n]
@@ -49,22 +60,27 @@ def main():
             cands[pid] += int(r["n"])
             labels[pid] = (re.sub(r"\s+\d{4}$", "", r["name"]), r["il"])
     print(f"{len(cands)} untracked authors at those institutions since 2024")
-    counted = {r["stream"] for r in read_csv("venues.csv") if r["counted"] == "yes"}
+    NET_CSR = {"sigcomm", "nsdi", "mobicom", "mobisys", "sensys", "imc", "sigmetrics"}
+    counted = {r["stream"] for r in read_csv("venues.csv") if r["counted"] == "yes" and (
+        r["kind"] == "journal" or r["stream"] == "conf/icc" or any(f in ("4606", "4006") for f in r.get("core_field", "").split(";"))
+        or set(r["csrankings"].split(";")) & NET_CSR)}
     scored = []
     for b in batched(sorted(cands), 40):
         vals = " ".join(f"<https://dblp.org/pid/{x}>" for x in b)
         rows = sparql("SELECT ?a ?st ?y (COUNT(DISTINCT ?p) AS ?n) WHERE { VALUES ?a { " + vals + " } ?p dblp:authoredBy ?a ; dblp:publishedInStream ?st ; "
                       "dblp:yearOfPublication ?y } GROUP BY ?a ?st ?y", f"grow2/streams_{b[0].replace('/', '_')}_{len(b)}.json")
-        tot, recent = collections.Counter(), collections.Counter()
+        tot, recent, every = collections.Counter(), collections.Counter(), collections.Counter()
         for r in rows:
             st = r["st"].replace("https://dblp.org/streams/", "")
+            if st != "journals/corr":
+                every[r["a"].split("/pid/")[-1]] += int(r["n"])
             if st in counted:
                 pid = r["a"].split("/pid/")[-1]
                 tot[pid] += int(r["n"])
                 if int(r["y"]) >= 2022:
                     recent[pid] += int(r["n"])
         for pid in b:
-            if tot[pid] >= MIN_PAPERS and recent[pid] >= 1:
+            if tot[pid] >= MIN_PAPERS and recent[pid] >= 1 and tot[pid] >= 0.25 * every[pid]:
                 scored.append((tot[pid], recent[pid], pid))
     scored.sort(reverse=True)
     print(f"{len(scored)} with {MIN_PAPERS}+ counted-venue records and one since 2022")
@@ -74,7 +90,8 @@ def main():
         want = sorted(norm(name).replace("-", " ").split())
         hits = [h for h in search(name) if sorted(norm(h["name"]).replace("-", " ").split()) == want]
         keyed = [(h, next((JA[ja] for ja in JA if ja in re.split(r" (?=[^ ,]+(?:大学|研究機構|研究所|国立研究開発法人)[^ ,]*,)", h["aff"])[0]), None)) for h in hits]
-        keyed = [(h, k) for h, k in keyed if k]
+        home = inst_key(il, insts)
+        keyed = [(h, k) for h, k in keyed if k and k == home]
         if len(keyed) == 1:
             h, k = keyed[0]
             en, job = title_of(h["aff"])

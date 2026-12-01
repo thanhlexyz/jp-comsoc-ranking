@@ -7,6 +7,7 @@ import shutil
 
 import analysis
 import graph
+import weights
 
 from common import (accepted_papers, openreview_papers, openreview_records, norm, CONTENT, CORE_EDITION, FIRST_YEAR, JSON_DIR, LAST_YEAR, SHORT_TITLE, SITE_DATA, WORK, WORKSHOP,
                     institutions, min_pages, page_count, pids, posts, read_csv, roster, slugify, write_json)
@@ -147,6 +148,7 @@ def main():
     venues = venue_table()
     decisions = {(r["slug"], r["key"]): r for r in read_csv("paper_decisions.csv")}
     papers = load_papers()
+    venue_w, peer_means = weights.venue_weights(venue_table())
     csr_names = set(json.loads((JSON_DIR / "ranks.json").read_text())["csrankings"])
     report = collections.defaultdict(list)
     pending = []
@@ -198,7 +200,7 @@ def main():
             authors.append({"name": by_slug[c["slug"]]["name"] if c else a["name"], "slug": c["slug"] if c else ""})
         paper_rows.append({"key": key, "title": p["title"], "year": p["year"], "kind": v["kind"],
                            "venue": venue_name(v), "venue_slug": slugify(v["stream"]), "rank": tag(v),
-                           "group": group_of(v), "doi": p["doi"], "url": p.get("source", ""), "authors": authors, "n": n, "credit": round(1 / n, 4),
+                           "group": group_of(v), "w": venue_w.get(v["stream"], {"weight": 1.0})["weight"], "doi": p["doi"], "url": p.get("source", ""), "authors": authors, "n": n, "credit": round(1 / n, 4),
                            "listed": [c["slug"] for c in credit[key]],
                            "insts": sorted({c["inst"] for c in credit[key]})})
     paper_rows.sort(key=lambda x: (-x["year"], x["venue"], x["title"]))
@@ -206,16 +208,19 @@ def main():
     def blank():
         return {"papers": 0, "score": 0.0, "journal": 0, "conference": 0,
                 "recent_papers": 0, "recent_score": 0.0, "five_papers": 0, "five_score": 0.0,
-                "mix_score": {g: [0.0, 0.0, 0.0, 0.0] for g in GROUPS}, "mix_papers": {g: [0, 0, 0, 0] for g in GROUPS}}
+                "mix_score": {g: [0.0, 0.0, 0.0, 0.0] for g in GROUPS}, "mix_papers": {g: [0, 0, 0, 0] for g in GROUPS},
+                "mix_wscore": {g: [0.0, 0.0, 0.0, 0.0] for g in GROUPS}, "wscore": 0.0}
 
     def add(t, pr, share):
         t["papers"] += 1
         t["score"] += share
+        t["wscore"] += share * pr["w"]
         t[pr["kind"]] += 1
         per = period(pr["year"])
         for i, on in enumerate((per["recent"], per["five"], per["ten"], True)):
             if on:
                 t["mix_score"][pr["group"]][i] += share
+                t["mix_wscore"][pr["group"]][i] += share * pr["w"]
                 t["mix_papers"][pr["group"]][i] += 1
         if per["recent"]:
             t["recent_papers"] += 1
@@ -228,7 +233,9 @@ def main():
         for k in ("score", "recent_score", "five_score"):
             t[k] = round(t[k], 4)
         t["mix_score"] = {g: [round(x, 4) for x in v] for g, v in t["mix_score"].items()}
-        t["mix_json"] = json.dumps({"s": t["mix_score"], "p": t["mix_papers"]}, separators=(",", ":"))
+        t["mix_wscore"] = {g: [round(x, 4) for x in v] for g, v in t["mix_wscore"].items()}
+        t["wscore"] = round(t["wscore"], 4)
+        t["mix_json"] = json.dumps({"s": t["mix_score"], "w": t["mix_wscore"], "p": t["mix_papers"]}, separators=(",", ":"))
         return t
 
     stats = {r["slug"]: blank() for r in people}
@@ -274,6 +281,7 @@ def main():
                       for p in sorted(all_posts.get(s, []), key=lambda p: -int(p["from"]))],
             "dblp": [f"https://dblp.org/pid/{x}.html" for x in pids(r["dblp_pids"])],
             "orcid": r["orcid"], "homepage": r["homepage"], "to_confirm": r["to_confirm"],
+            "openreview": (pids(r.get("openreview_ids", "")) or [""])[0],
             "years": {str(y): years[s][y] for y in sorted(years[s])},
             "coauthors": [{"slug": o, "name": by_slug[o]["name"], "papers": n} for o, n in coauthors[s].most_common()],
             **rounded(stats[s])})
@@ -317,7 +325,8 @@ def main():
         venue_rows.append({"slug": k, "stream": st, "name": venue_name(v), "title": v["title"], "kind": v["kind"],
                            "rank": tag(v), "group": "journal" if v["kind"] == "journal" else "astar" if v["core_rank"] == "A*" or (v["csrankings"] and not v["core_rank"]) else "other",
                            "core_rank": v["core_rank"], "csrankings": v["csrankings"],
-                           "sjr_quartile": v["sjr_quartile"],
+                           "sjr_quartile": v["sjr_quartile"], "weight": venue_w.get(st, {}).get("weight"),
+                           "weight_rate": venue_w.get(st, {}).get("rate"), "weight_basis": venue_w.get(st, {}).get("basis", ""),
                            "people": [{"slug": s, "name": by_slug[s]["name"], "papers": n}
                                       for s, n in venue_people[k].most_common()],
                            **rounded(venue_stats[k])})
@@ -326,7 +335,7 @@ def main():
     ranked_out = sorted(((int(v["papers"]), v["stream"], v["title"]) for v in venues.values()
                          if v["counted"] != "yes"), reverse=True)
     meta = {"first_year": FIRST_YEAR, "last_year": LAST_YEAR, "recent_from": RECENT_FROM, "five_from": FIVE_FROM, "ten_from": TEN_FROM,
-            "core_edition": CORE_EDITION, "generated_date": datetime.date.today().isoformat(),
+            "core_edition": CORE_EDITION, "weight_target": weights.TARGET, "peer_rates": peer_means, "generated_date": datetime.date.today().isoformat(),
             "papers": len(paper_rows), "researchers": len([x for x in researchers if x["papers"]]),
             "journals": sum(1 for x in paper_rows if x["kind"] == "journal"),
             "conferences": sum(1 for x in paper_rows if x["kind"] == "conference")}

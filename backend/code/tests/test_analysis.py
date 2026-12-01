@@ -8,6 +8,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from analysis import origin_of, percent
 from build_site_data import rank_of
 from common import SITE_DATA
+from weights import weight_of
 
 
 class Analysis(unittest.TestCase):
@@ -29,6 +30,11 @@ class Analysis(unittest.TestCase):
         self.assertEqual(rank_of("Professor/Professor Emeritus/Research Fellow"), "Emeritus Professor")
         self.assertEqual(rank_of("Researcher"), "Postdoc")
         self.assertEqual(rank_of("unknown (to confirm)"), "Postdoc")
+
+    def test_weight(self):
+        self.assertEqual(weight_of(0.2), 1.0)
+        self.assertEqual(weight_of(0.1), 1.0)
+        self.assertEqual(weight_of(0.4), 0.5)
 
     def test_lab_tables_add_up(self):
         path = SITE_DATA / "institutions.json"

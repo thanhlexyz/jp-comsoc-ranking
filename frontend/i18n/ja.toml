@@ -324,3 +324,24 @@ other = "：対象論文 {{ .P }} 本、掲載研究者の共著者 {{ .D }} 名
 
 [kind]
 other = "種別"
+
+[weighting]
+other = "スコアの重み付け"
+
+[plain]
+other = "重みなし"
+
+[weighted]
+other = "重み付き"
+
+[weight]
+other = "重み"
+
+[acceptance]
+other = "採択率"
+
+[plain_tip]
+other = "CSRankings 方式のスコア：対象論文ごとに 1 / 著者数。"
+
+[weighted_tip]
+other = "各論文の 1/N に発表先の重み min(1, 0.20 / 採択率) を掛けた値（概要参照）。"

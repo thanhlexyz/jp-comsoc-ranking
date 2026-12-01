@@ -226,8 +226,29 @@ agents' files. dblp 10/155 (Takeshi Ikenaga) and 03/954 (Kohei Yamamoto) merge d
   university and institute): dblp institutions of tracked members, their untracked authors since 2024 with 5+
   records at counted venues and one since 2022, kept when KAKEN lists exactly one such person at a tracked
   institution (title from KAKEN); `--add` writes them, others go to `work/grow_institutions.json` for review.
+  Only networking venues count toward the 5 (networking-field CORE conferences, ICC, CSRankings networking areas,
+  counted journals), they must be at least 25% of the person's dblp records, and the KAKEN institution must be the
+  dblp institution where the person was found. Run of 2026-12-01: 72 added (Bourque and Xue removed as outside
+  communications; a second Ohtsuki profile merged); about 550 others need review.
+- **OpenReview status:** after 63 people OpenReview stopped answering this account (searches hang even with a 60 s
+  socket timeout). 12 people have profile ids; rerun `fetch_openreview.py` later (it retries people with no profile).
 
-## TODO
+## Weighted score (2026-12-01)
+
+The maintainer chose acceptance-rate weights (approach 2 of three discussed). `weights.py`: weight =
+min(1, `TARGET` 0.20 / rate). Rates come from `backend/data/csv/venue_rates.csv` (one row per venue-year: submitted,
+accepted, printed rate, `source_kind` official/secondary, `preferred`, source URL and the verbatim quote; collected
+2026-12-01 from programmes, proceedings front matter, Almeroth's UCSB statistics and Berger's csconferences CSV; never
+add a rate from memory). One rate per venue, pooled over its preferred rows from 2015 on (all rows if fewer than two
+from 2015). A venue with no rate takes its peers' mean: same CORE rank in networking (CSRankings venues count as A*;
+A rank, which has no sourced venue, takes the midpoint of the A* and B means). Journals publish no rates: the
+maintainer chose tiers, `FLAGSHIP` (JSAC, TWC, TCOM, ToN, TMC) weigh 1, other Q1 journals the weight of the B mean.
+Each paper carries `w`; `mix_wscore` and `wscore` sit beside the plain figures and the "Plain / Weighted" buttons
+(`.weight-view`) switch the Score columns. Plain stays the default; standing percentages, pies, graphs and labs use
+plain scores. Known limits (in About): rates are per venue, some printed rates mix paper types (VTC includes recent
+results; NOMS/CNSM/NetSoft/IM count full papers only), several venues have only pre-2018 data.
+
+
 
 - **Scan the venues' official sites** to validate dblp and find missing papers (the maintainer's request,
   2026-12-01): accepted lists of the current and coming year (neurips.cc, icml.cc, iclr.cc virtual-site JSON as in

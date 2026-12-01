@@ -5,6 +5,7 @@ import json
 import os
 import re
 import sys
+import socket
 import time
 
 from common import CSV_DIR, RAW, norm, pids, read_csv
@@ -20,6 +21,7 @@ JP = re.compile(r"\.jp$|japan|tokyo|kyoto|osaka|tohoku|keio|waseda|nagoya|kyushu
 def login():
     import openreview
 
+    socket.setdefaulttimeout(60)
     user, pw = os.environ.get("OPENREVIEW_USERNAME"), os.environ.get("OPENREVIEW_PASSWORD")
     if not user or not pw:
         sys.exit("OPENREVIEW_USERNAME and OPENREVIEW_PASSWORD must be set (run under zsh -ic)")
@@ -161,7 +163,7 @@ def main():
         if r["approved"] != "yes" or (a.only and r["slug"] not in a.only):
             continue
         path = OR_RAW / f"{r['slug']}.json"
-        if path.exists() and not a.refresh:
+        if path.exists() and not a.refresh and json.loads(path.read_text()).get("profiles"):
             continue
         try:
             got = fetch(v2, v1, r)

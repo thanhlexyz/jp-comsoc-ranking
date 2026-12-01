@@ -5,9 +5,15 @@
  "five_from": 2022,
  "ten_from": 2017,
  "core_edition": "ICORE2026",
+ "weight_target": 0.2,
+ "peer_rates": {
+  "B": 0.314,
+  "A*": 0.193,
+  "A": 0.254
+ },
  "generated_date": "2026-12-01",
- "papers": 5010,
- "researchers": 268,
- "journals": 1654,
- "conferences": 3356
+ "papers": 6429,
+ "researchers": 336,
+ "journals": 1890,
+ "conferences": 4539
 }

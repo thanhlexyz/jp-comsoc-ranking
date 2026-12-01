@@ -1,7 +1,7 @@
 {{ define "main" -}}
 {{- $r := index (where hugo.Data.researchers "slug" .Params.key) 0 }}
 <p>{{ with $r.lab }}<a href="{{ printf "labs/%s/" . | relLangURL }}">{{ (index (where hugo.Data.labs "slug" .) 0).name }}</a> &middot; {{ end }}{{ with $r.role }}{{ if not (hasPrefix . "unknown") }}{{ . }}, {{ end }}{{ end }}<a href="{{ printf "institutions/%s/" $r.institution | relLangURL }}">{{ $r.institution_name }}</a>.</p>
-<p class="links">{{ with $r.homepage }}<a href="{{ . }}">{{ T "homepage" }}</a> &middot; {{ end }}{{ range $k, $d := $r.dblp }}{{ if $k }} &middot; {{ end }}<a href="{{ $d }}">dblp</a>{{ end }}{{ with $r.orcid }} &middot; <a href="https://orcid.org/{{ . }}">ORCID</a>{{ end }}</p>
+<p class="links">{{ with $r.homepage }}<a href="{{ . }}">{{ T "homepage" }}</a> &middot; {{ end }}{{ range $k, $d := $r.dblp }}{{ if $k }} &middot; {{ end }}<a href="{{ $d }}">dblp</a>{{ end }}{{ with $r.orcid }} &middot; <a href="https://orcid.org/{{ . }}">ORCID</a>{{ end }}{{ with $r.openreview }} &middot; <a href="https://openreview.net/profile?id={{ . }}">OpenReview</a>{{ end }}</p>
 {{- with $r.lab_inferred }}<p class="note">{{ T "lab_inferred" (dict "Why" .) }}</p>{{ end }}
 <p class="rank-line"><strong>{{ T (printf "rank_%s" ($r.rank | default "Postdoc" | urlize)) }}</strong>{{ with $r.origin }} &middot; <span class="note">{{ T "origin_label" }}: {{ T (printf "origin_%s" (lower .)) }}{{ if hasPrefix $r.origin_source "name" }} ({{ T "origin_estimate" }}){{ end }}</span>{{ end }}</p>
 <p>{{ T "person_summary" (dict "Name" $r.name "P" $r.papers "J" $r.journal "C" $r.conference "S" (printf "%.2f" $r.score)) }}</p>
