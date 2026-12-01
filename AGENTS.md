@@ -241,8 +241,14 @@ agents' files. dblp 10/155 (Takeshi Ikenaga) and 03/954 (Kohei Yamamoto) merge d
 
 ## Git and publishing
 
-- Not a git repository yet. When it becomes one: commit only when the maintainer asks, as
-  `thanhlexyz <thanhlexyz@users.noreply.github.com>` with a UTC date (`TZ=UTC git commit ...`), ending with the
-  attribution trailer your harness gives. Publish only when the maintainer says so in the current request.
-- `local = true` in `hugo.toml` (noindex, shows `to_confirm`). Names are of real colleagues: no public build until
-  the maintainer says so.
+- Repository: `github.com/thanhlexyz/jp-comsoc-ranking` (public); live site <https://thanhlexyz.github.io/jp-comsoc-ranking/>.
+- Commit only when the maintainer asks ("ship" means commit, push and publish), as
+  `thanhlexyz <thanhlexyz@users.noreply.github.com>` (repo-local config) with a UTC date (`TZ=UTC git commit ...`),
+  ending with the attribution trailer your harness gives. Publish only when the maintainer says so in the current
+  request.
+- `make publish` builds with `frontend/publish.toml` (`local = false`: indexable, hides `to_confirm` and local notes,
+  base path `/jp-comsoc-ranking/`) and force-pushes the built site to the `gh-pages` branch (GitHub Pages, deploy from
+  a branch), then asks Pages to build. It does not rebuild the data or push `main`: do both first. Embedded SVG charts
+  go through `partials/svg.html`, which prefixes their root links with the base path.
+- The Nationalities tab is public (the maintainer's decision, 2026-12-01), with its "estimate from the name" caveat.
+- The repository is public: no private files, local paths, e-mails or credentials in commits.
