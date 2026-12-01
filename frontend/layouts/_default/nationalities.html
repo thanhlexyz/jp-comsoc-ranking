@@ -10,7 +10,7 @@
 	</tbody>
 </table>
 </section>
-<figure class="pie-block">{{ $a.origin_pie | safeHTML }}</figure>
+<figure class="pie-block">{{ partial "svg.html" $a.origin_pie }}</figure>
 <p class="graph-view origin-view" role="group" aria-label="Country of origin" data-for="researchers"><button type="button" data-o="" aria-pressed="true">All</button>{{ range $a.origins }}<button type="button" data-o="{{ .origin }}" aria-pressed="false">{{ .origin }}</button>{{ end }}</p>
 {{ partial "researcher-table.html" (dict "id" "researchers" "rows" (where hugo.Data.researchers "papers" "gt" 0)) }}
 {{- end }}

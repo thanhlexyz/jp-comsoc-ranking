@@ -19,6 +19,21 @@ build:
 	rm -rf frontend/public
 	cd frontend && hugo
 
+PAGES_REPO ?= thanhlexyz/jp-comsoc-ranking
+PAGES_REMOTE ?= $(shell git remote get-url origin)
+GIT_NAME := $(shell git config user.name)
+GIT_EMAIL := $(shell git config user.email)
+
+publish:
+	rm -rf frontend/public
+	cd frontend && hugo --config hugo.toml,publish.toml
+	touch frontend/public/.nojekyll
+	cd frontend/public && git init -q -b gh-pages && git add -A \
+		&& TZ=UTC git -c user.name="$(GIT_NAME)" -c user.email="$(GIT_EMAIL)" commit -q -m "site of $$(date -u +%F)" \
+		&& git push -f $(PAGES_REMOTE) gh-pages
+	rm -rf frontend/public/.git
+	-gh api -X POST repos/$(PAGES_REPO)/pages/builds --jq .status
+
 test:
 	cd backend/code && $(PYTHON) -m unittest discover -s tests
 

@@ -1,0 +1,1 @@
+{{- replace . "href=\"/" (printf "href=\"%s" (relURL "")) | safeHTML -}}
