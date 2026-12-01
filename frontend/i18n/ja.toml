@@ -345,3 +345,24 @@ other = "CSRankings 方式のスコア：対象論文ごとに 1 / 著者数。"
 
 [weighted_tip]
 other = "各論文の 1/N に発表先の重み min(1, 0.20 / 採択率) を掛けた値（概要参照）。"
+
+[moved_up]
+other = "重みなしより {n} 位上昇"
+
+[moved_down]
+other = "重みなしより {n} 位下降"
+
+[moved_up_one]
+other = "重みなしより 1 位上昇"
+
+[moved_down_one]
+other = "重みなしより 1 位下降"
+
+[show_more]
+other = "この表示で対象論文のない {n} 件を表示"
+
+[hide_more]
+other = "対象論文のない {n} 件を隠す"
+
+[pages]
+other = "ページ"

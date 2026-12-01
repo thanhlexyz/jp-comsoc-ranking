@@ -173246,7 +173246,7 @@
    },
    {
     "name": "Iwao Hosako",
-    "slug": ""
+    "slug": "iwao-hosako"
    },
    {
     "name": "Tetsuya Kawanishi",
@@ -173262,7 +173262,8 @@
   "listed": [
    "atsushi-kanno",
    "pham-tien-dat",
-   "tetsuya-kawanishi"
+   "tetsuya-kawanishi",
+   "iwao-hosako"
   ],
   "insts": [
    "nict",
@@ -180965,7 +180966,7 @@
    },
    {
     "name": "Iwao Hosako",
-    "slug": ""
+    "slug": "iwao-hosako"
    },
    {
     "name": "Tetsuya Kawanishi",
@@ -180988,7 +180989,8 @@
    "yuki-yoshida",
    "tetsuya-kawanishi",
    "ken-ichi-kitayama",
-   "isao-morohashi"
+   "isao-morohashi",
+   "iwao-hosako"
   ],
   "insts": [
    "nict",
@@ -215564,7 +215566,7 @@
    },
    {
     "name": "Keren Li",
-    "slug": ""
+    "slug": "keren-li"
    },
    {
     "name": "Jing Gao",
@@ -215578,10 +215580,12 @@
   "n": 4,
   "credit": 0.25,
   "listed": [
+   "keren-li",
    "hiroshi-harada"
   ],
   "insts": [
-   "kyoto"
+   "kyoto",
+   "nict"
   ]
  },
  {
@@ -266182,72 +266186,6 @@
   ],
   "insts": [
    "nanzan-university"
-  ]
- },
- {
-  "key": "journals/jsac/HiraoMN86",
-  "title": "High-Reliability Semiconductor Lasers for Optical Communications",
-  "year": 1986,
-  "kind": "journal",
-  "venue": "IEEE Journal of Selected Areas in Communications",
-  "venue_slug": "journals-jsac",
-  "rank": "Q1",
-  "group": "journal",
-  "w": 1.0,
-  "doi": "10.1109/jsac.1986.1146488",
-  "url": "",
-  "authors": [
-   {
-    "name": "Motohisa Hirao",
-    "slug": ""
-   },
-   {
-    "name": "Ken'Ichi Mizuishi",
-    "slug": ""
-   },
-   {
-    "name": "Michiharu Nakamura",
-    "slug": "michiharu-nakamura"
-   }
-  ],
-  "n": 3,
-  "credit": 0.3333,
-  "listed": [
-   "michiharu-nakamura"
-  ],
-  "insts": [
-   "nict"
-  ]
- },
- {
-  "key": "journals/jsac/NakamuraO86",
-  "title": "Optoelectronic Integration and Its Impact on System Application",
-  "year": 1986,
-  "kind": "journal",
-  "venue": "IEEE Journal of Selected Areas in Communications",
-  "venue_slug": "journals-jsac",
-  "rank": "Q1",
-  "group": "journal",
-  "w": 1.0,
-  "doi": "10.1109/jsac.1986.1146486",
-  "url": "",
-  "authors": [
-   {
-    "name": "Michiharu Nakamura",
-    "slug": "michiharu-nakamura"
-   },
-   {
-    "name": "Takeshi Ozeki",
-    "slug": ""
-   }
-  ],
-  "n": 2,
-  "credit": 0.5,
-  "listed": [
-   "michiharu-nakamura"
-  ],
-  "insts": [
-   "nict"
   ]
  },
  {

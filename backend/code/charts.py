@@ -59,7 +59,8 @@ def stacked_columns(label, years, series, tip_word="papers", plot_h=180):
         if totals[k]:
             y = base - totals[k] / top_value * plot_h
             out.append(f'<text class="value" x="{cx:.1f}" y="{y - 5:.1f}" text-anchor="middle">{totals[k]}</text>')
-        out.append(f'<text x="{cx:.1f}" y="{base + 17}" text-anchor="middle">{year}</text>')
+        if len(years) <= 16 or year % 5 == 0 or (k == len(years) - 1 and year % 5 >= 3):
+            out.append(f'<text x="{cx:.1f}" y="{base + 17}" text-anchor="middle">{year}</text>')
     out.append("</svg>")
     return "".join(out)
 

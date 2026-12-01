@@ -1,7 +1,7 @@
 {{- $c := .c }}{{ if $c }}
 <div class="charts">
 {{- range $cap := (slice "years" "labs" "members" "partners") }}{{ with index $c $cap }}
-<figure><figcaption>{{ T (printf "chart_%s" $cap) }}</figcaption>{{ partial "svg.html" . }}</figure>{{ end }}{{ end }}
+<figure{{ if eq $cap "members" }} data-pie-for="members" data-pie-by="row"{{ else if eq $cap "labs" }} data-pie-for="members" data-pie-by="lab"{{ end }} data-other="{{ T "origin_other" }}" data-nolab="{{ T "no_lab" }}" data-unit="{{ T "score" }}"><figcaption>{{ T (printf "chart_%s" $cap) }}</figcaption>{{ partial "svg.html" . }}</figure>{{ end }}{{ end }}
 </div>
 <p class="chart-note">{{ T "chart_note" }}</p>
 {{- end }}

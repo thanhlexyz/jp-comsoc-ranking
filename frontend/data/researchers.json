@@ -252,7 +252,7 @@
     "other": 1
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "nei-kato",
@@ -467,7 +467,7 @@
     "other": 2
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "fumiyuki-adachi",
@@ -666,7 +666,7 @@
     "other": 1
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "hiroshi-harada",
@@ -819,6 +819,11 @@
     "papers": 3
    },
    {
+    "slug": "keren-li",
+    "name": "Keren Li",
+    "papers": 2
+   },
+   {
     "slug": "jun-ichi-takada",
     "name": "Jun-ichi Takada",
     "papers": 2
@@ -851,11 +856,6 @@
    {
     "slug": "ou-zhao",
     "name": "Ou Zhao",
-    "papers": 1
-   },
-   {
-    "slug": "keren-li",
-    "name": "Keren Li",
     "papers": 1
    },
    {
@@ -955,7 +955,7 @@
     "other": 1
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "eiji-oki",
@@ -1166,7 +1166,7 @@
     "other": 3
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "yusheng-ji",
@@ -1505,7 +1505,7 @@
     "other": 2
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "mianxiong-dong",
@@ -1698,7 +1698,7 @@
     "other": 9
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "masayuki-murata",
@@ -1955,7 +1955,7 @@
     "other": 4
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "yukitoshi-sanada",
@@ -2106,7 +2106,7 @@
     "other": 2
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "kenichi-higuchi",
@@ -2263,7 +2263,7 @@
     "other": 3
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "noriaki-kamiyama",
@@ -2453,7 +2453,7 @@
     "other": 4
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "akihiro-nakao",
@@ -2641,7 +2641,7 @@
   "pct": {
    "recent": {
     "all": 2,
-    "journal": 12,
+    "journal": 11,
     "astar": null,
     "other": 1
    },
@@ -2652,7 +2652,7 @@
     "other": 3
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "kaoru-ota",
@@ -2814,7 +2814,7 @@
     "other": 16
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "celimuge-wu",
@@ -3018,7 +3018,7 @@
     "other": 6
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "shigeru-shimamoto",
@@ -3189,7 +3189,7 @@
     "other": 3
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "hai-lin",
@@ -3351,7 +3351,7 @@
     "other": 6
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "zhi-liu",
@@ -3593,7 +3593,7 @@
     "other": 9
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "ruidong-li",
@@ -3783,7 +3783,7 @@
     "other": 9
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "keping-yu",
@@ -3922,7 +3922,7 @@
     "other": 19
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "takeo-fujii",
@@ -4114,7 +4114,7 @@
     "other": 4
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "koji-ishibashi",
@@ -4293,7 +4293,7 @@
     "other": 7
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "koji-yamamoto",
@@ -4466,7 +4466,7 @@
     "other": 5
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "hiroki-nishiyama",
@@ -4647,7 +4647,7 @@
     "other": 8
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "yuichi-kawamoto",
@@ -4823,7 +4823,7 @@
     "other": 12
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "kensuke-fukuda",
@@ -5024,12 +5024,12 @@
    },
    "total": {
     "all": 8,
-    "journal": 23,
+    "journal": 22,
     "astar": 3,
     "other": 5
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "hiroshi-saito",
@@ -5194,7 +5194,7 @@
     "other": 17
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "kei-sakaguchi",
@@ -5398,7 +5398,7 @@
     "other": 5
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "kazuhiko-fukawa",
@@ -5540,7 +5540,7 @@
     "other": 6
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "kazuki-maruta",
@@ -5769,7 +5769,7 @@
   "pct": {
    "recent": {
     "all": 4,
-    "journal": 12,
+    "journal": 11,
     "astar": null,
     "other": 2
    },
@@ -5780,7 +5780,7 @@
     "other": 7
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "norio-shiratori",
@@ -5958,7 +5958,7 @@
     "other": 8
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "anh-t-pham",
@@ -6141,7 +6141,7 @@
     "other": 14
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "takaya-yamazato",
@@ -6324,7 +6324,7 @@
     "other": 6
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "megumi-kaneko",
@@ -6488,10 +6488,10 @@
     "all": 10,
     "journal": 6,
     "astar": null,
-    "other": 12
+    "other": 11
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "kenjiro-taura",
@@ -6648,7 +6648,7 @@
     "other": 7
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "fumihide-kojima",
@@ -6953,7 +6953,7 @@
     "other": 8
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "kohei-shiomoto",
@@ -7176,7 +7176,7 @@
     "other": 12
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "hitoshi-asaeda",
@@ -7371,19 +7371,19 @@
   "origin_source": "name (estimate)",
   "pct": {
    "recent": {
-    "all": 12,
+    "all": 11,
     "journal": null,
     "astar": 2,
     "other": 10
    },
    "total": {
-    "all": 12,
+    "all": 11,
     "journal": 19,
     "astar": 8,
     "other": 10
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "takayuki-nishio",
@@ -7579,7 +7579,7 @@
     "other": 9
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "mondher-bouazizi",
@@ -7739,7 +7739,7 @@
     "other": 11
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "shigeo-shioda",
@@ -7908,7 +7908,7 @@
     "other": 10
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "tutomu-murase",
@@ -8116,7 +8116,7 @@
   "pct": {
    "recent": {
     "all": 19,
-    "journal": 12,
+    "journal": 11,
     "astar": null,
     "other": 25
    },
@@ -8127,7 +8127,7 @@
     "other": 12
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "keiichi-mizutani",
@@ -8338,7 +8338,7 @@
     "other": 11
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "hiroyuki-morikawa",
@@ -8492,12 +8492,12 @@
    },
    "total": {
     "all": 13,
-    "journal": 34,
+    "journal": 33,
     "astar": null,
     "other": 10
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "jiro-katto",
@@ -8671,7 +8671,7 @@
     "other": 11
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "suhua-tang",
@@ -8828,7 +8828,7 @@
     "other": 17
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "hiroaki-harai",
@@ -9075,7 +9075,7 @@
     "other": 15
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "satoshi-denno",
@@ -9227,7 +9227,7 @@
     "other": 13
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "kenta-umebayashi",
@@ -9382,7 +9382,7 @@
     "other": 13
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "xiaoyan-wang",
@@ -9564,7 +9564,7 @@
     "other": 15
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "daisuke-hisano",
@@ -9726,7 +9726,7 @@
     "other": 16
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "ved-p-kafle",
@@ -9899,7 +9899,7 @@
     "other": 14
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "kazuo-mori",
@@ -10057,7 +10057,7 @@
     "other": 13
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "naoaki-yamanaka",
@@ -10234,7 +10234,7 @@
   "pct": {
    "recent": {
     "all": 58,
-    "journal": 31,
+    "journal": 30,
     "astar": null,
     "other": null
    },
@@ -10245,7 +10245,7 @@
     "other": 27
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "ryoichi-shinkuma",
@@ -10407,12 +10407,12 @@
    },
    "total": {
     "all": 17,
-    "journal": 46,
+    "journal": 45,
     "astar": null,
     "other": 14
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "go-hasegawa",
@@ -10625,7 +10625,7 @@
   "pct": {
    "recent": {
     "all": 12,
-    "journal": 12,
+    "journal": 11,
     "astar": 4,
     "other": 17
    },
@@ -10636,7 +10636,7 @@
     "other": 19
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "hiroshi-shigeno",
@@ -10778,7 +10778,7 @@
     "other": 14
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "zhenni-pan",
@@ -10928,12 +10928,12 @@
    },
    "total": {
     "all": 17,
-    "journal": 46,
+    "journal": 45,
     "astar": null,
     "other": 15
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "kaoru-sezaki",
@@ -11097,7 +11097,7 @@
     "all": 32,
     "journal": 14,
     "astar": null,
-    "other": 45
+    "other": 44
    },
    "total": {
     "all": 18,
@@ -11106,7 +11106,7 @@
     "other": 18
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "takeo-ohgane",
@@ -11256,7 +11256,7 @@
     "other": 16
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "manabu-tsukada",
@@ -11474,7 +11474,7 @@
     "other": 23
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "takeshi-matsumura",
@@ -11756,7 +11756,7 @@
   "pct": {
    "recent": {
     "all": 8,
-    "journal": 31,
+    "journal": 30,
     "astar": null,
     "other": 4
    },
@@ -11767,7 +11767,7 @@
     "other": 17
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "jun-ichi-takada",
@@ -11953,7 +11953,7 @@
     "other": 19
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "yusuke-hirota",
@@ -12121,12 +12121,12 @@
    },
    "total": {
     "all": 19,
-    "journal": 12,
+    "journal": 11,
     "astar": 1,
     "other": 37
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "shusuke-narieda",
@@ -12261,13 +12261,13 @@
     "other": 5
    },
    "total": {
-    "all": 20,
+    "all": 19,
     "journal": 35,
     "astar": null,
     "other": 18
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "michihiro-koibuchi",
@@ -12488,7 +12488,7 @@
     "other": 20
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "yi-han-chiang",
@@ -12648,7 +12648,7 @@
     "other": 24
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "takehiro-sato",
@@ -12811,10 +12811,10 @@
     "all": 20,
     "journal": 8,
     "astar": null,
-    "other": 31
+    "other": 30
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "hidenori-nakazato",
@@ -12975,7 +12975,7 @@
     "other": 18
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "tetsuya-takine",
@@ -13140,7 +13140,7 @@
     "other": 35
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "kenichi-takizawa",
@@ -13359,12 +13359,12 @@
    },
    "total": {
     "all": 21,
-    "journal": 74,
+    "journal": 73,
     "astar": null,
     "other": 17
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "mikio-hasegawa",
@@ -13611,12 +13611,12 @@
    },
    "total": {
     "all": 22,
-    "journal": 39,
+    "journal": 38,
     "astar": null,
     "other": 20
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "masahiro-umehira",
@@ -13816,7 +13816,7 @@
     "other": 21
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "ryu-miura",
@@ -14012,7 +14012,7 @@
     "other": 22
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "kien-nguyen",
@@ -14209,13 +14209,13 @@
     "other": null
    },
    "total": {
-    "all": 23,
+    "all": 22,
     "journal": 17,
     "astar": null,
     "other": 25
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "jia-liu",
@@ -14364,7 +14364,7 @@
     "other": 41
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "toshihiko-nishimura",
@@ -14511,12 +14511,12 @@
    },
    "total": {
     "all": 23,
-    "journal": 53,
+    "journal": 52,
     "astar": null,
-    "other": 20
+    "other": 19
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "susumu-ishihara",
@@ -14710,7 +14710,7 @@
     "other": 22
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "satoshi-ohzahata",
@@ -14858,12 +14858,12 @@
    },
    "total": {
     "all": 24,
-    "journal": 41,
+    "journal": 40,
     "astar": null,
     "other": 21
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "thanh-v-pham",
@@ -15049,17 +15049,17 @@
     "other": 33
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "kentaro-ishizu",
   "name": "Kentaro Ishizu",
-  "lab": "nict-wsl",
-  "lab_inferred": "121 shared dblp records",
+  "lab": "nict-b5g",
+  "lab_inferred": "",
   "institution": "nict",
   "institution_name": "National Institute of Information and Communications Technology",
   "institution_short": "NICT",
-  "role": "unknown (to confirm)",
+  "role": "Director, Beyond 5G Design Initiative",
   "rank": "Postdoc",
   "iclr": {},
   "posts": [
@@ -15068,9 +15068,9 @@
     "key": "nict",
     "from": "2024",
     "to": "",
-    "role": "unknown (to confirm)",
+    "role": "Director, Beyond 5G Design Initiative",
     "counted": true,
-    "source": "dblp signature affiliation National Institute of Information and Communications Technology (NICT) (2026)"
+    "source": "dblp signature affiliation National Institute of Information and Communications Technology (NICT) (2026); https://beyond5g.nict.go.jp/en/aboutb5g/index.html"
    }
   ],
   "dblp": [
@@ -15259,7 +15259,7 @@
     "other": 25
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "hiroshi-esaki",
@@ -15450,7 +15450,7 @@
     "other": 26
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "toshio-endo",
@@ -15593,7 +15593,7 @@
     "other": 21
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "xun-shao",
@@ -15788,7 +15788,7 @@
     "other": 28
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "osamu-takyu",
@@ -15946,7 +15946,7 @@
     "other": 23
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "naoki-wakamiya",
@@ -16130,7 +16130,7 @@
     "other": 24
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "takahiko-saba",
@@ -16263,7 +16263,7 @@
     "other": 20
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "kazuya-sakai",
@@ -16398,7 +16398,7 @@
     "other": 46
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "tomoaki-yoshida",
@@ -16543,7 +16543,7 @@
     "other": 44
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "shin-ichi-arakawa",
@@ -16733,7 +16733,7 @@
     "other": 31
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "qianqian-pan",
@@ -16874,7 +16874,7 @@
     "other": 38
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "fumiaki-maehara",
@@ -17007,12 +17007,12 @@
    },
    "total": {
     "all": 28,
-    "journal": 68,
+    "journal": 67,
     "astar": null,
     "other": 22
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "masato-oguchi",
@@ -17163,10 +17163,10 @@
     "all": 28,
     "journal": null,
     "astar": 12,
-    "other": 23
+    "other": 22
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "gia-khanh-tran",
@@ -17339,7 +17339,7 @@
     "other": 23
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "ken-ichi-kitayama",
@@ -17434,6 +17434,11 @@
     "papers": 1
    },
    {
+    "slug": "iwao-hosako",
+    "name": "Iwao Hosako",
+    "papers": 1
+   },
+   {
     "slug": "satoshi-shimizu",
     "name": "Satoshi Shimizu",
     "papers": 1
@@ -17525,7 +17530,7 @@
     "other": 55
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "takeshi-hirai",
@@ -17690,7 +17695,7 @@
     "other": 24
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "hiroaki-hashida",
@@ -17824,10 +17829,10 @@
     "all": 29,
     "journal": 9,
     "astar": null,
-    "other": 42
+    "other": 41
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "aohan-li",
@@ -17989,7 +17994,7 @@
     "other": 37
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "kentaroh-toyoda",
@@ -18136,7 +18141,7 @@
     "other": 25
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "jin-nakazato",
@@ -18384,7 +18389,7 @@
     "other": 26
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "yozo-shoji",
@@ -18599,7 +18604,7 @@
     "other": 30
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "katsuya-suto",
@@ -18767,13 +18772,13 @@
     "other": 16
    },
    "total": {
-    "all": 31,
+    "all": 30,
     "journal": 24,
     "astar": null,
     "other": 29
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "yusuke-koda",
@@ -18964,7 +18969,7 @@
     "other": 26
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "chang-jun-ahn",
@@ -19113,7 +19118,7 @@
     "other": 32
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "yuki-koizumi",
@@ -19277,7 +19282,7 @@
     "other": 32
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "takahiro-matsuda",
@@ -19441,7 +19446,7 @@
     "other": 28
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "masugi-inoue",
@@ -19619,7 +19624,7 @@
     "other": 25
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "osamu-akashi",
@@ -19780,12 +19785,12 @@
    },
    "total": {
     "all": 32,
-    "journal": 40,
+    "journal": 39,
     "astar": 19,
     "other": 28
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "koya-sato",
@@ -19930,7 +19935,7 @@
     "other": 38
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "satoru-okamoto",
@@ -20084,7 +20089,7 @@
   "pct": {
    "recent": {
     "all": 58,
-    "journal": 31,
+    "journal": 30,
     "astar": null,
     "other": null
    },
@@ -20095,7 +20100,7 @@
     "other": 45
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "tadahiro-wada",
@@ -20239,7 +20244,7 @@
     "other": 27
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "masahiko-jinno",
@@ -20376,13 +20381,13 @@
     "other": null
    },
    "total": {
-    "all": 34,
+    "all": 33,
     "journal": 9,
     "astar": null,
     "other": 57
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "tiago-koketsu-rodrigues",
@@ -20533,10 +20538,10 @@
     "all": 34,
     "journal": 12,
     "astar": null,
-    "other": 47
+    "other": 46
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "kiyoshi-kobayashi",
@@ -20681,7 +20686,7 @@
     "other": 34
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "osamu-tatebe",
@@ -20811,12 +20816,12 @@
    },
    "total": {
     "all": 34,
-    "journal": 50,
+    "journal": 49,
     "astar": 19,
     "other": 28
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "hiroki-matsutani",
@@ -20986,7 +20991,7 @@
     "other": 32
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "yoshiaki-inoue",
@@ -21139,7 +21144,7 @@
     "other": 42
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "suguru-kameda",
@@ -21292,12 +21297,12 @@
    },
    "total": {
     "all": 35,
-    "journal": 50,
+    "journal": 49,
     "astar": null,
     "other": 29
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "jiang-liu",
@@ -21448,7 +21453,7 @@
     "other": 31
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "bo-qian",
@@ -21632,7 +21637,7 @@
     "other": 59
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "takaya-miyazawa",
@@ -21801,12 +21806,12 @@
    },
    "total": {
     "all": 36,
-    "journal": 53,
+    "journal": 52,
     "astar": null,
     "other": 29
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "koji-hashimoto",
@@ -21937,13 +21942,13 @@
     "other": null
    },
    "total": {
-    "all": 37,
+    "all": 36,
     "journal": null,
     "astar": null,
     "other": 27
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "shun-kojima",
@@ -22100,7 +22105,7 @@
     "other": 52
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "kazuhisa-matsuzono",
@@ -22273,7 +22278,7 @@
     "other": 30
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "huan-bang-li",
@@ -22459,7 +22464,7 @@
   "pct": {
    "recent": {
     "all": 24,
-    "journal": 31,
+    "journal": 30,
     "astar": null,
     "other": 17
    },
@@ -22470,7 +22475,7 @@
     "other": 31
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "yongbing-zhang",
@@ -22618,7 +22623,7 @@
     "other": 41
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "daisuke-umehara",
@@ -22753,7 +22758,7 @@
   "pct": {
    "recent": {
     "all": 27,
-    "journal": 12,
+    "journal": 11,
     "astar": null,
     "other": null
    },
@@ -22761,10 +22766,10 @@
     "all": 38,
     "journal": 41,
     "astar": null,
-    "other": 34
+    "other": 33
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "pedro-martinez-julia",
@@ -22910,7 +22915,7 @@
     "other": 35
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "kazuya-tsukamoto",
@@ -23049,13 +23054,13 @@
     "other": 10
    },
    "total": {
-    "all": 39,
-    "journal": 48,
+    "all": 38,
+    "journal": 47,
     "astar": 15,
     "other": 36
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "koji-kamakura",
@@ -23201,7 +23206,7 @@
     "other": 30
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "yuuichi-teranishi",
@@ -23369,7 +23374,7 @@
     "other": 39
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "yuko-hara",
@@ -23515,12 +23520,12 @@
    },
    "total": {
     "all": 39,
-    "journal": 31,
+    "journal": 30,
     "astar": null,
     "other": 40
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "gabriel-villardi",
@@ -23689,7 +23694,7 @@
     "other": 55
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "tao-yu",
@@ -23838,7 +23843,7 @@
     "other": 33
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "daichi-fujiki",
@@ -23980,10 +23985,10 @@
     "all": 40,
     "journal": null,
     "astar": 1,
-    "other": 75
+    "other": 74
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "shigeo-urushidani",
@@ -24152,7 +24157,7 @@
     "other": 49
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "motoharu-matsuura",
@@ -24286,7 +24291,7 @@
     "other": 39
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "mineo-takai",
@@ -24452,7 +24457,7 @@
     "other": 35
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "hiroyuki-otsuka",
@@ -24577,13 +24582,13 @@
     "other": null
    },
    "total": {
-    "all": 42,
+    "all": 41,
     "journal": null,
     "astar": null,
     "other": 33
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "takashi-kurimoto",
@@ -24759,10 +24764,10 @@
     "all": 42,
     "journal": 27,
     "astar": null,
-    "other": 45
+    "other": 44
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "naoki-kita",
@@ -24909,7 +24914,7 @@
     "other": 37
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "kenji-kanai",
@@ -25076,12 +25081,12 @@
    },
    "total": {
     "all": 42,
-    "journal": 57,
+    "journal": 56,
     "astar": null,
     "other": 36
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "homare-murakami",
@@ -25328,7 +25333,7 @@
     "other": 34
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "truong-thao-nguyen",
@@ -25476,12 +25481,12 @@
    },
    "total": {
     "all": 43,
-    "journal": 56,
+    "journal": 55,
     "astar": 7,
     "other": 43
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "kenji-leibnitz",
@@ -25648,7 +25653,7 @@
     "other": 40
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "hideya-ochiai",
@@ -25785,7 +25790,7 @@
     "other": 44
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "shigenobu-sasaki",
@@ -25932,12 +25937,12 @@
    },
    "total": {
     "all": 44,
-    "journal": 59,
+    "journal": 58,
     "astar": null,
-    "other": 37
+    "other": 36
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "kazutoshi-yoshii",
@@ -26074,7 +26079,7 @@
     "other": 34
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "hiroo-sekiya",
@@ -26222,13 +26227,13 @@
     "other": null
    },
    "total": {
-    "all": 45,
+    "all": 44,
     "journal": 22,
     "astar": null,
     "other": 51
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "changwoo-pyo",
@@ -26404,7 +26409,7 @@
     "other": 40
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "hirokazu-sawada",
@@ -26647,7 +26652,7 @@
   "pct": {
    "recent": {
     "all": 25,
-    "journal": 31,
+    "journal": 30,
     "astar": null,
     "other": 21
    },
@@ -26655,10 +26660,10 @@
     "all": 45,
     "journal": 49,
     "astar": null,
-    "other": 39
+    "other": 38
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "masayuki-kurosaki",
@@ -26787,7 +26792,7 @@
     "other": 36
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "takahiro-hirofuchi",
@@ -26919,7 +26924,7 @@
     "other": 38
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "akio-kawabata",
@@ -27049,10 +27054,10 @@
     "all": 46,
     "journal": 29,
     "astar": null,
-    "other": 48
+    "other": 47
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "truong-cong-thang",
@@ -27207,7 +27212,7 @@
     "other": 57
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "junji-takemasa",
@@ -27335,13 +27340,13 @@
     "other": 36
    },
    "total": {
-    "all": 47,
-    "journal": 44,
+    "all": 46,
+    "journal": 43,
     "astar": 9,
     "other": 50
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "kosuke-sanada",
@@ -27496,7 +27501,7 @@
     "other": 39
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "shen-qian",
@@ -27627,11 +27632,11 @@
    "total": {
     "all": 47,
     "journal": 31,
-    "astar": 23,
+    "astar": 22,
     "other": 52
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "minseok-kim",
@@ -27772,13 +27777,13 @@
     "other": 36
    },
    "total": {
-    "all": 48,
+    "all": 47,
     "journal": 45,
     "astar": null,
     "other": 42
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "nobuyoshi-komuro",
@@ -27924,12 +27929,12 @@
    },
    "total": {
     "all": 48,
-    "journal": 68,
+    "journal": 67,
     "astar": null,
     "other": 41
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "hoang-d-le",
@@ -28091,7 +28096,7 @@
     "other": 55
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "phuc-v-trinh",
@@ -28265,7 +28270,7 @@
     "other": 49
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "tsutomu-yoshinaga",
@@ -28426,12 +28431,12 @@
    },
    "total": {
     "all": 49,
-    "journal": 45,
+    "journal": 44,
     "astar": 19,
     "other": 46
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "norisato-suga",
@@ -28563,12 +28568,12 @@
    },
    "total": {
     "all": 49,
-    "journal": 50,
+    "journal": 49,
     "astar": null,
     "other": 43
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "daichi-kominami",
@@ -28720,12 +28725,12 @@
    },
    "total": {
     "all": 49,
-    "journal": 56,
+    "journal": 55,
     "astar": null,
     "other": 43
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "naoto-miyoshi",
@@ -28846,13 +28851,13 @@
     "other": null
    },
    "total": {
-    "all": 50,
-    "journal": 46,
+    "all": 49,
+    "journal": 45,
     "astar": 17,
     "other": 48
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "satoru-kobayashi",
@@ -29008,12 +29013,12 @@
    },
    "total": {
     "all": 50,
-    "journal": 53,
+    "journal": 52,
     "astar": null,
     "other": 44
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "kentaro-saito",
@@ -29187,12 +29192,12 @@
    },
    "total": {
     "all": 50,
-    "journal": 53,
+    "journal": 52,
     "astar": null,
     "other": 45
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "ehsan-javanmardi",
@@ -29362,7 +29367,7 @@
     "other": 58
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "chedlia-ben-naila",
@@ -29500,155 +29505,7 @@
     "other": 42
    }
   },
-  "pct_n": 336
- },
- {
-  "slug": "michiharu-nakamura",
-  "name": "Michiharu Nakamura",
-  "lab": "nict-wsl",
-  "lab_inferred": "",
-  "institution": "nict",
-  "institution_name": "National Institute of Information and Communications Technology",
-  "institution_short": "NICT",
-  "role": "Researcher",
-  "rank": "Postdoc",
-  "iclr": {
-   "profile": ""
-  },
-  "posts": [
-   {
-    "institution": "National Institute of Information and Communications Technology",
-    "key": "nict",
-    "from": "2022",
-    "to": "",
-    "role": "Researcher",
-    "counted": true,
-    "source": "posts from dblp signature affiliations (NICT 2022-2024)"
-   },
-   {
-    "institution": "Fujitsu",
-    "key": "fujitsu",
-    "from": "2006",
-    "to": "2021",
-    "role": "unknown",
-    "counted": false,
-    "source": "posts from dblp signature affiliations (Fujitsu 2006-2021)"
-   }
-  ],
-  "dblp": [
-   "https://dblp.org/pid/66/134.html"
-  ],
-  "orcid": "",
-  "homepage": "",
-  "to_confirm": "start year at NICT; role at Kyoto University/KCGI 2021-2022",
-  "openreview": "",
-  "years": {
-   "1986": 2,
-   "2006": 1,
-   "2011": 1,
-   "2012": 1,
-   "2013": 1,
-   "2024": 1
-  },
-  "coauthors": [
-   {
-    "slug": "takeshi-matsumura",
-    "name": "Takeshi Matsumura",
-    "papers": 1
-   },
-   {
-    "slug": "hirokazu-sawada",
-    "name": "Hirokazu Sawada",
-    "papers": 1
-   }
-  ],
-  "papers": 7,
-  "score": 3.1666,
-  "journal": 2,
-  "conference": 5,
-  "recent_papers": 0,
-  "recent_score": 0.0,
-  "five_papers": 1,
-  "five_score": 0.3333,
-  "mix_score": {
-   "journal": [
-    0.0,
-    0.0,
-    0.0,
-    0.8333
-   ],
-   "astar": [
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "other": [
-    0.0,
-    0.3333,
-    0.3333,
-    2.3333
-   ]
-  },
-  "mix_papers": {
-   "journal": [
-    0,
-    0,
-    0,
-    2
-   ],
-   "astar": [
-    0,
-    0,
-    0,
-    0
-   ],
-   "other": [
-    0,
-    1,
-    1,
-    5
-   ]
-  },
-  "mix_wscore": {
-   "journal": [
-    0.0,
-    0.0,
-    0.0,
-    0.8333
-   ],
-   "astar": [
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "other": [
-    0.0,
-    0.1423,
-    0.1423,
-    0.8968
-   ]
-  },
-  "wscore": 1.7301,
-  "mix_json": "{\"s\":{\"journal\":[0.0,0.0,0.0,0.8333],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,0.3333,0.3333,2.3333]},\"w\":{\"journal\":[0.0,0.0,0.0,0.8333],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,0.1423,0.1423,0.8968]},\"p\":{\"journal\":[0,0,0,2],\"astar\":[0,0,0,0],\"other\":[0,1,1,5]}}",
-  "origin": "Japan",
-  "origin_source": "name (estimate)",
-  "pct": {
-   "recent": {
-    "all": null,
-    "journal": null,
-    "astar": null,
-    "other": null
-   },
-   "total": {
-    "all": 51,
-    "journal": 39,
-    "astar": null,
-    "other": 48
-   }
-  },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "tan-yawen",
@@ -29785,7 +29642,7 @@
     "other": 68
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "hiroyuki-tsuji",
@@ -29949,13 +29806,13 @@
     "other": null
    },
    "total": {
-    "all": 52,
+    "all": 51,
     "journal": 63,
     "astar": null,
     "other": 45
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "hideya-so",
@@ -30101,7 +29958,7 @@
     "other": 46
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "yoshito-okada",
@@ -30262,7 +30119,7 @@
     "other": 53
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "yuki-sasaki",
@@ -30416,13 +30273,13 @@
     "other": 6
    },
    "total": {
-    "all": 53,
-    "journal": 56,
+    "all": 52,
+    "journal": 55,
     "astar": null,
     "other": 47
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "masaki-ogura",
@@ -30540,13 +30397,13 @@
     "other": null
    },
    "total": {
-    "all": 53,
+    "all": 52,
     "journal": 18,
     "astar": 12,
     "other": null
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "heming-sun",
@@ -30677,10 +30534,10 @@
     "all": 53,
     "journal": null,
     "astar": 2,
-    "other": 66
+    "other": 65
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "shunsuke-aoki",
@@ -30811,12 +30668,12 @@
    },
    "total": {
     "all": 53,
-    "journal": 50,
+    "journal": 49,
     "astar": null,
     "other": 49
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "zhengran-he",
@@ -30952,13 +30809,13 @@
     "other": null
    },
    "total": {
-    "all": 54,
-    "journal": 40,
+    "all": 53,
+    "journal": 39,
     "astar": null,
     "other": 54
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "satoshi-utsumi",
@@ -31101,7 +30958,7 @@
     "other": 61
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "siyuan-yang",
@@ -31241,12 +31098,12 @@
    },
    "total": {
     "all": 54,
-    "journal": 48,
+    "journal": 47,
     "astar": null,
     "other": 50
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "takahiro-hirayama",
@@ -31404,13 +31261,13 @@
     "other": null
    },
    "total": {
-    "all": 55,
+    "all": 54,
     "journal": 63,
     "astar": null,
     "other": 47
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "ryuta-shiraki",
@@ -31541,7 +31398,7 @@
     "other": 92
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "junya-shiraishi",
@@ -31679,7 +31536,7 @@
     "other": 50
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "salahuddin-muhammad-salim-zabir",
@@ -31816,13 +31673,13 @@
     "other": null
    },
    "total": {
-    "all": 56,
+    "all": 55,
     "journal": 36,
     "astar": 10,
     "other": 70
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "htet-htet-hlaing",
@@ -31946,13 +31803,13 @@
     "other": 17
    },
    "total": {
-    "all": 56,
+    "all": 55,
     "journal": null,
     "astar": 12,
     "other": 52
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "tatsuya-otoshi",
@@ -32108,12 +31965,12 @@
    },
    "total": {
     "all": 56,
-    "journal": 74,
+    "journal": 73,
     "astar": null,
     "other": 48
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "yangfei-lin",
@@ -32276,12 +32133,12 @@
    },
    "total": {
     "all": 56,
-    "journal": 37,
+    "journal": 36,
     "astar": null,
     "other": 60
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "akihito-taya",
@@ -32435,16 +32292,16 @@
     "all": 32,
     "journal": 14,
     "astar": null,
-    "other": 45
+    "other": 44
    },
    "total": {
-    "all": 57,
-    "journal": 46,
+    "all": 56,
+    "journal": 45,
     "astar": null,
     "other": 56
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "wei-bo",
@@ -32581,12 +32438,157 @@
    },
    "total": {
     "all": 57,
-    "journal": 53,
+    "journal": 52,
     "astar": null,
     "other": 54
    }
   },
-  "pct_n": 336
+  "pct_n": 337
+ },
+ {
+  "slug": "michiharu-nakamura",
+  "name": "Michiharu Nakamura",
+  "lab": "nict-wsl",
+  "lab_inferred": "",
+  "institution": "nict",
+  "institution_name": "National Institute of Information and Communications Technology",
+  "institution_short": "NICT",
+  "role": "Researcher",
+  "rank": "Postdoc",
+  "iclr": {
+   "profile": ""
+  },
+  "posts": [
+   {
+    "institution": "National Institute of Information and Communications Technology",
+    "key": "nict",
+    "from": "2022",
+    "to": "",
+    "role": "Researcher",
+    "counted": true,
+    "source": "posts from dblp signature affiliations (NICT 2022-2024)"
+   },
+   {
+    "institution": "Fujitsu",
+    "key": "fujitsu",
+    "from": "2006",
+    "to": "2021",
+    "role": "unknown",
+    "counted": false,
+    "source": "posts from dblp signature affiliations (Fujitsu 2006-2021)"
+   }
+  ],
+  "dblp": [],
+  "orcid": "",
+  "homepage": "",
+  "to_confirm": "start year at NICT; role at Kyoto University/KCGI 2021-2022",
+  "openreview": "",
+  "years": {
+   "2006": 1,
+   "2011": 1,
+   "2012": 1,
+   "2013": 1,
+   "2024": 1
+  },
+  "coauthors": [
+   {
+    "slug": "takeshi-matsumura",
+    "name": "Takeshi Matsumura",
+    "papers": 1
+   },
+   {
+    "slug": "hirokazu-sawada",
+    "name": "Hirokazu Sawada",
+    "papers": 1
+   }
+  ],
+  "papers": 5,
+  "score": 2.3333,
+  "journal": 0,
+  "conference": 5,
+  "recent_papers": 0,
+  "recent_score": 0.0,
+  "five_papers": 1,
+  "five_score": 0.3333,
+  "mix_score": {
+   "journal": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "astar": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "other": [
+    0.0,
+    0.3333,
+    0.3333,
+    2.3333
+   ]
+  },
+  "mix_papers": {
+   "journal": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "astar": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "other": [
+    0,
+    1,
+    1,
+    5
+   ]
+  },
+  "mix_wscore": {
+   "journal": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "astar": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "other": [
+    0.0,
+    0.1423,
+    0.1423,
+    0.8968
+   ]
+  },
+  "wscore": 0.8968,
+  "mix_json": "{\"s\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,0.3333,0.3333,2.3333]},\"w\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,0.1423,0.1423,0.8968]},\"p\":{\"journal\":[0,0,0,0],\"astar\":[0,0,0,0],\"other\":[0,1,1,5]}}",
+  "origin": "Japan",
+  "origin_source": "name (estimate)",
+  "pct": {
+   "recent": {
+    "all": null,
+    "journal": null,
+    "astar": null,
+    "other": null
+   },
+   "total": {
+    "all": 57,
+    "journal": null,
+    "astar": null,
+    "other": 48
+   }
+  },
+  "pct_n": 337
  },
  {
   "slug": "nann-win-moe-thet",
@@ -32715,12 +32717,12 @@
    },
    "total": {
     "all": 57,
-    "journal": 50,
+    "journal": 49,
     "astar": null,
     "other": 56
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "wencan-mao",
@@ -32865,13 +32867,13 @@
     "other": null
    },
    "total": {
-    "all": 58,
-    "journal": 20,
+    "all": 57,
+    "journal": 19,
     "astar": 25,
     "other": null
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "lin-shan",
@@ -33055,7 +33057,7 @@
     "other": 60
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "amane-miura",
@@ -33231,7 +33233,7 @@
     "other": 66
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "morio-toyoshima",
@@ -33420,13 +33422,13 @@
     "other": null
    },
    "total": {
-    "all": 59,
+    "all": 58,
     "journal": 31,
     "astar": null,
-    "other": 69
+    "other": 68
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "goshi-sato",
@@ -33581,10 +33583,10 @@
     "all": 59,
     "journal": null,
     "astar": null,
-    "other": 50
+    "other": 49
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "ikki-fujiwara",
@@ -33747,7 +33749,7 @@
     "other": 58
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "masayuki-kinoshita",
@@ -33887,7 +33889,7 @@
     "other": 51
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "kazuki-komatsu",
@@ -34021,10 +34023,10 @@
     "all": 60,
     "journal": 23,
     "astar": null,
-    "other": 85
+    "other": 86
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "ryota-kawashima",
@@ -34167,7 +34169,7 @@
     "other": 70
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "yuki-yoshida",
@@ -34248,6 +34250,11 @@
    {
     "slug": "isao-morohashi",
     "name": "Isao Morohashi",
+    "papers": 1
+   },
+   {
+    "slug": "iwao-hosako",
+    "name": "Iwao Hosako",
     "papers": 1
    }
   ],
@@ -34334,10 +34341,10 @@
     "all": 60,
     "journal": 28,
     "astar": null,
-    "other": 78
+    "other": 77
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "masafumi-moriyama",
@@ -34521,13 +34528,13 @@
     "other": 21
    },
    "total": {
-    "all": 61,
+    "all": 60,
     "journal": null,
     "astar": null,
     "other": 51
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "thanh-le",
@@ -34678,7 +34685,7 @@
     "other": 69
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "yuuki-nishiyama",
@@ -34816,16 +34823,16 @@
     "all": 32,
     "journal": 14,
     "astar": null,
-    "other": 45
+    "other": 44
    },
    "total": {
     "all": 61,
-    "journal": 50,
+    "journal": 49,
     "astar": 16,
-    "other": 64
+    "other": 63
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "daiki-nobayashi",
@@ -34952,13 +34959,13 @@
     "other": 25
    },
    "total": {
-    "all": 62,
+    "all": 61,
     "journal": 70,
     "astar": null,
-    "other": 56
+    "other": 55
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "hideaki-furukawa",
@@ -35134,7 +35141,7 @@
   "pct": {
    "recent": {
     "all": 58,
-    "journal": 31,
+    "journal": 30,
     "astar": null,
     "other": null
    },
@@ -35145,7 +35152,7 @@
     "other": 79
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "wataru-takabatake",
@@ -35292,10 +35299,10 @@
     "all": 62,
     "journal": null,
     "astar": null,
-    "other": 53
+    "other": 52
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "yohei-shibata",
@@ -35446,7 +35453,7 @@
     "other": 53
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "aerman-turxun",
@@ -35577,7 +35584,7 @@
     "other": 53
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "takumi-miyoshi",
@@ -35714,7 +35721,7 @@
     "other": 54
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "wei-shun-liao",
@@ -35885,12 +35892,12 @@
    },
    "total": {
     "all": 63,
-    "journal": 43,
+    "journal": 42,
     "astar": null,
     "other": 62
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "go-otsuru",
@@ -36029,13 +36036,13 @@
     "other": null
    },
    "total": {
-    "all": 64,
+    "all": 63,
     "journal": 63,
     "astar": null,
-    "other": 58
+    "other": 57
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "yousef-n-shnaiwer",
@@ -36168,7 +36175,7 @@
     "all": 37,
     "journal": 20,
     "astar": null,
-    "other": 45
+    "other": 44
    },
    "total": {
     "all": 64,
@@ -36177,7 +36184,7 @@
     "other": 67
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "shota-mori",
@@ -36324,7 +36331,7 @@
     "other": 59
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "sugang-xu",
@@ -36475,7 +36482,7 @@
     "other": 77
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "yoshinari-awaji",
@@ -36635,7 +36642,7 @@
     "other": 85
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "norichika-ohmi",
@@ -36786,7 +36793,7 @@
     "other": 56
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "hikaru-kawasaki",
@@ -36950,7 +36957,7 @@
     "other": 57
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "yasunori-owada",
@@ -37118,13 +37125,13 @@
     "other": null
    },
    "total": {
-    "all": 66,
+    "all": 65,
     "journal": 63,
     "astar": null,
-    "other": 59
+    "other": 58
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "jianwen-xu",
@@ -37258,10 +37265,10 @@
     "all": 66,
     "journal": 25,
     "astar": null,
-    "other": 92
+    "other": 93
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "ou-zhao",
@@ -37492,7 +37499,7 @@
     "other": 64
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "song-hang",
@@ -37621,13 +37628,13 @@
     "other": null
    },
    "total": {
-    "all": 67,
-    "journal": 53,
+    "all": 66,
+    "journal": 52,
     "astar": null,
     "other": 62
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "daishi-kondo",
@@ -37752,7 +37759,7 @@
   "pct": {
    "recent": {
     "all": 58,
-    "journal": 31,
+    "journal": 30,
     "astar": null,
     "other": null
    },
@@ -37763,7 +37770,7 @@
     "other": 70
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "van-an-le",
@@ -37908,10 +37915,10 @@
     "all": 67,
     "journal": 57,
     "astar": null,
-    "other": 62
+    "other": 61
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "ryo-yamamoto",
@@ -38041,12 +38048,12 @@
    },
    "total": {
     "all": 67,
-    "journal": 58,
+    "journal": 57,
     "astar": null,
     "other": 63
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "tetsuya-kawanishi",
@@ -38104,6 +38111,11 @@
    {
     "slug": "ken-ichi-kitayama",
     "name": "Ken-ichi Kitayama",
+    "papers": 2
+   },
+   {
+    "slug": "iwao-hosako",
+    "name": "Iwao Hosako",
     "papers": 2
    },
    {
@@ -38203,12 +38215,12 @@
    },
    "total": {
     "all": 68,
-    "journal": 48,
+    "journal": 47,
     "astar": null,
     "other": 67
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "zhaoyang-du",
@@ -38359,7 +38371,7 @@
     "other": 63
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "hideshi-murai",
@@ -38495,7 +38507,7 @@
     "other": 59
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "atsushi-kanno",
@@ -38559,6 +38571,11 @@
    {
     "slug": "paikun-zhu",
     "name": "Paikun Zhu",
+    "papers": 2
+   },
+   {
+    "slug": "iwao-hosako",
+    "name": "Iwao Hosako",
     "papers": 2
    },
    {
@@ -38657,13 +38674,13 @@
     "other": null
    },
    "total": {
-    "all": 69,
-    "journal": 50,
+    "all": 68,
+    "journal": 49,
     "astar": null,
     "other": 67
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "caijuan-chen",
@@ -38815,7 +38832,7 @@
     "other": 77
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "saneyasu-yamaguchi",
@@ -38957,7 +38974,7 @@
     "other": 60
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "toru-osuga",
@@ -39091,13 +39108,13 @@
     "other": null
    },
    "total": {
-    "all": 70,
+    "all": 69,
     "journal": null,
     "astar": null,
-    "other": 61
+    "other": 60
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "xintong-shi",
@@ -39227,12 +39244,12 @@
    },
    "total": {
     "all": 70,
-    "journal": 45,
+    "journal": 44,
     "astar": null,
-    "other": 75
+    "other": 74
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "takashi-takahashi",
@@ -39359,10 +39376,10 @@
     "all": 70,
     "journal": null,
     "astar": 17,
-    "other": 67
+    "other": 66
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "kouki-yonaga",
@@ -39502,7 +39519,7 @@
     "other": 61
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "yannan-hu",
@@ -39615,19 +39632,19 @@
   "origin_source": "name (estimate)",
   "pct": {
    "recent": {
-    "all": 31,
-    "journal": 34,
+    "all": 30,
+    "journal": 33,
     "astar": 8,
     "other": 36
    },
    "total": {
     "all": 71,
-    "journal": 60,
+    "journal": 59,
     "astar": 25,
     "other": 73
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "pengfei-lin",
@@ -39782,12 +39799,12 @@
    },
    "total": {
     "all": 71,
-    "journal": 50,
+    "journal": 49,
     "astar": 26,
     "other": 76
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "kazuhiro-kizaki",
@@ -39908,12 +39925,12 @@
    },
    "total": {
     "all": 71,
-    "journal": 68,
+    "journal": 67,
     "astar": null,
     "other": 65
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "taku-yamazaki",
@@ -40043,13 +40060,13 @@
     "other": null
    },
    "total": {
-    "all": 72,
+    "all": 71,
     "journal": null,
     "astar": 19,
     "other": 66
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "yao-hu",
@@ -40177,13 +40194,13 @@
     "other": null
    },
    "total": {
-    "all": 72,
+    "all": 71,
     "journal": null,
     "astar": null,
     "other": 62
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "tomohiro-ishihara",
@@ -40304,18 +40321,18 @@
   "pct": {
    "recent": {
     "all": 58,
-    "journal": 31,
+    "journal": 30,
     "astar": null,
     "other": null
    },
    "total": {
     "all": 72,
-    "journal": 58,
+    "journal": 57,
     "astar": null,
-    "other": 70
+    "other": 69
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "salah-berra",
@@ -40463,13 +40480,13 @@
     "other": 14
    },
    "total": {
-    "all": 73,
-    "journal": 50,
+    "all": 72,
+    "journal": 49,
     "astar": null,
     "other": 74
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "masahiro-nishi",
@@ -40583,7 +40600,7 @@
   "pct": {
    "recent": {
     "all": 58,
-    "journal": 31,
+    "journal": 30,
     "astar": null,
     "other": null
    },
@@ -40594,7 +40611,7 @@
     "other": 73
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "yusaku-hayamizu",
@@ -40755,7 +40772,7 @@
     "other": 63
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "takashi-matsuda",
@@ -40903,7 +40920,7 @@
     "other": 64
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "ferdinand-peper",
@@ -41043,13 +41060,13 @@
     "other": null
    },
    "total": {
-    "all": 74,
-    "journal": 63,
+    "all": 73,
+    "journal": 62,
     "astar": 12,
     "other": 85
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "shigeki-takeda",
@@ -41183,7 +41200,7 @@
     "other": 64
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "azril-haniz",
@@ -41376,7 +41393,7 @@
     "other": 74
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "motoyuki-ohmori",
@@ -41494,13 +41511,13 @@
     "other": 30
    },
    "total": {
-    "all": 75,
+    "all": 74,
     "journal": null,
     "astar": null,
     "other": 65
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "nopphon-keerativoranan",
@@ -41627,13 +41644,13 @@
     "other": null
    },
    "total": {
-    "all": 75,
+    "all": 74,
     "journal": 60,
     "astar": null,
     "other": 73
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "satoko-itaya",
@@ -41779,7 +41796,7 @@
     "other": 65
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "xia-sijie",
@@ -41914,7 +41931,7 @@
     "other": 70
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "yasushi-fuwa",
@@ -42063,18 +42080,18 @@
   "pct": {
    "recent": {
     "all": 58,
-    "journal": 31,
+    "journal": 30,
     "astar": null,
     "other": null
    },
    "total": {
     "all": 76,
-    "journal": 74,
+    "journal": 73,
     "astar": 12,
     "other": 80
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "kazuo-ibuka",
@@ -42288,7 +42305,7 @@
     "other": 68
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "yuya-seki",
@@ -42424,7 +42441,7 @@
     "other": 92
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "megumi-saito",
@@ -42559,13 +42576,13 @@
     "other": null
    },
    "total": {
-    "all": 77,
+    "all": 76,
     "journal": null,
     "astar": 19,
-    "other": 73
+    "other": 72
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "huyen-t-t-tran",
@@ -42694,12 +42711,12 @@
    },
    "total": {
     "all": 77,
-    "journal": 48,
+    "journal": 47,
     "astar": 23,
-    "other": 85
+    "other": 86
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "paikun-zhu",
@@ -42844,17 +42861,17 @@
     "other": null
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "toshiyuki-miyachi",
   "name": "Toshiyuki Miyachi",
-  "lab": "nict-wsl",
-  "lab_inferred": "14 shared dblp records",
+  "lab": "nict-starbed",
+  "lab_inferred": "",
   "institution": "nict",
   "institution_name": "National Institute of Information and Communications Technology",
   "institution_short": "NICT",
-  "role": "unknown (to confirm)",
+  "role": "Director, StarBED Technology Center",
   "rank": "Postdoc",
   "iclr": {},
   "posts": [
@@ -42863,9 +42880,9 @@
     "key": "nict",
     "from": "2024",
     "to": "",
-    "role": "unknown (to confirm)",
+    "role": "Director, StarBED Technology Center",
     "counted": true,
-    "source": "dblp signature affiliation National Institute of Information and Communications Technology (NICT) (2026)"
+    "source": "dblp signature affiliation National Institute of Information and Communications Technology (NICT) (2026); the maintainer, 2026-12-01"
    }
   ],
   "dblp": [
@@ -43018,13 +43035,13 @@
     "other": null
    },
    "total": {
-    "all": 78,
-    "journal": 68,
+    "all": 77,
+    "journal": 67,
     "astar": null,
-    "other": 74
+    "other": 73
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "khanh-nam-nguyen",
@@ -43152,7 +43169,7 @@
     "other": 68
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "hiroshi-masui",
@@ -43306,12 +43323,12 @@
    },
    "total": {
     "all": 78,
-    "journal": 56,
+    "journal": 55,
     "astar": 23,
     "other": 84
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "hikofumi-suzuki",
@@ -43433,7 +43450,7 @@
     "other": 69
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "hugo-de-oliveira",
@@ -43563,16 +43580,16 @@
     "all": 37,
     "journal": 20,
     "astar": null,
-    "other": 45
+    "other": 44
    },
    "total": {
     "all": 79,
-    "journal": 50,
+    "journal": 49,
     "astar": null,
-    "other": 83
+    "other": 82
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "reham-wafaee-ibrahim",
@@ -43706,7 +43723,7 @@
     "other": 79
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "nobuyasu-shiga",
@@ -43871,7 +43888,7 @@
     "other": 75
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "satoshi-yasuda",
@@ -44036,7 +44053,7 @@
     "other": 75
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "mitsuo-nohara",
@@ -44157,10 +44174,10 @@
     "all": 80,
     "journal": null,
     "astar": null,
-    "other": 70
+    "other": 69
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "hiroyasu-obata",
@@ -44290,7 +44307,7 @@
     "other": 70
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "arif-dataesatu",
@@ -44455,7 +44472,7 @@
     "other": 70
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "alex-orsholits",
@@ -44593,7 +44610,7 @@
     "other": 72
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "maki-arai",
@@ -44755,10 +44772,10 @@
   "origin_source": "name (estimate)",
   "pct": {
    "recent": {
-    "all": 53,
+    "all": 52,
     "journal": null,
     "astar": null,
-    "other": 34
+    "other": 33
    },
    "total": {
     "all": 81,
@@ -44767,7 +44784,7 @@
     "other": 72
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "wang-kui",
@@ -44897,10 +44914,10 @@
     "all": 81,
     "journal": 70,
     "astar": null,
-    "other": 77
+    "other": 76
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "duc-v-nguyen",
@@ -45032,7 +45049,7 @@
     "other": 80
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "yuze-jiang",
@@ -45185,7 +45202,7 @@
     "other": 84
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "atsushi-matsumoto",
@@ -45311,7 +45328,7 @@
     "other": 78
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "toshiaki-kuri",
@@ -45399,6 +45416,11 @@
     "slug": "isao-morohashi",
     "name": "Isao Morohashi",
     "papers": 1
+   },
+   {
+    "slug": "iwao-hosako",
+    "name": "Iwao Hosako",
+    "papers": 1
    }
   ],
   "papers": 3,
@@ -45481,13 +45503,13 @@
     "other": null
    },
    "total": {
-    "all": 83,
+    "all": 82,
     "journal": null,
     "astar": null,
     "other": 75
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "yuma-abe",
@@ -45631,7 +45653,7 @@
     "other": 80
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "pham-tien-dat",
@@ -45678,6 +45700,11 @@
     "slug": "tetsuya-kawanishi",
     "name": "Tetsuya Kawanishi",
     "papers": 3
+   },
+   {
+    "slug": "iwao-hosako",
+    "name": "Iwao Hosako",
+    "papers": 1
    }
   ],
   "papers": 3,
@@ -45760,13 +45787,13 @@
     "other": null
    },
    "total": {
-    "all": 84,
+    "all": 83,
     "journal": null,
     "astar": null,
     "other": 76
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "yukinobu-fukushima",
@@ -45890,12 +45917,12 @@
    },
    "total": {
     "all": 83,
-    "journal": 68,
+    "journal": 67,
     "astar": null,
     "other": 79
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "ryosuke-isogai",
@@ -46049,7 +46076,7 @@
     "other": 78
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "vishal-chauhan",
@@ -46170,7 +46197,7 @@
   "origin_source": "name (estimate)",
   "pct": {
    "recent": {
-    "all": 56,
+    "all": 55,
     "journal": null,
     "astar": 8,
     "other": null
@@ -46182,7 +46209,7 @@
     "other": 80
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "momoko-hamano",
@@ -46302,10 +46329,10 @@
     "all": 84,
     "journal": 58,
     "astar": null,
-    "other": 89
+    "other": 90
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "hiroaki-murakami",
@@ -46435,13 +46462,13 @@
     "other": null
    },
    "total": {
-    "all": 85,
+    "all": 84,
     "journal": null,
     "astar": 23,
     "other": 82
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "ryusei-shiiba",
@@ -46585,12 +46612,12 @@
    },
    "total": {
     "all": 85,
-    "journal": 68,
+    "journal": 67,
     "astar": null,
     "other": 83
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "tadahide-kunitachi",
@@ -46755,7 +46782,7 @@
     "other": 82
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "mariko-sekiguchi",
@@ -46890,10 +46917,10 @@
     "all": 86,
     "journal": 63,
     "astar": null,
-    "other": 85
+    "other": 86
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "rodrigo-matos-carnier",
@@ -47018,10 +47045,10 @@
     "all": 86,
     "journal": 63,
     "astar": null,
-    "other": 85
+    "other": 86
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "suyong-eum",
@@ -47173,13 +47200,13 @@
     "other": null
    },
    "total": {
-    "all": 86,
-    "journal": 46,
+    "all": 85,
+    "journal": 45,
     "astar": null,
     "other": null
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "ryota-yasudo",
@@ -47306,13 +47333,13 @@
     "other": null
    },
    "total": {
-    "all": 87,
+    "all": 86,
     "journal": null,
     "astar": null,
     "other": 78
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "kien-trung-pham",
@@ -47445,7 +47472,7 @@
     "other": 79
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "yasuhiro-takahashi",
@@ -47561,12 +47588,12 @@
    },
    "total": {
     "all": 87,
-    "journal": 48,
+    "journal": 47,
     "astar": null,
     "other": null
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "ye-tao",
@@ -47709,7 +47736,7 @@
     "other": 79
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "shoichiro-oda",
@@ -47827,19 +47854,19 @@
     "other": null
    },
    "total": {
-    "all": 88,
+    "all": 87,
     "journal": 49,
     "astar": null,
     "other": null
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "shinsuke-miwa",
   "name": "Shinsuke Miwa",
-  "lab": "nict-wsl",
-  "lab_inferred": "4 shared dblp records",
+  "lab": "nict-starbed",
+  "lab_inferred": "",
   "institution": "nict",
   "institution_name": "National Institute of Information and Communications Technology",
   "institution_short": "NICT",
@@ -47982,12 +48009,12 @@
    },
    "total": {
     "all": 88,
-    "journal": 68,
+    "journal": 67,
     "astar": null,
-    "other": 87
+    "other": 88
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "atsushi-wakayama",
@@ -48157,7 +48184,7 @@
     "other": 81
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "keitarou-kondou",
@@ -48304,13 +48331,13 @@
     "other": 36
    },
    "total": {
-    "all": 89,
+    "all": 88,
     "journal": 70,
     "astar": null,
-    "other": 87
+    "other": 88
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "phuc-duc-nguyen",
@@ -48459,13 +48486,13 @@
     "other": 36
    },
    "total": {
-    "all": 89,
+    "all": 88,
     "journal": 70,
     "astar": null,
-    "other": 87
+    "other": 88
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "toshiaki-sakurai",
@@ -48587,13 +48614,13 @@
     "other": 41
    },
    "total": {
-    "all": 89,
+    "all": 88,
     "journal": 70,
     "astar": null,
-    "other": 87
+    "other": 88
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "chih-hsien-cheng",
@@ -48710,12 +48737,12 @@
    },
    "total": {
     "all": 89,
-    "journal": 53,
+    "journal": 52,
     "astar": null,
     "other": null
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "hiroyuki-koga",
@@ -48837,7 +48864,7 @@
     "other": 82
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "masaaki-maruyama",
@@ -48968,12 +48995,12 @@
    },
    "total": {
     "all": 90,
-    "journal": 74,
+    "journal": 73,
     "astar": null,
     "other": 89
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "ruben-s-luis",
@@ -49120,12 +49147,160 @@
    },
    "total": {
     "all": 90,
-    "journal": 55,
+    "journal": 54,
     "astar": null,
     "other": null
    }
   },
-  "pct_n": 336
+  "pct_n": 337
+ },
+ {
+  "slug": "keren-li",
+  "name": "Keren Li",
+  "lab": "nict-wsl",
+  "lab_inferred": "",
+  "institution": "nict",
+  "institution_name": "National Institute of Information and Communications Technology",
+  "institution_short": "NICT",
+  "role": "Postdoc (KAKEN: )",
+  "rank": "Postdoc",
+  "iclr": {
+   "profile": ""
+  },
+  "posts": [
+   {
+    "institution": "National Institute of Information and Communications Technology",
+    "key": "nict",
+    "from": "2010",
+    "to": "",
+    "role": "Postdoc (KAKEN: )",
+    "counted": true,
+    "source": "posts from dblp signature affiliations (NICT 2010-2013, 2021, 2023); KAKEN researcher 30359062: 国立研究開発法人情報通信研究機構, ネットワーク研究所ワイヤレスネットワーク研究センター, 嘱託"
+   }
+  ],
+  "dblp": [],
+  "orcid": "",
+  "homepage": "",
+  "to_confirm": "dblp 58/156 merges namesakes (Xi'an, Peng Cheng Lab, UAB, Shenzhen): only papers decided yes count",
+  "openreview": "",
+  "years": {
+   "2009": 1,
+   "2021": 1
+  },
+  "coauthors": [
+   {
+    "slug": "hiroshi-harada",
+    "name": "Hiroshi Harada",
+    "papers": 2
+   },
+   {
+    "slug": "takeshi-matsumura",
+    "name": "Takeshi Matsumura",
+    "papers": 1
+   },
+   {
+    "slug": "ou-zhao",
+    "name": "Ou Zhao",
+    "papers": 1
+   },
+   {
+    "slug": "wei-shun-liao",
+    "name": "Wei-Shun Liao",
+    "papers": 1
+   },
+   {
+    "slug": "fumihide-kojima",
+    "name": "Fumihide Kojima",
+    "papers": 1
+   }
+  ],
+  "papers": 2,
+  "score": 0.4167,
+  "journal": 0,
+  "conference": 2,
+  "recent_papers": 0,
+  "recent_score": 0.0,
+  "five_papers": 0,
+  "five_score": 0.0,
+  "mix_score": {
+   "journal": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "astar": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.1667,
+    0.4167
+   ]
+  },
+  "mix_papers": {
+   "journal": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "astar": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "other": [
+    0,
+    0,
+    1,
+    2
+   ]
+  },
+  "mix_wscore": {
+   "journal": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "astar": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0695,
+    0.1738
+   ]
+  },
+  "wscore": 0.1738,
+  "mix_json": "{\"s\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,0.0,0.1667,0.4167]},\"w\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,0.0,0.0695,0.1738]},\"p\":{\"journal\":[0,0,0,0],\"astar\":[0,0,0,0],\"other\":[0,0,1,2]}}",
+  "origin": "China",
+  "origin_source": "name (estimate)",
+  "pct": {
+   "recent": {
+    "all": null,
+    "journal": null,
+    "astar": null,
+    "other": null
+   },
+   "total": {
+    "all": 90,
+    "journal": null,
+    "astar": null,
+    "other": 83
+   }
+  },
+  "pct_n": 337
  },
  {
   "slug": "shota-ono",
@@ -49247,13 +49422,13 @@
     "other": 36
    },
    "total": {
-    "all": 91,
+    "all": 90,
     "journal": null,
     "astar": null,
     "other": 83
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "arata-kato",
@@ -49402,7 +49577,7 @@
     "other": 84
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "alberto-carrasco-casado",
@@ -49557,12 +49732,12 @@
    },
    "total": {
     "all": 91,
-    "journal": 59,
+    "journal": 58,
     "astar": null,
     "other": null
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "shoichi-hirasawa",
@@ -49700,7 +49875,7 @@
     "other": 84
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "hill-hiroki-kobayashi",
@@ -49817,12 +49992,170 @@
    },
    "total": {
     "all": 92,
-    "journal": 78,
+    "journal": 77,
     "astar": null,
     "other": 90
    }
   },
-  "pct_n": 336
+  "pct_n": 337
+ },
+ {
+  "slug": "iwao-hosako",
+  "name": "Iwao Hosako",
+  "lab": "nict-b5g",
+  "lab_inferred": "",
+  "institution": "nict",
+  "institution_name": "National Institute of Information and Communications Technology",
+  "institution_short": "NICT",
+  "role": "Director General, Beyond 5G R&D Promotion Unit",
+  "rank": "Postdoc",
+  "iclr": {},
+  "posts": [
+   {
+    "institution": "National Institute of Information and Communications Technology",
+    "key": "nict",
+    "from": "2010",
+    "to": "",
+    "role": "Director General, Beyond 5G R&D Promotion Unit",
+    "counted": true,
+    "source": "https://beyond5g.nict.go.jp/en/aboutb5g/index.html"
+   }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/126/5588.html"
+  ],
+  "orcid": "",
+  "homepage": "",
+  "to_confirm": "",
+  "openreview": "",
+  "years": {
+   "2013": 1,
+   "2014": 1
+  },
+  "coauthors": [
+   {
+    "slug": "atsushi-kanno",
+    "name": "Atsushi Kanno",
+    "papers": 2
+   },
+   {
+    "slug": "tetsuya-kawanishi",
+    "name": "Tetsuya Kawanishi",
+    "papers": 2
+   },
+   {
+    "slug": "pham-tien-dat",
+    "name": "Pham Tien Dat",
+    "papers": 1
+   },
+   {
+    "slug": "toshiaki-kuri",
+    "name": "Toshiaki Kuri",
+    "papers": 1
+   },
+   {
+    "slug": "yuki-yoshida",
+    "name": "Yuki Yoshida",
+    "papers": 1
+   },
+   {
+    "slug": "ken-ichi-kitayama",
+    "name": "Ken-ichi Kitayama",
+    "papers": 1
+   },
+   {
+    "slug": "isao-morohashi",
+    "name": "Isao Morohashi",
+    "papers": 1
+   }
+  ],
+  "papers": 2,
+  "score": 0.3429,
+  "journal": 0,
+  "conference": 2,
+  "recent_papers": 0,
+  "recent_score": 0.0,
+  "five_papers": 0,
+  "five_score": 0.0,
+  "mix_score": {
+   "journal": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "astar": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    0.3429
+   ]
+  },
+  "mix_papers": {
+   "journal": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "astar": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "other": [
+    0,
+    0,
+    0,
+    2
+   ]
+  },
+  "mix_wscore": {
+   "journal": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "astar": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    0.1811
+   ]
+  },
+  "wscore": 0.1811,
+  "mix_json": "{\"s\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,0.0,0.0,0.3429]},\"w\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,0.0,0.0,0.1811]},\"p\":{\"journal\":[0,0,0,0],\"astar\":[0,0,0,0],\"other\":[0,0,0,2]}}",
+  "origin": "Japan",
+  "origin_source": "name (estimate)",
+  "pct": {
+   "recent": {
+    "all": null,
+    "journal": null,
+    "astar": null,
+    "other": null
+   },
+   "total": {
+    "all": 92,
+    "journal": null,
+    "astar": null,
+    "other": 85
+   }
+  },
+  "pct_n": 337
  },
  {
   "slug": "naoya-niwa",
@@ -49964,7 +50297,7 @@
     "other": 92
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "hiroyuki-yasuda",
@@ -50085,13 +50418,13 @@
     "other": null
    },
    "total": {
-    "all": 92,
+    "all": 93,
     "journal": null,
     "astar": null,
-    "other": 85
+    "other": 86
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "yuki-murata",
@@ -50206,13 +50539,13 @@
     "other": null
    },
    "total": {
-    "all": 92,
+    "all": 93,
     "journal": null,
     "astar": null,
-    "other": 85
+    "other": 86
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "byeongpyo-jeong",
@@ -50354,13 +50687,13 @@
     "other": null
    },
    "total": {
-    "all": 93,
+    "all": 94,
     "journal": null,
     "astar": null,
     "other": 87
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "jun-hwan-huh",
@@ -50513,12 +50846,12 @@
    },
    "total": {
     "all": 93,
-    "journal": 68,
+    "journal": 67,
     "astar": null,
     "other": 95
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "naren-bao",
@@ -50666,7 +50999,7 @@
     "other": null
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "wugedele-bao",
@@ -50804,7 +51137,7 @@
     "other": 89
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "satoshi-shinada",
@@ -50933,13 +51266,13 @@
     "other": null
    },
    "total": {
-    "all": 94,
-    "journal": 78,
+    "all": 95,
+    "journal": 77,
     "astar": null,
-    "other": 92
+    "other": 93
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "yoshimi-fujii",
@@ -51069,20 +51402,20 @@
     "all": 95,
     "journal": null,
     "astar": null,
-    "other": 89
+    "other": 90
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "koji-oshima",
   "name": "Koji Oshima",
-  "lab": "nict-wsl",
-  "lab_inferred": "3 shared dblp records",
+  "lab": "nict-idi",
+  "lab_inferred": "",
   "institution": "nict",
   "institution_name": "National Institute of Information and Communications Technology",
   "institution_short": "NICT",
-  "role": "unknown (to confirm)",
+  "role": "Associate Director, Innovation Design Initiative",
   "rank": "Postdoc",
   "iclr": {},
   "posts": [
@@ -51091,9 +51424,9 @@
     "key": "nict",
     "from": "2024",
     "to": "",
-    "role": "unknown (to confirm)",
+    "role": "Associate Director, Innovation Design Initiative",
     "counted": true,
-    "source": "dblp signature affiliation NICT (2024-2026)"
+    "source": "dblp signature affiliation NICT (2024-2026); the maintainer, 2026-12-01"
    }
   ],
   "dblp": [
@@ -51101,7 +51434,7 @@
   ],
   "orcid": "",
   "homepage": "",
-  "to_confirm": "role and lab at NICT",
+  "to_confirm": "",
   "openreview": "",
   "years": {
    "2013": 1,
@@ -51235,7 +51568,7 @@
     "other": 90
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "satoshi-shimizu",
@@ -51365,7 +51698,7 @@
     "other": null
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "fumiko-ohori",
@@ -51502,7 +51835,7 @@
     "other": 90
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "kazuya-takashima",
@@ -51641,7 +51974,7 @@
     "other": 90
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "koki-ito",
@@ -51762,7 +52095,7 @@
     "other": 90
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "kouichi-akahane",
@@ -51901,7 +52234,7 @@
     "other": null
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "yudai-suzuki",
@@ -52033,7 +52366,7 @@
     "other": 90
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "zhiqiang-he",
@@ -52160,7 +52493,7 @@
     "other": null
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "jun-sakaguchi",
@@ -52299,13 +52632,13 @@
     "other": null
    },
    "total": {
-    "all": 97,
+    "all": 98,
     "journal": 67,
     "astar": null,
     "other": null
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "helinyi-peng",
@@ -52426,154 +52759,7 @@
     "other": null
    }
   },
-  "pct_n": 336
- },
- {
-  "slug": "keren-li",
-  "name": "Keren Li",
-  "lab": "nict-wsl",
-  "lab_inferred": "",
-  "institution": "nict",
-  "institution_name": "National Institute of Information and Communications Technology",
-  "institution_short": "NICT",
-  "role": "Postdoc (KAKEN: )",
-  "rank": "Postdoc",
-  "iclr": {
-   "profile": ""
-  },
-  "posts": [
-   {
-    "institution": "National Institute of Information and Communications Technology",
-    "key": "nict",
-    "from": "2010",
-    "to": "",
-    "role": "Postdoc (KAKEN: )",
-    "counted": true,
-    "source": "posts from dblp signature affiliations (NICT 2010-2013, 2021, 2023); KAKEN researcher 30359062: 国立研究開発法人情報通信研究機構, ネットワーク研究所ワイヤレスネットワーク研究センター, 嘱託"
-   }
-  ],
-  "dblp": [],
-  "orcid": "",
-  "homepage": "",
-  "to_confirm": "dblp 58/156 merges namesakes (Xi'an, Peng Cheng Lab, UAB, Shenzhen): only papers decided yes count",
-  "openreview": "",
-  "years": {
-   "2021": 1
-  },
-  "coauthors": [
-   {
-    "slug": "takeshi-matsumura",
-    "name": "Takeshi Matsumura",
-    "papers": 1
-   },
-   {
-    "slug": "ou-zhao",
-    "name": "Ou Zhao",
-    "papers": 1
-   },
-   {
-    "slug": "hiroshi-harada",
-    "name": "Hiroshi Harada",
-    "papers": 1
-   },
-   {
-    "slug": "wei-shun-liao",
-    "name": "Wei-Shun Liao",
-    "papers": 1
-   },
-   {
-    "slug": "fumihide-kojima",
-    "name": "Fumihide Kojima",
-    "papers": 1
-   }
-  ],
-  "papers": 1,
-  "score": 0.1667,
-  "journal": 0,
-  "conference": 1,
-  "recent_papers": 0,
-  "recent_score": 0.0,
-  "five_papers": 0,
-  "five_score": 0.0,
-  "mix_score": {
-   "journal": [
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "astar": [
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "other": [
-    0.0,
-    0.0,
-    0.1667,
-    0.1667
-   ]
-  },
-  "mix_papers": {
-   "journal": [
-    0,
-    0,
-    0,
-    0
-   ],
-   "astar": [
-    0,
-    0,
-    0,
-    0
-   ],
-   "other": [
-    0,
-    0,
-    1,
-    1
-   ]
-  },
-  "mix_wscore": {
-   "journal": [
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "astar": [
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "other": [
-    0.0,
-    0.0,
-    0.0695,
-    0.0695
-   ]
-  },
-  "wscore": 0.0695,
-  "mix_json": "{\"s\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,0.0,0.1667,0.1667]},\"w\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,0.0,0.0695,0.0695]},\"p\":{\"journal\":[0,0,0,0],\"astar\":[0,0,0,0],\"other\":[0,0,1,1]}}",
-  "origin": "China",
-  "origin_source": "name (estimate)",
-  "pct": {
-   "recent": {
-    "all": null,
-    "journal": null,
-    "astar": null,
-    "other": null
-   },
-   "total": {
-    "all": 98,
-    "journal": null,
-    "astar": null,
-    "other": 92
-   }
-  },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "masaaki-yamauchi",
@@ -52707,10 +52893,10 @@
     "all": 98,
     "journal": null,
     "astar": null,
-    "other": 92
+    "other": 93
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "aire-suzuki",
@@ -52862,7 +53048,7 @@
     "other": 94
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "atsushi-ooka",
@@ -53009,7 +53195,7 @@
     "other": 94
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "isao-morohashi",
@@ -53067,6 +53253,11 @@
    {
     "slug": "ken-ichi-kitayama",
     "name": "Ken-ichi Kitayama",
+    "papers": 1
+   },
+   {
+    "slug": "iwao-hosako",
+    "name": "Iwao Hosako",
     "papers": 1
    }
   ],
@@ -53156,7 +53347,7 @@
     "other": 94
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "naokatsu-yamamoto",
@@ -53298,7 +53489,7 @@
     "other": 94
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "werner-klaus",
@@ -53432,12 +53623,12 @@
    },
    "total": {
     "all": 98,
-    "journal": 74,
+    "journal": 73,
     "astar": null,
     "other": null
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "dimitar-kolev",
@@ -53595,7 +53786,7 @@
     "other": null
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "kenji-suzuki",
@@ -53716,7 +53907,7 @@
     "other": null
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "toshihiro-kubo-oka",
@@ -53873,7 +54064,7 @@
     "other": null
    }
   },
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "akihiro-konishi",
@@ -53979,7 +54170,7 @@
   "origin": "Japan",
   "origin_source": "name (estimate)",
   "pct": {},
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "ayano-komanaka",
@@ -54087,7 +54278,7 @@
   "origin": "Japan",
   "origin_source": "name (estimate)",
   "pct": {},
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "cheikh-saliou-mbacke-babou",
@@ -54193,7 +54384,7 @@
   "origin": "Other",
   "origin_source": "name (estimate)",
   "pct": {},
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "hideaki-kotake",
@@ -54299,7 +54490,7 @@
   "origin": "Japan",
   "origin_source": "name (estimate)",
   "pct": {},
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "katsuyoshi-sakaime",
@@ -54407,7 +54598,7 @@
   "origin": "Japan",
   "origin_source": "name (estimate)",
   "pct": {},
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "kazuhiro-katoh",
@@ -54513,7 +54704,7 @@
   "origin": "Japan",
   "origin_source": "name (estimate)",
   "pct": {},
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "kazutaka-kikuta",
@@ -54619,7 +54810,7 @@
   "origin": "Japan",
   "origin_source": "name (estimate)",
   "pct": {},
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "keizo-inagaki",
@@ -54727,7 +54918,7 @@
   "origin": "Japan",
   "origin_source": "name (estimate)",
   "pct": {},
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "koichi-shiratama",
@@ -54833,7 +55024,7 @@
   "origin": "Japan",
   "origin_source": "name (estimate)",
   "pct": {},
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "makio-tsuchiya",
@@ -54939,7 +55130,7 @@
   "origin": "Japan",
   "origin_source": "name (estimate)",
   "pct": {},
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "miho-koshikawa",
@@ -55045,7 +55236,7 @@
   "origin": "Japan",
   "origin_source": "name (estimate)",
   "pct": {},
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "ryo-iwaki",
@@ -55151,7 +55342,7 @@
   "origin": "Japan",
   "origin_source": "name (estimate)",
   "pct": {},
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "ryoichi-nishimura",
@@ -55257,7 +55448,7 @@
   "origin": "Japan",
   "origin_source": "name (estimate)",
   "pct": {},
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "shenghong-ye",
@@ -55363,7 +55554,7 @@
   "origin": "China",
   "origin_source": "name (estimate)",
   "pct": {},
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "shinnosuke-sakaya",
@@ -55469,7 +55660,7 @@
   "origin": "Japan",
   "origin_source": "name (estimate)",
   "pct": {},
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "shinya-nakajima",
@@ -55575,7 +55766,7 @@
   "origin": "Japan",
   "origin_source": "name (estimate)",
   "pct": {},
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "stefano-gaiani",
@@ -55683,7 +55874,7 @@
   "origin": "Other",
   "origin_source": "name (estimate)",
   "pct": {},
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "suxing-lyu",
@@ -55789,7 +55980,7 @@
   "origin": "Other",
   "origin_source": "name (estimate)",
   "pct": {},
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "takayuki-usami",
@@ -55895,7 +56086,7 @@
   "origin": "Japan",
   "origin_source": "name (estimate)",
   "pct": {},
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "takumi-motomura",
@@ -56003,7 +56194,7 @@
   "origin": "Japan",
   "origin_source": "name (estimate)",
   "pct": {},
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "takuya-okura",
@@ -56109,7 +56300,7 @@
   "origin": "Japan",
   "origin_source": "name (estimate)",
   "pct": {},
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "toshimasa-umezawa",
@@ -56217,7 +56408,7 @@
   "origin": "Japan",
   "origin_source": "name (estimate)",
   "pct": {},
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "xiuqin-wei",
@@ -56323,7 +56514,7 @@
   "origin": "China",
   "origin_source": "name (estimate)",
   "pct": {},
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "yasushi-munemasa",
@@ -56429,7 +56620,7 @@
   "origin": "Japan",
   "origin_source": "name (estimate)",
   "pct": {},
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "yoshihiko-saito",
@@ -56535,7 +56726,7 @@
   "origin": "Japan",
   "origin_source": "name (estimate)",
   "pct": {},
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "yusuke-ito",
@@ -56641,7 +56832,7 @@
   "origin": "Japan",
   "origin_source": "name (estimate)",
   "pct": {},
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "yutaro-komiyama",
@@ -56747,7 +56938,7 @@
   "origin": "Japan",
   "origin_source": "name (estimate)",
   "pct": {},
-  "pct_n": 336
+  "pct_n": 337
  },
  {
   "slug": "yuya-yamaguchi",
@@ -56855,6 +57046,6 @@
   "origin": "Japan",
   "origin_source": "name (estimate)",
   "pct": {},
-  "pct_n": 336
+  "pct_n": 337
  }
 ]

@@ -127,7 +127,7 @@ institutions) open on "Total" and carry two button groups (`partials/period-tool
 of `site.js`): period (This year, Last 5 years, Last 10 years, Total; `mix_*` arrays have these four entries) and venue category (Q1 journals; A\* conferences = CORE A\*
 plus CSRankings venues CORE does not rank; A/B conferences), at least one category on. Each Score and Papers cell
 carries its figures per category and period (`mix_json`, from `mix_score`/`mix_papers` in the build); the page adds
-up the chosen ones and re-sorts; a row whose papers come to 0 under the chosen period and categories is hidden (`tr.filtered`) and takes no number or cup (the maintainer's request, 2026-12-01). The Venues page has three tables in the same categories (`group` in `venues.json`).
+up the chosen ones and re-sorts; a row whose papers come to 0 under the chosen period and categories is folded (`tr.more-row` in a `rows-collapsed` table) behind a "+ Show N more" button under the table, as in awesome-nnv (the maintainer's request, 2026-12-01; it replaced hiding them); folded rows take no number, cup or rank marker. The Papers page shows 250 papers a page (`ol.papers[data-page-size]`, `nav.paper-pager` above and below). The Venues page has three tables in the same categories (`group` in `venues.json`).
 The same controls filter the paper list below on researcher, lab and institution pages (`li[data-year][data-group]`;
 researcher pages carry their own controls above the list). Institution pages (wide): charts first, then a sticky lab
 column (hovering a lab highlights its researchers, `table.lab-picker`) beside a researcher table with a Lab column
@@ -183,7 +183,7 @@ Result on 2026-12-01: 146 people added, the largest cluster went from 87 to abou
 - **Charts** (`charts.py` from awesome-nnv, `analysis.py`): Analysis page (papers per year by category, score by
   institution pie, leading institutions by category), each institution (papers per year of current members, score by
   lab, papers shared with other institutions) and each lab (papers per year, score by member); skipped under 2
-  researchers or 10 papers. Category colours are `.hue1` (Q1 journal), `.hue2` (A*), `.hue3` (A/B), validated with
+  researchers or 10 papers. The "Score by member" (lab pages) and "Score by lab" (institution pages) pies are redrawn in the browser from the table's own figures whenever the period, category or Plain/Weighted buttons change (`window.drawPies` in `site.js`; largest 8 slices, the rest as Other; the build's SVG stays as the no-JavaScript fallback). Year axes label every 5th year once a chart spans more than 16 years. Category colours are `.hue1` (Q1 journal), `.hue2` (A*), `.hue3` (A/B), validated with
   the dataviz palette script in both themes (light: contrast warning, relieved by labels and tables). Pies use score
   so shared papers are not counted twice.
 - **Nationalities** tab: country of origin (Japan, China, Vietnam, Other; Korea is grouped with Other, the maintainer's choice of 2026-12-01) estimated from the name
@@ -245,7 +245,9 @@ A rank, which has no sourced venue, takes the midpoint of the A* and B means). J
 maintainer chose tiers, `FLAGSHIP` (JSAC, TWC, TCOM, ToN, TMC) weigh 1, other Q1 journals the weight of the B mean.
 Each paper carries `w`; `mix_wscore` and `wscore` sit beside the plain figures and the "Plain / Weighted" buttons
 (`.weight-view`) switch the Score columns. Plain stays the default; standing percentages, pies, graphs and labs use
-plain scores. Known limits (in About): rates are per venue, some printed rates mix paper types (VTC includes recent
+plain scores. With Weighted on, each shown row gets a marker after its rank (`td.rank .move`, ▲n green / ▼n
+red, tooltip in both languages): its rank among the rows shown under plain scores minus its weighted rank, for the
+same period and categories (competition ranking, ties share a rank); no marker when unchanged or under Plain. Known limits (in About): rates are per venue, some printed rates mix paper types (VTC includes recent
 results; NOMS/CNSM/NetSoft/IM count full papers only), several venues have only pre-2018 data.
 
 

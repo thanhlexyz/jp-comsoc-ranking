@@ -345,3 +345,24 @@ other = "CSRankings score: every counted paper is worth 1 / (number of authors).
 
 [weighted_tip]
 other = "Each paper's 1/N share times its venue's weight, min(1, 0.20 / acceptance rate); see About."
+
+[moved_up]
+other = "{n} places higher than with plain scores"
+
+[moved_down]
+other = "{n} places lower than with plain scores"
+
+[moved_up_one]
+other = "1 place higher than with plain scores"
+
+[moved_down_one]
+other = "1 place lower than with plain scores"
+
+[show_more]
+other = "Show {n} more with no counted paper in this view"
+
+[hide_more]
+other = "Hide the {n} with no counted paper in this view"
+
+[pages]
+other = "Pages"

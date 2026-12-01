@@ -1,4 +1,6 @@
 {{ define "main" }}
 {{ .Content }}
-{{ partial "paper-list.html" (dict "papers" hugo.Data.papers) }}
+<nav class="paper-pager" data-for="all-papers" aria-label="{{ T "pages" }}" hidden></nav>
+{{ partial "paper-list.html" (dict "papers" hugo.Data.papers "id" "all-papers" "page" 250) }}
+<nav class="paper-pager" data-for="all-papers" aria-label="{{ T "pages" }}" hidden></nav>
 {{ end }}
