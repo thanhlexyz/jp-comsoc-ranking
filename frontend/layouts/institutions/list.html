@@ -1,19 +1,19 @@
 {{ define "main" }}
-<p>An institution's score adds up the adjusted counts of the researchers who work there now, over all their papers. A paper shared by two of its researchers counts once in its paper count.</p>
+<p>{{ T "inst_intro" }}</p>
 <div class="table-box">
 {{ partial "period-tools.html" "institutions" }}
 <div class="scroll pinned top">
 <table class="podium" id="institutions" data-mix>
 	<thead>
-	<tr><th rowspan="2" class="pin0 rank" data-nosort>#</th><th rowspan="2" class="l pin1">Institution</th><th rowspan="2" class="l">Kind</th><th rowspan="2">Researchers</th><th colspan="2" class="period">Total</th><th colspan="2">All years</th></tr>
-	<tr><th class="good" data-podium>Score</th><th>Papers</th><th>Journal</th><th>Conf.</th></tr>
+	<tr><th rowspan="2" class="pin0 rank" data-nosort>#</th><th rowspan="2" class="l pin1">{{ T "institution" }}</th><th rowspan="2" class="l">{{ T "kind" }}</th><th rowspan="2">{{ T "researchers" }}</th><th colspan="2" class="period">{{ T "total" }}</th><th colspan="2">{{ T "all_years" }}</th></tr>
+	<tr><th class="good" data-podium>{{ T "score" }}</th><th>{{ T "papers" }}</th><th>{{ T "journal" }}</th><th>{{ T "conf" }}</th></tr>
 	</thead>
 	<tbody>
 	{{- range $n, $i := hugo.Data.institutions }}
 	<tr>
 		<td class="pin0 rank"><span class="cup"></span><span class="n">{{ add $n 1 }}</span></td>
-		<td class="l pin1"><a href="{{ printf "institutions/%s/" .slug | relURL }}">{{ .name }}</a></td>
-		<td class="l">{{ .kind }}</td>
+		<td class="l pin1"><a href="{{ printf "institutions/%s/" .slug | relLangURL }}">{{ .name }}</a></td>
+		<td class="l">{{ T (printf "kind_%s" .kind) }}</td>
 		<td>{{ len .members }}</td>
 		{{ partial "period-cells.html" . }}
 		<td>{{ .journal }}</td><td>{{ .conference }}</td>

@@ -1,0 +1,326 @@
+[home_title]
+other = "Communications research in Japan"
+
+[home_intro]
+other = "Researchers at universities and public research institutes in Japan, ranked by their papers in SJR Q1 journals, in networking conferences ranked A*, A or B by CORE, and at CSRankings venues ({{ .From }}&ndash;{{ .To }}). Each paper gives 1 / (number of authors) to every listed author, as on CSRankings, and all of a listed researcher's papers count, wherever they wrote them. {{ .R }} researchers, {{ .P }} papers ({{ .J }} journal, {{ .C }} conference). See <a href=\"{{ .About }}\">About</a> for the rules."
+
+[theme]
+other = "Switch light and dark mode"
+
+[footer_data]
+other = "Data from <a href=\"https://dblp.org\">dblp</a> (CC0), <a href=\"https://portal.core.edu.au/conf-ranks/\">CORE</a> ({{ .Core }}), <a href=\"https://www.scimagojr.com/\">SJR</a>, <a href=\"https://csrankings.org\">CSRankings</a> and OpenReview, {{ .From }}&ndash;{{ .To }}, built {{ .Date }}."
+
+[sources_rules]
+other = "Sources and rules"
+
+[researcher]
+other = "Researcher"
+
+[researchers]
+other = "Researchers"
+
+[lab]
+other = "Lab"
+
+[labs]
+other = "Labs"
+
+[institution]
+other = "Institution"
+
+[institutions]
+other = "Institutions"
+
+[total]
+other = "Total"
+
+[all_years]
+other = "All years"
+
+[score]
+other = "Score"
+
+[papers]
+other = "Papers"
+
+[journal]
+other = "Journal"
+
+[conf]
+other = "Conf."
+
+[no_lab]
+other = "No lab recorded"
+
+[period]
+other = "Period"
+
+[this_year]
+other = "This year"
+
+[last5]
+other = "Last 5 years"
+
+[last10]
+other = "Last 10 years"
+
+[venues_counted]
+other = "Venues counted"
+
+[q1_journals]
+other = "Q1 journals"
+
+[astar_confs]
+other = "A* conferences"
+
+[ab_confs]
+other = "A/B conferences"
+
+[q1_tip]
+other = "Journals ranked Q1 by SJR"
+
+[astar_tip]
+other = "CORE A* conferences and CSRankings venues"
+
+[ab_tip]
+other = "CORE A and B conferences in networking"
+
+[tag_q1]
+other = "SJR Q1 journal"
+
+[tag_csr]
+other = "CSRankings venue"
+
+[chart_years]
+other = "Counted papers per year"
+
+[chart_labs]
+other = "Score by lab"
+
+[chart_members]
+other = "Score by member"
+
+[chart_partners]
+other = "Papers shared with other institutions"
+
+[chart_inst_pie]
+other = "Score by institution"
+
+[chart_inst_bars]
+other = "Leading institutions by venue category"
+
+[homepage]
+other = "Homepage"
+
+[standing]
+other = "Standing"
+
+[score_from]
+other = "Score from"
+
+[posts]
+other = "Posts"
+
+[now]
+other = "now"
+
+[coauthors]
+other = "Listed co-authors"
+
+[iclr_record]
+other = "ICLR record"
+
+[origin_label]
+other = "Country of origin"
+
+[origin_estimate]
+other = "estimate from the name"
+
+[pct_all]
+other = "All counted papers"
+
+[pct_journal]
+other = "Q1 journals"
+
+[pct_astar]
+other = "A* conferences"
+
+[pct_other]
+other = "A/B conferences"
+
+[kind_university]
+other = "university"
+
+[kind_institute]
+other = "institute"
+
+[kind_company]
+other = "company"
+
+[kind_journal]
+other = "journal"
+
+[kind_conference]
+other = "conference"
+
+[people]
+other = "People"
+
+[lab_hover]
+other = "Hover a lab to highlight its researchers. All years."
+
+[journals]
+other = "Journals"
+
+[other_confs]
+other = "Other conferences"
+
+[venue]
+other = "Venue"
+
+[rank]
+other = "Rank"
+
+[all]
+other = "All"
+
+[other_institutions]
+other = "Other institutions"
+
+[shared_papers]
+other = "Shared counted papers"
+
+[find_researcher]
+other = "Find a researcher"
+
+[name]
+other = "Name"
+
+[zoom_in]
+other = "Zoom in"
+
+[zoom_out]
+other = "Zoom out"
+
+[reset]
+other = "Reset"
+
+[zoom_reset_tip]
+other = "Show the whole graph"
+
+[zoom_hint]
+other = "Ctrl/⌘ + scroll or pinch to zoom, drag to pan"
+
+[rank_professor]
+other = "Professor"
+
+[rank_associate-professor]
+other = "Associate Professor"
+
+[rank_assistant-professor]
+other = "Assistant Professor"
+
+[rank_emeritus-professor]
+other = "Emeritus Professor"
+
+[rank_postdoc]
+other = "Postdoc"
+
+[origin_japan]
+other = "Japan"
+
+[origin_china]
+other = "China"
+
+[origin_vietnam]
+other = "Vietnam"
+
+[origin_korea]
+other = "Korea"
+
+[origin_other]
+other = "Other"
+
+[status_rejected]
+other = "rejected"
+
+[status_withdrawn]
+other = "withdrawn"
+
+[status_desk-rejected]
+other = "desk rejected"
+
+[score_tip]
+other = "Each counted paper gives 1 / (number of authors) to every listed author (CSRankings' adjusted count), over the period chosen above."
+
+[papers_tip]
+other = "Counted papers in the period chosen above."
+
+[journal_tip]
+other = "Q1 journal papers (SJR), all years."
+
+[conf_tip]
+other = "Conference papers (CORE A*–B in networking, or a CSRankings venue), all years."
+
+[chart_note]
+other = "Year charts count the papers of current members, wherever they were written. Pies use score (1/N shares), so a shared paper is split, not counted twice."
+
+[analysis_note]
+other = "Year charts count papers of the listed researchers, wherever they were written. Category charts understate Q1 journals: many journals are not yet classified (see About). Pie slices use score (1/N shares), so a shared paper is split, not counted twice."
+
+[inst_intro]
+other = "An institution's score adds up the adjusted counts of the researchers who work there now, over all their papers. A paper shared by two of its researchers counts once in its paper count."
+
+[labs_intro]
+other = "A lab is a tracked researcher with the tracked researchers who work with them. Its score adds its members' 1/N shares; a paper shared by two members counts once in its paper count. All of a member's counted papers count for their current lab."
+
+[venues_intro]
+other = "Venues where the tracked researchers have counted papers, most papers first. A paper shared by several researchers counts once; Score adds every researcher's 1/N share."
+
+[venues_journal_note]
+other = "SJR Q1 (best quartile over the journal's categories). Magazines and journals outside communications are not counted."
+
+[venues_astar_note]
+other = "CORE {{ .Core }} rank A* in networking, and CSRankings venues."
+
+[venues_other_note]
+other = "CORE {{ .Core }} rank A or B in networking, plus IEEE ICC."
+
+[see_nationalities]
+other = "See <a href=\"{{ .Url }}\">Nationalities</a> for researchers by country of origin."
+
+[lab_inferred]
+other = "Lab inferred from co-authorship with its members ({{ .Why }}), as NICT publishes no lab for this researcher."
+
+[person_summary]
+other = "{{ .Name }} has {{ .P }} counted papers ({{ .J }} in Q1 journals, {{ .C }} at ranked conferences) with an adjusted score of {{ .S }}."
+
+[standing_intro]
+other = "Where {{ .Name }} stands among the {{ .N }} listed researchers by score (top 1% is the best). A dash means no counted paper of that kind in the period."
+
+[top_pct]
+other = "top {{ .P }}%"
+
+[iclr_intro]
+other = "From the public OpenReview record (<a href=\"https://openreview.net/profile?id={{ .Profile }}\">{{ .Profile }}</a>): {{ .S }} public ICLR main-track submissions, {{ .A }} accepted. Rejected submissions are listed for reference and never counted."
+
+[inst_summary]
+other = "<a href=\"{{ .Url }}\">{{ .Name }}</a> ({{ .Kind }}) has {{ .R }} listed researchers with {{ .P }} counted papers and a combined score of {{ .S }}. A paper shared by several of its researchers counts once."
+
+[lab_summary]
+other = "{{ .R }} tracked researchers, {{ .P }} counted papers, combined score {{ .S }}."
+
+[venue_summary]
+other = "The tracked researchers have {{ .P }} counted papers here; a paper shared by several of them counts once."
+
+[not_drawn]
+other = "Not drawn (no counted paper with another listed researcher): {{ .N }} researchers."
+
+[edge_tip]
+other = "{{ .N }} shared papers"
+
+[node_tip]
+other = ": {{ .P }} counted papers, {{ .D }} co-authors on the list"
+
+[kind]
+other = "Kind"

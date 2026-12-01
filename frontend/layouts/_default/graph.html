@@ -1,29 +1,29 @@
 {{ define "main" -}}{{- $g := hugo.Data.graph.all }}{{ $f := hugo.Data.graph.five }}
 {{ .Content }}
 <div class="with-toc graph-page">
-<aside class="toc legend-box" aria-label="Institutions">
-<p class="toc-title">Institutions</p>
+<aside class="toc legend-box" aria-label="{{ T "institutions" }}">
+<p class="toc-title">{{ T "institutions" }}</p>
 <div class="group-card" hidden role="tooltip"></div>
 <script type="application/json" id="group-info">{{ $g.groups | jsonify | safeJS }}</script>
 {{- range $k, $v := dict "all" $g "five" $f }}
 <ul class="graph-legend" data-view="{{ $k }}"{{ if eq $k "five" }} hidden{{ end }}>
 	{{- range $v.legend }}
-	<li data-color="{{ if .hue }}hue{{ .hue }}{{ else }}other{{ end }}" data-group="{{ .slug }}">{{ partial "swatch.html" . }}{{ if eq .name "" }}Other institutions{{ else }}<a href="{{ printf "institutions/%s/" .slug | relURL }}">{{ .name }}</a>{{ end }}</li>
+	<li data-color="{{ if .hue }}hue{{ .hue }}{{ else }}other{{ end }}" data-group="{{ .slug }}">{{ partial "swatch.html" . }}{{ if eq .name "" }}{{ T "other_institutions" }}{{ else }}<a href="{{ printf "institutions/%s/" .slug | relLangURL }}">{{ .name }}</a>{{ end }}</li>
 	{{- end }}
-	<li class="edge-key"><span class="line-key"></span>Shared counted papers</li>
+	<li class="edge-key"><span class="line-key"></span>{{ T "shared_papers" }}</li>
 </ul>
 {{- end }}
 </aside>
 <div class="toc-body">
 <div class="graph-tools">
-<p class="graph-view" role="group" aria-label="Papers shown"><button type="button" data-view="all" aria-pressed="true">All years</button><button type="button" data-view="five" aria-pressed="false">Last 5 years</button></p>
-<p class="graph-search" hidden><label for="graph-search-input">Find a researcher</label> <input id="graph-search-input" type="search" list="graph-names" placeholder="Name" autocomplete="off"> <span class="search-status note" aria-live="polite"></span></p>
+<p class="graph-view" role="group" aria-label="{{ T "papers" }}"><button type="button" data-view="all" aria-pressed="true">{{ T "all_years" }}</button><button type="button" data-view="five" aria-pressed="false">{{ T "last5" }}</button></p>
+<p class="graph-search" hidden><label for="graph-search-input">{{ T "find_researcher" }}</label> <input id="graph-search-input" type="search" list="graph-names" placeholder="{{ T "name" }}" autocomplete="off"> <span class="search-status note" aria-live="polite"></span></p>
 <datalist id="graph-names">{{ range sort $g.nodes "name" }}<option value="{{ .name }}">{{ end }}</datalist>
-<p class="zoom-tools" hidden><button type="button" data-zoom="in" title="Zoom in" aria-label="Zoom in">+</button><button type="button" data-zoom="out" title="Zoom out" aria-label="Zoom out">&minus;</button><button type="button" data-zoom="reset" title="Show the whole graph">Reset</button><span class="note">Ctrl/&#8984; + scroll or pinch to zoom, drag to pan</span></p>
+<p class="zoom-tools" hidden><button type="button" data-zoom="in" title="{{ T "zoom_in" }}" aria-label="{{ T "zoom_in" }}">+</button><button type="button" data-zoom="out" title="{{ T "zoom_out" }}" aria-label="{{ T "zoom_out" }}">&minus;</button><button type="button" data-zoom="reset" title="{{ T "zoom_reset_tip" }}">{{ T "reset" }}</button><span class="note">{{ T "zoom_hint" }}</span></p>
 </div>
 {{ partial "collab-graph.html" (dict "g" $g "key" "all" "title" .Title) }}
-{{ partial "collab-graph.html" (dict "g" $f "key" "five" "title" (printf "%s, last 5 years" .Title) "hide" true) }}
-{{- with $g.alone }}<p class="note">Not drawn (no counted paper with another listed researcher): {{ len . }} researchers.</p>{{ end }}
+{{ partial "collab-graph.html" (dict "g" $f "key" "five" "title" (printf "%s, %s" .Title (T "last5")) "hide" true) }}
+{{- with $g.alone }}<p class="note">{{ T "not_drawn" (dict "N" (len .)) }}</p>{{ end }}
 </div>
 </div>
 {{- end }}

@@ -1,6 +1,6 @@
-{{ define "title" }}Communications research in Japan{{ end }}
+{{ define "title" }}{{ T "home_title" }}{{ end }}
 {{ define "main" }}
 {{- $m := hugo.Data.meta }}
-<p>Researchers at universities and public research institutes in Japan, ranked by their papers in SJR Q1 journals and in conferences ranked B or above by CORE (or listed by CSRankings), {{ $m.first_year }}&ndash;{{ $m.last_year }}. Each paper gives 1 / (number of authors) to every listed author, as on CSRankings. All of a listed researcher's papers count, wherever they were working when they wrote them. {{ $m.researchers }} researchers, {{ $m.papers }} papers ({{ $m.journals }} journal, {{ $m.conferences }} conference). See <a href="{{ "about/" | relURL }}">About</a> for the rules.</p>
+<p>{{ T "home_intro" (dict "From" $m.first_year "To" $m.last_year "R" $m.researchers "P" $m.papers "J" $m.journals "C" $m.conferences "About" ("about/" | relLangURL)) | safeHTML }}</p>
 {{ partial "researcher-table.html" (dict "id" "researchers" "rows" (where hugo.Data.researchers "papers" "gt" 0)) }}
 {{ end }}

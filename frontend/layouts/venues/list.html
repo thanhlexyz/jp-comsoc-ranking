@@ -1,13 +1,13 @@
 {{ define "main" }}
-<p>Venues where the tracked researchers have counted papers, most papers first. A paper shared by several researchers counts once; Score adds every researcher's 1/N share.</p>
+<p>{{ T "venues_intro" }}</p>
 {{- $v := hugo.Data.venues }}
-<h2 id="astar">A* conferences</h2>
-<p class="note">CORE {{ hugo.Data.meta.core_edition }} rank A*, and CSRankings venues CORE does not rank as a conference.</p>
+<h2 id="astar">{{ T "astar_confs" }}</h2>
+<p class="note">{{ T "venues_astar_note" (dict "Core" hugo.Data.meta.core_edition) }}</p>
 {{ partial "venue-table.html" (dict "id" "venues-astar" "rows" (where $v "group" "astar")) }}
-<h2 id="journals">Journals</h2>
-<p class="note">SJR Q1 (best quartile over the journal's categories), and journals CSRankings counts.</p>
+<h2 id="journals">{{ T "journals" }}</h2>
+<p class="note">{{ T "venues_journal_note" }}</p>
 {{ partial "venue-table.html" (dict "id" "venues-journal" "rows" (where $v "group" "journal")) }}
-<h2 id="other">Other conferences</h2>
-<p class="note">CORE {{ hugo.Data.meta.core_edition }} rank A or B.</p>
+<h2 id="other">{{ T "other_confs" }}</h2>
+<p class="note">{{ T "venues_other_note" (dict "Core" hugo.Data.meta.core_edition) }}</p>
 {{ partial "venue-table.html" (dict "id" "venues-other" "rows" (where $v "group" "other")) }}
 {{ end }}

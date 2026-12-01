@@ -1,0 +1,326 @@
+[home_title]
+other = "日本の通信・ネットワーク研究"
+
+[home_intro]
+other = "日本の大学・公的研究機関に所属する研究者を、SJR Q1 ジャーナル、CORE で A*・A・B と評価されたネットワーク分野の国際会議、および CSRankings 対象会議に採録された論文で順位付けしています（{{ .From }}&ndash;{{ .To }} 年）。CSRankings と同様に、各論文は掲載された研究者それぞれに 1 / 著者数 の点を与え、掲載研究者の論文は所属先にかかわらずすべて数えます。研究者 {{ .R }} 名、論文 {{ .P }} 本（ジャーナル {{ .J }}、国際会議 {{ .C }}）。集計方法は<a href=\"{{ .About }}\">概要</a>をご覧ください。"
+
+[theme]
+other = "ライト/ダークモード切替"
+
+[footer_data]
+other = "データ: <a href=\"https://dblp.org\">dblp</a>（CC0）、<a href=\"https://portal.core.edu.au/conf-ranks/\">CORE</a>（{{ .Core }}）、<a href=\"https://www.scimagojr.com/\">SJR</a>、<a href=\"https://csrankings.org\">CSRankings</a>、OpenReview。{{ .From }}&ndash;{{ .To }} 年、{{ .Date }} 更新。"
+
+[sources_rules]
+other = "データと集計方法"
+
+[researcher]
+other = "研究者"
+
+[researchers]
+other = "研究者"
+
+[lab]
+other = "研究室"
+
+[labs]
+other = "研究室"
+
+[institution]
+other = "機関"
+
+[institutions]
+other = "機関"
+
+[total]
+other = "累計"
+
+[all_years]
+other = "全期間"
+
+[score]
+other = "スコア"
+
+[papers]
+other = "論文"
+
+[journal]
+other = "ジャーナル"
+
+[conf]
+other = "国際会議"
+
+[no_lab]
+other = "研究室未登録"
+
+[period]
+other = "期間"
+
+[this_year]
+other = "今年"
+
+[last5]
+other = "過去5年"
+
+[last10]
+other = "過去10年"
+
+[venues_counted]
+other = "対象の発表先"
+
+[q1_journals]
+other = "Q1 ジャーナル"
+
+[astar_confs]
+other = "A* 国際会議"
+
+[ab_confs]
+other = "A/B 国際会議"
+
+[q1_tip]
+other = "SJR で Q1 のジャーナル"
+
+[astar_tip]
+other = "CORE A* の国際会議と CSRankings 対象会議"
+
+[ab_tip]
+other = "ネットワーク分野の CORE A・B 国際会議"
+
+[tag_q1]
+other = "SJR Q1 ジャーナル"
+
+[tag_csr]
+other = "CSRankings 対象会議"
+
+[chart_years]
+other = "年ごとの対象論文数"
+
+[chart_labs]
+other = "研究室別スコア"
+
+[chart_members]
+other = "メンバー別スコア"
+
+[chart_partners]
+other = "他機関との共著論文"
+
+[chart_inst_pie]
+other = "機関別スコア"
+
+[chart_inst_bars]
+other = "発表先区分別の上位機関"
+
+[homepage]
+other = "ホームページ"
+
+[standing]
+other = "順位"
+
+[score_from]
+other = "対象"
+
+[posts]
+other = "経歴"
+
+[now]
+other = "現在"
+
+[coauthors]
+other = "掲載研究者との共著"
+
+[iclr_record]
+other = "ICLR の記録"
+
+[origin_label]
+other = "出身国"
+
+[origin_estimate]
+other = "氏名からの推定"
+
+[pct_all]
+other = "すべての対象論文"
+
+[pct_journal]
+other = "Q1 ジャーナル"
+
+[pct_astar]
+other = "A* 国際会議"
+
+[pct_other]
+other = "A/B 国際会議"
+
+[kind_university]
+other = "大学"
+
+[kind_institute]
+other = "研究機関"
+
+[kind_company]
+other = "企業"
+
+[kind_journal]
+other = "ジャーナル"
+
+[kind_conference]
+other = "国際会議"
+
+[people]
+other = "人数"
+
+[lab_hover]
+other = "研究室にカーソルを合わせると所属研究者が強調表示されます。全期間の値です。"
+
+[journals]
+other = "ジャーナル"
+
+[other_confs]
+other = "その他の国際会議"
+
+[venue]
+other = "発表先"
+
+[rank]
+other = "ランク"
+
+[all]
+other = "すべて"
+
+[other_institutions]
+other = "その他の機関"
+
+[shared_papers]
+other = "共著の対象論文"
+
+[find_researcher]
+other = "研究者を検索"
+
+[name]
+other = "氏名"
+
+[zoom_in]
+other = "拡大"
+
+[zoom_out]
+other = "縮小"
+
+[reset]
+other = "リセット"
+
+[zoom_reset_tip]
+other = "全体を表示"
+
+[zoom_hint]
+other = "Ctrl/⌘ + スクロールまたはピンチで拡大、ドラッグで移動"
+
+[rank_professor]
+other = "教授"
+
+[rank_associate-professor]
+other = "准教授"
+
+[rank_assistant-professor]
+other = "助教・講師"
+
+[rank_emeritus-professor]
+other = "名誉教授"
+
+[rank_postdoc]
+other = "研究員"
+
+[origin_japan]
+other = "日本"
+
+[origin_china]
+other = "中国"
+
+[origin_vietnam]
+other = "ベトナム"
+
+[origin_korea]
+other = "韓国"
+
+[origin_other]
+other = "その他"
+
+[status_rejected]
+other = "不採録"
+
+[status_withdrawn]
+other = "取り下げ"
+
+[status_desk-rejected]
+other = "デスクリジェクト"
+
+[score_tip]
+other = "対象論文ごとに、掲載研究者それぞれへ 1 / 著者数 を加算（CSRankings の adjusted count）。上で選んだ期間の値です。"
+
+[papers_tip]
+other = "上で選んだ期間の対象論文数。"
+
+[journal_tip]
+other = "Q1 ジャーナル論文数（SJR）、全期間。"
+
+[conf_tip]
+other = "国際会議論文数（ネットワーク分野の CORE A*〜B、または CSRankings 対象）、全期間。"
+
+[chart_note]
+other = "年別グラフは現在のメンバーの論文を執筆時の所属にかかわらず数えます。円グラフはスコア（1/N）を用いるため、共著論文は二重に数えられません。"
+
+[analysis_note]
+other = "年別グラフは掲載研究者の論文を執筆時の所属にかかわらず数えます。区分別グラフでは未分類のジャーナルがあるため Q1 ジャーナルが少なめに出ます（概要参照）。円グラフはスコア（1/N）を用いるため、共著論文は二重に数えられません。"
+
+[inst_intro]
+other = "機関のスコアは、現在そこに所属する研究者の全論文の adjusted count の合計です。同じ機関の研究者 2 名の共著論文は論文数では 1 本と数えます。"
+
+[labs_intro]
+other = "研究室は掲載研究者とその共同研究者のまとまりです。スコアはメンバーの 1/N の合計で、メンバー 2 名の共著論文は論文数では 1 本と数えます。メンバーの対象論文はすべて現在の研究室に計上します。"
+
+[venues_intro]
+other = "掲載研究者の対象論文がある発表先（論文数の多い順）。複数の研究者の共著論文は 1 本と数え、スコアは各研究者の 1/N の合計です。"
+
+[venues_journal_note]
+other = "SJR Q1（分野中の最良の四分位）。マガジン誌と通信分野外のジャーナルは対象外です。"
+
+[venues_astar_note]
+other = "ネットワーク分野の CORE {{ .Core }} A*、および CSRankings 対象会議。"
+
+[venues_other_note]
+other = "ネットワーク分野の CORE {{ .Core }} A・B、および IEEE ICC。"
+
+[see_nationalities]
+other = "出身国別の集計は<a href=\"{{ .Url }}\">出身国</a>をご覧ください。"
+
+[lab_inferred]
+other = "NICT がこの研究者の研究室を公開していないため、メンバーとの共著（{{ .Why }}）から推定しています。"
+
+[person_summary]
+other = "{{ .Name }} の対象論文は {{ .P }} 本（Q1 ジャーナル {{ .J }}、国際会議 {{ .C }}）、スコアは {{ .S }} です。"
+
+[standing_intro]
+other = "掲載研究者 {{ .N }} 名の中での {{ .Name }} のスコア順位（上位 1% が最上位）。「–」はその期間・区分の対象論文がないことを示します。"
+
+[top_pct]
+other = "上位 {{ .P }}%"
+
+[iclr_intro]
+other = "公開されている OpenReview の記録（<a href=\"https://openreview.net/profile?id={{ .Profile }}\">{{ .Profile }}</a>）より: ICLR 本会議への公開投稿 {{ .S }} 本、うち採録 {{ .A }} 本。不採録の投稿は参考として示すだけで、集計には含めません。"
+
+[inst_summary]
+other = "<a href=\"{{ .Url }}\">{{ .Name }}</a>（{{ .Kind }}）には掲載研究者が {{ .R }} 名おり、対象論文は {{ .P }} 本、合計スコアは {{ .S }} です。同じ機関の複数の研究者の共著論文は 1 本と数えます。"
+
+[lab_summary]
+other = "掲載研究者 {{ .R }} 名、対象論文 {{ .P }} 本、合計スコア {{ .S }}。"
+
+[venue_summary]
+other = "掲載研究者の対象論文はここに {{ .P }} 本あります（共著論文は 1 本と数えます）。"
+
+[not_drawn]
+other = "描画対象外（他の掲載研究者との共著論文がない）: {{ .N }} 名。"
+
+[edge_tip]
+other = "共著論文 {{ .N }} 本"
+
+[node_tip]
+other = "：対象論文 {{ .P }} 本、掲載研究者の共著者 {{ .D }} 名"
+
+[kind]
+other = "種別"

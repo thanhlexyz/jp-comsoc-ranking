@@ -17,6 +17,7 @@ TEN_FROM = LAST_YEAR - 9
 WORKSHOP_TOC = re.compile(r"\d{4}(w|ap|c|posters?|demos?)(-\d+)?$|workshops?", re.I)
 RANK_ORDER = {"A*": 0, "A": 1, "B": 2}
 GROUPS = ("journal", "astar", "other")
+JA_TITLES = {"Researchers": "研究者", "Institutions": "機関", "Labs": "研究室", "Venues": "発表先"}
 
 
 def load_papers():
@@ -103,7 +104,9 @@ def infer_labs(people, lab_of, papers, own, current, inst):
 def iclr_of(rec):
     if not rec:
         return {}
-    notes = [n for n in rec.get("notes", []) if n["conf"] == "iclr" and n["track"] == "main" and n["status"] != "under_review"]
+    hidden = {r["forum"] for r in read_csv("hidden_submissions.csv")}
+    notes = [n for n in rec.get("notes", []) if n["conf"] == "iclr" and n["track"] == "main"
+             and n["status"] in ("accepted", "rejected") and n["forum"] not in hidden]
     if not notes:
         return {"profile": rec.get("usernames", [""])[0] if rec.get("usernames") else ""}
     return {"profile": rec["usernames"][0], "submitted": len(notes), "accepted": sum(1 for n in notes if n["status"] == "accepted"),
@@ -358,9 +361,11 @@ def main():
         shutil.rmtree(d, ignore_errors=True)
         d.mkdir(parents=True)
         (d / "_index.md").write_text(f"---\ntitle: \"{title}\"\n---\n")
+        (d / "_index.ja.md").write_text(f"---\ntitle: \"{JA_TITLES[title]}\"\n---\n")
         for x in rows:
             name = x["name"].replace('"', '\\"')
-            (d / f"{x['slug']}.md").write_text(f"---\ntitle: \"{name}\"\nkey: \"{x['slug']}\"\n---\n")
+            for suffix in ("", ".ja"):
+                (d / f"{x['slug']}{suffix}.md").write_text(f"---\ntitle: \"{name}\"\nkey: \"{x['slug']}\"\n---\n")
 
     stubs("researchers", [x for x in researchers if x["papers"]], "Researchers")
     stubs("institutions", inst_rows, "Institutions")

@@ -1,28 +1,28 @@
 {{ define "main" -}}
 {{- $i := index (where hugo.Data.institutions "slug" .Params.key) 0 }}
-<p><a href="{{ $i.url }}">{{ $i.name }}</a> ({{ $i.kind }}) has {{ len $i.members }} listed researcher{{ if ne (len $i.members) 1 }}s{{ end }} with {{ $i.papers }} counted paper{{ if ne (int $i.papers) 1 }}s{{ end }} and a combined score of {{ printf "%.2f" $i.score }}. A paper shared by several of its researchers counts once.</p>
+<p>{{ T "inst_summary" (dict "Url" $i.url "Name" $i.name "Kind" (T (printf "kind_%s" $i.kind)) "R" (len $i.members) "P" $i.papers "S" (printf "%.2f" $i.score)) | safeHTML }}</p>
 {{ partial "chart-set.html" (dict "c" $i.charts) }}
 {{- $two := gt (len $i.lab_table) 1 }}
 <div class="{{ if $two }}lab-split{{ end }}">
 {{- if $two }}
 <aside class="lab-side">
-<h2>Labs</h2>
-<p class="note">Hover a lab to highlight its researchers. All years.</p>
+<h2>{{ T "labs" }}</h2>
+<p class="note">{{ T "lab_hover" }}</p>
 <table id="inst-labs" class="lab-picker" data-for="members">
-	<thead><tr><th class="l">Lab</th><th>People</th><th>Score</th></tr></thead>
+	<thead><tr><th class="l">{{ T "lab" }}</th><th>{{ T "people" }}</th><th>{{ T "score" }}</th></tr></thead>
 	<tbody>
 	{{- range $i.lab_table }}
-	<tr data-lab="{{ .key }}" tabindex="0"><td class="l">{{ if .key }}<a href="{{ printf "labs/%s/" .key | relURL }}">{{ .name }}</a>{{ else }}<span class="note">{{ .name }}</span>{{ end }}</td><td>{{ .members }}</td><td>{{ printf "%.2f" .score }}</td></tr>
+	<tr data-lab="{{ .key }}" tabindex="0"><td class="l">{{ if .key }}<a href="{{ printf "labs/%s/" .key | relLangURL }}">{{ .name }}</a>{{ else }}<span class="note">{{ T "no_lab" }}</span>{{ end }}</td><td>{{ .members }}</td><td>{{ printf "%.2f" .score }}</td></tr>
 	{{- end }}
 	</tbody>
 </table>
 </aside>
 {{- end }}
 <section id="people">
-<h2>Researchers</h2>
+<h2>{{ T "researchers" }}</h2>
 {{ partial "researcher-table.html" (dict "id" "members" "rows" (where (where hugo.Data.researchers "slug" "in" $i.members) "papers" "gt" 0) "lab" true) }}
 </section>
 </div>
-<h2>Papers</h2>
+<h2>{{ T "papers" }}</h2>
 {{ partial "paper-list.html" (dict "papers" (where hugo.Data.papers "insts" "intersect" (slice $i.key))) }}
 {{- end }}

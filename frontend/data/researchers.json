@@ -10,17 +10,7 @@
   "role": "Professor",
   "rank": "Professor",
   "iclr": {
-   "profile": "~TOMOAKI_OHTSUKI1",
-   "submitted": 1,
-   "accepted": 0,
-   "not_accepted": [
-    {
-     "year": 2027,
-     "title": "What Motion Compensation Removes from Accumulated Radar and When It Still Helps",
-     "status": "withdrawn",
-     "url": "https://openreview.net/forum?id=oQSPsAkC77"
-    }
-   ]
+   "profile": "~TOMOAKI_OHTSUKI1"
   },
   "posts": [
    {
@@ -1014,17 +1004,7 @@
   "role": "Emeritus Professor",
   "rank": "Emeritus Professor",
   "iclr": {
-   "profile": "~Yusheng_Ji1",
-   "submitted": 1,
-   "accepted": 0,
-   "not_accepted": [
-    {
-     "year": 2026,
-     "title": "FM-EAC: Feature Model-based Enhanced Actor-Critic for Multi-Task Control in Dynamic Environments",
-     "status": "withdrawn",
-     "url": "https://openreview.net/forum?id=vqVzEIYY6v"
-    }
-   ]
+   "profile": "~Yusheng_Ji1"
   },
   "posts": [
    {
@@ -1323,8 +1303,8 @@
   "institution": "muroran-institute-of-technology",
   "institution_name": "Muroran Institute of Technology",
   "institution_short": "MuIT",
-  "role": "Vice President",
-  "rank": "Postdoc",
+  "role": "Professor (Vice President)",
+  "rank": "Professor",
   "iclr": {},
   "posts": [
    {
@@ -1332,9 +1312,9 @@
     "key": "muroran-institute-of-technology",
     "from": "2024",
     "to": "",
-    "role": "Vice President",
+    "role": "Professor (Vice President)",
     "counted": true,
-    "source": "dblp signature affiliation Muroran Institute of Technology (MuIT) (2027); ORCID role (Muroran Institute of Technology, 2020)"
+    "source": "dblp signature affiliation Muroran Institute of Technology (MuIT) (2027); ORCID role (Muroran Institute of Technology, 2020); professor and vice president of Muroran Institute of Technology"
    }
   ],
   "dblp": [
@@ -7218,23 +7198,7 @@
   "role": "Associate Professor",
   "rank": "Associate Professor",
   "iclr": {
-   "profile": "~Manabu_Tsukada1",
-   "submitted": 2,
-   "accepted": 0,
-   "not_accepted": [
-    {
-     "year": 2027,
-     "title": "Capability Cards for Compiling Feature Interfaces between Heterogeneous, Independently Trained Collaborative Perception Systems",
-     "status": "withdrawn",
-     "url": "https://openreview.net/forum?id=5Zny95OauM"
-    },
-    {
-     "year": 2026,
-     "title": "FM-EAC: Feature Model-based Enhanced Actor-Critic for Multi-Task Control in Dynamic Environments",
-     "status": "withdrawn",
-     "url": "https://openreview.net/forum?id=vqVzEIYY6v"
-    }
-   ]
+   "profile": "~Manabu_Tsukada1"
   },
   "posts": [
    {
@@ -21516,17 +21480,7 @@
   "role": "Postdoctoral researcher",
   "rank": "Postdoc",
   "iclr": {
-   "profile": "~Wencan_Mao1",
-   "submitted": 1,
-   "accepted": 0,
-   "not_accepted": [
-    {
-     "year": 2026,
-     "title": "FM-EAC: Feature Model-based Enhanced Actor-Critic for Multi-Task Control in Dynamic Environments",
-     "status": "withdrawn",
-     "url": "https://openreview.net/forum?id=vqVzEIYY6v"
-    }
-   ]
+   "profile": "~Wencan_Mao1"
   },
   "posts": [
    {

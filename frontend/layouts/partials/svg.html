@@ -1,1 +1,3 @@
-{{- replace . "href=\"/" (printf "href=\"%s" (relURL "")) | safeHTML -}}
+{{- $s := replace . "href=\"/" (printf "href=\"%s" (relLangURL "")) }}
+{{- if eq site.Language.Lang "ja" }}{{ range $k, $v := (dict "Q1 journal" "Q1ジャーナル" "A* conference" "A*会議" "A/B conference" "A/B会議" "Shared counted papers" "共著論文" "No lab recorded" "研究室未登録" ">Other " ">その他 " "Other\u003c" "その他\u003c" " papers\u003c" " 本\u003c" " score (" " スコア (" ">Other:" ">その他:") }}{{ $s = replace $s $k $v }}{{ end }}{{ end }}
+{{- $s | safeHTML -}}

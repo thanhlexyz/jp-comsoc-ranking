@@ -924,3 +924,4 @@ tr.off-origin { display: none ; }
 table.lab-focus tbody tr:not(.lab-hl) { opacity: 0.3 ; }
 table.lab-focus tbody tr.lab-hl { background: var(--th) ; }
 .lab-tag { white-space: nowrap ; }
+.table-box th { white-space: nowrap ; }

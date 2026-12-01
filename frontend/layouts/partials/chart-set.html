@@ -1,7 +1,7 @@
 {{- $c := .c }}{{ if $c }}
 <div class="charts">
-{{- range $cap := (slice (slice "years" "Counted papers per year") (slice "labs" "Score by lab") (slice "members" "Score by member") (slice "partners" "Papers shared with other institutions")) }}{{ with index $c (index $cap 0) }}
-<figure><figcaption>{{ index $cap 1 }}</figcaption>{{ partial "svg.html" . }}</figure>{{ end }}{{ end }}
+{{- range $cap := (slice "years" "labs" "members" "partners") }}{{ with index $c $cap }}
+<figure><figcaption>{{ T (printf "chart_%s" $cap) }}</figcaption>{{ partial "svg.html" . }}</figure>{{ end }}{{ end }}
 </div>
-<p class="chart-note">Year charts count the papers of current members, wherever they were written. Pies use score (1/N shares), so a shared paper is split, not counted twice.</p>
+<p class="chart-note">{{ T "chart_note" }}</p>
 {{- end }}

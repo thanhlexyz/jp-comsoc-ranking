@@ -1,55 +1,133 @@
 baseURL = '/'
 locale = 'en-us'
 defaultContentLanguage = 'en'
+defaultContentLanguageInSubdir = false
 title = 'JP ComSoc Ranking'
 disableKinds = ['taxonomy', 'term', 'rss']
 
 [params]
-  description = 'Communications researchers at universities and public research institutes in Japan, ranked by Q1 journal and CORE B-or-above conference papers since 2010.'
+  description = 'Communications and networking researchers at universities and public research institutes in Japan, ranked by their Q1 journal and top conference papers.'
   local = true
 
-[[menus.main]]
+
+[languages]
+  [languages.en]
+    label = 'English'
+    locale = 'en'
+    weight = 1
+    title = 'JP ComSoc Ranking'
+  [languages.ja]
+    label = '日本語'
+    locale = 'ja'
+    weight = 2
+    title = '日本の通信研究ランキング'
+    [languages.ja.params]
+      description = '日本の大学・公的研究機関の通信・ネットワーク研究者を、Q1 ジャーナルと主要国際会議の論文で順位付け。'
+
+[[languages.en.menus.main]]
   name = 'Researchers'
   identifier = 'researchers'
   pageRef = '/'
   weight = 1
-[[menus.main]]
+
+[[languages.en.menus.main]]
   name = 'Labs'
   identifier = 'labs'
   pageRef = '/labs'
   weight = 2
-[[menus.main]]
+
+[[languages.en.menus.main]]
   name = 'Institutions'
   identifier = 'institutions'
   pageRef = '/institutions'
   weight = 3
-[[menus.main]]
+
+[[languages.en.menus.main]]
   name = 'Collaboration'
   identifier = 'collaboration'
   pageRef = '/collaboration'
   weight = 4
-[[menus.main]]
+
+[[languages.en.menus.main]]
   name = 'Venues'
   identifier = 'venues'
   pageRef = '/venues'
   weight = 4
-[[menus.main]]
+
+[[languages.en.menus.main]]
   name = 'Analysis'
   identifier = 'analysis'
   pageRef = '/analysis'
   weight = 6
-[[menus.main]]
+
+[[languages.en.menus.main]]
   name = 'Nationalities'
   identifier = 'nationalities'
   pageRef = '/nationalities'
   weight = 7
-[[menus.main]]
+
+[[languages.en.menus.main]]
   name = 'Papers'
   identifier = 'papers'
   pageRef = '/papers'
   weight = 8
-[[menus.main]]
+
+[[languages.en.menus.main]]
   name = 'About'
+  identifier = 'about'
+  pageRef = '/about'
+  weight = 9
+
+[[languages.ja.menus.main]]
+  name = '研究者'
+  identifier = 'researchers'
+  pageRef = '/'
+  weight = 1
+
+[[languages.ja.menus.main]]
+  name = '研究室'
+  identifier = 'labs'
+  pageRef = '/labs'
+  weight = 2
+
+[[languages.ja.menus.main]]
+  name = '機関'
+  identifier = 'institutions'
+  pageRef = '/institutions'
+  weight = 3
+
+[[languages.ja.menus.main]]
+  name = '共同研究'
+  identifier = 'collaboration'
+  pageRef = '/collaboration'
+  weight = 4
+
+[[languages.ja.menus.main]]
+  name = '発表先'
+  identifier = 'venues'
+  pageRef = '/venues'
+  weight = 4
+
+[[languages.ja.menus.main]]
+  name = '分析'
+  identifier = 'analysis'
+  pageRef = '/analysis'
+  weight = 6
+
+[[languages.ja.menus.main]]
+  name = '出身国'
+  identifier = 'nationalities'
+  pageRef = '/nationalities'
+  weight = 7
+
+[[languages.ja.menus.main]]
+  name = '論文'
+  identifier = 'papers'
+  pageRef = '/papers'
+  weight = 8
+
+[[languages.ja.menus.main]]
+  name = '概要'
   identifier = 'about'
   pageRef = '/about'
   weight = 9

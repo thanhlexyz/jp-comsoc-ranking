@@ -169,11 +169,12 @@ def openreview_papers(people):
     streams = {"iclr": "conf/iclr", "neurips": "conf/nips", "icml": "conf/icml"}
     names = {"iclr": "ICLR", "neurips": "NeurIPS", "icml": "ICML"}
     first_pid = {r["slug"]: (pids(r["dblp_pids"]) or [""])[0] for r in people}
+    hidden = {r["forum"] for r in read_csv("hidden_submissions.csv")}
     out = {}
     for slug, rec in openreview_records().items():
         users = set(rec.get("usernames", []))
         for n in rec.get("notes", []):
-            if n["track"] != "main" or n["status"] != "accepted" or not n["title"]:
+            if n["track"] != "main" or n["status"] != "accepted" or not n["title"] or n["forum"] in hidden:
                 continue
             k = (n["year"], norm(n["title"]))
             p = out.get(k)

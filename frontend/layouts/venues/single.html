@@ -1,7 +1,7 @@
 {{ define "main" -}}
 {{- $v := index (where hugo.Data.venues "slug" .Params.key) 0 }}
-<p>{{ $v.title }} ({{ $v.kind }}{{ with $v.core_rank }}, CORE {{ . }}{{ end }}{{ with $v.sjr_quartile }}, SJR {{ . }}{{ end }}{{ with $v.csrankings }}, CSRankings area {{ . }}{{ end }}). The tracked researchers have {{ $v.papers }} counted paper{{ if ne (int $v.papers) 1 }}s{{ end }} here; a paper shared by several of them counts once.</p>
-<p>{{ range $k, $c := $v.people }}{{ if $k }}, {{ end }}<a href="{{ printf "researchers/%s/" $c.slug | relURL }}">{{ $c.name }}</a> ({{ $c.papers }}){{ end }}</p>
-<h2>Papers</h2>
+<p>{{ $v.title }} ({{ T (printf "kind_%s" $v.kind) }}{{ with $v.core_rank }}, CORE {{ . }}{{ end }}{{ with $v.sjr_quartile }}, SJR {{ . }}{{ end }}{{ with $v.csrankings }}, CSRankings {{ . }}{{ end }}). {{ T "venue_summary" (dict "P" $v.papers) }}</p>
+<p>{{ range $k, $c := $v.people }}{{ if $k }}, {{ end }}<a href="{{ printf "researchers/%s/" $c.slug | relLangURL }}">{{ $c.name }}</a> ({{ $c.papers }}){{ end }}</p>
+<h2>{{ T "papers" }}</h2>
 {{ partial "paper-list.html" (dict "papers" (where hugo.Data.papers "venue_slug" $v.slug)) }}
 {{- end }}

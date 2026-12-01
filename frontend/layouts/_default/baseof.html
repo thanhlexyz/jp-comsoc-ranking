@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="{{ site.Language.Locale | default site.Language.Lang }}">
 <head>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,11 +9,14 @@
 	<link rel="stylesheet" type="text/css" href="{{ "style.css" | relURL }}?v={{ readFile "static/style.css" | md5 | truncate 10 "" }}">
 	<meta name="description" content="{{ site.Params.description }}">
 	<meta name="robots" content="{{ if site.Params.local }}noindex, nofollow{{ else }}index, follow{{ end }}">
+	{{- range .AllTranslations }}
+	<link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}">
+	{{- end }}
 </head>
 <body>
 <nav>
-	<span class="lang"><button class="theme" type="button" title="Switch light and dark mode" aria-label="Switch light and dark mode">🌙</button></span>
-	<a class="site" href="{{ "" | relURL }}"><img class="site-logo" src="{{ "favicon.svg" | relURL }}" alt="" width="22" height="22">{{ site.Title }}</a>
+	<span class="lang">{{ range .Translations }}<a class="lang-link" href="{{ .RelPermalink }}" hreflang="{{ .Language.Lang }}" lang="{{ .Language.Lang }}">{{ .Language.Label }}</a> {{ end }}<button class="theme" type="button" title="{{ T "theme" }}" aria-label="{{ T "theme" }}">🌙</button></span>
+	<a class="site" href="{{ "" | relLangURL }}"><img class="site-logo" src="{{ "favicon.svg" | relURL }}" alt="" width="22" height="22">{{ site.Title }}</a>
 	<span class="links">
 	{{- range site.Menus.main }}
 	{{- $current := cond (eq .Identifier "researchers") (or $.IsHome (eq $.Section "researchers")) (hasPrefix $.RelPermalink .URL) }}
@@ -28,8 +31,8 @@
 </article>
 </main>
 <footer>
-	{{ with hugo.Data.meta }}Data from <a href="https://dblp.org">dblp</a> (CC0), <a href="https://portal.core.edu.au/conf-ranks/">CORE</a> ({{ .core_edition }}), <a href="https://www.scimagojr.com/">SJR</a> and <a href="https://csrankings.org">CSRankings</a>, {{ .first_year }}&ndash;{{ .last_year }}, built {{ .generated_date }}.{{ end }}
-	<a href="{{ "about/" | relURL }}">Sources and rules</a>
+	{{ with hugo.Data.meta }}{{ T "footer_data" (dict "Core" .core_edition "From" .first_year "To" .last_year "Date" .generated_date) | safeHTML }}{{ end }}
+	<a href="{{ "about/" | relLangURL }}">{{ T "sources_rules" }}</a>
 </footer>
 <script src="{{ "site.js" | relURL }}?v={{ readFile "static/site.js" | md5 | truncate 10 "" }}" defer></script>
 </body>

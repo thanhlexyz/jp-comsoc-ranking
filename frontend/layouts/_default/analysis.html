@@ -1,10 +1,10 @@
 {{ define "main" -}}{{ $a := hugo.Data.analysis }}
 {{ .Content }}
 <div class="charts">
-<figure><figcaption>Counted papers per year</figcaption>{{ partial "svg.html" $a.years }}</figure>
-<figure><figcaption>Score by institution</figcaption>{{ partial "svg.html" $a.pie }}</figure>
+<figure><figcaption>{{ T "chart_years" }}</figcaption>{{ partial "svg.html" $a.years }}</figure>
+<figure><figcaption>{{ T "chart_inst_pie" }}</figcaption>{{ partial "svg.html" $a.pie }}</figure>
 </div>
-<figure><figcaption>Leading institutions by venue category</figcaption>{{ partial "svg.html" $a.institutions }}</figure>
-<p class="chart-note">Year charts count papers of the listed researchers, wherever they were written. Category charts understate Q1 journals: many journals are not yet classified (see About). Pie slices use score (1/N shares), so a shared paper is split, not counted twice.</p>
-<p>See <a href="{{ "nationalities/" | relURL }}">Nationalities</a> for researchers by country of origin.</p>
+<figure><figcaption>{{ T "chart_inst_bars" }}</figcaption>{{ partial "svg.html" $a.institutions }}</figure>
+<p class="chart-note">{{ T "analysis_note" }}</p>
+<p>{{ T "see_nationalities" (dict "Url" ("nationalities/" | relLangURL)) | safeHTML }}</p>
 {{- end }}

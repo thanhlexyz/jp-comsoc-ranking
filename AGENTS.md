@@ -203,6 +203,30 @@ anyone); new members were added when dblp has exactly one person of that name wi
 universities and the security and complex-systems labs were left out. Unmatched names (no dblp person) are in the
 agents' files. dblp 10/155 (Takeshi Ikenaga) and 03/954 (Kohei Yamamoto) merge different people and are held.
 
+## Japanese site, OpenReview and privacy (2026-12-01)
+
+- **Two languages** (the maintainer's request): English at `/`, Japanese at `/ja/` (Hugo multilingual; `[languages]`
+  and per-language menus in `hugo.toml`; every template string is a key in `frontend/i18n/{en,ja}.toml`; content pages
+  have `*.ja.md` twins; the build writes `<slug>.md` and `<slug>.ja.md` stubs and `_index.ja.md` titles
+  (`JA_TITLES`)). Internal links use `relLangURL`; static files use `relURL`. Chart SVGs are built once in English and
+  `partials/svg.html` swaps their legend and tooltip words for Japanese. Any text change goes in both i18n files and
+  both content twins. Names, lab names and paper titles stay as printed.
+- **OpenReview** (`fetch_openreview.py`, run under `zsh -ic` for `OPENREVIEW_USERNAME` / `OPENREVIEW_PASSWORD`): finds
+  each person's profile (a profile linking their dblp pid, else the only one of that name with a Japanese post), saves
+  `raw/openreview/<slug>.json` and the ids in `roster.csv` `openreview_ids`. Accepted ICLR/NeurIPS/ICML main-track
+  papers dblp lacks are counted (`openreview_papers`). On 2026-12-01 the run stopped answering after 63 people
+  (profile search hung: rate limit or challenge); rerun later, it skips people already cached.
+- **Privacy (the maintainer's rule):** the fetch is logged in as the maintainer, so it can see non-public records.
+  Only public data is shown: ICLR main-track submissions with status accepted or rejected (ICLR publishes rejected
+  papers). Never shown anywhere: submissions under review, withdrawn and desk-rejected submissions, rejections at
+  other venues, and every forum listed in `backend/data/csv/hidden_submissions.csv` (git-ignored, local only: it names private
+  submissions, so it must never be committed).
+  Check the public build for such titles before every publish.
+- **Tracked-institution scan** (`grow_institutions.py`; the maintainer's request to cover the faculty of every tracked
+  university and institute): dblp institutions of tracked members, their untracked authors since 2024 with 5+
+  records at counted venues and one since 2022, kept when KAKEN lists exactly one such person at a tracked
+  institution (title from KAKEN); `--add` writes them, others go to `work/grow_institutions.json` for review.
+
 ## TODO
 
 - **Scan the venues' official sites** to validate dblp and find missing papers (the maintainer's request,

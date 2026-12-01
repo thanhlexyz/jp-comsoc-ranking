@@ -2,15 +2,15 @@
 {{ .Content }}
 <section>
 <table id="origins">
-	<thead><tr><th class="l">Country of origin</th><th>Researchers</th><th>Prof.</th><th>Assoc.</th><th>Asst.</th><th>Postdoc</th><th>?</th><th>Papers</th><th>Score</th></tr></thead>
+	<thead><tr><th class="l">{{ T "origin_label" }}</th><th>{{ T "researchers" }}</th><th>{{ T "rank_professor" }}</th><th>{{ T "rank_associate-professor" }}</th><th>{{ T "rank_assistant-professor" }}</th><th>{{ T "rank_postdoc" }}</th><th>?</th><th>{{ T "papers" }}</th><th>{{ T "score" }}</th></tr></thead>
 	<tbody>
 	{{- range $a.origins }}
-	<tr id="{{ lower .origin }}"><td class="l">{{ .origin }}</td><td>{{ .researchers }}</td><td>{{ .professors }}</td><td>{{ .associate }}</td><td>{{ .assistant }}</td><td>{{ .postdoc }}</td><td>{{ .unknown }}</td><td>{{ .papers }}</td><td>{{ printf "%.2f" .score }}</td></tr>
+	<tr id="{{ lower .origin }}"><td class="l">{{ T (printf "origin_%s" (lower .origin)) }}</td><td>{{ .researchers }}</td><td>{{ .professors }}</td><td>{{ .associate }}</td><td>{{ .assistant }}</td><td>{{ .postdoc }}</td><td>{{ .unknown }}</td><td>{{ .papers }}</td><td>{{ printf "%.2f" .score }}</td></tr>
 	{{- end }}
 	</tbody>
 </table>
 </section>
 <figure class="pie-block">{{ partial "svg.html" $a.origin_pie }}</figure>
-<p class="graph-view origin-view" role="group" aria-label="Country of origin" data-for="researchers"><button type="button" data-o="" aria-pressed="true">All</button>{{ range $a.origins }}<button type="button" data-o="{{ .origin }}" aria-pressed="false">{{ .origin }}</button>{{ end }}</p>
+<p class="graph-view origin-view" role="group" aria-label="{{ T "origin_label" }}" data-for="researchers"><button type="button" data-o="" aria-pressed="true">{{ T "all" }}</button>{{ range $a.origins }}<button type="button" data-o="{{ .origin }}" aria-pressed="false">{{ T (printf "origin_%s" (lower .origin)) }}</button>{{ end }}</p>
 {{ partial "researcher-table.html" (dict "id" "researchers" "rows" (where hugo.Data.researchers "papers" "gt" 0)) }}
 {{- end }}
