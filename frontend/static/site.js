@@ -67,7 +67,7 @@
 	}
 
 	function hiddenRow(table, tr) {
-		return tr.classList.contains("filtered") || tr.classList.contains("off-origin") || (table.classList.contains("rows-collapsed") && tr.classList.contains("more-row"));
+		return tr.classList.contains("filtered") || tr.classList.contains("off-origin") || tr.classList.contains("off-honor") || (table.classList.contains("rows-collapsed") && tr.classList.contains("more-row"));
 	}
 	function renumber(table) {
 		var k = 0;
@@ -153,17 +153,24 @@
 			var p = 3, from = 0, cats = [];
 			pb.forEach(function (b) { if (b.getAttribute("aria-pressed") === "true") { p = +b.dataset.p; from = +b.dataset.from; if (h) h.textContent = b.textContent; } });
 			cb.forEach(function (b) { if (b.getAttribute("aria-pressed") === "true") cats.push(b.dataset.c); });
+			var lcats = cats;
 			var sk = "s";
 			wb.forEach(function (b) { if (b.getAttribute("aria-pressed") === "true") sk = b.dataset.w; });
 			document.querySelectorAll("ol.papers > li[data-year]").forEach(function (li) {
-				li.hidden = +li.dataset.year < from || cats.indexOf(li.dataset.group) < 0;
+				li.hidden = +li.dataset.year < from || lcats.indexOf(li.dataset.group) < 0;
 			});
+			document.querySelectorAll("ol.papers[data-page-size]").forEach(function (ol) { if (ol.repage) ol.repage(); });
 			if (!t) return;
 			t.querySelectorAll("td[data-m]").forEach(function (td) {
 				var m = JSON.parse(td.dataset.m)[td.dataset.k === "s" ? sk : td.dataset.k], v = 0;
 				cats.forEach(function (c) { v += (m[c] || [0, 0, 0, 0])[p]; });
 				if (td.dataset.k === "s") { td.textContent = v.toFixed(2); td.dataset.sort = (v + 1e6).toFixed(4); }
 				else { td.textContent = v; td.parentNode.classList.toggle("more-row", v === 0); }
+			});
+			t.querySelectorAll('td[data-k="r"]').forEach(function (td) {
+				var s = +td.parentNode.querySelector('td[data-k="s"]').textContent, n = +td.parentNode.querySelector('td[data-k="p"]').textContent;
+				td.textContent = n ? (s / n).toFixed(2) : "\u2013";
+				td.dataset.sort = n ? (s / n + 1e6).toFixed(4) : "0";
 			});
 			var mb = document.querySelector('button.more-rows[aria-controls="' + t.id + '"]');
 			if (mb) {
@@ -184,9 +191,9 @@
 				var cell = tr.querySelector("td.rank"), old = cell && cell.querySelector(".move");
 				if (old) old.remove();
 			});
-			if (sk === "w" && wv) {
+			if (sk === "s" && wv) {
 				rows.forEach(function (tr, i) {
-					var d = rankIn(plain, plain[i]) - rankIn(weighted, weighted[i]), cell = tr.querySelector("td.rank");
+					var d = rankIn(weighted, weighted[i]) - rankIn(plain, plain[i]), cell = tr.querySelector("td.rank");
 					if (!d || !cell) return;
 					var s = document.createElement("span");
 					s.className = "move " + (d > 0 ? "up" : "down");
@@ -199,10 +206,27 @@
 			if (col) sortBy(t, col[1], col[0]);
 			if (window.measurePins) window.measurePins();
 			if (window.drawPies) window.drawPies(t, function (tr) { return val(tr, sk); });
+			document.querySelectorAll('table.top10[data-for="' + t.id + '"]').forEach(function (tt) {
+				var c = tt.dataset.cat, list = [];
+				Array.prototype.forEach.call(t.tBodies[0].rows, function (tr) {
+					var td = tr.querySelector('td[data-k="s"]');
+					if (!td || tr.classList.contains("off-honor")) return;
+					var m = JSON.parse(td.dataset.m), n = (m.p[c] || [0, 0, 0, 0])[p];
+					if (n) list.push({ tr: tr, s: (m[sk][c] || [0, 0, 0, 0])[p], n: n });
+				});
+				list.sort(function (x, y) { return y.s - x.s; });
+				tt.tBodies[0].innerHTML = list.slice(0, 10).map(function (x, i) {
+					var a = x.tr.cells[1].querySelector("a");
+					return "<tr><td>" + (i + 1) + '</td><td class="l">' + (a ? a.outerHTML : "") + '</td><td class="l">' + x.tr.cells[2].innerHTML +
+						'</td><td class="total good">' + x.s.toFixed(2) + "</td><td>" + x.n + "</td></tr>";
+				}).join("");
+			});
+			document.querySelectorAll('.top-period[data-for="' + t.id + '"]').forEach(function (e) { if (h) e.textContent = h.textContent; });
 		}
 		pb.forEach(function (b) {
 			b.addEventListener("click", function () { pb.forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); }); apply(); });
 		});
+
 		wb.forEach(function (b) {
 			b.addEventListener("click", function () { wb.forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); }); apply(); });
 		});
@@ -214,6 +238,7 @@
 				apply();
 			});
 		});
+		setTimeout(apply, 0);
 	});
 
 	document.querySelectorAll("table[data-collapsible]").forEach(function (table) {
@@ -254,7 +279,34 @@
 			button.setAttribute("aria-expanded", hidden ? "false" : "true");
 			renumber(table);
 			if (table.lastPodium) podium(table, table.lastPodium[0], table.lastPodium[1]);
+			if (table.paginate) table.paginate(0, false);
 			window.dispatchEvent(new Event("resize"));
+		});
+	});
+
+	document.querySelectorAll("button.honor-toggle").forEach(function (b) {
+		var table = document.getElementById(b.dataset.for);
+		if (!table) return;
+		b.addEventListener("click", function () {
+			var on = b.getAttribute("aria-pressed") !== "true";
+			b.setAttribute("aria-pressed", String(on));
+			table.querySelectorAll("tr.honor").forEach(function (tr) { tr.classList.toggle("off-honor", !on); });
+			var pressed = document.querySelector('.period-view[data-for="' + table.id + '"] button[aria-pressed="true"]');
+			if (pressed) pressed.click();
+		});
+	});
+
+	document.querySelectorAll("input[data-search-for]").forEach(function (input) {
+		var table = document.getElementById(input.dataset.searchFor);
+		if (!table) return;
+		input.addEventListener("input", function () {
+			var q = input.value.toLowerCase().trim().replace(/\s+/g, " "), tight = q.replace(/ /g, "");
+			Array.prototype.forEach.call(table.tBodies[0].rows, function (tr) {
+				var name = tr.dataset.name || "";
+				tr.classList.toggle("off-search", !!q && name.indexOf(q) < 0 && name.replace(/ /g, "").indexOf(tight) < 0);
+			});
+			table.classList.toggle("searching", !!q);
+			if (table.paginate) table.paginate(0, false);
 		});
 	});
 
@@ -262,7 +314,7 @@
 		var size = parseInt(table.dataset.pageSize, 10), body = table.tBodies[0];
 		var nav = table.id && document.querySelector('nav.pager[aria-controls="' + table.id + '"]');
 		if (!size || !nav) return;
-		function rows() { return Array.prototype.filter.call(body.rows, function (tr) { return !tr.classList.contains("total") && !tr.classList.contains("flt"); }); }
+		function rows() { return Array.prototype.filter.call(body.rows, function (tr) { tr.classList.remove("off-page"); return !tr.classList.contains("total") && !tr.classList.contains("flt") && !tr.classList.contains("off-search") && !hiddenRow(table, tr); }); }
 		function link(label, page, current, disabled) {
 			var b = document.createElement("button");
 			b.type = "button";
@@ -272,8 +324,6 @@
 			b.addEventListener("click", function () { show(page, true, label); });
 			return b;
 		}
-		// Changing page keeps the view where it is (the maintainer's request, 2026-11-27): the pager stays under the
-		// pointer even when the new page is shorter, and focus stays on the button of the same label.
 		function show(page, keep, label) {
 			var before = keep ? nav.getBoundingClientRect().top : 0;
 			var all = rows(), pages = Math.max(1, Math.ceil(all.length / size));
@@ -679,6 +729,8 @@
 		var size = +ol.dataset.pageSize, items = Array.prototype.slice.call(ol.children), page = 0;
 		var navs = document.querySelectorAll('nav.paper-pager[data-for="' + ol.id + '"]');
 		function show() {
+			var all = items;
+			items = all.filter(function (li) { li.classList.remove("off-page"); return !li.hidden; });
 			var pages = Math.max(1, Math.ceil(items.length / size));
 			page = Math.min(page, pages - 1);
 			items.forEach(function (li, i) { li.classList.toggle("off-page", Math.floor(i / size) !== page); });
@@ -695,7 +747,9 @@
 					nav.appendChild(b);
 				}
 			});
+			items = all;
 		}
+		ol.repage = function () { page = 0; show(); };
 		show();
 	});
 })();

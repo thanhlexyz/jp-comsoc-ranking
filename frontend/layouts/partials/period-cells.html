@@ -1,2 +1,3 @@
 <td class="total good" data-m="{{ .mix_json }}" data-k="s" data-sort="{{ printf "%010.4f" .score }}">{{ printf "%.2f" .score }}</td>
 <td data-m="{{ .mix_json }}" data-k="p">{{ .papers }}</td>
+<td data-k="r" data-sort="{{ if .papers }}{{ printf "%010.4f" (div (float .score) (float .papers)) }}{{ else }}0{{ end }}">{{ if .papers }}{{ printf "%.2f" (div (float .score) (float .papers)) }}{{ else }}–{{ end }}</td>

@@ -1,0 +1,308 @@
+{
+ "astar": [
+  {
+   "slug": "john-c-s-lui",
+   "name": "John C. S. Lui",
+   "name_ja": "",
+   "institution": "cuhk",
+   "institution_short": "CUHK",
+   "institution_short_ja": "香港中文大",
+   "score": 28.529,
+   "papers": 120
+  },
+  {
+   "slug": "song-guo",
+   "name": "Song Guo",
+   "name_ja": "",
+   "institution": "hkust",
+   "institution_short": "HKUST",
+   "institution_short_ja": "",
+   "score": 15.3155,
+   "papers": 82
+  },
+  {
+   "slug": "xuemin-shen",
+   "name": "Xuemin (Sherman) Shen",
+   "name_ja": "",
+   "institution": "uwaterloo",
+   "institution_short": "Waterloo U",
+   "institution_short_ja": "ウォータールー大",
+   "score": 6.3872,
+   "papers": 30
+  },
+  {
+   "slug": "shiwen-mao",
+   "name": "Shiwen Mao",
+   "name_ja": "",
+   "institution": "auburn",
+   "institution_short": "Auburn U",
+   "institution_short_ja": "",
+   "score": 6.2331,
+   "papers": 19
+  },
+  {
+   "slug": "jie-li-sjtu",
+   "name": "Jie Li",
+   "name_ja": "",
+   "institution": "sjtu",
+   "institution_short": "SJTU",
+   "institution_short_ja": "上海交大",
+   "score": 4.5242,
+   "papers": 23
+  },
+  {
+   "slug": "zhu-han",
+   "name": "Zhu Han",
+   "name_ja": "",
+   "institution": "uh",
+   "institution_short": "Houston U",
+   "institution_short_ja": "",
+   "score": 3.0861,
+   "papers": 14
+  },
+  {
+   "slug": "masayuki-murata",
+   "name": "Masayuki Murata",
+   "name_ja": "村田 正幸",
+   "institution": "osaka",
+   "institution_short": "Osaka U",
+   "institution_short_ja": "阪大",
+   "score": 2.9499,
+   "papers": 10
+  },
+  {
+   "slug": "hao-zhou",
+   "name": "Hao Zhou",
+   "name_ja": "",
+   "institution": "ustc",
+   "institution_short": "USTC",
+   "institution_short_ja": "",
+   "score": 2.5197,
+   "papers": 16
+  },
+  {
+   "slug": "dusit-niyato",
+   "name": "Dusit Niyato",
+   "name_ja": "",
+   "institution": "ntu-sg",
+   "institution_short": "NTU",
+   "institution_short_ja": "",
+   "score": 2.2554,
+   "papers": 14
+  },
+  {
+   "slug": "mohsen-guizani",
+   "name": "Mohsen Guizani",
+   "name_ja": "",
+   "institution": "mbzuai",
+   "institution_short": "MBZUAI",
+   "institution_short_ja": "MBZUAI",
+   "score": 1.8505,
+   "papers": 8
+  }
+ ],
+ "journal": [
+  {
+   "slug": "dusit-niyato",
+   "name": "Dusit Niyato",
+   "name_ja": "",
+   "institution": "ntu-sg",
+   "institution_short": "NTU",
+   "institution_short_ja": "",
+   "score": 187.9732,
+   "papers": 1009
+  },
+  {
+   "slug": "zhu-han",
+   "name": "Zhu Han",
+   "name_ja": "",
+   "institution": "uh",
+   "institution_short": "Houston U",
+   "institution_short_ja": "",
+   "score": 186.8341,
+   "papers": 972
+  },
+  {
+   "slug": "xuemin-shen",
+   "name": "Xuemin (Sherman) Shen",
+   "name_ja": "",
+   "institution": "uwaterloo",
+   "institution_short": "Waterloo U",
+   "institution_short_ja": "ウォータールー大",
+   "score": 117.0784,
+   "papers": 564
+  },
+  {
+   "slug": "mohsen-guizani",
+   "name": "Mohsen Guizani",
+   "name_ja": "",
+   "institution": "mbzuai",
+   "institution_short": "MBZUAI",
+   "institution_short_ja": "MBZUAI",
+   "score": 110.0245,
+   "papers": 557
+  },
+  {
+   "slug": "abbas-jamalipour",
+   "name": "Abbas Jamalipour",
+   "name_ja": "",
+   "institution": "usyd",
+   "institution_short": "Sydney U",
+   "institution_short_ja": "",
+   "score": 51.5112,
+   "papers": 192
+  },
+  {
+   "slug": "nei-kato",
+   "name": "Nei Kato",
+   "name_ja": "加藤 寧",
+   "institution": "tohoku",
+   "institution_short": "Tohoku U",
+   "institution_short_ja": "東北大",
+   "score": 46.5118,
+   "papers": 184
+  },
+  {
+   "slug": "song-guo",
+   "name": "Song Guo",
+   "name_ja": "",
+   "institution": "hkust",
+   "institution_short": "HKUST",
+   "institution_short_ja": "",
+   "score": 40.3883,
+   "papers": 221
+  },
+  {
+   "slug": "shiwen-mao",
+   "name": "Shiwen Mao",
+   "name_ja": "",
+   "institution": "auburn",
+   "institution_short": "Auburn U",
+   "institution_short_ja": "",
+   "score": 39.8329,
+   "papers": 165
+  },
+  {
+   "slug": "guan-gui",
+   "name": "Guan Gui",
+   "name_ja": "",
+   "institution": "njupt",
+   "institution_short": "NJUPT",
+   "institution_short_ja": "",
+   "score": 38.3115,
+   "papers": 228
+  },
+  {
+   "slug": "tarik-taleb",
+   "name": "Tarik Taleb",
+   "name_ja": "",
+   "institution": "rub",
+   "institution_short": "RUB",
+   "institution_short_ja": "RUB",
+   "score": 37.8499,
+   "papers": 137
+  }
+ ],
+ "other": [
+  {
+   "slug": "xuemin-shen",
+   "name": "Xuemin (Sherman) Shen",
+   "name_ja": "",
+   "institution": "uwaterloo",
+   "institution_short": "Waterloo U",
+   "institution_short_ja": "ウォータールー大",
+   "score": 120.9497,
+   "papers": 474
+  },
+  {
+   "slug": "tomoaki-ohtsuki",
+   "name": "Tomoaki Ohtsuki",
+   "name_ja": "大槻 知明",
+   "institution": "keio",
+   "institution_short": "Keio U",
+   "institution_short_ja": "慶應",
+   "score": 113.496,
+   "papers": 306
+  },
+  {
+   "slug": "zhu-han",
+   "name": "Zhu Han",
+   "name_ja": "",
+   "institution": "uh",
+   "institution_short": "Houston U",
+   "institution_short_ja": "",
+   "score": 107.2524,
+   "papers": 467
+  },
+  {
+   "slug": "mohsen-guizani",
+   "name": "Mohsen Guizani",
+   "name_ja": "",
+   "institution": "mbzuai",
+   "institution_short": "MBZUAI",
+   "institution_short_ja": "MBZUAI",
+   "score": 82.3102,
+   "papers": 359
+  },
+  {
+   "slug": "dusit-niyato",
+   "name": "Dusit Niyato",
+   "name_ja": "",
+   "institution": "ntu-sg",
+   "institution_short": "NTU",
+   "institution_short_ja": "",
+   "score": 79.1668,
+   "papers": 342
+  },
+  {
+   "slug": "fumiyuki-adachi",
+   "name": "Fumiyuki Adachi",
+   "name_ja": "安達 文幸",
+   "institution": "tohoku",
+   "institution_short": "Tohoku U",
+   "institution_short_ja": "東北大",
+   "score": 63.6168,
+   "papers": 196
+  },
+  {
+   "slug": "abbas-jamalipour",
+   "name": "Abbas Jamalipour",
+   "name_ja": "",
+   "institution": "usyd",
+   "institution_short": "Sydney U",
+   "institution_short_ja": "",
+   "score": 59.7862,
+   "papers": 162
+  },
+  {
+   "slug": "hiroshi-harada",
+   "name": "Hiroshi Harada",
+   "name_ja": "原田 博司",
+   "institution": "kyoto",
+   "institution_short": "Kyoto U",
+   "institution_short_ja": "京大",
+   "score": 54.8057,
+   "papers": 212
+  },
+  {
+   "slug": "rui-dinis",
+   "name": "Rui Dinis",
+   "name_ja": "",
+   "institution": "nova",
+   "institution_short": "NOVA Lisbon",
+   "institution_short_ja": "",
+   "score": 54.5114,
+   "papers": 197
+  },
+  {
+   "slug": "tarik-taleb",
+   "name": "Tarik Taleb",
+   "name_ja": "",
+   "institution": "rub",
+   "institution_short": "RUB",
+   "institution_short_ja": "RUB",
+   "score": 51.7058,
+   "papers": 185
+  }
+ ]
+}

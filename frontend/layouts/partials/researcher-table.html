@@ -1,29 +1,31 @@
 {{- $id := .id }}{{ $rows := .rows }}
 <div class="table-box">
 {{ partial "period-tools.html" $id }}
+{{- if $.page }}<p class="table-search"><input type="search" data-search-for="{{ $id }}" placeholder="{{ T "search_researcher" }}" aria-label="{{ T "search_researcher" }}"></p>{{ end }}
 <div class="scroll pinned top">
-<table class="podium rows-collapsed" id="{{ $id }}" data-mix data-rows-collapsible>
+<table class="podium rows-collapsed" id="{{ $id }}" data-mix data-rows-collapsible{{ with $.page }} data-page-size="{{ . }}"{{ end }}>
 	<thead>
 	<tr>
 		<th rowspan="2" class="pin0 rank" data-nosort>#</th>
 		<th rowspan="2" class="l pin1">{{ T "researcher" }}</th>
 		{{- if $.lab }}<th rowspan="2" class="l">{{ T "lab" }}</th>{{ else }}<th rowspan="2" class="l">{{ T "institution" }}</th>{{ end }}
-		<th colspan="2" class="period">{{ T "total" }}</th>
+		<th colspan="3" class="period">{{ T "total" }}</th>
 		{{- if not $.lab }}<th colspan="2">{{ T "all_years" }}</th>{{ end }}
 	</tr>
 	<tr>
 		<th class="good" data-podium title="{{ T "score_tip" }}">{{ T "score" }}</th>
 		<th title="{{ T "papers_tip" }}">{{ T "papers" }}</th>
+		<th title="{{ T "per_paper_tip" }}">{{ T "per_paper" }}</th>
 		{{- if not $.lab }}<th title="{{ T "journal_tip" }}">{{ T "journal" }}</th>
 		<th title="{{ T "conf_tip" }}">{{ T "conf" }}</th>{{ end }}
 	</tr>
 	</thead>
 	<tbody>
 	{{- range $n, $r := $rows }}
-	<tr data-origin="{{ .origin }}" data-lab="{{ .lab }}">
+	<tr data-origin="{{ .origin }}" data-lab="{{ .lab }}" data-name="{{ lower .name }} {{ .name_ja }}"{{ if .honorary }} class="honor"{{ end }}>
 		<td class="pin0 rank"><span class="cup"></span><span class="n">{{ add $n 1 }}</span></td>
-		<td class="l pin1"><a href="{{ printf "researchers/%s/" .slug | relLangURL }}">{{ partial "loc.html" (slice .name .name_ja) }}</a> <span class="rank-tag">{{ T (printf "rank_%s" (.rank | default "Postdoc" | urlize)) }}</span></td>
-		{{- if $.lab }}<td class="l">{{ with .lab }}{{ $lb := index (where hugo.Data.labs "slug" .) 0 }}{{ $ln := partial "loc.html" (slice $lb.name $lb.name_ja) }}<a class="lab-tag" href="{{ printf "labs/%s/" . | relLangURL }}" title="{{ $ln }}">{{ replace (replace $ln "Laboratory" "Lab") "Communication" "Comm." }}</a>{{ else }}<span class="note">{{ T "no_lab" }}</span>{{ end }}</td>{{ else }}<td class="l"><a href="{{ printf "institutions/%s/" .institution | relLangURL }}" title="{{ partial "loc.html" (slice .institution_name .institution_name_ja) }}">{{ partial "loc.html" (slice .institution_short .institution_short_ja) }}</a></td>{{ end }}
+		<td class="l pin1"><a href="{{ printf "researchers/%s/" .slug | relLangURL }}">{{ partial "loc.html" (slice .name .name_ja) }}</a> <span class="rank-tag">{{ T (printf "rank_%s" (.rank | default "Postdoc" | urlize)) }}</span>{{ if .honorary }} <span class="tag honor-tag" title="{{ T "honorary_tip" }}">{{ T "honorary_short" }}</span>{{ end }}</td>
+		{{- if $.lab }}<td class="l">{{ with .lab }}{{ $lb := index (where hugo.Data.labs "slug" .) 0 }}{{ $ln := partial "loc.html" (slice $lb.name $lb.name_ja) }}<a class="lab-tag" href="{{ printf "labs/%s/" . | relLangURL }}" title="{{ $ln }}">{{ replace (replace $ln "Laboratory" "Lab") "Communication" "Comm." }}</a>{{ else }}<span class="note">{{ T "no_lab" }}</span>{{ end }}</td>{{ else }}<td class="l">{{ if .honorary }}{{ with .flag }}<span class="flag">{{ . }}</span> {{ end }}<span title="{{ partial "loc.html" (slice .institution_name .institution_name_ja) }}">{{ partial "loc.html" (slice .institution_short .institution_short_ja) }}</span>{{ else }}<a href="{{ printf "institutions/%s/" .institution | relLangURL }}" title="{{ partial "loc.html" (slice .institution_name .institution_name_ja) }}">{{ partial "loc.html" (slice .institution_short .institution_short_ja) }}</a>{{ end }}</td>{{ end }}
 		{{ partial "period-cells.html" . }}
 		{{- if not $.lab }}<td>{{ .journal }}</td>
 		<td>{{ .conference }}</td>{{ end }}
@@ -32,5 +34,6 @@
 	</tbody>
 </table>
 </div>
+{{- if $.page }}<nav class="pager paper-pager" aria-controls="{{ $id }}" aria-label="{{ T "pages" }}" data-prev="‹" data-next="›" hidden></nav>{{ end }}
 <p class="more-rows-box"><button type="button" class="more-rows" aria-controls="{{ $id }}" aria-expanded="false" data-show="{{ T "show_more" }}" data-hide="{{ T "hide_more" }}" hidden></button></p>
 </div>

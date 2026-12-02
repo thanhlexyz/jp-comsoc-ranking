@@ -5,6 +5,8 @@ import json
 import re
 import shutil
 
+import ast
+
 import analysis
 import graph
 import schedule
@@ -103,18 +105,33 @@ def infer_labs(people, lab_of, papers, own, current, inst):
     return done
 
 
+CONF = {"iclr": ("ICLR", "conf-iclr"), "neurips": ("NeurIPS", "conf-nips"), "icml": ("ICML", "conf-icml")}
+
+
+def author_name(a):
+    if a.startswith("{"):
+        try:
+            return ast.literal_eval(a).get("fullname") or a
+        except (ValueError, SyntaxError):
+            return a
+    return a
+
+
 def iclr_of(rec):
     if not rec:
         return {}
     hidden = {r["forum"] for r in read_csv("hidden_submissions.csv")}
-    notes = [n for n in rec.get("notes", []) if n["conf"] == "iclr" and n["track"] == "main"
-             and n["status"] in ("accepted", "rejected") and n["forum"] not in hidden]
-    if not notes:
-        return {"profile": rec.get("usernames", [""])[0] if rec.get("usernames") else ""}
-    return {"profile": rec["usernames"][0], "submitted": len(notes), "accepted": sum(1 for n in notes if n["status"] == "accepted"),
-            "not_accepted": sorted(({"year": n["year"], "title": n["title"], "status": n["status"].replace("_", " "),
-                                     "url": f"https://openreview.net/forum?id={n['forum']}"} for n in notes if n["status"] != "accepted"),
-                                   key=lambda x: (-x["year"], x["title"]))}
+    notes = [n for n in rec.get("notes", []) if n["conf"] in CONF and n["track"] == "main" and n["forum"] not in hidden
+             and (n["status"] == "accepted" or (n["status"] in ("rejected", "withdrawn") and n.get("public") is True))]
+    iclr = [n for n in notes if n["conf"] == "iclr"]
+    out = {"profile": rec["usernames"][0] if rec.get("usernames") else ""}
+    if notes:
+        out.update(submitted=len(iclr), accepted=sum(1 for n in iclr if n["status"] == "accepted"),
+                   not_accepted=sorted(({"year": n["year"], "title": n["title"], "status": n["status"], "conf": CONF[n["conf"]][0],
+                                         "venue_slug": CONF[n["conf"]][1], "authors": [author_name(a) for a in n["authors"]],
+                                         "url": f"https://openreview.net/forum?id={n['forum']}"} for n in notes if n["status"] != "accepted"),
+                                       key=lambda x: (-x["year"], x["title"])))
+    return out
 
 
 def group_of(v):
@@ -144,6 +161,7 @@ def period(year):
 
 def main():
     people = roster()
+    honor = {r["slug"] for r in people if r.get("honorary") == "yes"}
     insts = institutions()
     all_posts = posts()
     venues = venue_table()
@@ -158,11 +176,16 @@ def main():
         own[r["slug"]] = (set(pids(r["dblp_pids"])), set(pids(r["shared_pids"])))
 
     def current(slug):
+        if slug in honor:
+            return None
         ps = [p for p in all_posts.get(slug, []) if p["eligible"] == "yes" and insts.get(p["institution"], {}).get("eligible") == "yes"]
         ps.sort(key=lambda p: (p["to"] == "", int(p["to"] or 9999), int(p["from"])), reverse=True)
         return ps[0] if ps else None
 
     counted = {}
+    others = {}
+    other_credit = collections.defaultdict(list)
+    left_out = 0
     credit = collections.defaultdict(list)
     skipped = collections.Counter()
     for p in papers:
@@ -175,6 +198,8 @@ def main():
                 if not spos:
                     continue
                 d = decisions.get((r["slug"], p["key"]), {}).get("decision", "")
+                if d != "yes" and not v and why != "preprint (CoRR)":
+                    left_out += 1
                 if d != "yes":
                     if not d and v:
                         pending.append(f"{r['slug']},{p['key']},,{p['year']} {p['venue']}: {p['title']}")
@@ -182,6 +207,9 @@ def main():
                 pos = spos
             if not v:
                 skipped[why] += 1
+                if why != "preprint (CoRR)":
+                    others[p["key"]] = (p, why)
+                    other_credit[p["key"]].append({"slug": r["slug"], "pos": pos[0]})
                 continue
             counted[p["key"]] = (p, v)
             here = current(r["slug"])
@@ -191,6 +219,9 @@ def main():
     lab_keys = {r["key"] for r in read_csv("labs.csv")}
     lab_of = {r["slug"]: r.get("lab") if r.get("lab") in lab_keys else "" for r in people}
     lab_inferred = infer_labs(people, lab_of, papers, own, current, "nict")
+    ws = sorted((w["weight"] for st, w in venue_w.items() if venues.get(st, {}).get("counted") == "yes"), reverse=True)
+    cut = [ws[max(0, int(len(ws) * q) - 1)] for q in (0.10, 0.30, 0.60)] if ws else [1, 1, 1]
+    tier = lambda st: 4 if venue_w.get(st, {"weight": 0})["weight"] >= cut[0] else 3 if venue_w.get(st, {"weight": 0})["weight"] >= cut[1] else 2 if venue_w.get(st, {"weight": 0})["weight"] >= cut[2] else 1
     paper_rows = []
     for key, (p, v) in counted.items():
         n = max(p["n"], len(p["authors"]))
@@ -201,8 +232,8 @@ def main():
             authors.append({"name": by_slug[c["slug"]]["name"] if c else a["name"], "slug": c["slug"] if c else ""})
         paper_rows.append({"key": key, "title": p["title"], "year": p["year"], "kind": v["kind"],
                            "venue": venue_name(v), "venue_slug": slugify(v["stream"]), "rank": tag(v),
-                           "group": group_of(v), "w": venue_w.get(v["stream"], {"weight": 1.0})["weight"], "doi": p["doi"], "url": p.get("source", ""), "authors": authors, "n": n, "credit": round(1 / n, 4),
-                           "listed": [c["slug"] for c in credit[key]],
+                           "group": group_of(v), "w": venue_w.get(v["stream"], {"weight": 1.0})["weight"], "tier": tier(v["stream"]), "doi": p["doi"], "url": p.get("source", ""), "authors": authors, "n": n, "credit": round(1 / n, 4),
+                           "listed": [c["slug"] for c in credit[key]], "honor_only": all(c["slug"] in honor for c in credit[key]),
                            "insts": sorted({c["inst"] for c in credit[key]})})
     paper_rows.sort(key=lambda x: (-x["year"], x["venue"], x["title"]))
 
@@ -256,8 +287,10 @@ def main():
         by_inst = collections.Counter(c["inst"] for c in credit[pr["key"]] if c["inst"])
         for i, k in by_inst.items():
             add(inst_stats[i], pr, pr["credit"] * k)
-        add(venue_stats[pr["venue_slug"]], pr, pr["credit"] * len(pr["listed"]))
-        for s in pr["listed"]:
+        jp = [s for s in pr["listed"] if s not in honor]
+        if jp:
+            add(venue_stats[pr["venue_slug"]], pr, pr["credit"] * len(jp))
+        for s in jp:
             venue_people[pr["venue_slug"]][s] += 1
         for c in credit[pr["key"]]:
             if c["inst"]:
@@ -269,11 +302,14 @@ def main():
     for r in people:
         s = r["slug"]
         cur = current(s)
-        researchers.append({
+        if s in honor:
+            cur = max(all_posts.get(s, []), key=lambda p: (p["to"] == "", int(p["to"] or 9999), int(p["from"])), default=None)
+        researchers.append({"honorary": s in honor,
             "slug": s, "name": r["name"], "name_ja": names_ja.get(s, ""), "lab": lab_of[s], "lab_inferred": lab_inferred.get(s, ""),
             "institution": cur["institution"] if cur else "",
             "institution_name": insts[cur["institution"]]["name"] if cur else "",
             "institution_short": insts[cur["institution"]]["short"] if cur else "",
+            "flag": "".join(chr(0x1F1E6 + ord(ch) - 65) for ch in insts[cur["institution"]].get("country", "")) if cur and s in honor else "",
             "institution_name_ja": insts[cur["institution"]].get("name_ja", "") if cur else "",
             "institution_short_ja": insts[cur["institution"]].get("short_ja", "") if cur else "",
             "role": cur["role"] if cur else "",
@@ -285,7 +321,7 @@ def main():
                       for p in sorted(all_posts.get(s, []), key=lambda p: -int(p["from"]))],
             "dblp": [f"https://dblp.org/pid/{x}.html" for x in pids(r["dblp_pids"])],
             "orcid": r["orcid"], "homepage": r["homepage"], "to_confirm": r["to_confirm"],
-            "openreview": (pids(r.get("openreview_ids", "")) or [""])[0],
+            "openreview": (pids(r.get("openreview_ids", "").strip("-")) or [""])[0],
             "years": {str(y): years[s][y] for y in sorted(years[s])},
             "coauthors": [{"slug": o, "name": by_slug[o]["name"], "papers": n} for o, n in coauthors[s].most_common()],
             **rounded(stats[s])})
@@ -333,13 +369,32 @@ def main():
         venue_rows.append({"slug": k, "stream": st, "name": venue_name(v), "title": v["title"], "kind": v["kind"],
                            "rank": tag(v), "group": "journal" if v["kind"] == "journal" else "astar" if v["core_rank"] == "A*" or (v["csrankings"] and not v["core_rank"]) else "other",
                            "core_rank": v["core_rank"], "csrankings": v["csrankings"],
-                           "sjr_quartile": v["sjr_quartile"], "weight": venue_w.get(st, {}).get("weight"),
+                           "sjr_quartile": v["sjr_quartile"], "weight": venue_w.get(st, {}).get("weight"), "tier": tier(st),
                            "weight_rate": venue_w.get(st, {}).get("rate"), "weight_basis": venue_w.get(st, {}).get("basis", ""),
                            "people": [{"slug": s, "name": by_slug[s]["name"], "papers": n}
                                       for s, n in venue_people[k].most_common()],
                            **rounded(venue_stats[k])})
     venue_rows.sort(key=lambda x: (-x["papers"], x["name"]))
     sched = schedule.sessions(paper_rows, {r["slug"]: r for r in researchers})
+    shown = {r["slug"]: r for r in researchers if r["papers"]}
+    rej = {}
+    for slug, r in shown.items():
+        for n in r["iclr"].get("not_accepted", []):
+            x = rej.setdefault(n["url"], dict(n, authors=[{"name": a_, "slug": ""} for a_ in n["authors"]]))
+            key = sorted(norm(r["name"]).replace("-", " ").split())
+            hit = [a_ for a_ in x["authors"] if sorted(norm(a_["name"]).replace("-", " ").split()) == key]
+            if hit:
+                hit[0].update(slug=slug, name=r["name"])
+            else:
+                x["authors"].append({"name": r["name"], "slug": slug})
+    for r in researchers:
+        if r["iclr"].get("not_accepted"):
+            r["iclr"]["not_accepted"] = [rej.get(n["url"], dict(n, authors=[{"name": a_, "slug": ""} for a_ in n["authors"]]))
+                                         for n in r["iclr"]["not_accepted"]]
+    for v in venue_rows:
+        got = sorted((x for x in rej.values() if x["venue_slug"] == v["slug"]), key=lambda x: (-x["year"], x["title"]))
+        if got:
+            v["rejected"] = got
     by_key = {r["key"]: r for v in sched.values() for r in v["rows"]}
     for pr in paper_rows:
         r = by_key.get(pr["key"])
@@ -350,18 +405,55 @@ def main():
                          if v["counted"] != "yes"), reverse=True)
     meta = {"first_year": FIRST_YEAR, "last_year": LAST_YEAR, "recent_from": RECENT_FROM, "five_from": FIVE_FROM, "ten_from": TEN_FROM,
             "core_edition": CORE_EDITION, "weight_target": weights.TARGET, "peer_rates": peer_means, "generated_date": datetime.date.today().isoformat(),
-            "papers": len(paper_rows), "researchers": len([x for x in researchers if x["papers"]]),
-            "journals": sum(1 for x in paper_rows if x["kind"] == "journal"),
-            "conferences": sum(1 for x in paper_rows if x["kind"] == "conference")}
+            "papers": sum(1 for x in paper_rows if not x["honor_only"]), "researchers": len([x for x in researchers if x["papers"] and not x["honorary"]]),
+            "honorary": len([x for x in researchers if x["papers"] and x["honorary"]]),
+            "journals": sum(1 for x in paper_rows if x["kind"] == "journal" and not x["honor_only"]),
+            "conferences": sum(1 for x in paper_rows if x["kind"] == "conference" and not x["honor_only"])}
 
-    overall = analysis.enrich(researchers, inst_rows, lab_rows, paper_rows, {l["key"]: l["name"] for l in lab_rows})
+    overall = analysis.enrich(researchers, inst_rows, lab_rows, [x for x in paper_rows if not x["honor_only"]], {l["key"]: l["name"] for l in lab_rows})
     [f.unlink() for f in SITE_DATA.glob("*.json") if f.name not in ("researchers.json", "institutions.json", "labs.json", "venues.json", "graph.json", "papers.json", "meta.json", "analysis.json")]
     write_json(SITE_DATA / "analysis.json", overall)
+    other_n = {}
+    for key, (p, why) in others.items():
+        on = [y for y in (p["year"] >= RECENT_FROM, p["year"] >= FIVE_FROM, p["year"] >= TEN_FROM, True)]
+        slugs = {c["slug"] for c in other_credit[key]}
+        targets = [("r", s_) for s_ in slugs] + [("l", k) for k in {lab_of.get(s_) for s_ in slugs} if k] + \
+                  [("i", i) for i in {(current(s_) or {}).get("institution") for s_ in slugs} if i]
+        for t in targets:
+            c = other_n.setdefault(t, [0, 0, 0, 0])
+            for i, x in enumerate(on):
+                c[i] += int(x)
+    for kind, rows_ in (("r", researchers), ("l", lab_rows), ("i", inst_rows)):
+        for r in rows_:
+            r["mix_papers"]["none"] = other_n.get((kind, r["slug"]), [0, 0, 0, 0])
+            r["mix_score"]["none"] = [0.0, 0.0, 0.0, 0.0]
+            r["mix_wscore"]["none"] = [0.0, 0.0, 0.0, 0.0]
+            r["mix_json"] = json.dumps({"s": r["mix_score"], "w": r["mix_wscore"], "p": r["mix_papers"]}, separators=(",", ":"))
     write_json(SITE_DATA / "researchers.json", researchers)
+    write_json(SITE_DATA / "tops.json", {c: [{"slug": r["slug"], "name": r["name"], "name_ja": r["name_ja"], "institution": r["institution"],
+                                               "institution_short": r["institution_short"], "institution_short_ja": r["institution_short_ja"],
+                                               "score": r["mix_score"][c][3], "papers": r["mix_papers"][c][3]}
+                                              for r in sorted(researchers, key=lambda r: (-r["mix_score"][c][3], r["name"]))[:10] if r["mix_papers"][c][3]]
+                                          for c in ("astar", "journal", "other")})
     write_json(SITE_DATA / "institutions.json", inst_rows)
     write_json(SITE_DATA / "labs.json", lab_rows)
     write_json(SITE_DATA / "venues.json", venue_rows)
     write_json(SITE_DATA / "papers.json", paper_rows)
+    shown_slugs = {r["slug"] for r in researchers if r["papers"]}
+    other_rows = []
+    for key, (p, why) in others.items():
+        listed = {c["pos"]: c for c in other_credit[key] if c["slug"] in shown_slugs}
+        if not listed:
+            continue
+        other_rows.append({"key": key, "title": p["title"], "year": p["year"], "venue": p["venue"] or (p["streams"] or [""])[0],
+                           "why": why, "group": "none", "doi": p["doi"], "url": p.get("source", ""), "n": max(p["n"], len(p["authors"])),
+                           "authors": [{"name": by_slug[listed[i]["slug"]]["name"] if i in listed else a["name"], "slug": listed[i]["slug"] if i in listed else ""}
+                                       for i, a in enumerate(p["authors"])],
+                           "listed": sorted({c["slug"] for c in listed.values()}),
+                           "insts": sorted({(current(c["slug"]) or {}).get("institution", "") for c in listed.values()} - {""})})
+    other_rows.sort(key=lambda x: (-x["year"], x["venue"], x["title"]))
+    write_json(SITE_DATA / "others.json", other_rows)
+    print(f"uncounted papers listed under Other: {len(other_rows)}; shared-pid records with no decision left out: {left_out}")
     write_json(SITE_DATA / "meta.json", meta)
     shown = [x for x in researchers if x["papers"]]
     top = [i for i in inst_rows if any(x["institution"] == i["key"] for x in shown)]

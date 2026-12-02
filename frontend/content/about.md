@@ -32,15 +32,14 @@ years, and any mix of Q1 journals, A\* conferences and A/B conferences.
 
 ## Weighted score
 
-The tables can also show a **weighted** score, which accounts for how selective a venue is. Each paper's 1 / N share
-is multiplied by its venue's weight, min(1, 0.20 / acceptance rate), so a venue accepting 20% of submissions or fewer
-weighs 1 and one accepting 40% weighs 0.5. Acceptance rates are pooled over the years with a published figure (2015
-on where possible), from the conferences' own programmes and proceedings or from Kevin Almeroth's networking
-conference statistics; the Venues page shows each weight and its basis. A conference with no published rate takes the
-average rate of its peers (same CORE rank in networking; CSRankings venues count as A\*; A-rank conferences take the
-midpoint of the A\* and B averages). Journals publish no acceptance rates: IEEE JSAC, TWC, TCOM, IEEE/ACM ToN and
-TMC weigh 1, other Q1 journals take the weight of a typical B conference. Rates are per venue, not per year, and some
-published rates mix paper types, so the weights are approximate. The plain CSRankings score stays the default.
+The tables can also show a **weighted** score, which accounts for the standing of each venue. Each paper's 1 / N share
+is multiplied by its venue's weight, measured from citations (OpenAlex, papers of 2019-2023, a sample of up to 400 per
+venue): the share of the venue's papers that are among the top 1% most cited in their own field and year (quality,
+fair across fields), times the square root of the citations each paper receives from other fields (influence: a field
+that others build on, such as machine learning, counts for more). Weights are scaled so the strongest venue weighs 1,
+then square-rooted to keep the spread moderate. Venues not measured yet take the median of measured venues of the same
+kind and rank. Measuring is in progress (December 2026), so weights still change; acceptance rates stay on the Venues
+page for reference. The plain CSRankings score stays the default.
 
 ## ICLR records
 

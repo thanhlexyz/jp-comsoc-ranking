@@ -12,5 +12,5 @@
 </section>
 <figure class="pie-block">{{ partial "svg.html" $a.origin_pie }}</figure>
 <p class="graph-view origin-view" role="group" aria-label="{{ T "origin_label" }}" data-for="researchers"><button type="button" data-o="" aria-pressed="true">{{ T "all" }}</button>{{ range $a.origins }}<button type="button" data-o="{{ .origin }}" aria-pressed="false">{{ T (printf "origin_%s" (lower .origin)) }}</button>{{ end }}</p>
-{{ partial "researcher-table.html" (dict "id" "researchers" "rows" (where hugo.Data.researchers "papers" "gt" 0)) }}
+{{ partial "researcher-table.html" (dict "id" "researchers" "rows" (where (where hugo.Data.researchers "papers" "gt" 0) "honorary" false)) }}
 {{- end }}

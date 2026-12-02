@@ -123,9 +123,10 @@ The top level holds only `backend/`, `frontend/`, `README.md` (when written), `m
 As CSRankings: each counted paper gives 1 / (number of authors) to every listed researcher on it. A researcher's
 score adds these; an institution's (like a lab's) adds the shares of the researchers who are there now, over all
 their papers (paper counts count a shared paper once); a venue's counts each paper once. Ranking tables (researchers, labs,
-institutions) open on "Total" and carry two button groups (`partials/period-tools.html`, the `table[data-mix]` block
+institutions) open on "This year" and "Weighted" (the maintainer, 2026-12-02; Weighted comes before Plain; `apply()` runs on load) and carry two button groups (`partials/period-tools.html`, the `table[data-mix]` block
 of `site.js`): period (This year, Last 5 years, Last 10 years, Total; `mix_*` arrays have these four entries) and venue category (Q1 journals; A\* conferences = CORE A\*
-plus CSRankings venues CORE does not rank; A/B conferences), at least one category on. Each Score and Papers cell
+plus CSRankings venues CORE does not rank; A/B conferences), at least one category on. A "Score / paper" column (score divided by papers for the chosen period, categories and weighting; computed in
+`apply()` from the two cells beside it; the maintainer's request of 2026-12-01, to show efficiency) follows Papers. Each Score and Papers cell
 carries its figures per category and period (`mix_json`, from `mix_score`/`mix_papers` in the build); the page adds
 up the chosen ones and re-sorts; a row whose papers come to 0 under the chosen period and categories is folded (`tr.more-row` in a `rows-collapsed` table) behind a "+ Show N more" button under the table, as in awesome-nnv (the maintainer's request, 2026-12-01; it replaced hiding them); folded rows take no number, cup or rank marker. The Papers page shows 250 papers a page (`ol.papers[data-page-size]`, `nav.paper-pager` above and below). The Venues page has three tables in the same categories (`group` in `venues.json`).
 The same controls filter the paper list below on researcher, lab and institution pages (`li[data-year][data-group]`;
@@ -217,11 +218,19 @@ agents' files. dblp 10/155 (Takeshi Ikenaga) and 03/954 (Kohei Yamamoto) merge d
   papers dblp lacks are counted (`openreview_papers`). On 2026-12-01 the run stopped answering after 63 people
   (profile search hung: rate limit or challenge); rerun later, it skips people already cached.
 - **Privacy (the maintainer's rule):** the fetch is logged in as the maintainer, so it can see non-public records.
-  Only public data is shown: ICLR main-track submissions with status accepted or rejected (ICLR publishes rejected
-  papers). Never shown anywhere: submissions under review, withdrawn and desk-rejected submissions, rejections at
-  other venues, and every forum listed in `backend/data/csv/hidden_submissions.csv` (git-ignored, local only: it names private
-  submissions, so it must never be committed).
-  Check the public build for such titles before every publish.
+  Only public data is shown: accepted papers, and ICLR main-track submissions that were rejected or withdrawn and that
+  `check_public.py` marked public (readable by `everyone`, with a PDF). Never shown anywhere: submissions under review,
+  desk-rejected submissions, withdrawn title-and-abstract registrations, rejections at other venues, and every forum
+  listed in `backend/data/csv/hidden_submissions.csv` (git-ignored, local only: it names private submissions, so it
+  must never be committed). `backend/data/raw/` (the OpenReview caches) is git-ignored for the same reason.
+  Before every commit and publish, run the audit of 2026-12-02: collect every non-public forum id and title from the
+  caches and the hidden file, and search the files to be committed, the history of `main` and `gh-pages`, and the
+  public build for them; also search for local paths and e-mail addresses.
+- **Audit of 2026-12-02:** nothing private in the tree, the history or the live site. Three OpenReview profiles had
+  been matched to people with longer names (Onohara for Ono, Shigenobu for Shigeno, Nishio for Nishi): removed, and
+  `fetch_openreview.py` now requires the profile name to equal the roster name. dblp 25/799 (Yusuke Hirota) merges the
+  NICT researcher with a vision namesake: it is now a shared pid decided in `paper_decisions.csv`. Heming Sun's own
+  OpenReview profile says Institute of Science Tokyo since 2026 (roster: Waseda): to confirm.
 - **Tracked-institution scan** (`grow_institutions.py`; the maintainer's request to cover the faculty of every tracked
   university and institute): dblp institutions of tracked members, their untracked authors since 2024 with 5+
   records at counted venues and one since 2022, kept when KAKEN lists exactly one such person at a tracked
@@ -229,7 +238,17 @@ agents' files. dblp 10/155 (Takeshi Ikenaga) and 03/954 (Kohei Yamamoto) merge d
   Only networking venues count toward the 5 (networking-field CORE conferences, ICC, CSRankings networking areas,
   counted journals), they must be at least 25% of the person's dblp records, and the KAKEN institution must be the
   dblp institution where the person was found. Run of 2026-12-01: 72 added (Bourque and Xue removed as outside
-  communications; a second Ohtsuki profile merged); about 550 others need review.
+  communications; later Tatebe, Taura, Endo, Fujiki, Hirofuchi, Hashimoto, Yao Hu, Hamano and Koki Ito removed by the
+  maintainer as systems/HPC/architecture/other fields, while the Koibuchi and Matsutani interconnect people stay; a second Ohtsuki profile merged); about 550 others need review.
+- **Public ICLR rejections and withdrawals** (the maintainer, 2026-12-02: "withdraw is reject"): rejected and withdrawn
+  ICLR main-track submissions are listed (never counted) on researcher pages and in a section of the ICLR venue page,
+  only when `check_public.py` found the record readable by `everyone` and carrying a PDF (`public: true` in the cache).
+  The fetch is logged in as the maintainer and can see what the public cannot; a title-and-abstract registration that
+  was withdrawn is not public (the maintainer's own such records). Anonymous API access hits a bot check: never get
+  around it. Run `check_public.py` after `fetch_openreview.py`.
+- **OpenReview rerun of 2026-12-02:** login works again but name search finds few profiles; 69 shown researchers now have a
+  profile (dblp link, or the only one of that name with a Japanese post), 7 with public ICLR records. The script now
+  writes only `openreview_ids` back to `roster.csv` (an earlier run had rewritten the whole file and undone edits).
 - **OpenReview status:** after 63 people OpenReview stopped answering this account (searches hang even with a 60 s
   socket timeout). 12 people have profile ids; rerun `fetch_openreview.py` later (it retries people with no profile).
 
@@ -279,7 +298,7 @@ results; NOMS/CNSM/NetSoft/IM count full papers only), several venues have only 
 - Lab member pages read on 2026-12-01: Nakao lab (UTokyo; professor, project assistant professor and research
   associates only, not project staff), Koibuchi (NII); people with no dblp person are `approved = no`.
 - dblp 04/6584-1 (Bo Qian) may merge two people (V2X perception and cell-free/FD-RAN work): check before trusting it.
-- The NICT list (`~/Resource/download/nict-rankings-main.zip`, a sibling site counting OpenAlex citations) was added
+- The NICT list (a zip of nict-rankings the maintainer supplied, a sibling site counting OpenAlex citations) was added
   on 2026-12-01 into the `nict-wsl` lab (to confirm); Ekolle Zie Eya has no dblp person (`approved = no`). The Sekiya
   & Nguyen lab page (s-lab.nd.chiba-u.jp/english/member/member.htm) gave Hiroo Sekiya and Ayano Komanaka; its
   "research collaborators" are not lab members and were not added.
@@ -313,3 +332,78 @@ results; NOMS/CNSM/NetSoft/IM count full papers only), several venues have only 
   (`<site>/static/virtual/data/<conf>-<year>-orals-posters.json`, cached 7 days) gives a line under the paper in every
   paper list: city flag, city, session, room, poster number and local time (multi-site NeurIPS 2026: Sydney, Atlanta,
   Paris). Matched by normalized title.
+
+## Paper lines, rank colours and OpenReview records (2026-12-02)
+
+- **Paper line format** (the maintainer's): line 1 year, venue, rank tag, decision tag ("accepted" at ICLR, NeurIPS and
+  ICML); line 2 the title; line 3 all authors, tracked ones bold and linked, then the share (1/N, or "not counted").
+  `partials/paper-list.html` and `partials/submission-list.html` (public rejected and withdrawn submissions on
+  researcher pages and on the venue's page; `rejected` in `venues.json`; ICLR, NeurIPS and ICML main tracks).
+- **Rank colour = selectivity** (`partials/rank-tag.html`, `.tag.tier1`-`.tier4`, key in `partials/tier-key.html`): one
+  violet ramp, darker for more selective, by the paper's or venue's weight in the weighted score: 1 (acceptance about
+  20% or lower, or a flagship journal), 0.75-0.95, 0.5-0.75, below 0.5 (plain). The rank letter stays, so colour is
+  never the only carrier; the tooltip gives the weight. Green and red stay reserved for accepted and rejected/withdrawn.
+  The advisor tool was not available when this was designed; the maintainer may revise it.
+- **OpenReview matching**: besides the name search, `fetch_openreview.py` asks for `~First_Last<n>` ids directly, keeps
+  only profiles whose name equals the roster name, and settles several candidates by a submission that is also in the
+  person's dblp record. `openreview_ids = -` in `roster.csv` means "no profile, do not search" (Yusuke Hirota: the only
+  profile of that name is a namesake's). New-format author lists (objects with `fullname`) are read by `author_name`.
+- **Rates outside networking** (the maintainer, 2026-12-02: "some A* is harder than the other", grounded in facts from
+  the conferences and CSRankings): 391 venue-years from 2015 on for 35 non-networking venues (ICRA, NeurIPS, CVPR, ECCV,
+  AAAI, ...) were imported into `venue_rates.csv` from Emery Berger's csconferences CSV (the CSRankings author; each row
+  keeps the CSV line and its underlying source; rounds of one year are added up). Before this they all took the
+  networking A* peer mean and weighed 1. Now ICRA is 0.47 (42.1%), NeurIPS 0.83 (24.1%), CVPR 0.81, ECCV 0.72, ICLR 0.60.
+  Peer means are kept per rank and per area (`net` in `weights.py`: CORE networking field or a CSRankings networking
+  area), so PERCOM still takes the networking A* mean. Only the weighted score and the tag colours change; plain scores
+  do not. `TARGET` stays 0.20 (ask before changing it).
+- **Home page**: search box (`input[data-search-for]`, matches English or Japanese names, class `off-search`), 30 rows a
+  page (`data-page-size`, `nav.pager`; ranks, cups and markers ignore the search), and three top-10 tables by category
+  (`tops.json` is the no-JavaScript fallback; `apply()` in `site.js` refills `table.top10[data-cat]` from the main
+  table's rows for the chosen period and Plain/Weighted; the category buttons do not apply to them).
+- **Other papers** (the maintainer, 2026-12-02): a listed researcher's dblp records that do not count (unranked or
+  non-Q1 venue, workshop, short paper, demo) are kept in `frontend/data/others.json` (group `none`, the `why` from
+  `classify` as the tag tooltip), never in `papers.json`, so scores, standing, charts, graph and venues never see them.
+  CoRR preprints are dropped (duplicates, and a preprint could name a private submission). Shared-pid records count only
+  with a `yes` in `paper_decisions.csv` (159 undecided ones are left out). A fourth category button "Other" (off by
+  default) adds them to the Papers column and so to Score / paper (`mix_papers.none`, score 0) on every ranking table,
+  and shows them in researcher, lab and institution paper lists. Not on the Papers page (13,000 more items).
+  The paper pager now pages only over visible items (`ol.repage`).
+- **Weights from citations (provisional, 2026-12-02)**: the maintainer found acceptance rate a poor measure ("24% of good
+  papers is better than 20% of worse papers"; order NeurIPS > AAAI, CVPR > ECCV, CVPR > ICCV; ML is more foundational
+  than robotics or communications). `fetch_impact.py` (OpenAlex, `OPENALEX_API_KEY` from the shell, run under `zsh -ic`;
+  cached in `raw/openalex/`) samples up to 400 papers of 2019-2023 per counted venue (dblp DOIs, workshops dropped; ML
+  venues by OpenAlex source id) and records the top-1% share (`citation_normalized_percentile`, field- and
+  year-normalised), the home subfield, and citations per paper from outside it; then per subfield the citations a
+  1,000-paper sample receives from other subfields. `weights.impact_weights`: raw = top1 x sqrt(outside citations),
+  weight = sqrt(raw / max raw); unmeasured venues take the median of measured ones of the same kind and rank. The
+  acceptance-rate weight is the fallback when `impact.json` is missing. A partial `impact.json` (85 venues, parsed from
+  the run's log) was published locally at the maintainer's request; rerun `fetch_impact.py` for the final file. The
+  field-level influence is collected but not yet used in the formula. Without the key the shared daily budget runs out
+  (the script then stops; cached answers are kept).
+- **Institution short names**: "<Name> U" for universities without a usual acronym (Kanazawa U, Hosei U, Keio U,
+  Waseda U, Tsukuba U); acronyms stay (UTokyo, UEC, TUS, NITech). Never cut a name at a character count.
+- **Rank markers** follow the default (the maintainer, 2026-12-02): they show under Plain, as the move from the weighted rank (▲ = higher under plain than under weighted), and not under Weighted.
+- **International collaborators** (shown as such; `honorary` in the data; the maintainer, 2026-12-02): people outside Japan who collaborate closely with it, tracked
+  with `honorary = yes` in `roster.csv` (first: John C. S. Lui, CUHK, dblp l/JohnCSLui). Their post is shown even though
+  the institution is not eligible (`institutions.csv` `eligible = no`, no institution page). They are hidden in the
+  researcher tables until "Show honorary collaborators" is on (`tr.honor.off-honor`, part of `hiddenRow`), carry a tag,
+  have no standing, and never count toward institutions, labs, venues, analysis charts, nationalities or site totals; a
+  paper with only honorary listed authors (`honor_only`) is left off the Papers and venue pages. They do appear in the
+  collaboration graph. Ask the maintainer before adding anyone as honorary.
+- International collaborators added 2026-12-02 (outside Japan, communications, 11+ listed co-authors): Jie Li (SJTU), Tarik Taleb, Xianfu Chen, Mohsen Guizani, Jiajia Liu, Xuemin (Sherman) Shen. `current()` returns None for them, so no institution ever receives their papers.
+- KAKEN titles: `title_of` takes the third comma field of the first affiliation (the old split cut at institute names such as 電気通信研究所 and left the title empty; Go Hasegawa and Suguru Kameda are Professors).
+- **International tab** (the maintainer, 2026-12-02): international collaborators are ranked only on `/collaborators/`
+  (`layouts/_default/collaborators.html`, menu "International"), never in the main, nationalities or researchers tables.
+  Threshold set by the maintainer from John C. S. Lui: outside Japan, 8+ listed co-authors and 9+ joint published papers
+  (CoRR excluded), and 40%+ of dblp records at communications venues; industry staff and records that look merged
+  (Zhou Lan, Jing Ma) left out; 22 people on 2026-12-02. A flag shows the country of their current institution
+  (`institutions.csv` `country`, ISO code; never the person's origin). New venues their papers bring in are matched as
+  usual and only affect them; one such match (NSDI's CSRankings name) also made Akihiro Nakao's NSDI 2010 paper count.
+- **Weights, final formula (2026-12-02)**: weight = sqrt(top1 x F / max), where top1 is the venue's share of papers in
+  its OpenAlex field's top 1% (field- and year-normalised) and F is its home field's citations per paper from other
+  fields (`fields` in `impact.json`: AI 12.5, vision 8.3, networks 8.0, electrical engineering 5.9, control 5.7).
+  Checked: NeurIPS > AAAI, CVPR > ECCV, CVPR > ICCV, NeurIPS > ICRA, NeurIPS > INFOCOM. SIGCOMM is the reference (1.0).
+  The venue's home field is the most common primary field of its sampled papers (MobiCom lands in electrical
+  engineering). Venues OpenAlex cannot sample (IM, EWSN, UbiComp, venues new since the run) take the median of their
+  kind and rank; rerun `fetch_impact.py` (under `zsh -ic`) to measure them.
+- **Rank colours by position** (2026-12-02): `tier` in `papers.json` and `venues.json` from the venue's place among all counted venues by weight: top 10% (4), top 30% (3), top 60% (2), rest (1); the key says so. The old fixed cut-offs and the acceptance-rate wording are gone.

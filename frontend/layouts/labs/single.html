@@ -4,5 +4,5 @@
 {{ partial "researcher-table.html" (dict "id" "members" "rows" (where hugo.Data.researchers "slug" "in" $l.members)) }}
 {{ partial "chart-set.html" (dict "c" $l.charts) }}
 <h2>{{ T "papers" }}</h2>
-{{ partial "paper-list.html" (dict "papers" (where hugo.Data.papers "listed" "intersect" $l.members)) }}
+{{ partial "paper-list.html" (dict "papers" (where hugo.Data.papers "listed" "intersect" $l.members) "others" (where hugo.Data.others "listed" "intersect" $l.members)) }}
 {{- end }}

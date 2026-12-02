@@ -2,5 +2,22 @@
 {{ define "main" }}
 {{- $m := hugo.Data.meta }}
 <p>{{ T "home_intro" (dict "From" $m.first_year "To" $m.last_year "R" $m.researchers "P" $m.papers "J" $m.journals "C" $m.conferences "About" ("about/" | relLangURL)) | safeHTML }}</p>
-{{ partial "researcher-table.html" (dict "id" "researchers" "rows" (where hugo.Data.researchers "papers" "gt" 0)) }}
+{{ partial "researcher-table.html" (dict "id" "researchers" "page" 30 "rows" (where (where hugo.Data.researchers "papers" "gt" 0) "honorary" false)) }}
+<h2>{{ T "top_title" }}: <span class="top-period" data-for="researchers">{{ T "total" }}</span></h2>
+<p class="note">{{ T "top_intro" }}</p>
+<div class="top-grid">
+{{- range $c := slice "astar" "journal" "other" }}
+<div>
+<h3>{{ T (printf "top_%s" $c) }}</h3>
+<table class="top10" data-for="researchers" data-cat="{{ $c }}">
+	<thead><tr><th>#</th><th class="l">{{ T "researcher" }}</th><th class="l">{{ T "institution" }}</th><th class="good">{{ T "score" }}</th><th>{{ T "papers" }}</th></tr></thead>
+	<tbody>
+	{{- range $n, $r := index hugo.Data.tops $c }}
+	<tr><td>{{ add $n 1 }}</td><td class="l"><a href="{{ printf "researchers/%s/" .slug | relLangURL }}">{{ partial "loc.html" (slice .name .name_ja) }}</a></td><td class="l"><a href="{{ printf "institutions/%s/" .institution | relLangURL }}">{{ partial "loc.html" (slice .institution_short .institution_short_ja) }}</a></td><td class="total good">{{ printf "%.2f" .score }}</td><td>{{ .papers }}</td></tr>
+	{{- end }}
+	</tbody>
+</table>
+</div>
+{{- end }}
+</div>
 {{ end }}

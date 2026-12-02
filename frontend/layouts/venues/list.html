@@ -1,6 +1,7 @@
 {{ define "main" }}
 <p>{{ T "venues_intro" }}</p>
 {{- $v := hugo.Data.venues }}
+{{ partial "tier-key.html" . }}
 <h2 id="astar">{{ T "astar_confs" }}</h2>
 <p class="note">{{ T "venues_astar_note" (dict "Core" hugo.Data.meta.core_edition) }}</p>
 {{ partial "venue-table.html" (dict "id" "venues-astar" "rows" (where $v "group" "astar")) }}

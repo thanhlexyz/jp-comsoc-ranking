@@ -128,7 +128,7 @@ other = "now"
 other = "Listed co-authors"
 
 [iclr_record]
-other = "ICLR record"
+other = "OpenReview record"
 
 [origin_label]
 other = "Country of origin"
@@ -302,7 +302,7 @@ other = "Where {{ .Name }} stands among the {{ .N }} listed researchers by score
 other = "top {{ .P }}%"
 
 [iclr_intro]
-other = "From the public OpenReview record (<a href=\"https://openreview.net/profile?id={{ .Profile }}\">{{ .Profile }}</a>): {{ .S }} public ICLR main-track submissions, {{ .A }} accepted. Rejected submissions are listed for reference and never counted."
+other = "From the public OpenReview record (<a href=\"https://openreview.net/profile?id={{ .Profile }}\">{{ .Profile }}</a>): {{ .S }} public ICLR main-track submissions, {{ .A }} accepted. Publicly rejected and withdrawn submissions (ICLR, NeurIPS, ICML) are listed for reference and never counted."
 
 [inst_summary]
 other = "<a href=\"{{ .Url }}\">{{ .Name }}</a> ({{ .Kind }}) has {{ .R }} listed researchers with {{ .P }} counted papers and a combined score of {{ .S }}. A paper shared by several of its researchers counts once."
@@ -347,16 +347,16 @@ other = "CSRankings score: every counted paper is worth 1 / (number of authors).
 other = "Each paper's 1/N share times its venue's weight, min(1, 0.20 / acceptance rate); see About."
 
 [moved_up]
-other = "{n} places higher than with plain scores"
+other = "{n} places higher than with weighted scores"
 
 [moved_down]
-other = "{n} places lower than with plain scores"
+other = "{n} places lower than with weighted scores"
 
 [moved_up_one]
-other = "1 place higher than with plain scores"
+other = "1 place higher than with weighted scores"
 
 [moved_down_one]
-other = "1 place lower than with plain scores"
+other = "1 place lower than with weighted scores"
 
 [show_more]
 other = "Show {n} more with no counted paper in this view"
@@ -390,3 +390,81 @@ other = "Paper"
 
 [where_tip]
 other = "Where to find this paper at the conference (official schedule, local time)"
+
+[per_paper]
+other = "Score / paper"
+
+[per_paper_tip]
+other = "Score divided by counted papers, for the period, categories and weighting chosen above: the average share per paper (1 = always the only listed author)."
+
+[public_rejected]
+other = "Public rejected and withdrawn submissions"
+
+[public_rejected_intro]
+other = "Rejected and withdrawn main-track submissions that OpenReview shows publicly, by listed researchers whose OpenReview profile we matched. ICLR publishes all of them; NeurIPS only when the authors agree. They are shown for reference and never counted."
+
+[status_accepted]
+other = "accepted"
+
+[not_counted]
+other = "not counted"
+
+[tier4]
+other = "top 10% of counted venues by citation impact"
+
+[tier3]
+other = "top 30% of counted venues"
+
+[tier2]
+other = "top 60% of counted venues"
+
+[tier1]
+other = "lower 40% of counted venues"
+
+[tier_key]
+other = "Rank colour shows the venue's citation impact (its weight in the weighted score), among all counted venues:"
+
+[tier4_short]
+other = "top 10%"
+
+[tier3_short]
+other = "top 30%"
+
+[tier2_short]
+other = "top 60%"
+
+[tier1_short]
+other = "rest"
+
+[search_researcher]
+other = "Search a researcher by name"
+
+[top_title]
+other = "Top 10 by category"
+
+[top_intro]
+other = "Follows the period and Plain / Weighted buttons above the main table. A* also includes CSRankings venues CORE does not rank."
+
+[top_astar]
+other = "A* conferences"
+
+[top_journal]
+other = "Q1 journals"
+
+[top_other]
+other = "A and B conferences"
+
+[other_tag]
+other = "Other"
+
+[other_tip]
+other = "Not counted (no score): workshop, short paper, unranked or non-Q1 venue, and the like. Shown only when this button is on"
+
+[honorary_short]
+other = "International"
+
+[honorary_button]
+other = "International"
+
+[honorary_tip]
+other = "International collaborator: works outside Japan and collaborates closely with researchers in Japan. Shown only when switched on; not counted in institution, lab, venue or site totals"

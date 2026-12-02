@@ -3,5 +3,10 @@
 <p>{{ $v.title }} ({{ T (printf "kind_%s" $v.kind) }}{{ with $v.core_rank }}, CORE {{ . }}{{ end }}{{ with $v.sjr_quartile }}, SJR {{ . }}{{ end }}{{ with $v.csrankings }}, CSRankings {{ . }}{{ end }}). {{ T "venue_summary" (dict "P" $v.papers) }}</p>
 <p>{{ range $k, $c := $v.people }}{{ if $k }}, {{ end }}<a href="{{ printf "researchers/%s/" $c.slug | relLangURL }}">{{ $p := index (where hugo.Data.researchers "slug" $c.slug) 0 }}{{ partial "loc.html" (slice $c.name $p.name_ja) }}</a> ({{ $c.papers }}){{ end }}</p>
 <h2>{{ T "papers" }}</h2>
-{{ partial "paper-list.html" (dict "papers" (where hugo.Data.papers "venue_slug" $v.slug)) }}
+{{ partial "paper-list.html" (dict "papers" (where (where hugo.Data.papers "venue_slug" $v.slug) "honor_only" false)) }}
+{{- with $v.rejected }}
+<h2 id="rejected">{{ T "public_rejected" }}</h2>
+<p class="note">{{ T "public_rejected_intro" }}</p>
+{{ partial "submission-list.html" . }}
+{{- end }}
 {{- end }}

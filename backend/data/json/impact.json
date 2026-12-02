@@ -1,0 +1,1309 @@
+{
+ "years": [
+  2019,
+  2023
+ ],
+ "venues": {
+  "conf/vtc": {
+   "n": 399,
+   "top1": 0.0125,
+   "top10": 0.208,
+   "home": "2208",
+   "home_share": 0.576,
+   "cites": 8.33,
+   "cites_outside": 4.38
+  },
+  "conf/globecom": {
+   "n": 400,
+   "top1": 0.015,
+   "top10": 0.205,
+   "home": "2208",
+   "home_share": 0.362,
+   "cites": 11.28,
+   "cites_outside": 6.9
+  },
+  "conf/icc": {
+   "n": 400,
+   "top1": 0.05,
+   "top10": 0.2525,
+   "home": "2208",
+   "home_share": 0.36,
+   "cites": 17.18,
+   "cites_outside": 12.35
+  },
+  "conf/pimrc": {
+   "n": 400,
+   "top1": 0.0125,
+   "top10": 0.1825,
+   "home": "2208",
+   "home_share": 0.575,
+   "cites": 8.86,
+   "cites_outside": 4.14
+  },
+  "conf/ccnc": {
+   "n": 400,
+   "top1": 0.03,
+   "top10": 0.195,
+   "home": "1705",
+   "home_share": 0.347,
+   "cites": 9.93,
+   "cites_outside": 7.0
+  },
+  "conf/wcnc": {
+   "n": 400,
+   "top1": 0.035,
+   "top10": 0.2725,
+   "home": "2208",
+   "home_share": 0.487,
+   "cites": 11.54,
+   "cites_outside": 7.01
+  },
+  "conf/infocom": {
+   "n": 400,
+   "top1": 0.1225,
+   "top10": 0.5425,
+   "home": "1705",
+   "home_share": 0.395,
+   "cites": 42.02,
+   "cites_outside": 28.15
+  },
+  "conf/aina": {
+   "n": 400,
+   "top1": 0.01,
+   "top10": 0.07,
+   "home": "1705",
+   "home_share": 0.35,
+   "cites": 5.01,
+   "cites_outside": 3.67
+  },
+  "conf/icccn": {
+   "n": 400,
+   "top1": 0.0075,
+   "top10": 0.15,
+   "home": "1705",
+   "home_share": 0.42,
+   "cites": 10.96,
+   "cites_outside": 7.19
+  },
+  "conf/noms": {
+   "n": 400,
+   "top1": 0.01,
+   "top10": 0.2,
+   "home": "1705",
+   "home_share": 0.59,
+   "cites": 12.3,
+   "cites_outside": 5.38
+  },
+  "conf/lcn": {
+   "n": 398,
+   "top1": 0.005,
+   "top10": 0.1508,
+   "home": "1705",
+   "home_share": 0.523,
+   "cites": 9.06,
+   "cites_outside": 5.39
+  },
+  "conf/ipps": {
+   "n": 392,
+   "top1": 0.0255,
+   "top10": 0.2551,
+   "home": "1708",
+   "home_share": 0.36,
+   "cites": 28.3,
+   "cites_outside": 22.11
+  },
+  "conf/iwcmc": {
+   "n": 400,
+   "top1": 0.01,
+   "top10": 0.1375,
+   "home": "2208",
+   "home_share": 0.287,
+   "cites": 7.54,
+   "cites_outside": 5.76
+  },
+  "conf/icpads": {
+   "n": 400,
+   "top1": 0.005,
+   "top10": 0.065,
+   "home": "1705",
+   "home_share": 0.29,
+   "cites": 6.37,
+   "cites_outside": 4.62
+  },
+  "conf/percom": {
+   "n": 152,
+   "top1": 0.0724,
+   "top10": 0.375,
+   "home": "1707",
+   "home_share": 0.171,
+   "cites": 23.09,
+   "cites_outside": 19.76
+  },
+  "conf/icdcs": {
+   "n": 400,
+   "top1": 0.02,
+   "top10": 0.2,
+   "home": "1705",
+   "home_share": 0.347,
+   "cites": 20.64,
+   "cites_outside": 14.76
+  },
+  "conf/icpp": {
+   "n": 400,
+   "top1": 0.005,
+   "top10": 0.1075,
+   "home": "1708",
+   "home_share": 0.38,
+   "cites": 12.6,
+   "cites_outside": 8.72
+  },
+  "conf/icnp": {
+   "n": 341,
+   "top1": 0.0235,
+   "top10": 0.1818,
+   "home": "1705",
+   "home_share": 0.516,
+   "cites": 12.59,
+   "cites_outside": 6.64
+  },
+  "conf/ccgrid": {
+   "n": 400,
+   "top1": 0.02,
+   "top10": 0.175,
+   "home": "1710",
+   "home_share": 0.312,
+   "cites": 14.92,
+   "cites_outside": 10.56
+  },
+  "conf/sensys": {
+   "n": 400,
+   "top1": 0.0725,
+   "top10": 0.2675,
+   "home": "2208",
+   "home_share": 0.193,
+   "cites": 16.55,
+   "cites_outside": 12.62
+  },
+  "conf/sc": {
+   "n": 396,
+   "top1": 0.096,
+   "top10": 0.5177,
+   "home": "1708",
+   "home_share": 0.407,
+   "cites": 48.82,
+   "cites_outside": 32.6
+  },
+  "conf/iros": {
+   "n": 400,
+   "top1": 0.0275,
+   "top10": 0.3,
+   "home": "2207",
+   "home_share": 0.338,
+   "cites": 23.48,
+   "cites_outside": 17.66
+  },
+  "conf/netsoft": {
+   "n": 400,
+   "top1": 0.0025,
+   "top10": 0.18,
+   "home": "1705",
+   "home_share": 0.785,
+   "cites": 12.18,
+   "cites_outside": 4.08
+  },
+  "conf/cnsm": {
+   "n": 400,
+   "top1": 0.0025,
+   "top10": 0.12,
+   "home": "1705",
+   "home_share": 0.67,
+   "cites": 10.41,
+   "cites_outside": 4.18
+  },
+  "conf/wimob": {
+   "n": 400,
+   "top1": 0.01,
+   "top10": 0.175,
+   "home": "2208",
+   "home_share": 0.355,
+   "cites": 7.84,
+   "cites_outside": 5.15
+  },
+  "conf/aspdac": {
+   "n": 400,
+   "top1": 0.075,
+   "top10": 0.32,
+   "home": "2208",
+   "home_share": 0.44,
+   "cites": 14.4,
+   "cites_outside": 8.41
+  },
+  "conf/mass": {
+   "n": 231,
+   "top1": 0.0043,
+   "top10": 0.1299,
+   "home": "1705",
+   "home_share": 0.307,
+   "cites": 9.68,
+   "cites_outside": 7.23
+  },
+  "conf/cvpr": {
+   "n": 400,
+   "top1": 0.1775,
+   "top10": 0.8,
+   "home": "1707",
+   "home_share": 0.623,
+   "cites": 224.6,
+   "cites_outside": 100.75
+  },
+  "conf/iwqos": {
+   "n": 342,
+   "top1": 0.0175,
+   "top10": 0.1579,
+   "home": "1705",
+   "home_share": 0.477,
+   "cites": 16.17,
+   "cites_outside": 9.11
+  },
+  "conf/networking": {
+   "n": 283,
+   "top1": 0.0035,
+   "top10": 0.1413,
+   "home": "1705",
+   "home_share": 0.597,
+   "cites": 9.93,
+   "cites_outside": 4.89
+  },
+  "conf/hpdc": {
+   "n": 146,
+   "top1": 0.0205,
+   "top10": 0.3014,
+   "home": "1708",
+   "home_share": 0.356,
+   "cites": 24.09,
+   "cites_outside": 19.54
+  },
+  "conf/icra": {
+   "n": 399,
+   "top1": 0.1053,
+   "top10": 0.4862,
+   "home": "2207",
+   "home_share": 0.363,
+   "cites": 31.45,
+   "cites_outside": 21.69
+  },
+  "conf/nips": {
+   "n": 400,
+   "top1": 0.1125,
+   "top10": 0.495,
+   "home": "1702",
+   "home_share": 0.532,
+   "cites": 200.4,
+   "cites_outside": 93.78
+  },
+  "conf/smartcomp": {
+   "n": 365,
+   "top1": 0.0192,
+   "top10": 0.2082,
+   "home": "1705",
+   "home_share": 0.222,
+   "cites": 10.26,
+   "cites_outside": 8.59
+  },
+  "conf/wiopt": {
+   "n": 245,
+   "top1": 0.0163,
+   "top10": 0.1429,
+   "home": "1705",
+   "home_share": 0.433,
+   "cites": 7.2,
+   "cites_outside": 4.28
+  },
+  "conf/conext": {
+   "n": 221,
+   "top1": 0.0317,
+   "top10": 0.2896,
+   "home": "1705",
+   "home_share": 0.548,
+   "cites": 24.73,
+   "cites_outside": 12.7
+  },
+  "conf/europar": {
+   "n": 197,
+   "top1": 0.0,
+   "top10": 0.1117,
+   "home": "1708",
+   "home_share": 0.396,
+   "cites": 8.47,
+   "cites_outside": 4.9
+  },
+  "conf/mobisys": {
+   "n": 398,
+   "top1": 0.093,
+   "top10": 0.3141,
+   "home": "2208",
+   "home_share": 0.188,
+   "cites": 23.05,
+   "cites_outside": 18.46
+  },
+  "conf/mswim": {
+   "n": 177,
+   "top1": 0.0113,
+   "top10": 0.2316,
+   "home": "1705",
+   "home_share": 0.407,
+   "cites": 10.36,
+   "cites_outside": 6.21
+  },
+  "conf/ics": {
+   "n": 208,
+   "top1": 0.0192,
+   "top10": 0.2356,
+   "home": "1708",
+   "home_share": 0.635,
+   "cites": 18.93,
+   "cites_outside": 9.79
+  },
+  "conf/mdm": {
+   "n": 354,
+   "top1": 0.0056,
+   "top10": 0.1441,
+   "home": "1710",
+   "home_share": 0.356,
+   "cites": 8.39,
+   "cites_outside": 6.27
+  },
+  "conf/aaai": {
+   "n": 400,
+   "top1": 0.075,
+   "top10": 0.41,
+   "home": "1702",
+   "home_share": 0.512,
+   "cites": 65.07,
+   "cites_outside": 34.13
+  },
+  "conf/chi": {
+   "n": 400,
+   "top1": 0.2125,
+   "top10": 0.765,
+   "home": "1709",
+   "home_share": 0.295,
+   "cites": 54.7,
+   "cites_outside": 43.05
+  },
+  "conf/mobihoc": {
+   "n": 266,
+   "top1": 0.0113,
+   "top10": 0.2293,
+   "home": "1705",
+   "home_share": 0.316,
+   "cites": 12.61,
+   "cites_outside": 7.67
+  },
+  "conf/ppopp": {
+   "n": 247,
+   "top1": 0.0445,
+   "top10": 0.2996,
+   "home": "1708",
+   "home_share": 0.474,
+   "cites": 23.53,
+   "cites_outside": 12.96
+  },
+  "conf/mobicom": {
+   "n": 400,
+   "top1": 0.155,
+   "top10": 0.4625,
+   "home": "2208",
+   "home_share": 0.29,
+   "cites": 31.62,
+   "cites_outside": 24.02
+  },
+  "conf/sigcomm": {
+   "n": 311,
+   "top1": 0.2572,
+   "top10": 0.7653,
+   "home": "1705",
+   "home_share": 0.553,
+   "cites": 62.33,
+   "cites_outside": 31.34
+  },
+  "conf/iccv": {
+   "n": 400,
+   "top1": 0.11,
+   "top10": 0.625,
+   "home": "1707",
+   "home_share": 0.608,
+   "cites": 189.0,
+   "cites_outside": 78.96
+  },
+  "conf/icde": {
+   "n": 399,
+   "top1": 0.0251,
+   "top10": 0.3058,
+   "home": "1710",
+   "home_share": 0.421,
+   "cites": 26.45,
+   "cites_outside": 16.21
+  },
+  "conf/pam": {
+   "n": 133,
+   "top1": 0.0376,
+   "top10": 0.2857,
+   "home": "1705",
+   "home_share": 0.519,
+   "cites": 15.29,
+   "cites_outside": 7.88
+  },
+  "conf/secon": {
+   "n": 305,
+   "top1": 0.0262,
+   "top10": 0.2623,
+   "home": "1705",
+   "home_share": 0.302,
+   "cites": 12.76,
+   "cites_outside": 9.26
+  },
+  "conf/hpca": {
+   "n": 360,
+   "top1": 0.1556,
+   "top10": 0.6111,
+   "home": "1708",
+   "home_share": 0.594,
+   "cites": 50.45,
+   "cites_outside": 26.85
+  },
+  "conf/imc": {
+   "n": 290,
+   "top1": 0.1103,
+   "top10": 0.5103,
+   "home": "1705",
+   "home_share": 0.459,
+   "cites": 36.73,
+   "cites_outside": 23.74
+  },
+  "conf/isca": {
+   "n": 387,
+   "top1": 0.1809,
+   "top10": 0.7106,
+   "home": "1708",
+   "home_share": 0.615,
+   "cites": 59.49,
+   "cites_outside": 30.4
+  },
+  "conf/rtcsa": {
+   "n": 144,
+   "top1": 0.0,
+   "top10": 0.0694,
+   "home": "1708",
+   "home_share": 0.625,
+   "cites": 7.51,
+   "cites_outside": 4.14
+  },
+  "conf/vr": {
+   "n": 396,
+   "top1": 0.0354,
+   "top10": 0.3561,
+   "home": "1709",
+   "home_share": 0.515,
+   "cites": 25.39,
+   "cites_outside": 13.23
+  },
+  "conf/dcoss": {
+   "n": 398,
+   "top1": 0.0176,
+   "top10": 0.2638,
+   "home": "1705",
+   "home_share": 0.259,
+   "cites": 12.48,
+   "cites_outside": 9.54
+  },
+  "conf/eccv": {
+   "n": 400,
+   "top1": 0.0875,
+   "top10": 0.6075,
+   "home": "1707",
+   "home_share": 0.64,
+   "cites": 115.38,
+   "cites_outside": 49.21
+  },
+  "conf/iclr": {
+   "n": 400,
+   "top1": 0.1425,
+   "top10": 0.545,
+   "home": "1702",
+   "home_share": 0.65,
+   "cites": 176.05,
+   "cites_outside": 83.7
+  },
+  "conf/nca": {
+   "n": 193,
+   "top1": 0.0052,
+   "top10": 0.0622,
+   "home": "1705",
+   "home_share": 0.513,
+   "cites": 9.4,
+   "cites_outside": 5.57
+  },
+  "conf/srds": {
+   "n": 168,
+   "top1": 0.0,
+   "top10": 0.1488,
+   "home": "1705",
+   "home_share": 0.536,
+   "cites": 14.66,
+   "cites_outside": 9.99
+  },
+  "conf/IEEEcloud": {
+   "n": 394,
+   "top1": 0.0127,
+   "top10": 0.1599,
+   "home": "1710",
+   "home_share": 0.503,
+   "cites": 14.1,
+   "cites_outside": 7.67
+  },
+  "conf/pads": {
+   "n": 115,
+   "top1": 0.0,
+   "top10": 0.1304,
+   "home": "1803",
+   "home_share": 0.4,
+   "cites": 6.77,
+   "cites_outside": 5.1
+  },
+  "conf/sigcse": {
+   "n": 273,
+   "top1": 0.044,
+   "top10": 0.304,
+   "home": "1706",
+   "home_share": 0.667,
+   "cites": 17.43,
+   "cites_outside": 9.68
+  },
+  "conf/uss": {
+   "n": 42,
+   "top1": 0.0,
+   "top10": 0.2381,
+   "home": "1705",
+   "home_share": 0.333,
+   "cites": 15.67,
+   "cites_outside": 11.05
+  },
+  "conf/vldb": {
+   "n": 400,
+   "top1": 0.045,
+   "top10": 0.4025,
+   "home": "1710",
+   "home_share": 0.482,
+   "cites": 42.81,
+   "cites_outside": 28.37
+  },
+  "conf/IEEEpact": {
+   "n": 217,
+   "top1": 0.0138,
+   "top10": 0.129,
+   "home": "1708",
+   "home_share": 0.691,
+   "cites": 12.61,
+   "cites_outside": 5.59
+  },
+  "conf/acl": {
+   "n": 400,
+   "top1": 0.065,
+   "top10": 0.445,
+   "home": "1702",
+   "home_share": 0.84,
+   "cites": 77.86,
+   "cites_outside": 21.96
+  },
+  "conf/emnlp": {
+   "n": 399,
+   "top1": 0.0702,
+   "top10": 0.3709,
+   "home": "1702",
+   "home_share": 0.82,
+   "cites": 64.2,
+   "cites_outside": 24.06
+  },
+  "conf/ic2e": {
+   "n": 147,
+   "top1": 0.0204,
+   "top10": 0.2041,
+   "home": "1710",
+   "home_share": 0.476,
+   "cites": 16.06,
+   "cites_outside": 9.56
+  },
+  "conf/iccad": {
+   "n": 400,
+   "top1": 0.08,
+   "top10": 0.4175,
+   "home": "2208",
+   "home_share": 0.43,
+   "cites": 20.31,
+   "cites_outside": 12.47
+  },
+  "conf/mascots": {
+   "n": 173,
+   "top1": 0.0,
+   "top10": 0.0809,
+   "home": "1705",
+   "home_share": 0.37,
+   "cites": 8.43,
+   "cites_outside": 5.55
+  },
+  "conf/micro": {
+   "n": 400,
+   "top1": 0.1425,
+   "top10": 0.595,
+   "home": "1708",
+   "home_share": 0.618,
+   "cites": 48.7,
+   "cites_outside": 23.32
+  },
+  "conf/uist": {
+   "n": 397,
+   "top1": 0.1763,
+   "top10": 0.6549,
+   "home": "1709",
+   "home_share": 0.358,
+   "cites": 59.62,
+   "cites_outside": 47.02
+  },
+  "conf/asplos": {
+   "n": 394,
+   "top1": 0.1929,
+   "top10": 0.7107,
+   "home": "1708",
+   "home_share": 0.563,
+   "cites": 64.68,
+   "cites_outside": 40.09
+  },
+  "conf/cloud2": {
+   "n": 66,
+   "top1": 0.0152,
+   "top10": 0.0303,
+   "home": "1710",
+   "home_share": 0.485,
+   "cites": 9.39,
+   "cites_outside": 7.97
+  },
+  "conf/dac": {
+   "n": 399,
+   "top1": 0.0827,
+   "top10": 0.386,
+   "home": "1708",
+   "home_share": 0.323,
+   "cites": 26.73,
+   "cites_outside": 19.24
+  },
+  "conf/dsn": {
+   "n": 399,
+   "top1": 0.0276,
+   "top10": 0.2381,
+   "home": "1705",
+   "home_share": 0.291,
+   "cites": 17.62,
+   "cites_outside": 13.52
+  },
+  "conf/eccb": {
+   "n": 293,
+   "top1": 0.0171,
+   "top10": 0.2082,
+   "home": "1312",
+   "home_share": 0.635,
+   "cites": 39.02,
+   "cites_outside": 20.68
+  },
+  "conf/icml": {
+   "n": 400,
+   "top1": 0.095,
+   "top10": 0.4975,
+   "home": "1702",
+   "home_share": 0.632,
+   "cites": 186.16,
+   "cites_outside": 110.86
+  },
+  "conf/mmsys": {
+   "n": 255,
+   "top1": 0.0196,
+   "top10": 0.2196,
+   "home": "1707",
+   "home_share": 0.376,
+   "cites": 20.85,
+   "cites_outside": 14.57
+  },
+  "conf/opodis": {
+   "n": 108,
+   "top1": 0.0,
+   "top10": 0.0185,
+   "home": "1705",
+   "home_share": 0.509,
+   "cites": 7.45,
+   "cites_outside": 4.08
+  },
+  "conf/pg": {
+   "n": 271,
+   "top1": 0.0,
+   "top10": 0.0627,
+   "home": "1704",
+   "home_share": 0.613,
+   "cites": 11.15,
+   "cites_outside": 6.8
+  },
+  "conf/sigmetrics": {
+   "n": 390,
+   "top1": 0.0103,
+   "top10": 0.1359,
+   "home": "1705",
+   "home_share": 0.228,
+   "cites": 14.25,
+   "cites_outside": 11.47
+  },
+  "conf/wise": {
+   "n": 363,
+   "top1": 0.0028,
+   "top10": 0.0579,
+   "home": "1702",
+   "home_share": 0.347,
+   "cites": 6.9,
+   "cites_outside": 5.06
+  },
+  "conf/www": {
+   "n": 399,
+   "top1": 0.1404,
+   "top10": 0.594,
+   "home": "1702",
+   "home_share": 0.343,
+   "cites": 77.91,
+   "cites_outside": 49.79
+  },
+  "conf/cloud": {
+   "n": 215,
+   "top1": 0.0558,
+   "top10": 0.4093,
+   "home": "1710",
+   "home_share": 0.549,
+   "cites": 34.01,
+   "cites_outside": 17.83
+  },
+  "conf/ecrts": {
+   "n": 80,
+   "top1": 0.0125,
+   "top10": 0.3125,
+   "home": "1708",
+   "home_share": 0.9,
+   "cites": 15.93,
+   "cites_outside": 3.2
+  },
+  "conf/esec": {
+   "n": 393,
+   "top1": 0.0483,
+   "top10": 0.4275,
+   "home": "1710",
+   "home_share": 0.399,
+   "cites": 36.95,
+   "cites_outside": 23.98
+  },
+  "conf/iccad2": {
+   "n": 340,
+   "top1": 0.0147,
+   "top10": 0.1265,
+   "home": "2207",
+   "home_share": 0.418,
+   "cites": 4.49,
+   "cites_outside": 3.02
+  },
+  "conf/icse": {
+   "n": 395,
+   "top1": 0.162,
+   "top10": 0.6658,
+   "home": "1710",
+   "home_share": 0.438,
+   "cites": 58.44,
+   "cites_outside": 32.5
+  },
+  "conf/icsoc": {
+   "n": 257,
+   "top1": 0.0039,
+   "top10": 0.1518,
+   "home": "1710",
+   "home_share": 0.42,
+   "cites": 10.51,
+   "cites_outside": 7.17
+  },
+  "conf/icws": {
+   "n": 399,
+   "top1": 0.0175,
+   "top10": 0.188,
+   "home": "1710",
+   "home_share": 0.451,
+   "cites": 13.46,
+   "cites_outside": 8.88
+  },
+  "conf/ijcai": {
+   "n": 399,
+   "top1": 0.0602,
+   "top10": 0.391,
+   "home": "1702",
+   "home_share": 0.506,
+   "cites": 43.26,
+   "cites_outside": 25.22
+  },
+  "conf/kdd": {
+   "n": 387,
+   "top1": 0.1059,
+   "top10": 0.4961,
+   "home": "1702",
+   "home_share": 0.411,
+   "cites": 70.81,
+   "cites_outside": 44.76
+  },
+  "conf/nossdav": {
+   "n": 64,
+   "top1": 0.0312,
+   "top10": 0.2188,
+   "home": "1707",
+   "home_share": 0.5,
+   "cites": 17.33,
+   "cites_outside": 10.25
+  },
+  "conf/oopsla": {
+   "n": 400,
+   "top1": 0.0175,
+   "top10": 0.43,
+   "home": "1712",
+   "home_share": 0.67,
+   "cites": 28.99,
+   "cites_outside": 15.67
+  },
+  "conf/pact": {
+   "n": 88,
+   "top1": 0.0,
+   "top10": 0.0114,
+   "home": "1708",
+   "home_share": 0.432,
+   "cites": 3.82,
+   "cites_outside": 2.42
+  },
+  "conf/pldi": {
+   "n": 392,
+   "top1": 0.0587,
+   "top10": 0.5408,
+   "home": "1712",
+   "home_share": 0.538,
+   "cites": 38.86,
+   "cites_outside": 25.01
+  },
+  "conf/podc": {
+   "n": 308,
+   "top1": 0.039,
+   "top10": 0.2695,
+   "home": "1705",
+   "home_share": 0.474,
+   "cites": 20.95,
+   "cites_outside": 12.77
+  },
+  "conf/rss": {
+   "n": 400,
+   "top1": 0.23,
+   "top10": 0.65,
+   "home": "2207",
+   "home_share": 0.43,
+   "cites": 78.9,
+   "cites_outside": 45.09
+  },
+  "conf/sigir": {
+   "n": 397,
+   "top1": 0.1083,
+   "top10": 0.4332,
+   "home": "1710",
+   "home_share": 0.592,
+   "cites": 68.05,
+   "cites_outside": 25.35
+  },
+  "conf/sigmod": {
+   "n": 397,
+   "top1": 0.0554,
+   "top10": 0.4559,
+   "home": "1710",
+   "home_share": 0.471,
+   "cites": 37.24,
+   "cites_outside": 22.43
+  },
+  "conf/sigsoft": {
+   "n": 388,
+   "top1": 0.049,
+   "top10": 0.3892,
+   "home": "1712",
+   "home_share": 0.397,
+   "cites": 33.06,
+   "cites_outside": 22.51
+  },
+  "conf/spaa": {
+   "n": 259,
+   "top1": 0.0077,
+   "top10": 0.1313,
+   "home": "1703",
+   "home_share": 0.324,
+   "cites": 11.0,
+   "cites_outside": 7.14
+  },
+  "conf/wine": {
+   "n": 106,
+   "top1": 0.0566,
+   "top10": 0.2736,
+   "home": "1803",
+   "home_share": 0.425,
+   "cites": 13.93,
+   "cites_outside": 9.76
+  },
+  "journals/iotj": {
+   "n": 400,
+   "top1": 0.0875,
+   "top10": 0.46,
+   "home": "1705",
+   "home_share": 0.282,
+   "cites": 67.82,
+   "cites_outside": 49.43
+  },
+  "journals/tvt": {
+   "n": 400,
+   "top1": 0.04,
+   "top10": 0.3325,
+   "home": "2208",
+   "home_share": 0.477,
+   "cites": 48.03,
+   "cites_outside": 32.04
+  },
+  "journals/twc": {
+   "n": 400,
+   "top1": 0.0575,
+   "top10": 0.3825,
+   "home": "2208",
+   "home_share": 0.642,
+   "cites": 73.62,
+   "cites_outside": 29.81
+  },
+  "journals/jsac": {
+   "n": 400,
+   "top1": 0.12,
+   "top10": 0.585,
+   "home": "2208",
+   "home_share": 0.37,
+   "cites": 113.99,
+   "cites_outside": 63.3
+  },
+  "journals/jocnet": {
+   "n": 400,
+   "top1": 0.005,
+   "top10": 0.1425,
+   "home": "2208",
+   "home_share": 0.838,
+   "cites": 25.09,
+   "cites_outside": 5.29
+  },
+  "journals/tnsm": {
+   "n": 400,
+   "top1": 0.0075,
+   "top10": 0.29,
+   "home": "1705",
+   "home_share": 0.625,
+   "cites": 33.55,
+   "cites_outside": 14.91
+  },
+  "journals/tcom": {
+   "n": 400,
+   "top1": 0.065,
+   "top10": 0.31,
+   "home": "2208",
+   "home_share": 0.608,
+   "cites": 47.95,
+   "cites_outside": 20.72
+  },
+  "journals/tccn": {
+   "n": 400,
+   "top1": 0.035,
+   "top10": 0.3425,
+   "home": "1705",
+   "home_share": 0.417,
+   "cites": 52.28,
+   "cites_outside": 39.11
+  },
+  "journals/tmc": {
+   "n": 400,
+   "top1": 0.0375,
+   "top10": 0.295,
+   "home": "1705",
+   "home_share": 0.343,
+   "cites": 44.65,
+   "cites_outside": 29.91
+  },
+  "journals/tnse": {
+   "n": 400,
+   "top1": 0.03,
+   "top10": 0.34,
+   "home": "1705",
+   "home_share": 0.217,
+   "cites": 39.58,
+   "cites_outside": 31.29
+  },
+  "journals/ton": {
+   "n": 400,
+   "top1": 0.015,
+   "top10": 0.1825,
+   "home": "1705",
+   "home_share": 0.585,
+   "cites": 29.25,
+   "cites_outside": 13.15
+  },
+  "journals/tgcn": {
+   "n": 400,
+   "top1": 0.0275,
+   "top10": 0.235,
+   "home": "2208",
+   "home_share": 0.5,
+   "cites": 29.23,
+   "cites_outside": 17.86
+  },
+  "journals/ojcs": {
+   "n": 400,
+   "top1": 0.06,
+   "top10": 0.26,
+   "home": "2208",
+   "home_share": 0.542,
+   "cites": 54.4,
+   "cites_outside": 23.69
+  },
+  "journals/sj": {
+   "n": 399,
+   "top1": 0.0175,
+   "top10": 0.203,
+   "home": "2208",
+   "home_share": 0.378,
+   "cites": 31.98,
+   "cites_outside": 21.23
+  },
+  "journals/tsc": {
+   "n": 400,
+   "top1": 0.06,
+   "top10": 0.3975,
+   "home": "1710",
+   "home_share": 0.453,
+   "cites": 46.18,
+   "cites_outside": 28.92
+  },
+  "journals/tomccap": {
+   "n": 400,
+   "top1": 0.035,
+   "top10": 0.235,
+   "home": "1707",
+   "home_share": 0.635,
+   "cites": 35.47,
+   "cites_outside": 17.11
+  },
+  "journals/tcc": {
+   "n": 400,
+   "top1": 0.02,
+   "top10": 0.3,
+   "home": "1710",
+   "home_share": 0.475,
+   "cites": 34.89,
+   "cites_outside": 22.09
+  },
+  "journals/jnca": {
+   "n": 400,
+   "top1": 0.065,
+   "top10": 0.39,
+   "home": "1705",
+   "home_share": 0.505,
+   "cites": 58.48,
+   "cites_outside": 36.13
+  },
+  "journals/jnsm": {
+   "n": 314,
+   "top1": 0.0159,
+   "top10": 0.172,
+   "home": "1705",
+   "home_share": 0.682,
+   "cites": 24.84,
+   "cites_outside": 10.47
+  },
+  "journals/tosn": {
+   "n": 314,
+   "top1": 0.0191,
+   "top10": 0.1497,
+   "home": "1705",
+   "home_share": 0.357,
+   "cites": 24.32,
+   "cites_outside": 18.54
+  },
+  "journals/bioinformatics": {
+   "n": 400,
+   "top1": 0.045,
+   "top10": 0.2025,
+   "home": "1312",
+   "home_share": 0.608,
+   "cites": 54.8,
+   "cites_outside": 33.17
+  },
+  "journals/ccr": {
+   "n": 155,
+   "top1": 0.0,
+   "top10": 0.1355,
+   "home": "1705",
+   "home_share": 0.477,
+   "cites": 15.26,
+   "cites_outside": 7.9
+  },
+  "journals/toit": {
+   "n": 379,
+   "top1": 0.0369,
+   "top10": 0.2612,
+   "home": "1705",
+   "home_share": 0.285,
+   "cites": 31.14,
+   "cites_outside": 23.49
+  },
+  "journals/internet": {
+   "n": 254,
+   "top1": 0.0157,
+   "top10": 0.248,
+   "home": "1705",
+   "home_share": 0.236,
+   "cites": 27.05,
+   "cites_outside": 21.61
+  },
+  "journals/tcns": {
+   "n": 400,
+   "top1": 0.005,
+   "top10": 0.1675,
+   "home": "2207",
+   "home_share": 0.618,
+   "cites": 26.02,
+   "cites_outside": 11.38
+  },
+  "journals/tsipn": {
+   "n": 317,
+   "top1": 0.0032,
+   "top10": 0.1388,
+   "home": "1702",
+   "home_share": 0.284,
+   "cites": 24.07,
+   "cites_outside": 17.04
+  },
+  "journals/ncs": {
+   "n": 400,
+   "top1": 0.0625,
+   "top10": 0.2225,
+   "home": "1312",
+   "home_share": 0.175,
+   "cites": 45.28,
+   "cites_outside": 39.82
+  },
+  "journals/tcps": {
+   "n": 202,
+   "top1": 0.0099,
+   "top10": 0.1584,
+   "home": "2207",
+   "home_share": 0.243,
+   "cites": 23.16,
+   "cites_outside": 18.5
+  },
+  "journals/www": {
+   "n": 400,
+   "top1": 0.01,
+   "top10": 0.195,
+   "home": "1710",
+   "home_share": 0.32,
+   "cites": 21.43,
+   "cites_outside": 16.39
+  }
+ },
+ "fields": {
+  "1312": {
+   "name": "Molecular Biology",
+   "n": 1000,
+   "cites": 23.185,
+   "cites_outside": 11.07
+  },
+  "1702": {
+   "name": "Artificial Intelligence",
+   "n": 1000,
+   "cites": 26.484,
+   "cites_outside": 12.509
+  },
+  "1703": {
+   "name": "Computational Theory and Mathematics",
+   "n": 1000,
+   "cites": 10.708,
+   "cites_outside": 4.46
+  },
+  "1704": {
+   "name": "Computer Graphics and Computer-Aided Design",
+   "n": 1000,
+   "cites": 9.919,
+   "cites_outside": 5.369
+  },
+  "1705": {
+   "name": "Computer Networks and Communications",
+   "n": 1000,
+   "cites": 18.835,
+   "cites_outside": 8.041
+  },
+  "1706": {
+   "name": "Computer Science Applications",
+   "n": 1000,
+   "cites": 13.56,
+   "cites_outside": 7.748
+  },
+  "1707": {
+   "name": "Computer Vision and Pattern Recognition",
+   "n": 1000,
+   "cites": 19.715,
+   "cites_outside": 8.343
+  },
+  "1708": {
+   "name": "Hardware and Architecture",
+   "n": 1000,
+   "cites": 10.133,
+   "cites_outside": 4.901
+  },
+  "1709": {
+   "name": "Human-Computer Interaction",
+   "n": 1000,
+   "cites": 16.278,
+   "cites_outside": 9.763
+  },
+  "1710": {
+   "name": "Information Systems",
+   "n": 1000,
+   "cites": 13.068,
+   "cites_outside": 6.276
+  },
+  "1712": {
+   "name": "Software",
+   "n": 1000,
+   "cites": 8.748,
+   "cites_outside": 4.393
+  },
+  "1803": {
+   "name": "Management Science and Operations Research",
+   "n": 1000,
+   "cites": 13.693,
+   "cites_outside": 7.425
+  },
+  "2207": {
+   "name": "Control and Systems Engineering",
+   "n": 1000,
+   "cites": 17.867,
+   "cites_outside": 5.701
+  },
+  "2208": {
+   "name": "Electrical and Electronic Engineering",
+   "n": 1000,
+   "cites": 23.987,
+   "cites_outside": 5.918
+  }
+ }
+}

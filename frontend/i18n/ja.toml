@@ -128,7 +128,7 @@ other = "現在"
 other = "掲載研究者との共著"
 
 [iclr_record]
-other = "ICLR の記録"
+other = "OpenReview の記録"
 
 [origin_label]
 other = "出身国"
@@ -302,7 +302,7 @@ other = "掲載研究者 {{ .N }} 名の中での {{ .Name }} のスコア順位
 other = "上位 {{ .P }}%"
 
 [iclr_intro]
-other = "公開されている OpenReview の記録（<a href=\"https://openreview.net/profile?id={{ .Profile }}\">{{ .Profile }}</a>）より: ICLR 本会議への公開投稿 {{ .S }} 本、うち採録 {{ .A }} 本。不採録の投稿は参考として示すだけで、集計には含めません。"
+other = "公開されている OpenReview の記録（<a href=\"https://openreview.net/profile?id={{ .Profile }}\">{{ .Profile }}</a>）より: ICLR 本会議への公開投稿 {{ .S }} 本、うち採録 {{ .A }} 本。公開されている不採録・取り下げ投稿（ICLR、NeurIPS、ICML）は参考として示すだけで、集計には含めません。"
 
 [inst_summary]
 other = "<a href=\"{{ .Url }}\">{{ .Name }}</a>（{{ .Kind }}）には掲載研究者が {{ .R }} 名おり、対象論文は {{ .P }} 本、合計スコアは {{ .S }} です。同じ機関の複数の研究者の共著論文は 1 本と数えます。"
@@ -347,16 +347,16 @@ other = "CSRankings 方式のスコア：対象論文ごとに 1 / 著者数。"
 other = "各論文の 1/N に発表先の重み min(1, 0.20 / 採択率) を掛けた値（概要参照）。"
 
 [moved_up]
-other = "重みなしより {n} 位上昇"
+other = "重み付きより {n} 位上昇"
 
 [moved_down]
-other = "重みなしより {n} 位下降"
+other = "重み付きより {n} 位下降"
 
 [moved_up_one]
-other = "重みなしより 1 位上昇"
+other = "重み付きより 1 位上昇"
 
 [moved_down_one]
-other = "重みなしより 1 位下降"
+other = "重み付きより 1 位下降"
 
 [show_more]
 other = "この表示で対象論文のない {n} 件を表示"
@@ -390,3 +390,81 @@ other = "論文"
 
 [where_tip]
 other = "会議での発表場所（公式スケジュール、現地時刻）"
+
+[per_paper]
+other = "スコア / 論文"
+
+[per_paper_tip]
+other = "上で選んだ期間・区分・重み付けでのスコアを対象論文数で割った値。論文 1 本あたりの平均の取り分（1 = 常に単独の掲載著者）。"
+
+[public_rejected]
+other = "公開されている不採択・取り下げ投稿"
+
+[public_rejected_intro]
+other = "OpenReview で公開されている本会議の不採択・取り下げ投稿のうち、OpenReview のプロフィールを照合できた掲載研究者のもの。ICLR はすべて公開し、NeurIPS は著者が同意した場合のみ公開します。参考として示すだけで、集計には含めません。"
+
+[status_accepted]
+other = "採択"
+
+[not_counted]
+other = "集計対象外"
+
+[tier4]
+other = "引用影響度で対象発表先の上位 10%"
+
+[tier3]
+other = "対象発表先の上位 30%"
+
+[tier2]
+other = "対象発表先の上位 60%"
+
+[tier1]
+other = "対象発表先の下位 40%"
+
+[tier_key]
+other = "ランクの色は、対象発表先全体の中での引用影響度（重み付きスコアでの重み）を表します:"
+
+[tier4_short]
+other = "上位 10%"
+
+[tier3_short]
+other = "上位 30%"
+
+[tier2_short]
+other = "上位 60%"
+
+[tier1_short]
+other = "その他"
+
+[search_researcher]
+other = "研究者名で検索"
+
+[top_title]
+other = "区分別トップ10"
+
+[top_intro]
+other = "上の表の期間ボタンと重みなし／重み付きボタンに連動します。A* には CORE が格付けしていない CSRankings 対象会議も含みます。"
+
+[top_astar]
+other = "A* 国際会議"
+
+[top_journal]
+other = "Q1 ジャーナル"
+
+[top_other]
+other = "A・B 国際会議"
+
+[other_tag]
+other = "その他"
+
+[other_tip]
+other = "集計対象外（スコアなし）: ワークショップ、短い論文、ランク外または Q1 以外の発表先など。このボタンを押したときだけ表示"
+
+[honorary_short]
+other = "海外"
+
+[honorary_button]
+other = "海外"
+
+[honorary_tip]
+other = "海外共同研究者: 日本国外に所属し、日本の研究者と密接に共同研究している研究者。ボタンを押したときだけ表示し、機関・研究室・発表先・サイト全体の集計には含めません"

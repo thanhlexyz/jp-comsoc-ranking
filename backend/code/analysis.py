@@ -5,7 +5,7 @@ import re
 import charts
 from common import FIRST_YEAR, LAST_YEAR, norm, read_csv
 
-CATS = [("hue1 cat", "Q1 journal", "journal"), ("hue2 cat", "A* conference", "astar"), ("hue3 cat", "A/B conference", "other")]
+CATS = [("hue2 cat", "A* conference", "astar"), ("hue1 cat", "Q1 journal", "journal"), ("hue3 cat", "A/B conference", "other")]
 ORIGINS = ["Japan", "China", "Vietnam", "Other"]
 VN = set("nguyen tran le pham hoang huynh phan vu vo dang bui do ngo duong truong dinh trinh dao doan luong quach".split())
 KR = set("kim lee park choi jung jeong kang cho yoon yun jang lim han oh seo shin kwon hwang ahn song yoo hong jeon ko moon son bae baek heo nam pyo eum kwoen ryu chung".split())
@@ -84,7 +84,7 @@ def year_series(papers):
 
 def enrich(researchers, inst_rows, lab_rows, paper_rows, lab_names):
     lab_ja_names = {l["key"]: l.get("name_ja", "") for l in lab_rows}
-    shown = [r for r in researchers if r["papers"]]
+    shown = [r for r in researchers if r["papers"] and not r.get("honorary")]
     overrides = {norm(r["name"]): r["origin"] for r in read_csv("origin.csv")}
     for r in researchers:
         r["origin"], r["origin_source"] = origin_of(r["name"], overrides)
@@ -153,7 +153,7 @@ def enrich(researchers, inst_rows, lab_rows, paper_rows, lab_names):
         for p in ps:
             for o in set(p["insts"]) - {i["key"]}:
                 partners[o] += 1
-        rows = [(names.get(k, k), f"/institutions/{k}/", [n]) for k, n in partners.most_common(10)]
+        rows = [(names.get(k, k), f"/institutions/{k}/", [n]) for k, n in sorted(partners.items(), key=lambda x: (-x[1], x[0]))[:10]]
         if rows:
             i["charts"]["partners"] = charts.hstack(f"{i['name']}: papers shared with other institutions' researchers", rows,
                                                     [("hue7 cat", "Shared counted papers")])

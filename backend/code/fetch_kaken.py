@@ -38,8 +38,8 @@ def search(name):
 
 
 def title_of(aff):
-    aff = re.split(r" (?=[^ ,]+(?:大学|研究機構|研究所|国立研究開発法人)[^ ,]*,)", aff)[0]
-    job = aff.split(",")[-1].strip()
+    parts = [x.strip() for x in aff.split(",")]
+    job = parts[2].split(" ")[0] if len(parts) >= 3 else (parts[-1] if parts else "")
     return next((en for ja, en in TITLE if ja in job), "Postdoc"), job
 
 

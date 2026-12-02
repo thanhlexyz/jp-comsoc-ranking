@@ -1,0 +1,4 @@
+{{ define "main" -}}
+{{ .Content }}
+{{ partial "researcher-table.html" (dict "id" "collaborators" "page" 30 "rows" (where (where hugo.Data.researchers "papers" "gt" 0) "honorary" true)) }}
+{{ end }}

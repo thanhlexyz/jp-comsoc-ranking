@@ -6,7 +6,7 @@
 	{{- range $rows }}{{ $x := . }}
 	<tr>
 		<td class="l"><a href="{{ printf "venues/%s/" .slug | relLangURL }}" title="{{ .title }}">{{ .name }}</a></td>
-		<td class="l">{{ with .core_rank }}CORE {{ . }}{{ end }}{{ with .sjr_quartile }}SJR {{ . }}{{ end }}{{ with .csrankings }}{{ if or $x.core_rank $x.sjr_quartile }} &middot; {{ end }}CSRankings{{ end }}</td>
+		<td class="l">{{ partial "rank-tag.html" (dict "rank" .rank "w" .weight "tier" .tier) }} {{ with .core_rank }}CORE {{ . }}{{ end }}{{ with .sjr_quartile }}SJR {{ . }}{{ end }}{{ with .csrankings }}{{ if or $x.core_rank $x.sjr_quartile }} &middot; {{ end }}CSRankings{{ end }}</td>
 		<td title="{{ .weight_basis }}{{ with .weight_rate }} ({{ T "acceptance" }} {{ mul . 100 | lang.FormatNumber 0 }}%){{ end }}">{{ with .weight }}{{ printf "%.2f" . }}{{ end }}</td>
 		<td>{{ .papers }}</td>
 		<td>{{ printf "%.2f" .score }}</td>

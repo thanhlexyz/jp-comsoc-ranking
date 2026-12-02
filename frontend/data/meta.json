@@ -7,13 +7,16 @@
  "core_edition": "ICORE2026",
  "weight_target": 0.2,
  "peer_rates": {
-  "B": 0.314,
-  "A*": 0.193,
-  "A": 0.254
+  "B networking": 0.314,
+  "A* networking": 0.19,
+  "A* other": 0.245,
+  "A networking": 0.217,
+  "A other": 0.449
  },
- "generated_date": "2026-12-01",
- "papers": 6427,
- "researchers": 337,
- "journals": 1888,
- "conferences": 4539
+ "generated_date": "2026-12-02",
+ "papers": 6270,
+ "researchers": 328,
+ "honorary": 22,
+ "journals": 1882,
+ "conferences": 4388
 }

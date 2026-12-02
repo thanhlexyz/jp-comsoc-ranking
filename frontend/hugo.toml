@@ -43,6 +43,12 @@ disableKinds = ['taxonomy', 'term', 'rss']
   weight = 3
 
 [[languages.en.menus.main]]
+  name = 'International'
+  identifier = 'collaborators'
+  pageRef = '/collaborators'
+  weight = 3
+
+[[languages.en.menus.main]]
   name = 'Collaboration'
   identifier = 'collaboration'
   pageRef = '/collaboration'
@@ -94,6 +100,12 @@ disableKinds = ['taxonomy', 'term', 'rss']
   name = '機関'
   identifier = 'institutions'
   pageRef = '/institutions'
+  weight = 3
+
+[[languages.ja.menus.main]]
+  name = '海外共同研究者'
+  identifier = 'collaborators'
+  pageRef = '/collaborators'
   weight = 3
 
 [[languages.ja.menus.main]]

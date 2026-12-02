@@ -41,3 +41,51 @@ thanh-le,conf/icc/LeS26,no,"terahertz measurement namesake (same line as the Sin
 thanh-le,conf/icc/LeTS22,no,"terahertz channel namesake (Singh terahertz group), not the maintainer, 2026-12-01"
 thanh-le,conf/icc/SinghTL23,no,"unresolved Thanh Le namesake (terahertz and other topics), not the maintainer, 2026-12-01 | 2023 ICC: Stabilizing Terahertz MIMO Channel Capacity with C"
 thanh-le,journals/twc/ZhengLH14,no,"unresolved Thanh Le namesake (terahertz and other topics), not the maintainer, 2026-12-01 | 2014 IEEE Trans. Wirel. Commun.: Approximate Online Learning"
+yusuke-hirota,conf/acl/WanYTYPFGHDDGHC26,no,"2026-12-02: vision/NLP paper of the namesake at Osaka University / NVIDIA (OpenReview ~Yusuke_Hirota1), dblp 25/799 merges both"
+yusuke-hirota,conf/cvpr/AnJHHAS26,no,"2026-12-02: vision/NLP paper of the namesake at Osaka University / NVIDIA (OpenReview ~Yusuke_Hirota1), dblp 25/799 merges both"
+yusuke-hirota,conf/eccv/HirotaBZVWLH26,no,"2026-12-02: vision/NLP paper of the namesake at Osaka University / NVIDIA (OpenReview ~Yusuke_Hirota1), dblp 25/799 merges both"
+yusuke-hirota,journals/jocnet/SekiTHT26,yes,2026-12-02: optical/network paper of the NICT researcher (dblp 25/799 merges a vision namesake)
+yusuke-hirota,journals/jocnet/GotoHMTCWF26,yes,2026-12-02: optical/network paper of the NICT researcher (dblp 25/799 merges a vision namesake)
+yusuke-hirota,conf/acl/HirotaLHWI00WNY25,no,"2026-12-02: vision/NLP paper of the namesake at Osaka University / NVIDIA (OpenReview ~Yusuke_Hirota1), dblp 25/799 merges both"
+yusuke-hirota,conf/iccv/HirotaHLLBICPWGNY25,no,"2026-12-02: vision/NLP paper of the namesake at Osaka University / NVIDIA (OpenReview ~Yusuke_Hirota1), dblp 25/799 merges both"
+yusuke-hirota,conf/iclr/HirotaCWNWH25,no,"2026-12-02: vision/NLP paper of the namesake at Osaka University / NVIDIA (OpenReview ~Yusuke_Hirota1), dblp 25/799 merges both"
+yusuke-hirota,journals/jsac/LeHFMXHATM25,yes,2026-12-02: optical/network paper of the NICT researcher (dblp 25/799 merges a vision namesake)
+yusuke-hirota,journals/jocnet/OnoHSTHT25,yes,2026-12-02: optical/network paper of the NICT researcher (dblp 25/799 merges a vision namesake)
+yusuke-hirota,journals/jocnet/XuSFSHTAM25,yes,2026-12-02: optical/network paper of the NICT researcher (dblp 25/799 merges a vision namesake)
+yusuke-hirota,journals/jocnet/SahooXFHTAM25,yes,2026-12-02: optical/network paper of the NICT researcher (dblp 25/799 merges a vision namesake)
+yusuke-hirota,conf/cvpr/ChenHOGN24,no,"2026-12-02: vision/NLP paper of the namesake at Osaka University / NVIDIA (OpenReview ~Yusuke_Hirota1), dblp 25/799 merges both"
+yusuke-hirota,conf/emnlp/HirotaHYN24,no,"2026-12-02: vision/NLP paper of the namesake at Osaka University / NVIDIA (OpenReview ~Yusuke_Hirota1), dblp 25/799 merges both"
+yusuke-hirota,conf/emnlp/HirotaAZPMNX24,no,"2026-12-02: vision/NLP paper of the namesake at Osaka University / NVIDIA (OpenReview ~Yusuke_Hirota1), dblp 25/799 merges both"
+yusuke-hirota,journals/jocnet/SekiTHT24,yes,2026-12-02: optical/network paper of the NICT researcher (dblp 25/799 merges a vision namesake)
+yusuke-hirota,journals/jocnet/XuIYSFSHTTANM24,yes,2026-12-02: optical/network paper of the NICT researcher (dblp 25/799 merges a vision namesake)
+yusuke-hirota,journals/jocnet/XuSFYSHTTAM24,yes,2026-12-02: optical/network paper of the NICT researcher (dblp 25/799 merges a vision namesake)
+yusuke-hirota,conf/cvpr/HirotaNG23,no,"2026-12-02: vision/NLP paper of the namesake at Osaka University / NVIDIA (OpenReview ~Yusuke_Hirota1), dblp 25/799 merges both"
+yusuke-hirota,conf/cvpr/GarciaHWN23,no,"2026-12-02: vision/NLP paper of the namesake at Osaka University / NVIDIA (OpenReview ~Yusuke_Hirota1), dblp 25/799 merges both"
+yusuke-hirota,journals/tnsm/LeFMXHASTM23,yes,2026-12-02: optical/network paper of the NICT researcher (dblp 25/799 merges a vision namesake)
+yusuke-hirota,journals/jocnet/SekiTHT22,yes,2026-12-02: optical/network paper of the NICT researcher (dblp 25/799 merges a vision namesake)
+yusuke-hirota,conf/cvpr/HirotaNG22,no,"2026-12-02: vision/NLP paper of the namesake at Osaka University / NVIDIA (OpenReview ~Yusuke_Hirota1), dblp 25/799 merges both"
+yusuke-hirota,conf/globecom/SahooXFHTAM22,yes,2026-12-02: optical/network paper of the NICT researcher (dblp 25/799 merges a vision namesake)
+yusuke-hirota,journals/jocnet/0001VHAXSMT21,yes,2026-12-02: optical/network paper of the NICT researcher (dblp 25/799 merges a vision namesake)
+yusuke-hirota,journals/jocnet/MarottaCTHAM22,yes,2026-12-02: optical/network paper of the NICT researcher (dblp 25/799 merges a vision namesake)
+yusuke-hirota,journals/tnsm/FerdousiTDMXHAM20,yes,2026-12-02: optical/network paper of the NICT researcher (dblp 25/799 merges a vision namesake)
+yusuke-hirota,journals/jocnet/LeFMXHATM20,yes,2026-12-02: optical/network paper of the NICT researcher (dblp 25/799 merges a vision namesake)
+yusuke-hirota,conf/icc/FujihashiOEHKW19,yes,2026-12-02: optical/network paper of the NICT researcher (dblp 25/799 merges a vision namesake)
+yusuke-hirota,conf/globecom/HirotaFHW18,yes,2026-12-02: optical/network paper of the NICT researcher (dblp 25/799 merges a vision namesake)
+yusuke-hirota,conf/globecom/KitoFHW18,yes,2026-12-02: optical/network paper of the NICT researcher (dblp 25/799 merges a vision namesake)
+yusuke-hirota,conf/icc/OtomoFHW18,yes,2026-12-02: optical/network paper of the NICT researcher (dblp 25/799 merges a vision namesake)
+yusuke-hirota,conf/globecom/FujihashiHW17,yes,2026-12-02: optical/network paper of the NICT researcher (dblp 25/799 merges a vision namesake)
+yusuke-hirota,journals/jocnet/SugiharaHFTW17,yes,2026-12-02: optical/network paper of the NICT researcher (dblp 25/799 merges a vision namesake)
+yusuke-hirota,journals/jocnet/FujiiHTW17,yes,2026-12-02: optical/network paper of the NICT researcher (dblp 25/799 merges a vision namesake)
+yusuke-hirota,journals/jocnet/TodeH17,yes,2026-12-02: optical/network paper of the NICT researcher (dblp 25/799 merges a vision namesake)
+yusuke-hirota,conf/globecom/KitoOFHW16,yes,2026-12-02: optical/network paper of the NICT researcher (dblp 25/799 merges a vision namesake)
+yusuke-hirota,conf/icc/OtomoFHW16,yes,2026-12-02: optical/network paper of the NICT researcher (dblp 25/799 merges a vision namesake)
+yusuke-hirota,journals/jocnet/FujiiHTM14,yes,2026-12-02: optical/network paper of the NICT researcher (dblp 25/799 merges a vision namesake)
+yusuke-hirota,conf/im/YamazakiIHKTM13,yes,2026-12-02: optical/network paper of the NICT researcher (dblp 25/799 merges a vision namesake)
+yusuke-hirota,conf/lcn/FujimotoHTM13,yes,2026-12-02: optical/network paper of the NICT researcher (dblp 25/799 merges a vision namesake)
+yusuke-hirota,conf/icccn/MotohashiFHTM12,yes,2026-12-02: optical/network paper of the NICT researcher (dblp 25/799 merges a vision namesake)
+yusuke-hirota,conf/icc/FujimotoHTM11,yes,2026-12-02: optical/network paper of the NICT researcher (dblp 25/799 merges a vision namesake)
+yusuke-hirota,conf/ccnc/FujimotoHTM11,yes,2026-12-02: optical/network paper of the NICT researcher (dblp 25/799 merges a vision namesake)
+yusuke-hirota,conf/ccnc/TakahashiHTM11,yes,2026-12-02: optical/network paper of the NICT researcher (dblp 25/799 merges a vision namesake)
+yusuke-hirota,conf/im/YamazakiYHKTM11,yes,2026-12-02: optical/network paper of the NICT researcher (dblp 25/799 merges a vision namesake)
+yusuke-hirota,conf/cnsm/KinoshitaYHTM10,yes,2026-12-02: optical/network paper of the NICT researcher (dblp 25/799 merges a vision namesake)
+yusuke-hirota,conf/ccnc/HisadaYHTM10,yes,2026-12-02: optical/network paper of the NICT researcher (dblp 25/799 merges a vision namesake)

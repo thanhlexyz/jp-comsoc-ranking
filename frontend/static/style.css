@@ -948,3 +948,16 @@ nav .lang .lang-link.current { font-weight: 600 ; color: var(--fg) ; }
 nav .lang .theme { margin-left: 0.6em ; }
 td.nowrap { white-space: nowrap ; }
 .papers .where { font-size: 0.9em ; color: var(--fg) ; }
+.tag.tier2 { background: var(--hl) ; }
+.tag.tier3 { background: var(--spot) ; }
+.tag.tier4 { background: var(--oral) ; font-weight: 600 ; }
+.tier-key .tag { margin-left: 0.8em ; }
+tr.off-search { display: none ; }
+table.searching.rows-collapsed tr.more-row:not(.off-search) { display: table-row ; }
+.table-search input { font: inherit ; padding: 0.25em 0.6em ; border: 1px solid var(--line) ; border-radius: 4px ; background: var(--bg) ; color: var(--fg) ; width: 18em ; max-width: 100% ; }
+.top-grid { display: grid ; grid-template-columns: repeat(auto-fit, minmax(22em, 1fr)) ; gap: 1.5em ; align-items: start ; }
+.top-grid h3 { margin: 0 0 0.4em ; font-size: 1em ; }
+table.top10 { width: 100% ; }
+tr.off-honor { display: none ; }
+.tag.honor-tag { background: var(--same) ; }
+.table-tools .honor-view { display: inline-flex ; margin: 0 ; }
