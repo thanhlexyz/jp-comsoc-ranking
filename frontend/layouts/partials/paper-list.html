@@ -1,13 +1,15 @@
 {{ partial "tier-key.html" . }}
 <ol class="papers"{{ with .id }} id="{{ . }}"{{ end }}{{ with .page }} data-page-size="{{ . }}"{{ end }}>
-{{- range .papers }}
+{{- $all := sort ((.papers | default slice) | append (.others | default slice)) "date" "desc" }}
+{{- range $all }}
+{{- if eq .group "none" }}
+	<li id="{{ .key | anchorize }}" data-year="{{ .year }}" data-group="none" hidden><span class="year">{{ .year }}</span> {{ .venue }} <span class="tag" title="{{ T "other_tip" }}: {{ .why }}">{{ T "other_tag" }}</span>{{ if .weak }} <span class="tag rejected" title="{{ T "weak_tag_tip" }}">{{ T "weak_tag" }}</span>{{ end }}<br>
+	<cite>{{ if .doi }}<a href="https://doi.org/{{ .doi }}">{{ .title }}</a>{{ else }}<a href="https://dblp.org/rec/{{ .key }}.html">{{ .title }}</a>{{ end }}</cite> {{ if .weak }}<span class="dimnum neg" title="{{ T "weak_tag_tip" }}">&middot; &minus;1</span>{{ else }}<span class="dimnum" title="{{ T "num_not_counted_tip" }}">&middot; 0</span>{{ end }}<br>
+	<span class="note">{{ range $i, $a := .authors }}{{ if $i }}, {{ end }}{{ if $a.slug }}<a href="{{ printf "researchers/%s/" $a.slug | relLangURL }}"><strong>{{ $a.name }}</strong></a>{{ else }}{{ $a.name }}{{ end }}{{ end }}</span> {{ if .weak }}<span class="dimnum neg" title="{{ T "weak_tag_tip" }}">&middot; &minus;1</span>{{ else }}<span class="dimnum" title="{{ T "num_not_counted_tip" }}">&middot; 0</span>{{ end }}</li>
+{{- else }}
 	<li id="{{ .key | anchorize }}" data-year="{{ .year }}" data-group="{{ .group }}"><span class="year">{{ .year }}</span> <a href="{{ printf "venues/%s/" .venue_slug | relLangURL }}">{{ .venue }}</a> {{ partial "rank-tag.html" (dict "rank" .rank "w" .w "tier" .tier) }}{{ if in (slice "conf-iclr" "conf-nips" "conf-icml") .venue_slug }} <span class="tag accepted">{{ T "status_accepted" }}</span>{{ end }} <span class="dimnum" title="{{ T "num_weight_tip" }}">&middot; {{ printf "%.2f" .w }}</span><br>
 	<cite>{{ if .doi }}<a href="https://doi.org/{{ .doi }}">{{ .title }}</a>{{ else if .url }}<a href="{{ .url }}">{{ .title }}</a>{{ else }}<a href="https://dblp.org/rec/{{ .key }}.html">{{ .title }}</a>{{ end }}</cite> <span class="dimnum" title="{{ T "num_weighted_tip" }}">&middot; {{ printf "%.2f" (mul .credit .w) }}</span><br>
 	<span class="note">{{ range $i, $a := .authors }}{{ if $i }}, {{ end }}{{ if $a.slug }}<a href="{{ printf "researchers/%s/" $a.slug | relLangURL }}"><strong>{{ $a.name }}</strong></a>{{ else }}{{ $a.name }}{{ end }}{{ end }}</span> <span class="dimnum" title="{{ T "num_plain_tip" }}">&middot; {{ printf "%.2f" .credit }}</span>{{ with .session }}<br><span class="where" title="{{ T "where_tip" }}">{{ .flag }} <strong>{{ .city }}</strong> &middot; {{ .session }}{{ with .room }} &middot; {{ . }}{{ end }}{{ with .poster }} &middot; {{ . }}{{ end }} &middot; {{ .day }} {{ .time }} {{ .zone }}</span>{{ end }}</li>
 {{- end }}
-{{- range .others }}
-	<li id="{{ .key | anchorize }}" data-year="{{ .year }}" data-group="none" hidden><span class="year">{{ .year }}</span> {{ .venue }} <span class="tag" title="{{ T "other_tip" }}: {{ .why }}">{{ T "other_tag" }}</span>{{ if .weak }} <span class="tag rejected" title="{{ T "weak_tag_tip" }}">{{ T "weak_tag" }}</span>{{ end }}<br>
-	<cite>{{ if .doi }}<a href="https://doi.org/{{ .doi }}">{{ .title }}</a>{{ else }}<a href="https://dblp.org/rec/{{ .key }}.html">{{ .title }}</a>{{ end }}</cite> {{ if .weak }}<span class="dimnum neg" title="{{ T "weak_tag_tip" }}">&middot; &minus;1</span>{{ else }}<span class="dimnum" title="{{ T "num_not_counted_tip" }}">&middot; 0</span>{{ end }}<br>
-	<span class="note">{{ range $i, $a := .authors }}{{ if $i }}, {{ end }}{{ if $a.slug }}<a href="{{ printf "researchers/%s/" $a.slug | relLangURL }}"><strong>{{ $a.name }}</strong></a>{{ else }}{{ $a.name }}{{ end }}{{ end }}</span> {{ if .weak }}<span class="dimnum neg" title="{{ T "weak_tag_tip" }}">&middot; &minus;1</span>{{ else }}<span class="dimnum" title="{{ T "num_not_counted_tip" }}">&middot; 0</span>{{ end }}</li>
 {{- end }}
 </ol>

@@ -434,7 +434,7 @@ other = "rest"
 other = "Search a researcher by name"
 
 [top_title]
-other = "Top 10 by category"
+other = "Top 5 by category"
 
 [top_intro]
 other = "Follows the period and International buttons above the main table (Reward for the three categories, weak-venue papers for Other). A* also includes CSRankings venues CORE does not rank."
@@ -576,3 +576,112 @@ other = "Country of origin: {{ .O }} (an estimate from the name or a public reco
 
 [on_this_page]
 other = "On this page"
+
+[alumni]
+other = "Alumni"
+
+
+[alumni_tip]
+other = "Add the lab's former members who are tracked here (from the lab's member page) to the table, with their full scores"
+
+[collab]
+other = "Collaborators"
+
+[collab_tip]
+other = "Add tracked researchers in Japan with 2+ counted joint papers with the lab's members to the table, with their full scores"
+
+[alumni_short]
+other = "Alumni"
+
+[collab_short]
+other = "Collab."
+
+[country_JP]
+other = "Japan"
+
+[country_CN]
+other = "China"
+
+[country_VN]
+other = "Vietnam"
+
+[country_KR]
+other = "Korea"
+
+[country_TW]
+other = "Taiwan"
+
+[country_BR]
+other = "Brazil"
+
+[country_TN]
+other = "Tunisia"
+
+[country_ES]
+other = "Spain"
+
+[country_DE]
+other = "Germany"
+
+[country_MM]
+other = "Myanmar"
+
+[country_TH]
+other = "Thailand"
+
+[country_FR]
+other = "France"
+
+[country_NP]
+other = "Nepal"
+
+[country_IR]
+other = "Iran"
+
+[country_BD]
+other = "Bangladesh"
+
+[country_JO]
+other = "Jordan"
+
+[country_NL]
+other = "Netherlands"
+
+[country_MY]
+other = "Malaysia"
+
+[country_EG]
+other = "Egypt"
+
+[country_IN]
+other = "India"
+
+[country_PT]
+other = "Portugal"
+
+[country_BG]
+other = "Bulgaria"
+
+[country_SN]
+other = "Senegal"
+
+[country_CM]
+other = "Cameroon"
+
+[country_IT]
+other = "Italy"
+
+[country_HK]
+other = "Hong Kong"
+
+[country_XX]
+other = "Unknown"
+
+[country_chart]
+other = "Researchers by country of origin (estimate; click a bar to filter the table below, click it again to show everyone)"
+
+[country_OT]
+other = "Other (one researcher each)"
+
+[alumni_of]
+other = "Alumnus/alumna of"

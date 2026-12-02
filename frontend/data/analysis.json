@@ -52,5 +52,243 @@
    "unknown": 0
   }
  ],
+ "countries": [
+  {
+   "code": "JP",
+   "flag": "🇯🇵",
+   "n": 254,
+   "pct": 100.0
+  },
+  {
+   "code": "CN",
+   "flag": "🇨🇳",
+   "n": 49,
+   "pct": 19.3
+  },
+  {
+   "code": "VN",
+   "flag": "🇻🇳",
+   "n": 16,
+   "pct": 6.3
+  },
+  {
+   "code": "KR",
+   "flag": "🇰🇷",
+   "n": 6,
+   "pct": 2.4
+  },
+  {
+   "code": "BR",
+   "flag": "🇧🇷",
+   "n": 3,
+   "pct": 1.2
+  },
+  {
+   "code": "TW",
+   "flag": "🇹🇼",
+   "n": 3,
+   "pct": 1.2
+  },
+  {
+   "code": "DE",
+   "flag": "🇩🇪",
+   "n": 2,
+   "pct": 0.8
+  },
+  {
+   "code": "ES",
+   "flag": "🇪🇸",
+   "n": 2,
+   "pct": 0.8
+  },
+  {
+   "code": "MM",
+   "flag": "🇲🇲",
+   "n": 2,
+   "pct": 0.8
+  },
+  {
+   "code": "TH",
+   "flag": "🇹🇭",
+   "n": 2,
+   "pct": 0.8
+  },
+  {
+   "code": "TN",
+   "flag": "🇹🇳",
+   "n": 2,
+   "pct": 0.8
+  },
+  {
+   "code": "OT",
+   "flag": "🌐",
+   "n": 14,
+   "pct": 5.5
+  },
+  {
+   "code": "XX",
+   "flag": "🌐",
+   "n": 4,
+   "pct": 1.6
+  }
+ ],
+ "country_rows": [
+  {
+   "code": "JP",
+   "flag": "🇯🇵",
+   "researchers": 254,
+   "reward": 525.16,
+   "papers": 5160,
+   "professors": 86,
+   "associate": 31,
+   "assistant": 27,
+   "researcher": 110,
+   "unknown": 0
+  },
+  {
+   "code": "CN",
+   "flag": "🇨🇳",
+   "researchers": 49,
+   "reward": 160.34,
+   "papers": 2012,
+   "professors": 10,
+   "associate": 11,
+   "assistant": 8,
+   "researcher": 20,
+   "unknown": 0
+  },
+  {
+   "code": "VN",
+   "flag": "🇻🇳",
+   "researchers": 16,
+   "reward": 19.53,
+   "papers": 185,
+   "professors": 1,
+   "associate": 5,
+   "assistant": 0,
+   "researcher": 10,
+   "unknown": 0
+  },
+  {
+   "code": "KR",
+   "flag": "🇰🇷",
+   "researchers": 6,
+   "reward": 4.75,
+   "papers": 57,
+   "professors": 2,
+   "associate": 0,
+   "assistant": 0,
+   "researcher": 4,
+   "unknown": 0
+  },
+  {
+   "code": "BR",
+   "flag": "🇧🇷",
+   "researchers": 3,
+   "reward": 4.21,
+   "papers": 47,
+   "professors": 0,
+   "associate": 1,
+   "assistant": 0,
+   "researcher": 2,
+   "unknown": 0
+  },
+  {
+   "code": "TW",
+   "flag": "🇹🇼",
+   "researchers": 3,
+   "reward": 3.89,
+   "papers": 43,
+   "professors": 0,
+   "associate": 0,
+   "assistant": 1,
+   "researcher": 2,
+   "unknown": 0
+  },
+  {
+   "code": "DE",
+   "flag": "🇩🇪",
+   "researchers": 2,
+   "reward": 1.12,
+   "papers": 19,
+   "professors": 0,
+   "associate": 0,
+   "assistant": 0,
+   "researcher": 2,
+   "unknown": 0
+  },
+  {
+   "code": "ES",
+   "flag": "🇪🇸",
+   "researchers": 2,
+   "reward": 1.08,
+   "papers": 19,
+   "professors": 0,
+   "associate": 0,
+   "assistant": 0,
+   "researcher": 2,
+   "unknown": 0
+  },
+  {
+   "code": "MM",
+   "flag": "🇲🇲",
+   "researchers": 2,
+   "reward": 1.33,
+   "papers": 10,
+   "professors": 0,
+   "associate": 0,
+   "assistant": 0,
+   "researcher": 2,
+   "unknown": 0
+  },
+  {
+   "code": "TH",
+   "flag": "🇹🇭",
+   "researchers": 2,
+   "reward": 0.47,
+   "papers": 6,
+   "professors": 0,
+   "associate": 0,
+   "assistant": 0,
+   "researcher": 2,
+   "unknown": 0
+  },
+  {
+   "code": "TN",
+   "flag": "🇹🇳",
+   "researchers": 2,
+   "reward": 5.49,
+   "papers": 65,
+   "professors": 0,
+   "associate": 1,
+   "assistant": 0,
+   "researcher": 1,
+   "unknown": 0
+  },
+  {
+   "code": "OT",
+   "flag": "🌐",
+   "researchers": 14,
+   "reward": 12.77,
+   "papers": 155,
+   "professors": 2,
+   "associate": 0,
+   "assistant": 2,
+   "researcher": 10,
+   "unknown": 0
+  },
+  {
+   "code": "XX",
+   "flag": "🌐",
+   "researchers": 4,
+   "reward": 1.5,
+   "papers": 18,
+   "professors": 0,
+   "associate": 0,
+   "assistant": 0,
+   "researcher": 4,
+   "unknown": 0
+  }
+ ],
  "origin_pie": "<svg class=\"chart pie\" viewBox=\"0 0 640 400\" role=\"img\" aria-label=\"Score by country of origin (estimate)\"><a class=\"pie-item hue1\" href=\"#japan\" aria-label=\"Japan: 1932 score (74%)\"><path class=\"slice\" d=\"M320,200 L320.0,88.0 A112,112 0 1 1 208.1,205.1 Z\"><title>Japan: 1932 score (74%)</title></path><polyline class=\"leader\" points=\"402.4,278.8 452.0,289.8 462.0,289.8\"/><rect class=\"pie-hit\" x=\"466.0\" y=\"282.3\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"start\"><tspan x=\"466.0\" y=\"293.8\">Japan <tspan class=\"value\">1932 (74%)</tspan></tspan></text></a><a class=\"pie-item hue2\" href=\"#china\" aria-label=\"China: 491.6 score (19%)\"><path class=\"slice\" d=\"M320,200 L208.1,205.1 A112,112 0 0 1 273.4,98.1 Z\"><title>China: 491.6 score (19%)</title></path><polyline class=\"leader\" points=\"222.7,140.6 188.0,132.2 178.0,132.2\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"124.7\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"136.2\">China <tspan class=\"value\">491.6 (19%)</tspan></tspan></text></a><a class=\"pie-item hue4\" href=\"#other\" aria-label=\"Other: 110.5 score (4%)\"><path class=\"slice\" d=\"M320,200 L273.4,98.1 A112,112 0 0 1 302.0,89.5 Z\"><title>Other: 110.5 score (4%)</title></path><polyline class=\"leader\" points=\"286.8,90.9 188.0,85.4 178.0,85.4\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"77.9\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"89.4\">Other <tspan class=\"value\">110.5 (4%)</tspan></tspan></text></a><a class=\"pie-item hue3\" href=\"#vietnam\" aria-label=\"Vietnam: 67 score (3%)\"><path class=\"slice\" d=\"M320,200 L302.0,89.5 A112,112 0 0 1 320.0,88.0 Z\"><title>Vietnam: 67 score (3%)</title></path><polyline class=\"leader\" points=\"310.8,86.4 188.0,70.4 178.0,70.4\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"62.9\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"74.4\">Vietnam <tspan class=\"value\">67 (3%)</tspan></tspan></text></a></svg>"
 }

@@ -8,13 +8,18 @@
 <table id="origins" class="agg" data-for="researchers">
 	<thead><tr><th class="l">{{ T "origin_label" }}</th><th>{{ T "researchers" }}</th><th>{{ T "rank_professor" }}</th><th>{{ T "rank_associate-professor" }}</th><th>{{ T "rank_assistant-professor" }}</th><th>{{ T "rank_researcher" }}</th><th>?</th><th title="{{ T "origin_papers_tip" }}">{{ T "papers" }}</th><th class="good" title="{{ T "zscore_tip" }}">{{ T "zscore" }}</th><th title="{{ T "weighted_tip" }}">{{ T "weighted" }}</th><th title="{{ T "penalty_tip" }}">{{ T "penalty_button" }}</th></tr></thead>
 	<tbody>
-	{{- range $a.origins }}
-	<tr id="{{ lower .origin }}" data-origin="{{ .origin }}"><td class="l">{{ T (printf "origin_%s" (lower .origin)) }}</td><td>{{ .researchers }}</td><td>{{ .professors }}</td><td>{{ .associate }}</td><td>{{ .assistant }}</td><td>{{ .researcher }}</td><td>{{ .unknown }}</td><td>{{ .papers }}</td><td class="total good" data-agg="z">&ndash;</td><td data-agg="w">{{ printf "%.2f" .reward }}</td><td data-agg="n">&ndash;</td></tr>
+	{{- range $a.country_rows }}
+	<tr data-country="{{ .code }}"><td class="l">{{ .flag }} {{ T (printf "country_%s" .code) }}</td><td>{{ .researchers }}</td><td>{{ .professors }}</td><td>{{ .associate }}</td><td>{{ .assistant }}</td><td>{{ .researcher }}</td><td>{{ .unknown }}</td><td>{{ .papers }}</td><td class="total good" data-agg="z">&ndash;</td><td data-agg="w">{{ printf "%.2f" .reward }}</td><td data-agg="n">&ndash;</td></tr>
 	{{- end }}
 	</tbody>
 </table>
 </section>
 <figure class="pie-block">{{ partial "svg.html" $a.origin_pie }}</figure>
-<p class="graph-view origin-view" role="group" aria-label="{{ T "origin_label" }}" data-for="researchers"><button type="button" data-o="" aria-pressed="true">{{ T "all" }}</button>{{ range $a.origins }}<button type="button" data-o="{{ .origin }}" aria-pressed="false">{{ T (printf "origin_%s" (lower .origin)) }}</button>{{ end }}</p>
+<p class="note">{{ T "country_chart" }}</p>
+<div class="country-bars origin-view" role="group" aria-label="{{ T "country_chart" }}" data-for="researchers">
+{{- range $a.countries }}
+<button type="button" data-c="{{ .code }}" aria-pressed="false" title="{{ T (printf "country_%s" .code) }}: {{ .n }}"><span class="cb-label">{{ .flag }} {{ T (printf "country_%s" .code) }}</span><span class="cb-track"><span class="cb-bar" style="width: {{ .pct }}%"></span></span><span class="cb-n">{{ .n }}</span></button>
+{{- end }}
+</div>
 {{ partial "researcher-table.html" (dict "id" "researchers" "notools" true "page" 30 "rows" (where (where hugo.Data.researchers "shown" true) "honorary" false)) }}
 {{- end }}

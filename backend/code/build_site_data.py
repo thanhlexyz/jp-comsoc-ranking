@@ -108,7 +108,7 @@ def rank_of(role):
     return "Researcher"
 
 
-def infer_labs(people, lab_of, papers, own, current, inst):
+def infer_labs(people, lab_of, papers, own, current, inst, alumni):
     at = {r["slug"] for r in people if (current(r["slug"]) or {}).get("institution") == inst}
     pid_slug = {p: s for s in at for p in own[s][0]}
     together = collections.defaultdict(collections.Counter)
@@ -122,7 +122,7 @@ def infer_labs(people, lab_of, papers, own, current, inst):
     done = {}
     for s, c in together.items():
         best = c.most_common(2)
-        if best[0][1] >= 3 and (len(best) == 1 or best[0][1] > best[1][1]):
+        if best[0][1] >= 3 and (len(best) == 1 or best[0][1] > best[1][1]) and (best[0][0], s) not in alumni:
             lab_of[s] = best[0][0]
             done[s] = f"{best[0][1]} shared dblp records"
     return done
@@ -249,7 +249,7 @@ def main():
     by_slug = {r["slug"]: r for r in people}
     lab_keys = {r["key"] for r in read_csv("labs.csv")}
     lab_of = {r["slug"]: r.get("lab") if r.get("lab") in lab_keys else "" for r in people}
-    lab_inferred = infer_labs(people, lab_of, papers, own, current, "nict")
+    lab_inferred = infer_labs(people, lab_of, papers, own, current, "nict", {(r["lab"], r["slug"]) for r in read_csv("alumni.csv")})
     ws = sorted((w["weight"] for st, w in venue_w.items() if venues.get(st, {}).get("counted") == "yes"), reverse=True)
     cut = [ws[max(0, int(len(ws) * q) - 1)] for q in (0.10, 0.30, 0.60)] if ws else [1, 1, 1]
     tier = lambda st: 4 if venue_w.get(st, {"weight": 0})["weight"] >= cut[0] else 3 if venue_w.get(st, {"weight": 0})["weight"] >= cut[1] else 2 if venue_w.get(st, {"weight": 0})["weight"] >= cut[2] else 1
@@ -484,13 +484,26 @@ def main():
     write_json(SITE_DATA / "tops.json", {c: [{"slug": r["slug"], "name": r["name"], "name_ja": r["name_ja"], "institution": r["institution"],
                                                "institution_short": r["institution_short"], "institution_short_ja": r["institution_short_ja"],
                                                "score": r["mix_score"][c][3], "papers": r["mix_papers"][c][3]}
-                                              for r in sorted(researchers, key=lambda r: (-r["mix_score"][c][3], r["name"]))[:10] if r["mix_papers"][c][3]]
+                                              for r in sorted(researchers, key=lambda r: (-r["mix_score"][c][3], r["name"]))[:5] if r["mix_papers"][c][3]]
                                           for c in ("astar", "journal", "other")} | {"none": [
                                               {"slug": r["slug"], "name": r["name"], "name_ja": r["name_ja"], "institution": r["institution"],
                                                "institution_short": r["institution_short"], "institution_short_ja": r["institution_short_ja"],
                                                "score": r["penalty"][3], "papers": r["mix_papers"]["none"][3]}
                                               for r in sorted((x for x in researchers if x["shown"] and not x["honorary"]), key=lambda r: (r["penalty"][3], r["name"]))[:10] if r["penalty"][3] < 0]})
     write_json(SITE_DATA / "institutions.json", inst_rows)
+    ok = {r["slug"]: r for r in researchers if r["shown"] and not r["honorary"]}
+    alum = collections.defaultdict(list)
+    for r in read_csv("alumni.csv"):
+        if r["slug"] in ok:
+            alum[r["lab"]].append(r["slug"])
+    for l in lab_rows:
+        mem = set(l["members"])
+        l["alumni"] = sorted(set(alum[l["slug"]]) - mem)
+        joint = collections.Counter()
+        for m in mem & set(ok):
+            for c in ok[m]["coauthors"]:
+                joint[c["slug"]] += c["papers"]
+        l["collaborators"] = sorted(c for c, n in joint.items() if n >= 2 and c in ok and c not in mem and c not in l["alumni"])
     write_json(SITE_DATA / "labs.json", lab_rows)
     write_json(SITE_DATA / "venues.json", venue_rows)
     write_json(SITE_DATA / "papers.json", paper_rows)
@@ -501,11 +514,19 @@ def main():
         if not listed:
             continue
         other_rows.append({"key": key, "title": p["title"], "year": p["year"], "venue": p["venue"] or (p["streams"] or [""])[0],
-                           "why": why, "group": "none", "weak": why.startswith("venue not") and weak_of(p), "doi": p["doi"], "url": p.get("source", ""), "n": max(p["n"], len(p["authors"])),
+                           "why": why, "group": "none", "kind": "journal" if p.get("kind") == "Article" else "conference", "weak": why.startswith("venue not") and weak_of(p), "doi": p["doi"], "url": p.get("source", ""), "n": max(p["n"], len(p["authors"])),
                            "authors": [{"name": by_slug[listed[i]["slug"]]["name"] if i in listed else a["name"], "slug": listed[i]["slug"] if i in listed else ""}
                                        for i, a in enumerate(p["authors"])],
                            "listed": sorted({c["slug"] for c in listed.values()}),
                            "insts": sorted({(current(c["slug"]) or {}).get("institution", "") for c in listed.values()} - {""})})
+    dp = JSON_DIR / "dates.json"
+    dd = json.loads(dp.read_text()) if dp.exists() else {"events": {}, "published": {}}
+    for x in paper_rows + other_rows:
+        e = dd["events"].get(f"{x.get('venue_slug') or x['venue']}|{x['year']}", "") if x.get("kind") != "journal" else ""
+        d = e or dd["published"].get((x.get("doi") or "").lower(), "")
+        x["date"] = d if d[:4] == str(x["year"]) else f"{x['year']}-07-01"
+        x["date"] = (x["date"] + "-01-01")[:10] if len(x["date"]) < 10 else x["date"]
+    paper_rows.sort(key=lambda x: (x["date"], x["title"]), reverse=True)
     other_rows.sort(key=lambda x: (-x["year"], x["venue"], x["title"]))
     write_json(SITE_DATA / "others.json", other_rows)
     on_roster = collections.Counter((others[o["key"]][0]["streams"] or [""])[0] for o in other_rows if o["why"].startswith("venue not ranked"))

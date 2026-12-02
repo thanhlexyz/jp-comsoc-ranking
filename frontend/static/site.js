@@ -255,7 +255,7 @@
 					if (n) list.push({ tr: tr, s: (m[sk === "n" || sk === "z" ? "w" : sk][c] || [0, 0, 0, 0])[p], n: n });
 				});
 				list.sort(function (x, y) { return c === "none" ? x.s - y.s : y.s - x.s; });
-				tt.tBodies[0].innerHTML = list.slice(0, 10).map(function (x, i) {
+				tt.tBodies[0].innerHTML = list.slice(0, 5).map(function (x, i) {
 					var a = x.tr.cells[1].querySelector("a"), of = x.tr.cells[1].querySelector(".origin-flag");
 					return "<tr><td>" + (i + 1) + '</td><td class="l">' + (of ? of.outerHTML + " " : "") + (a ? a.outerHTML : "") + '</td><td class="l">' + x.tr.cells[2].innerHTML +
 						'</td><td class="total good' + (x.s < 0 ? " neg" : "") + '">' + x.s.toFixed(2) + "</td><td>" + x.n + "</td></tr>";
@@ -267,13 +267,13 @@
 				Array.prototype.forEach.call(t.tBodies[0].rows, function (tr) {
 					var td = tr.querySelector('td[data-k="s"]');
 					if (!td || tr.classList.contains("honor")) return;
-					var m = JSON.parse(td.dataset.m), o = tr.dataset.origin, x = sum[o] || (sum[o] = { z: 0, w: 0, s: 0, n: 0, c: 0 }), r = 0, pl = 0, k = penOf(m, p, cats);
+					var m = JSON.parse(td.dataset.m), o = tr.dataset.country, x = sum[o] || (sum[o] = { z: 0, w: 0, s: 0, n: 0, c: 0 }), r = 0, pl = 0, k = penOf(m, p, cats);
 					cats.forEach(function (c) { r += (m.w[c] || [0, 0, 0, 0])[p]; pl += (m.s[c] || [0, 0, 0, 0])[p]; });
 					x.w += r; x.s += pl; x.n += k; x.c += 1;
 					x.z += 100 * (Math.min(1, below("r", r) / den) - Math.min(1, below("k", -k) / den));
 				});
 				Array.prototype.forEach.call(at.tBodies[0].rows, function (row) {
-					var x = sum[row.dataset.origin] || { z: 0, w: 0, s: 0, n: 0, c: 0 }, ab = document.querySelector('.agg-view[data-for="' + at.id + '"] button[aria-pressed="true"]'), avg = ab && ab.dataset.a === "avg";
+					var x = sum[row.dataset.country] || { z: 0, w: 0, s: 0, n: 0, c: 0 }, ab = document.querySelector('.agg-view[data-for="' + at.id + '"] button[aria-pressed="true"]'), avg = ab && ab.dataset.a === "avg";
 					row.querySelectorAll("td[data-agg]").forEach(function (c) {
 						var k = c.dataset.agg, v = avg ? (x.c ? x[k] / x.c : 0) : x[k];
 						c.textContent = k === "z" ? (pop ? v.toFixed(1) : "\u2013") : v.toFixed(2);
@@ -347,6 +347,18 @@
 			if (table.lastPodium) podium(table, table.lastPodium[0], table.lastPodium[1]);
 			if (table.paginate) table.paginate(0, false);
 			window.dispatchEvent(new Event("resize"));
+		});
+	});
+
+	document.querySelectorAll("button.extra-toggle").forEach(function (b) {
+		var table = document.getElementById(b.dataset.for);
+		if (!table) return;
+		b.addEventListener("click", function () {
+			var on = b.getAttribute("aria-pressed") !== "true";
+			b.setAttribute("aria-pressed", String(on));
+			table.querySelectorAll('tr[data-extra="' + b.dataset.extra + '"]').forEach(function (tr) { tr.classList.toggle("off-honor", !on); });
+			var pressed = document.querySelector('.period-view[data-for="' + table.id + '"] button[aria-pressed="true"]');
+			if (pressed) pressed.click();
 		});
 	});
 
@@ -774,8 +786,10 @@
 		if (!t) return;
 		bs.forEach(function (b) {
 			b.addEventListener("click", function () {
-				bs.forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); });
-				Array.prototype.forEach.call(t.tBodies[0].rows, function (tr) { tr.classList.toggle("off-origin", !!b.dataset.o && tr.dataset.origin !== b.dataset.o); });
+				var all = document.querySelectorAll('.origin-view[data-for="' + v.dataset.for + '"] button'), c = b.dataset.c;
+				if (c && b.getAttribute("aria-pressed") === "true") c = "";
+				all.forEach(function (x) { x.setAttribute("aria-pressed", String(!!c && x === b)); });
+				Array.prototype.forEach.call(t.tBodies[0].rows, function (tr) { tr.classList.toggle("off-origin", c ? tr.dataset.country !== c : !b.dataset.c && !!b.dataset.o && tr.dataset.origin !== b.dataset.o); });
 				var on = document.querySelector('.weight-view[data-for="' + v.dataset.for + '"] button[aria-pressed="true"]');
 				if (on) on.click();
 				else { var th = t.tHead.querySelector("th[data-podium]"); if (th) { th.removeAttribute("aria-sort"); th.click(); } }
@@ -846,7 +860,7 @@
 			var labNames = {};
 			document.querySelectorAll("#inst-labs tr[data-lab]").forEach(function (tr) { labNames[tr.dataset.lab] = tr.cells[0].textContent.trim(); });
 			Array.prototype.forEach.call(table.tBodies[0].rows, function (tr) {
-				if (tr.classList.contains("off-origin")) return;
+				if (tr.classList.contains("off-origin") || tr.dataset.extra) return;
 				var v = value(tr);
 				if (!(v > 0)) return;
 				var key = by === "lab" ? (tr.dataset.lab || "") : tr.querySelector("td.pin1 a").getAttribute("href");

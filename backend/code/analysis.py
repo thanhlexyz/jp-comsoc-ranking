@@ -132,6 +132,24 @@ def enrich(researchers, inst_rows, lab_rows, paper_rows, lab_names):
                                    "assistant": sum(1 for r in rs if r["rank"] == "Assistant Professor"),
                                    "researcher": sum(1 for r in rs if r["rank"] == "Researcher"),
                                    "unknown": sum(1 for r in rs if not r["rank"])})
+    cc = collections.Counter(r["country"] for r in shown)
+    for r in researchers:
+        r["country_group"] = (r["country"] or "XX") if cc[r["country"]] > 1 else "OT"
+    gc = collections.Counter(r["country_group"] for r in shown)
+    flag = {r["country_group"]: r["origin_flag"] for r in shown}
+    overall["countries"] = [{"code": c, "flag": "\U0001F310" if c == "OT" else flag[c], "n": n, "pct": round(100 * n / gc.most_common(1)[0][1], 1)}
+                            for c, n in sorted(gc.items(), key=lambda x: (x[0] in ("OT", "XX"), -x[1], x[0]))]
+    overall["country_rows"] = []
+    for c in [x["code"] for x in overall["countries"]]:
+        rs = [r for r in shown if r["country_group"] == c]
+        overall["country_rows"].append({"code": c, "flag": next(x["flag"] for x in overall["countries"] if x["code"] == c), "researchers": len(rs),
+                                        "reward": round(sum(r["wscore"] for r in rs), 2),
+                                        "papers": sum(1 for p in paper_rows if set(p["listed"]) & {r["slug"] for r in rs}),
+                                        "professors": sum(1 for r in rs if r["rank"] in ("Professor", "Emeritus Professor")),
+                                        "associate": sum(1 for r in rs if r["rank"] == "Associate Professor"),
+                                        "assistant": sum(1 for r in rs if r["rank"] == "Assistant Professor"),
+                                        "researcher": sum(1 for r in rs if r["rank"] == "Researcher"),
+                                        "unknown": sum(1 for r in rs if not r["rank"])})
     overall["origin_pie"] = pie_of("Score by country of origin (estimate)",
                                    [(o["origin"].lower(), o["origin"], o["score"], f"#{o['origin'].lower()}") for o in overall["origins"]],
                                    {o.lower(): f"hue{i + 1}" for i, o in enumerate(ORIGINS)}, "score")

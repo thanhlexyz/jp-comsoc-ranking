@@ -993,3 +993,12 @@ details.fold > summary { cursor: pointer ; color: var(--link) ; }
 blockquote { margin: 1.5em 0 ; padding: 0.8em 1.1em ; background: var(--callout) ; border-left: 4px solid var(--callout-bar) ; border-radius: 0 6px 6px 0 ; max-width: 48rem ; }
 blockquote p { margin: 0 ; line-height: 1.55 ; }
 .toc nav { border: 0 ; padding: 0 ; margin: 0 ; display: block ; }
+.country-bars { display: grid ; grid-template-columns: max-content 1fr max-content ; gap: 0.15em 0.8em ; max-width: 46rem ; margin: 0.5em 0 1.5em ; }
+.country-bars button { display: contents ; font: inherit ; color: inherit ; cursor: pointer ; }
+.country-bars button > span { padding: 0.2em 0 ; }
+.country-bars .cb-label { white-space: nowrap ; text-align: left ; }
+.country-bars .cb-track { align-self: center ; height: 10px ; }
+.country-bars .cb-bar { display: block ; height: 10px ; min-width: 2px ; background: var(--callout-bar) ; border-radius: 0 4px 4px 0 ; }
+.country-bars .cb-n { text-align: right ; font-variant-numeric: tabular-nums ; }
+.country-bars button:hover > span, .country-bars button:focus-visible > span { background: var(--callout) ; }
+.country-bars button[aria-pressed="true"] .cb-label, .country-bars button[aria-pressed="true"] .cb-n { font-weight: bold ; }

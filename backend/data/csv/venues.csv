@@ -1,5 +1,5 @@
 stream,kind,title,acronym,issn,core_rank,core_acronym,core_field,csrankings,sjr_quartile,sjr_title,counted,checked,papers,note
-conf/globecom,conference,Global Communications Conference (GLOBECOM),globecom,,B,GLOBECOM,4606,,,,yes,,1801,
+conf/globecom,conference,Global Communications Conference (GLOBECOM),globecom,,B,GLOBECOM,4606,,,,yes,yes,1801,"CORE B (ICORE2026); confirmed B by the maintainer, 2026-12-02"
 conf/icc,conference,IEEE International Conference on Communications (ICC),icc,,B,ICC,4606,,,,yes,yes,1555,"not in CORE (ICORE2026); counted as B like GLOBECOM at the maintainer's request, 2026-12-01"
 conf/vtc,conference,IEEE Vehicular Technology Conference (VTC),vtc,,B,VTC,4606,,,,yes,,1535,
 conf/pimrc,conference,"IEEE International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC)",pimrc,,B,PIMRC,4606,,,,yes,,693,

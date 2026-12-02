@@ -1,7 +1,8 @@
 {{ define "main" -}}
 {{- $l := index (where hugo.Data.labs "slug" .Params.key) 0 }}
 <p>{{ with $l.url }}<a href="{{ . }}">{{ partial "loc.html" (slice $l.name $l.name_ja) }}</a>{{ else }}{{ partial "loc.html" (slice $l.name $l.name_ja) }}{{ end }}{{ with $l.institution }}, <a href="{{ printf "institutions/%s/" . | relLangURL }}">{{ partial "loc.html" (slice $l.institution_name $l.institution_name_ja) }}</a>{{ end }}. {{ T "lab_summary" (dict "R" (len $l.members) "P" $l.papers "S" (printf "%.2f" $l.score)) }}</p>
-{{ partial "researcher-table.html" (dict "id" "members" "rows" (where (where hugo.Data.researchers "slug" "in" $l.members) "shown" true)) }}
+{{- $ex := dict }}{{ with $l.alumni }}{{ $ex = merge $ex (dict "alumni" .) }}{{ end }}{{ with $l.collaborators }}{{ $ex = merge $ex (dict "collab" .) }}{{ end }}
+{{ partial "researcher-table.html" (dict "id" "members" "rows" (where (where hugo.Data.researchers "slug" "in" $l.members) "shown" true) "extra" $ex) }}
 {{ partial "top-grid.html" (dict "id" "members") }}
 {{ partial "chart-set.html" (dict "c" $l.charts) }}
 <h2>{{ T "papers" }}</h2>

@@ -434,7 +434,7 @@ other = "その他"
 other = "研究者名で検索"
 
 [top_title]
-other = "区分別トップ10"
+other = "区分別トップ5"
 
 [top_intro]
 other = "上の表の期間ボタンと国際ボタンに連動します（3 区分は加点、その他は低水準会場の論文数）。A* には CORE が格付けしていない CSRankings 対象会議も含みます。"
@@ -576,3 +576,112 @@ other = "出身国: {{ .O }}（氏名または公開記録からの推定。国�
 
 [on_this_page]
 other = "このページの内容"
+
+[alumni]
+other = "修了生・元メンバー"
+
+
+[alumni_tip]
+other = "研究室のメンバーページに載る元メンバーのうち、本サイトで集計対象の研究者を表に加えます（スコアは本人の全論文）"
+
+[collab]
+other = "共同研究者"
+
+[collab_tip]
+other = "研究室メンバーと採点対象の共著論文が2本以上ある、日本の集計対象研究者を表に加えます（スコアは本人の全論文）"
+
+[alumni_short]
+other = "OB/OG"
+
+[collab_short]
+other = "共同"
+
+[country_JP]
+other = "日本"
+
+[country_CN]
+other = "中国"
+
+[country_VN]
+other = "ベトナム"
+
+[country_KR]
+other = "韓国"
+
+[country_TW]
+other = "台湾"
+
+[country_BR]
+other = "ブラジル"
+
+[country_TN]
+other = "チュニジア"
+
+[country_ES]
+other = "スペイン"
+
+[country_DE]
+other = "ドイツ"
+
+[country_MM]
+other = "ミャンマー"
+
+[country_TH]
+other = "タイ"
+
+[country_FR]
+other = "フランス"
+
+[country_NP]
+other = "ネパール"
+
+[country_IR]
+other = "イラン"
+
+[country_BD]
+other = "バングラデシュ"
+
+[country_JO]
+other = "ヨルダン"
+
+[country_NL]
+other = "オランダ"
+
+[country_MY]
+other = "マレーシア"
+
+[country_EG]
+other = "エジプト"
+
+[country_IN]
+other = "インド"
+
+[country_PT]
+other = "ポルトガル"
+
+[country_BG]
+other = "ブルガリア"
+
+[country_SN]
+other = "セネガル"
+
+[country_CM]
+other = "カメルーン"
+
+[country_IT]
+other = "イタリア"
+
+[country_HK]
+other = "香港"
+
+[country_XX]
+other = "不明"
+
+[country_chart]
+other = "出身国別の研究者数（推定。棒をクリックすると下の表を絞り込み、もう一度クリックすると解除します）"
+
+[country_OT]
+other = "その他（各1名）"
+
+[alumni_of]
+other = "出身研究室"
