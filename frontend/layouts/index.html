@@ -2,7 +2,7 @@
 {{ define "main" }}
 {{- $m := hugo.Data.meta }}
 <p>{{ T "home_intro" (dict "From" $m.first_year "To" $m.last_year "R" $m.researchers "P" $m.papers "J" $m.journals "C" $m.conferences "About" ("about/" | relLangURL)) | safeHTML }}</p>
-{{ partial "researcher-table.html" (dict "id" "researchers" "page" 30 "rows" (where (where hugo.Data.researchers "papers" "gt" 0) "honorary" false)) }}
+{{ partial "researcher-table.html" (dict "id" "researchers" "page" 30 "intl" true "rows" (where hugo.Data.researchers "papers" "gt" 0)) }}
 <h2>{{ T "top_title" }}: <span class="top-period" data-for="researchers">{{ T "total" }}</span></h2>
 <p class="note">{{ T "top_intro" }}</p>
 <div class="top-grid">
