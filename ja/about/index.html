@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>概要 | 日本の通信研究ランキング</title>
+	<link rel="icon" href="/jp-comsoc-ranking/favicon.svg" type="image/svg+xml">
+	<script>try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
+	<link rel="stylesheet" type="text/css" href="/jp-comsoc-ranking/style.css?v=2f0e321873">
+	<meta name="description" content="日本の大学・公的研究機関の通信・ネットワーク研究者を、Q1 ジャーナルと主要国際会議の論文で順位付け。">
+	<meta name="robots" content="index, follow">
+	<link rel="alternate" hreflang="en" href="https://thanhlexyz.github.io/jp-comsoc-ranking/about/">
+	<link rel="alternate" hreflang="ja" href="https://thanhlexyz.github.io/jp-comsoc-ranking/ja/about/">
+</head>
+<body data-pop="/jp-comsoc-ranking/pop.json">
+<nav><span class="lang" aria-label="言語">
+	<a class="lang-link" href="/jp-comsoc-ranking/about/" hreflang="en" lang="en">🇬🇧 EN</a>
+	<a class="lang-link current" href="/jp-comsoc-ranking/ja/about/" hreflang="ja" lang="ja" aria-current="true">🇯🇵 JA</a> <button class="theme" type="button" title="ライト/ダークモード切替" aria-label="ライト/ダークモード切替">🌙</button></span>
+	<a class="site" href="/jp-comsoc-ranking/ja/"><img class="site-logo" src="/jp-comsoc-ranking/favicon.svg" alt="" width="22" height="22">日本の通信研究ランキング</a>
+	<span class="links">
+	<a href="/jp-comsoc-ranking/ja/">研究者</a>
+	<a href="/jp-comsoc-ranking/ja/labs/">研究室</a>
+	<a href="/jp-comsoc-ranking/ja/institutions/">機関</a>
+	<a href="/jp-comsoc-ranking/ja/collaboration/">国内共同研究</a>
+	<a href="/jp-comsoc-ranking/ja/collaborators/">国際共同研究</a>
+	<a href="/jp-comsoc-ranking/ja/venues/">発表先</a>
+	<a href="/jp-comsoc-ranking/ja/analysis/">分析</a>
+	<a href="/jp-comsoc-ranking/ja/nationalities/">出身国</a>
+	<a href="/jp-comsoc-ranking/ja/papers/">論文</a>
+	<a href="/jp-comsoc-ranking/ja/about/" class="current">概要</a>
+	</span>
+</nav>
+<main>
+<header><h1>概要</h1></header>
+<article>
+
+<div class="with-toc">
+	<aside class="toc" aria-label="このページの内容">
+		<p class="toc-title">このページの内容</p>
+		<nav id="TableOfContents">
+  <ul>
+    <li><a href="#掲載対象">掲載対象</a></li>
+    <li><a href="#集計対象">集計対象</a></li>
+    <li><a href="#スコア">スコア</a></li>
+    <li><a href="#重み付きスコア">重み付きスコア</a></li>
+    <li><a href="#iclr-の記録">ICLR の記録</a></li>
+    <li><a href="#データ">データ</a></li>
+  </ul>
+</nav>
+	</aside>
+	<div class="toc-body">
+		<blockquote>
+<p>このサイトは、公開情報（dblp、OpenAlex、ORCID、researchmap など、下記の情報源）から自動パイプラインで収集したデータをもとに AI
+が生成しています。順位はそのデータと以下の集計規則のみを反映したもので、運営者は特定の研究者・研究室・機関についていかなる見解も表明しません。
+データは現状のまま提供するもので、誤りや漏れを含む可能性があります。運営者はその正確性を保証せず、利用の結果について責任を負いません。誤りの報告は
+<a href="https://github.com/thanhlexyz/jp-comsoc-ranking/issues">GitHub の Issue</a> へお願いします。</p>
+</blockquote>
+<p>このサイトは、日本で活動する通信・ネットワーク分野の研究者の論文を <a href="https://csrankings.org">CSRankings</a> にならって集計します。</p>
+<h2 id="掲載対象">掲載対象</h2>
+<p>現在、日本の大学（教授、准教授、助教・講師、ポスドク等の研究職）または公的研究機関（NICT、NII、産総研など）に所属する通信・ネットワーク分野の研究者です。学生と企業所属者は掲載しません。掲載された研究者の論文は、執筆時の所属にかかわらずすべて数えます。経歴は各研究者のページに参考として示します。</p>
+<h2 id="集計対象">集計対象</h2>
+<p><a href="https://dblp.org">dblp</a> に収録された論文（arXiv/CoRR のプレプリントは除く）と、会議が採録を発表したがまだ dblp に収録されていない論文（会議の公式サイトまたは OpenReview による）です。</p>
+<ul>
+<li><strong>ジャーナル論文</strong>: <a href="https://www.scimagojr.com">SCImago (SJR)</a> で <strong>Q1</strong>（最新版、分野中の最良の四分位）のジャーナル。マガジン誌（IEEE Communications Magazine、IEEE Network など）と通信分野外のジャーナルは対象外です。</li>
+<li><strong>国際会議論文</strong>: <a href="https://portal.core.edu.au/conf-ranks/">CORE</a>（2026 年 ICORE 版）でネットワーク分野の <strong>A*・A・B</strong> の会議、IEEE ICC、および CSRankings 対象のすべての会議。本会議（メイントラック）の論文のみを数え、ワークショップ、コンパニオン、ポスター、デモ、ショートペーパーは除きます。</li>
+</ul>
+<h2 id="スコア">スコア</h2>
+<p>対象論文ごとに、掲載研究者それぞれへ 1 / 著者数 を加算します（CSRankings の adjusted count）。研究者のスコアはその合計です。機関・研究室のスコアは現在所属する研究者の合計で、論文数では共著論文を 1 本と数えます。表では今年・過去 5 年・過去 10 年・全期間、および Q1 ジャーナル・A* 国際会議・A/B 国際会議の組み合わせを選べます。</p>
+<h2 id="重み付きスコア">重み付きスコア</h2>
+<p>表では発表先の評価を考慮した<strong>重み付き</strong>スコアも表示できます。各論文の 1 / N に発表先の重みを掛けます。重みは引用から測ります（OpenAlex、2019〜2023 年の論文、発表先ごとに最大 400 本の標本）: 同じ分野・同じ年の被引用数で上位 1% に入る論文の割合（質。分野間で公平）に、他分野から受ける 1 本あたりの引用数の平方根（影響力。機械学習のように他分野の基盤となる分野ほど大きい）を掛け、最も強い発表先を 1 として平方根で差を和らげます。未測定の発表先は同じ種類・ランクの測定済み発表先の中央値を使います。測定は進行中（2026 年 12 月）のため重みは今後も変わります。採択率は参考として「発表先」ページに残します。</p>
+<h2 id="iclr-の記録">ICLR の記録</h2>
+<p>OpenReview の公開プロフィールがある研究者については、OpenReview で公開されている ICLR 本会議への投稿をページに示します。不採録の投稿は参考として示すだけで、集計には含めません。査読中、取り下げ、デスクリジェクトの投稿や非公開の情報は一切表示しません。</p>
+<h2 id="データ">データ</h2>
+<p>論文・著者・発表先は dblp（CC0）、会議ランクは CORE、ジャーナルの四分位は SCImago Journal Rank、CSRankings の会議リスト、経歴と職位は ORCID・KAKEN・研究室ページ、ICLR の記録は OpenReview によります。</p>
+
+	</div>
+</div>
+</article>
+</main>
+<footer>
+	データ: <a href="https://dblp.org">dblp</a>（CC0）、<a href="https://portal.core.edu.au/conf-ranks/">CORE</a>（ICORE2026）、<a href="https://www.scimagojr.com/">SJR</a>、<a href="https://csrankings.org">CSRankings</a>、OpenReview。1970&ndash;2026 年、2026-12-03 更新。
+	<a href="/jp-comsoc-ranking/ja/about/">データと集計方法</a>
+</footer>
+<script src="/jp-comsoc-ranking/site.js?v=7cd0e7aeb2" defer></script>
+</body>
+</html>
