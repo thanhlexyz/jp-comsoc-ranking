@@ -961,3 +961,4 @@ table.top10 { width: 100% ; }
 tr.off-honor { display: none ; }
 .tag.honor-tag { background: var(--same) ; }
 .table-tools .honor-view { display: inline-flex ; margin: 0 ; }
+table:not(.intl-on) .jp-flag { display: none ; }

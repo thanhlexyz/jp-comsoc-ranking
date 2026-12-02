@@ -291,6 +291,7 @@
 			var on = b.getAttribute("aria-pressed") !== "true";
 			b.setAttribute("aria-pressed", String(on));
 			table.querySelectorAll("tr.honor").forEach(function (tr) { tr.classList.toggle("off-honor", !on); });
+			table.classList.toggle("intl-on", on);
 			var pressed = document.querySelector('.period-view[data-for="' + table.id + '"] button[aria-pressed="true"]');
 			if (pressed) pressed.click();
 		});

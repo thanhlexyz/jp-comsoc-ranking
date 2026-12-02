@@ -309,6 +309,7 @@ def main():
             "institution": cur["institution"] if cur else "",
             "institution_name": insts[cur["institution"]]["name"] if cur else "",
             "institution_short": insts[cur["institution"]]["short"] if cur else "",
+            "institution_url": insts[cur["institution"]].get("url", "") if cur and s in honor else "",
             "flag": "".join(chr(0x1F1E6 + ord(ch) - 65) for ch in insts[cur["institution"]].get("country", "")) if cur and s in honor else "",
             "institution_name_ja": insts[cur["institution"]].get("name_ja", "") if cur else "",
             "institution_short_ja": insts[cur["institution"]].get("short_ja", "") if cur else "",
