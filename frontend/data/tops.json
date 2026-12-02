@@ -103,24 +103,24 @@
  ],
  "journal": [
   {
-   "slug": "dusit-niyato",
-   "name": "Dusit Niyato",
-   "name_ja": "",
-   "institution": "ntu-sg",
-   "institution_short": "NTU",
-   "institution_short_ja": "",
-   "score": 187.9732,
-   "papers": 1009
-  },
-  {
    "slug": "zhu-han",
    "name": "Zhu Han",
    "name_ja": "",
    "institution": "uh",
    "institution_short": "Houston U",
    "institution_short_ja": "",
-   "score": 186.8341,
-   "papers": 972
+   "score": 192.5042,
+   "papers": 1007
+  },
+  {
+   "slug": "dusit-niyato",
+   "name": "Dusit Niyato",
+   "name_ja": "",
+   "institution": "ntu-sg",
+   "institution_short": "NTU",
+   "institution_short_ja": "",
+   "score": 188.7133,
+   "papers": 1015
   },
   {
    "slug": "xuemin-shen",
@@ -129,8 +129,8 @@
    "institution": "uwaterloo",
    "institution_short": "Waterloo U",
    "institution_short_ja": "ウォータールー大",
-   "score": 117.0784,
-   "papers": 564
+   "score": 118.5701,
+   "papers": 571
   },
   {
    "slug": "mohsen-guizani",
@@ -139,8 +139,8 @@
    "institution": "mbzuai",
    "institution_short": "MBZUAI",
    "institution_short_ja": "MBZUAI",
-   "score": 110.0245,
-   "papers": 557
+   "score": 112.1478,
+   "papers": 569
   },
   {
    "slug": "abbas-jamalipour",
@@ -149,8 +149,8 @@
    "institution": "usyd",
    "institution_short": "Sydney U",
    "institution_short_ja": "",
-   "score": 51.5112,
-   "papers": 192
+   "score": 52.8208,
+   "papers": 198
   },
   {
    "slug": "nei-kato",
@@ -159,8 +159,8 @@
    "institution": "tohoku",
    "institution_short": "Tohoku U",
    "institution_short_ja": "東北大",
-   "score": 46.5118,
-   "papers": 184
+   "score": 47.6143,
+   "papers": 190
   },
   {
    "slug": "song-guo",
@@ -169,8 +169,8 @@
    "institution": "hkust",
    "institution_short": "HKUST",
    "institution_short_ja": "",
-   "score": 40.3883,
-   "papers": 221
+   "score": 41.7433,
+   "papers": 230
   },
   {
    "slug": "shiwen-mao",
@@ -179,8 +179,8 @@
    "institution": "auburn",
    "institution_short": "Auburn U",
    "institution_short_ja": "",
-   "score": 39.8329,
-   "papers": 165
+   "score": 40.0829,
+   "papers": 166
   },
   {
    "slug": "guan-gui",
@@ -189,18 +189,18 @@
    "institution": "njupt",
    "institution_short": "NJUPT",
    "institution_short_ja": "",
-   "score": 38.3115,
-   "papers": 228
+   "score": 40.057,
+   "papers": 238
   },
   {
-   "slug": "tarik-taleb",
-   "name": "Tarik Taleb",
+   "slug": "shahid-mumtaz",
+   "name": "Shahid Mumtaz",
    "name_ja": "",
-   "institution": "rub",
-   "institution_short": "RUB",
-   "institution_short_ja": "RUB",
-   "score": 37.8499,
-   "papers": 137
+   "institution": "ntu-uk",
+   "institution_short": "NTU (UK)",
+   "institution_short_ja": "",
+   "score": 39.7695,
+   "papers": 238
   }
  ],
  "other": [
@@ -211,8 +211,8 @@
    "institution": "uwaterloo",
    "institution_short": "Waterloo U",
    "institution_short_ja": "ウォータールー大",
-   "score": 120.9497,
-   "papers": 474
+   "score": 121.283,
+   "papers": 475
   },
   {
    "slug": "tomoaki-ohtsuki",
@@ -221,8 +221,8 @@
    "institution": "keio",
    "institution_short": "Keio U",
    "institution_short_ja": "慶應",
-   "score": 113.496,
-   "papers": 306
+   "score": 113.996,
+   "papers": 307
   },
   {
    "slug": "zhu-han",
@@ -281,8 +281,8 @@
    "institution": "kyoto",
    "institution_short": "Kyoto U",
    "institution_short_ja": "京大",
-   "score": 54.8057,
-   "papers": 212
+   "score": 56.9556,
+   "papers": 220
   },
   {
    "slug": "rui-dinis",
@@ -303,6 +303,108 @@
    "institution_short_ja": "RUB",
    "score": 51.7058,
    "papers": 185
+  }
+ ],
+ "none": [
+  {
+   "slug": "fumiyuki-adachi",
+   "name": "Fumiyuki Adachi",
+   "name_ja": "安達 文幸",
+   "institution": "tohoku",
+   "institution_short": "Tohoku U",
+   "institution_short_ja": "東北大",
+   "score": -328.0,
+   "papers": 612
+  },
+  {
+   "slug": "eiji-oki",
+   "name": "Eiji Oki",
+   "name_ja": "大木 英司",
+   "institution": "kyoto",
+   "institution_short": "Kyoto U",
+   "institution_short_ja": "京大",
+   "score": -267.0,
+   "papers": 366
+  },
+  {
+   "slug": "masayuki-murata",
+   "name": "Masayuki Murata",
+   "name_ja": "村田 正幸",
+   "institution": "osaka",
+   "institution_short": "Osaka U",
+   "institution_short_ja": "阪大",
+   "score": -255.0,
+   "papers": 852
+  },
+  {
+   "slug": "tomoaki-ohtsuki",
+   "name": "Tomoaki Ohtsuki",
+   "name_ja": "大槻 知明",
+   "institution": "keio",
+   "institution_short": "Keio U",
+   "institution_short_ja": "慶應",
+   "score": -224.0,
+   "papers": 565
+  },
+  {
+   "slug": "takeo-fujii",
+   "name": "Takeo Fujii",
+   "name_ja": "藤井 威生",
+   "institution": "uec",
+   "institution_short": "UEC",
+   "institution_short_ja": "電通大",
+   "score": -211.0,
+   "papers": 290
+  },
+  {
+   "slug": "hiroshi-harada",
+   "name": "Hiroshi Harada",
+   "name_ja": "原田 博司",
+   "institution": "kyoto",
+   "institution_short": "Kyoto U",
+   "institution_short_ja": "京大",
+   "score": -183.0,
+   "papers": 714
+  },
+  {
+   "slug": "hiroo-sekiya",
+   "name": "Hiroo Sekiya",
+   "name_ja": "関屋 大雄",
+   "institution": "chiba",
+   "institution_short": "Chiba U",
+   "institution_short_ja": "千葉大",
+   "score": -153.0,
+   "papers": 402
+  },
+  {
+   "slug": "jiro-katto",
+   "name": "Jiro Katto",
+   "name_ja": "甲藤 二郎",
+   "institution": "waseda",
+   "institution_short": "Waseda U",
+   "institution_short_ja": "早稲田",
+   "score": -146.0,
+   "papers": 369
+  },
+  {
+   "slug": "saneyasu-yamaguchi",
+   "name": "Saneyasu Yamaguchi",
+   "name_ja": "山口 実靖",
+   "institution": "kogakuin-university",
+   "institution_short": "Kogakuin U",
+   "institution_short_ja": "工学院大",
+   "score": -132.0,
+   "papers": 156
+  },
+  {
+   "slug": "yusheng-ji",
+   "name": "Yusheng Ji",
+   "name_ja": "計 宇生",
+   "institution": "nii",
+   "institution_short": "NII",
+   "institution_short_ja": "NII",
+   "score": -130.0,
+   "papers": 291
   }
  ]
 }

@@ -68,13 +68,13 @@ other = "Last 10 years"
 other = "Venues counted"
 
 [q1_journals]
-other = "Q1 journals"
+other = "Q1"
 
 [astar_confs]
-other = "A* conferences"
+other = "A*"
 
 [ab_confs]
-other = "A/B conferences"
+other = "A/B"
 
 [q1_tip]
 other = "Journals ranked Q1 by SJR"
@@ -140,13 +140,13 @@ other = "estimate from the name"
 other = "All counted papers"
 
 [pct_journal]
-other = "Q1 journals"
+other = "Q1"
 
 [pct_astar]
-other = "A* conferences"
+other = "A*"
 
 [pct_other]
-other = "A/B conferences"
+other = "A/B"
 
 [kind_university]
 other = "university"
@@ -223,8 +223,8 @@ other = "Assistant Professor"
 [rank_emeritus-professor]
 other = "Emeritus Professor"
 
-[rank_postdoc]
-other = "Postdoc"
+[rank_researcher]
+other = "Researcher"
 
 [origin_japan]
 other = "Japan"
@@ -332,7 +332,7 @@ other = "Score weighting"
 other = "Plain"
 
 [weighted]
-other = "Weighted"
+other = "Reward"
 
 [weight]
 other = "Weight"
@@ -344,19 +344,19 @@ other = "acceptance"
 other = "CSRankings score: every counted paper is worth 1 / (number of authors)."
 
 [weighted_tip]
-other = "Each paper's 1/N share times its venue's weight, min(1, 0.20 / acceptance rate); see About."
+other = "Reward: each paper's 1/N share times its venue's weight from citation impact (OpenAlex); see About."
 
 [moved_up]
-other = "{n} places higher than with weighted scores"
+other = "{n} places higher than under Score"
 
 [moved_down]
-other = "{n} places lower than with weighted scores"
+other = "{n} places lower than under Score"
 
 [moved_up_one]
-other = "1 place higher than with weighted scores"
+other = "1 place higher than under Score"
 
 [moved_down_one]
-other = "1 place lower than with weighted scores"
+other = "1 place lower than under Score"
 
 [show_more]
 other = "Show {n} more with no counted paper in this view"
@@ -422,7 +422,7 @@ other = "top 60% of counted venues"
 other = "lower 40% of counted venues"
 
 [tier_key]
-other = "Rank colour shows the venue's citation impact (its weight in the weighted score), among all counted venues:"
+other = "Rank colour shows the venue's citation impact (its weight in the Reward score), among all counted venues:"
 
 [tier4_short]
 other = "top 10%"
@@ -443,16 +443,16 @@ other = "Search a researcher by name"
 other = "Top 10 by category"
 
 [top_intro]
-other = "Follows the period and Plain / Weighted buttons above the main table. A* also includes CSRankings venues CORE does not rank."
+other = "Follows the period and International buttons above the main table (Reward for the three categories, weak-venue papers for Other). A* also includes CSRankings venues CORE does not rank."
 
 [top_astar]
-other = "A* conferences"
+other = "A*"
 
 [top_journal]
-other = "Q1 journals"
+other = "Q1"
 
 [top_other]
-other = "A and B conferences"
+other = "A/B"
 
 [other_tag]
 other = "Other"
@@ -468,3 +468,111 @@ other = "International"
 
 [honorary_tip]
 other = "International collaborator: works outside Japan and collaborates closely with researchers in Japan. Shown only when switched on; not counted in institution, lab, venue or site totals"
+
+[pscore_tip]
+other = "What this paper adds to each listed author: weighted score = 1 / authors x venue weight; plain = 1 / authors"
+
+[num_weight_tip]
+other = "Venue weight (citation impact)"
+
+[num_weighted_tip]
+other = "Weighted score this paper gives each listed author: 1 / authors x venue weight"
+
+[num_plain_tip]
+other = "Plain score this paper gives each listed author: 1 / number of authors"
+
+[num_not_counted_tip]
+other = "Not counted: adds no score"
+
+[penalty_button]
+other = "Penalty"
+
+[penalty_tip]
+other = "Penalty: minus the number of papers at uncounted venues weaker than VTC (a smaller share of their papers in their field's top 10% than VTC's 20.8%, OpenAlex). Workshops are not tracked."
+
+[top_none]
+other = "Most penalised (weak venues)"
+
+[num_penalty_tip]
+other = "Venue penalty: 1 - its share of papers in their field's top 10% / VTC's share (0 at or above VTC)"
+
+[num_penalty_share_tip]
+other = "Penalty this paper gives each listed author: 1 / authors x venue penalty (only with the Penalty button)"
+
+[rank_short_emeritus-professor]
+other = "Emer."
+
+[rank_short_professor]
+other = "Prof."
+
+[rank_short_associate-professor]
+other = "Assoc."
+
+[rank_short_assistant-professor]
+other = "Assist."
+
+[rank_short_researcher]
+other = "Res."
+
+[num_other_plain_tip]
+other = "Plain penalty share: -1 / number of authors (the Penalty view uses the venue penalty instead, on the title line)"
+
+[weak_title]
+other = "Weak venues (penalty)"
+
+[weak_intro]
+other = "Uncounted venues whose papers are cited less than VTC's: a smaller share of a sample of their 2019-2023 papers is in their field's top 10% than VTC's 20.8% (OpenAlex). Each paper there counts -1 under Penalty. Papers = uncounted papers of listed researchers there. Measuring is in progress."
+
+[weak_top10]
+other = "Top-10% share"
+
+[weak_top10_tip]
+other = "Share of the sampled 2019-2023 papers in their field's top 10% by citations (field average about 10%)"
+
+[weak_papers]
+other = "Papers"
+
+[weak_sample]
+other = "Sample"
+
+[show_table]
+other = "Show the table ({{ .N }} venues)"
+
+[weak_tag]
+other = "weak venue"
+
+[weak_tag_tip]
+other = "Venue weaker than VTC by citations: this paper counts -1 under Penalty"
+
+[zscore]
+other = "Score"
+
+[zscore_tip]
+other = "Score = 100 x (Reward rank - Penalty rank), each rank normalised to 0-1 over the researchers in this view: the share of them with strictly lower Reward, minus the share with strictly fewer papers at venues weaker than VTC. From -100 to 100; no weak paper means no deduction. It follows the period buttons (both parts) and the category buttons (Reward part), and changes with filters (International, origin)."
+
+[origin_sums]
+other = "Score, Reward and Penalty add up (Sum) or average (Average) the members of each country of origin, for the period and venue categories chosen above:"
+
+[origin_papers_tip]
+other = "Counted papers with at least one member of this group, all years, a shared paper once"
+
+[agg_label]
+other = "Sum or average"
+
+[agg_sum]
+other = "Sum"
+
+[agg_avg]
+other = "Average"
+
+[agg_sum_tip]
+other = "Add up the members of each group"
+
+[agg_avg_tip]
+other = "Average per member, so groups of different size compare fairly"
+
+[cats_label]
+other = "Venues (any):"
+
+[view_label]
+other = "Show (one):"

@@ -31,7 +31,7 @@ PREFIX = "PREFIX dblp: <https://dblp.org/rdf/schema#> PREFIX rdfs: <http://www.w
 WORKSHOP = re.compile(r"workshop|wksp|\bws\b|companion|poster|demo|doctoral|adjunct|extended abstract", re.I)
 SHORT_TITLE = re.compile(r"^(demo|demonstration|poster|poster abstract|work-in-progress|wip)\b", re.I)
 MIN_PAGES = 4
-VENUE_MIN_PAGES = {"conf/infocom": [(2019, 10), (0, 9)], "conf/icra": [(0, 6)], "conf/iros": [(0, 6)]}
+VENUE_MIN_PAGES = {"conf/infocom": [(2019, 10), (0, 9)], "conf/icra": [(0, 6)], "conf/iros": [(0, 6)], "conf/ccnc": [(0, 2)]}
 
 
 def page_count(pages):
@@ -152,6 +152,14 @@ def accepted_papers():
                     "title": r["title"], "year": int(r["year"]), "venue": r["venue"], "streams": [r["stream"]],
                     "toc": "", "doi": "", "pages": r["pages"], "n": len(names), "source": r["source_url"],
                     "authors": [{"name": a, "pid": by_name.get(norm(a), "")} for a in names]})
+    owner = {r["slug"]: (pids(r["dblp_pids"]) or ["slug:" + r["slug"]])[0] for r in roster()}
+    for r in read_csv("homepage_papers.csv") + read_csv("orcid_papers.csv") + read_csv("researchmap_papers.csv"):
+        names = [a.strip() for a in r["authors"].split(";") if a.strip()]
+        me = norm(next((x["name"] for x in roster() if x["slug"] == r["slug"]), ""))
+        out.append({"key": f"{'orcid' if 'orcid.org' in r['source_url'] else 'researchmap' if 'researchmap.jp' in r['source_url'] else 'homepage'}/{r['slug']}/{r['year']}/{slugify(r['title'])}", "type": r["kind"],
+                    "title": r["title"], "year": int(r["year"]), "venue": r["venue"], "streams": [r["stream"]],
+                    "toc": "", "doi": r["doi"], "pages": r["pages"], "n": len(names), "source": r["source_url"],
+                    "authors": [{"name": a, "pid": owner[r["slug"]] if norm(a) == me else by_name.get(norm(a), "")} for a in names]})
     return out
 
 

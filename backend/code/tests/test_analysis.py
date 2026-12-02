@@ -28,8 +28,8 @@ class Analysis(unittest.TestCase):
     def test_rank(self):
         self.assertEqual(rank_of("Associate Professor (KAKEN: 准教授)"), "Associate Professor")
         self.assertEqual(rank_of("Professor/Professor Emeritus/Research Fellow"), "Emeritus Professor")
-        self.assertEqual(rank_of("Researcher"), "Postdoc")
-        self.assertEqual(rank_of("unknown (to confirm)"), "Postdoc")
+        self.assertEqual(rank_of("Researcher"), "Researcher")
+        self.assertEqual(rank_of("unknown (to confirm)"), "Researcher")
 
     def test_weight(self):
         self.assertEqual(weight_of(0.2), 1.0)

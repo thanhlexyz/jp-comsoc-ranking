@@ -30,7 +30,7 @@ researcher's score adds these shares. An institution's or a lab's score adds the
 there now; its paper count counts a shared paper once. The tables can show this year, the last 5 or 10 years, or all
 years, and any mix of Q1 journals, A\* conferences and A/B conferences.
 
-## Weighted score
+## Reward score (weighted)
 
 The tables can also show a **weighted** score, which accounts for the standing of each venue. Each paper's 1 / N share
 is multiplied by its venue's weight, measured from citations (OpenAlex, papers of 2019-2023, a sample of up to 400 per

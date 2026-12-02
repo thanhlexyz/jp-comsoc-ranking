@@ -1,5 +1,5 @@
 ---
-title: "International collaborators"
+title: "International collaboration"
 layout: collaborators
 ---
 Researchers outside Japan who work closely with the communications community in Japan, ranked the same way as the main

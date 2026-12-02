@@ -142,34 +142,68 @@
 		podium(table, start ? start[1] : undefined);
 	});
 
+	function weakOf(m, p) { return -((m.n || [0, 0, 0, 0])[p]); }
+	function penOf(m, p, cats) {
+		var rec = 0;
+		cats.forEach(function (c) { if (c !== "none") rec += ((m.p || {})[c] || [0, 0, 0, 0])[p]; });
+		return -(weakOf(m, p) + 1) / (rec + 1);
+	}
 	document.querySelectorAll(".period-view").forEach(function (pv) {
 		var id = pv.dataset.for, t = document.getElementById(id), cv = document.querySelector('.cat-view[data-for="' + id + '"]');
 		if (!cv) return;
 		var h = t && t.tHead.querySelector("th.period");
 		var col = t && leafHeadings(t.tHead).filter(function (x) { return x[0].hasAttribute("data-podium"); })[0];
 		var pb = pv.querySelectorAll("button"), cb = cv.querySelectorAll("button");
-		var wv = document.querySelector('.weight-view[data-for="' + id + '"]'), wb = wv ? wv.querySelectorAll("button") : [];
+		var wv = document.querySelector('.weight-view[data-for="' + id + '"]'), wb = wv ? wv.querySelectorAll("button[data-w]") : [];
 		function apply() {
 			var p = 3, from = 0, cats = [];
 			pb.forEach(function (b) { if (b.getAttribute("aria-pressed") === "true") { p = +b.dataset.p; from = +b.dataset.from; if (h) h.textContent = b.textContent; } });
 			cb.forEach(function (b) { if (b.getAttribute("aria-pressed") === "true") cats.push(b.dataset.c); });
 			var lcats = cats;
 			var sk = "s";
-			wb.forEach(function (b) { if (b.getAttribute("aria-pressed") === "true") sk = b.dataset.w; });
+			wb.forEach(function (b) { if (b.getAttribute("aria-pressed") === "true") { sk = b.dataset.w; if (col) { col[0].textContent = b.textContent; col[0].title = b.title; } } });
 			document.querySelectorAll("ol.papers > li[data-year]").forEach(function (li) {
 				li.hidden = +li.dataset.year < from || lcats.indexOf(li.dataset.group) < 0;
 			});
 			document.querySelectorAll("ol.papers[data-page-size]").forEach(function (ol) { if (ol.repage) ol.repage(); });
 			if (!t) return;
 			t.querySelectorAll("td[data-m]").forEach(function (td) {
-				var m = JSON.parse(td.dataset.m)[td.dataset.k === "s" ? sk : td.dataset.k], v = 0;
-				cats.forEach(function (c) { v += (m[c] || [0, 0, 0, 0])[p]; });
-				if (td.dataset.k === "s") { td.textContent = v.toFixed(2); td.dataset.sort = (v + 1e6).toFixed(4); }
+				var all = JSON.parse(td.dataset.m), v = 0;
+				if (td.dataset.k === "s" && sk === "n") v = penOf(all, p, cats);
+				else { var m = all[td.dataset.k === "s" ? (sk === "z" ? "w" : sk) : td.dataset.k]; cats.forEach(function (c) { v += (m[c] || [0, 0, 0, 0])[p]; }); }
+				if (td.dataset.k === "s") { td.textContent = v.toFixed(2); td.dataset.sort = (v + 1e6).toFixed(4); td.classList.toggle("neg", v < 0); }
 				else { td.textContent = v; td.parentNode.classList.toggle("more-row", v === 0); }
 			});
+			if (sk === "n") t.querySelectorAll('td[data-k="s"]').forEach(function (td) { var m = JSON.parse(td.dataset.m); td.parentNode.classList.toggle("more-row", weakOf(m, p) === 0 && penOf(m, p, cats) === -1); });
+			var pop = t.hasAttribute("data-pop") && window.POP ? window.POP.map(function (a) {
+				var r = 0; cats.forEach(function (c) { r += (a.w[c] || [0, 0, 0, 0])[p]; });
+				return { r: r, k: -penOf(a, p, cats) };
+			}) : null;
+			var zmap = function () {
+				var keep = Array.prototype.filter.call(t.tBodies[0].rows, function (tr) {
+					return tr.querySelector('td[data-k="s"]') && !tr.classList.contains("filtered") && !tr.classList.contains("off-origin") && !tr.classList.contains("off-honor");
+				}).map(function (tr) {
+					var a = JSON.parse(tr.querySelector('td[data-k="s"]').dataset.m), r = 0, np = 0;
+					cats.forEach(function (c) { r += (a.w[c] || [0, 0, 0, 0])[p]; np += (a.p[c] || [0, 0, 0, 0])[p]; });
+					return { tr: tr, r: r, k: -penOf(a, p, cats), np: np, wk: weakOf(a, p) };
+				});
+				var ref = pop || keep, den = Math.max(1, ref.length - 1), rs = ref.map(function (x) { return x.r; }), ks = ref.map(function (x) { return x.k; });
+				var below = function (xs, v) { var c = 0; xs.forEach(function (y) { if (y < v - 1e-12) c++; }); return c; };
+				var out = new Map();
+				keep.forEach(function (x) { x.v = Math.min(1, below(rs, x.r) / den) - Math.min(1, below(ks, x.k) / den); out.set(x.tr, x); });
+				return out;
+			};
+			var zm = zmap();
+			if (sk === "z") {
+				zm.forEach(function (x) {
+					var v = x.v, td = x.tr.querySelector('td[data-k="s"]');
+					td.textContent = (100 * v).toFixed(1); td.dataset.sort = (v + 1e6).toFixed(9); td.classList.toggle("neg", v < 0);
+					x.tr.classList.toggle("more-row", x.np === 0 && x.wk === 0);
+				});
+			}
 			t.querySelectorAll('td[data-k="r"]').forEach(function (td) {
 				var s = +td.parentNode.querySelector('td[data-k="s"]').textContent, n = +td.parentNode.querySelector('td[data-k="p"]').textContent;
-				td.textContent = n ? (s / n).toFixed(2) : "\u2013";
+				td.textContent = n && sk !== "z" ? (s / n).toFixed(sk === "n" ? 2 : 2) : "\u2013";
 				td.dataset.sort = n ? (s / n + 1e6).toFixed(4) : "0";
 			});
 			var mb = document.querySelector('button.more-rows[aria-controls="' + t.id + '"]');
@@ -182,18 +216,21 @@
 			var rows = Array.prototype.filter.call(t.tBodies[0].rows, function (tr) { return !hiddenRow(t, tr); });
 			var val = function (tr, key) {
 				var td = tr.querySelector('td[data-k="s"]'), m = td ? JSON.parse(td.dataset.m)[key] : null, v = 0;
+				if (key === "n") return td ? penOf(JSON.parse(td.dataset.m), p, cats) : 0;
+				if (key === "z") { m = td ? JSON.parse(td.dataset.m).w : null; }
 				if (m) cats.forEach(function (c) { v += (m[c] || [0, 0, 0, 0])[p]; });
 				return v;
 			};
-			var plain = rows.map(function (tr) { return val(tr, "s"); }), weighted = rows.map(function (tr) { return val(tr, "w"); });
+			var base = rows.map(function (tr) { var x = zm.get(tr); return x ? x.v : 0; });
+			var cur = rows.map(function (tr) { var v = val(tr, sk); return sk === "n" ? -v : v; });
 			var rankIn = function (xs, x) { return 1 + xs.filter(function (y) { return y > x + 1e-9; }).length; };
 			Array.prototype.forEach.call(t.tBodies[0].rows, function (tr) {
 				var cell = tr.querySelector("td.rank"), old = cell && cell.querySelector(".move");
 				if (old) old.remove();
 			});
-			if (sk === "s" && wv) {
+			if (sk !== "z" && wv) {
 				rows.forEach(function (tr, i) {
-					var d = rankIn(weighted, weighted[i]) - rankIn(plain, plain[i]), cell = tr.querySelector("td.rank");
+					var d = rankIn(base, base[i]) - rankIn(cur, cur[i]), cell = tr.querySelector("td.rank");
 					if (!d || !cell) return;
 					var s = document.createElement("span");
 					s.className = "move " + (d > 0 ? "up" : "down");
@@ -203,23 +240,53 @@
 				});
 			}
 			t.querySelectorAll("th[aria-sort]").forEach(function (th) { th.removeAttribute("aria-sort"); });
-			if (col) sortBy(t, col[1], col[0]);
+			if (col) { col[0].toggleAttribute("data-asc", sk === "n"); sortBy(t, col[1], col[0]); }
+			var ranked = Array.prototype.filter.call(t.tBodies[0].rows, function (tr) {
+				return !tr.classList.contains("total") && !tr.classList.contains("filtered") && !tr.classList.contains("off-origin") && !tr.classList.contains("off-honor");
+			}).map(function (tr) { var td = tr.querySelector('td[data-k="s"]'); return { tr: tr, v: td ? parseFloat(td.dataset.sort || "1000000") - 1e6 : 0 }; });
+			ranked.forEach(function (x) {
+				var n = x.tr.querySelector("td.rank .n");
+				if (n) n.textContent = 1 + ranked.filter(function (y) { return sk === "n" ? y.v < x.v - 1e-9 : y.v > x.v + 1e-9; }).length;
+			});
 			if (window.measurePins) window.measurePins();
-			if (window.drawPies) window.drawPies(t, function (tr) { return val(tr, sk); });
+			if (window.drawPies) window.drawPies(t, function (tr) { return val(tr, sk === "z" || sk === "n" ? "w" : sk); });
 			document.querySelectorAll('table.top10[data-for="' + t.id + '"]').forEach(function (tt) {
 				var c = tt.dataset.cat, list = [];
 				Array.prototype.forEach.call(t.tBodies[0].rows, function (tr) {
 					var td = tr.querySelector('td[data-k="s"]');
 					if (!td || tr.classList.contains("off-honor")) return;
 					var m = JSON.parse(td.dataset.m), n = (m.p[c] || [0, 0, 0, 0])[p];
-					if (n) list.push({ tr: tr, s: (m[sk][c] || [0, 0, 0, 0])[p], n: n });
+					if (c === "none") { if (weakOf(m, p) > 0) list.push({ tr: tr, s: penOf(m, p, cats), n: n }); return; }
+					if (n) list.push({ tr: tr, s: (m[sk === "n" || sk === "z" ? "w" : sk][c] || [0, 0, 0, 0])[p], n: n });
 				});
-				list.sort(function (x, y) { return y.s - x.s; });
+				list.sort(function (x, y) { return c === "none" ? x.s - y.s : y.s - x.s; });
 				tt.tBodies[0].innerHTML = list.slice(0, 10).map(function (x, i) {
 					var a = x.tr.cells[1].querySelector("a");
 					return "<tr><td>" + (i + 1) + '</td><td class="l">' + (a ? a.outerHTML : "") + '</td><td class="l">' + x.tr.cells[2].innerHTML +
-						'</td><td class="total good">' + x.s.toFixed(2) + "</td><td>" + x.n + "</td></tr>";
+						'</td><td class="total good' + (x.s < 0 ? " neg" : "") + '">' + x.s.toFixed(2) + "</td><td>" + x.n + "</td></tr>";
 				}).join("");
+			});
+			document.querySelectorAll('table.agg[data-for="' + t.id + '"]').forEach(function (at) {
+				var ref = pop || [], den = Math.max(1, ref.length - 1), sum = {};
+				var below = function (key, v) { var c = 0; ref.forEach(function (y) { if (y[key] < v - 1e-12) c++; }); return c; };
+				Array.prototype.forEach.call(t.tBodies[0].rows, function (tr) {
+					var td = tr.querySelector('td[data-k="s"]');
+					if (!td || tr.classList.contains("honor")) return;
+					var m = JSON.parse(td.dataset.m), o = tr.dataset.origin, x = sum[o] || (sum[o] = { z: 0, w: 0, s: 0, n: 0, c: 0 }), r = 0, pl = 0, k = penOf(m, p, cats);
+					cats.forEach(function (c) { r += (m.w[c] || [0, 0, 0, 0])[p]; pl += (m.s[c] || [0, 0, 0, 0])[p]; });
+					x.w += r; x.s += pl; x.n += k; x.c += 1;
+					x.z += 100 * (Math.min(1, below("r", r) / den) - Math.min(1, below("k", -k) / den));
+				});
+				Array.prototype.forEach.call(at.tBodies[0].rows, function (row) {
+					var x = sum[row.dataset.origin] || { z: 0, w: 0, s: 0, n: 0, c: 0 }, ab = document.querySelector('.agg-view[data-for="' + at.id + '"] button[aria-pressed="true"]'), avg = ab && ab.dataset.a === "avg";
+					row.querySelectorAll("td[data-agg]").forEach(function (c) {
+						var k = c.dataset.agg, v = avg ? (x.c ? x[k] / x.c : 0) : x[k];
+						c.textContent = k === "z" ? (pop ? v.toFixed(1) : "\u2013") : v.toFixed(2);
+						c.classList.toggle("neg", v < 0);
+					});
+				});
+				Array.prototype.slice.call(at.tBodies[0].rows).map(function (row) { var c = row.querySelector('td[data-agg="z"]'), w = row.querySelector('td[data-agg="w"]'); return { row: row, z: parseFloat(c.textContent) || 0, w: parseFloat(w.textContent) || 0 }; })
+					.sort(function (a, b) { return b.z - a.z || b.w - a.w; }).forEach(function (x) { at.tBodies[0].appendChild(x.row); });
 			});
 			document.querySelectorAll('.top-period[data-for="' + t.id + '"]').forEach(function (e) { if (h) e.textContent = h.textContent; });
 		}
@@ -239,7 +306,11 @@
 			});
 		});
 		setTimeout(apply, 0);
+		document.addEventListener("pop-ready", apply);
 	});
+	if (document.body.dataset.pop && document.querySelector("table[data-pop]")) {
+		fetch(document.body.dataset.pop).then(function (r) { return r.json(); }).then(function (d) { window.POP = d; document.dispatchEvent(new Event("pop-ready")); });
+	}
 
 	document.querySelectorAll("table[data-collapsible]").forEach(function (table) {
 		var columns = leafHeadings(table.tHead).filter(function (pair) { return pair[0].hasAttribute("data-extra"); })
@@ -692,6 +763,16 @@
 })();
 
 (function () {
+	document.querySelectorAll(".agg-view").forEach(function (v) {
+		var bs = v.querySelectorAll("button"), at = document.getElementById(v.dataset.for);
+		bs.forEach(function (b) {
+			b.addEventListener("click", function () {
+				bs.forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); });
+				var pressed = at && document.querySelector('.period-view[data-for="' + at.dataset.for + '"] button[aria-pressed="true"]');
+				if (pressed) pressed.click();
+			});
+		});
+	});
 	document.querySelectorAll(".origin-view").forEach(function (v) {
 		var t = document.getElementById(v.dataset.for), bs = v.querySelectorAll("button");
 		if (!t) return;

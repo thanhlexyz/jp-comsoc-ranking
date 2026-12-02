@@ -1,0 +1,2441 @@
+[
+ {
+  "stream": "conf/csps",
+  "title": "International Conferences on Communications, Signal Processing, and Systems (CSPS)",
+  "kind": "conference",
+  "top10": 0.0,
+  "penalty": 1.0,
+  "sample": 400,
+  "papers": 18
+ },
+ {
+  "stream": "journals/ijsn",
+  "title": "International Journal of Security and Networks (IJSN)",
+  "kind": "journal",
+  "top10": 0.0,
+  "penalty": 1.0,
+  "sample": 115,
+  "papers": 7
+ },
+ {
+  "stream": "journals/ijipt",
+  "title": "International Journal of Internet Protocol Technology (IJIPT)",
+  "kind": "journal",
+  "top10": 0.0,
+  "penalty": 1.0,
+  "sample": 121,
+  "papers": 5
+ },
+ {
+  "stream": "journals/ieicetc",
+  "title": "IEICE Transactions on Electronics",
+  "kind": "journal",
+  "top10": 0.0025,
+  "penalty": 0.988,
+  "sample": 400,
+  "papers": 96
+ },
+ {
+  "stream": "journals/ieiceee",
+  "title": "IEICE Electronic Express",
+  "kind": "journal",
+  "top10": 0.0025,
+  "penalty": 0.988,
+  "sample": 400,
+  "papers": 70
+ },
+ {
+  "stream": "journals/jaciii",
+  "title": "Journal of Advanced Computational Intelligence and Intelligent Informatics (JACIII)",
+  "kind": "journal",
+  "top10": 0.005,
+  "penalty": 0.976,
+  "sample": 400,
+  "papers": 9
+ },
+ {
+  "stream": "journals/ijcnds",
+  "title": "International Journal of Communication Networks and Distributed Systems (IJCNDS)",
+  "kind": "journal",
+  "top10": 0.0055,
+  "penalty": 0.974,
+  "sample": 182,
+  "papers": 7
+ },
+ {
+  "stream": "journals/ijsnet",
+  "title": "International Journal of Sensor Networks (IJSNet)",
+  "kind": "journal",
+  "top10": 0.0059,
+  "penalty": 0.972,
+  "sample": 339,
+  "papers": 19
+ },
+ {
+  "stream": "journals/ieicetb",
+  "title": "IEICE Transactions on Communications",
+  "kind": "journal",
+  "top10": 0.0075,
+  "penalty": 0.964,
+  "sample": 400,
+  "papers": 1526
+ },
+ {
+  "stream": "conf/chinacom",
+  "title": "EAI International Conference on Communications and Networking (CHINACOM)",
+  "kind": "conference",
+  "top10": 0.0075,
+  "penalty": 0.964,
+  "sample": 265,
+  "papers": 12
+ },
+ {
+  "stream": "journals/alr",
+  "title": "Artificial Life and Robotics",
+  "kind": "journal",
+  "top10": 0.0075,
+  "penalty": 0.964,
+  "sample": 400,
+  "papers": 8
+ },
+ {
+  "stream": "conf/icea",
+  "title": "International Conference on Intelligent Computing and its Emerging Applications (ICEA)",
+  "kind": "conference",
+  "top10": 0.0078,
+  "penalty": 0.963,
+  "sample": 129,
+  "papers": 16
+ },
+ {
+  "stream": "conf/npc",
+  "title": "IFIP International Conference on Network and Parallel Computing (NPC)",
+  "kind": "conference",
+  "top10": 0.0076,
+  "penalty": 0.963,
+  "sample": 131,
+  "papers": 8
+ },
+ {
+  "stream": "conf/simutools",
+  "title": "International ICST Conference on Simulation Tools and Techniques (SIMUTools)",
+  "kind": "conference",
+  "top10": 0.0083,
+  "penalty": 0.96,
+  "sample": 242,
+  "papers": 5
+ },
+ {
+  "stream": "journals/ieiceta",
+  "title": "IEICE Transactions on Fundamentals of Electronics, Communications and Computer Sciences",
+  "kind": "journal",
+  "top10": 0.01,
+  "penalty": 0.952,
+  "sample": 400,
+  "papers": 320
+ },
+ {
+  "stream": "journals/ijat",
+  "title": "International Journal of Automation Technology (IJAT)",
+  "kind": "journal",
+  "top10": 0.01,
+  "penalty": 0.952,
+  "sample": 399,
+  "papers": 10
+ },
+ {
+  "stream": "conf/icce-tw",
+  "title": "International Conference on Consumer Electronics-Taiwan (ICCE-TW)",
+  "kind": "conference",
+  "top10": 0.015,
+  "penalty": 0.928,
+  "sample": 400,
+  "papers": 73
+ },
+ {
+  "stream": "journals/jrm",
+  "title": "Journal of Robotics and Mechatronics (JRM)",
+  "kind": "journal",
+  "top10": 0.015,
+  "penalty": 0.928,
+  "sample": 400,
+  "papers": 9
+ },
+ {
+  "stream": "conf/adhip",
+  "title": "International Conference on Advanced Hybrid Information Processing (ADHIP)",
+  "kind": "conference",
+  "top10": 0.0162,
+  "penalty": 0.922,
+  "sample": 370,
+  "papers": 7
+ },
+ {
+  "stream": "journals/jhsn",
+  "title": "Journal of High Speed Networks",
+  "kind": "journal",
+  "top10": 0.0167,
+  "penalty": 0.92,
+  "sample": 120,
+  "papers": 5
+ },
+ {
+  "stream": "conf/isocc",
+  "title": "International SoC Design Conference (ISOCC)",
+  "kind": "conference",
+  "top10": 0.0175,
+  "penalty": 0.916,
+  "sample": 399,
+  "papers": 20
+ },
+ {
+  "stream": "conf/ica3pp",
+  "title": "International Conference on Algorithms and Architectures for Parallel Processing (ICA3PP)",
+  "kind": "conference",
+  "top10": 0.0175,
+  "penalty": 0.916,
+  "sample": 400,
+  "papers": 13
+ },
+ {
+  "stream": "conf/pdcat",
+  "title": "International Conference on Parallel and Distributed Computing: Applications and Technologies (PDCAT)",
+  "kind": "conference",
+  "top10": 0.0179,
+  "penalty": 0.914,
+  "sample": 280,
+  "papers": 8
+ },
+ {
+  "stream": "conf/scisisis",
+  "title": "International Conference on Soft Computing and Intelligent Systems (SCIS)",
+  "kind": "conference",
+  "top10": 0.0187,
+  "penalty": 0.91,
+  "sample": 320,
+  "papers": 8
+ },
+ {
+  "stream": "conf/ACISicis",
+  "title": "IEEE/ACIS International Conference on Computer and Information Science (ICIS)",
+  "kind": "conference",
+  "top10": 0.0195,
+  "penalty": 0.906,
+  "sample": 257,
+  "papers": 8
+ },
+ {
+  "stream": "conf/wasa",
+  "title": "Wireless Algorithms, Systems, and Applications (WASA)",
+  "kind": "conference",
+  "top10": 0.02,
+  "penalty": 0.904,
+  "sample": 400,
+  "papers": 22
+ },
+ {
+  "stream": "journals/ieicetd",
+  "title": "IEICE Transactions on Information & Systems",
+  "kind": "journal",
+  "top10": 0.0225,
+  "penalty": 0.892,
+  "sample": 400,
+  "papers": 192
+ },
+ {
+  "stream": "conf/gcce",
+  "title": "Global Conference on Consumer Electronics (GCCE)",
+  "kind": "conference",
+  "top10": 0.0225,
+  "penalty": 0.892,
+  "sample": 400,
+  "papers": 128
+ },
+ {
+  "stream": "journals/jip",
+  "title": "Journal of Information Processing",
+  "kind": "journal",
+  "top10": 0.0225,
+  "penalty": 0.892,
+  "sample": 400,
+  "papers": 92
+ },
+ {
+  "stream": "journals/jcm",
+  "title": "Journal of Communications",
+  "kind": "journal",
+  "top10": 0.0226,
+  "penalty": 0.891,
+  "sample": 398,
+  "papers": 27
+ },
+ {
+  "stream": "conf/vcip",
+  "title": "Visual Communications and Image Processing (VCIP)",
+  "kind": "conference",
+  "top10": 0.0226,
+  "penalty": 0.891,
+  "sample": 398,
+  "papers": 26
+ },
+ {
+  "stream": "conf/nana",
+  "title": "International Conference on Networking and Network Applications (NaNA)",
+  "kind": "conference",
+  "top10": 0.0226,
+  "penalty": 0.891,
+  "sample": 398,
+  "papers": 16
+ },
+ {
+  "stream": "conf/prima",
+  "title": "International Conference on Principles and Practice of Multi-Agent Systems (PRIMA)",
+  "kind": "conference",
+  "top10": 0.0227,
+  "penalty": 0.891,
+  "sample": 132,
+  "papers": 6
+ },
+ {
+  "stream": "journals/sigmetrics",
+  "title": "SIGMETRICS Performance Evaluation Review",
+  "kind": "journal",
+  "top10": 0.0237,
+  "penalty": 0.886,
+  "sample": 253,
+  "papers": 22
+ },
+ {
+  "stream": "journals/osn",
+  "title": "Optical Switching and Networking",
+  "kind": "journal",
+  "top10": 0.0244,
+  "penalty": 0.883,
+  "sample": 164,
+  "papers": 26
+ },
+ {
+  "stream": "conf/asicon",
+  "title": "International Conference on ASIC (ASICON)",
+  "kind": "conference",
+  "top10": 0.025,
+  "penalty": 0.88,
+  "sample": 400,
+  "papers": 4
+ },
+ {
+  "stream": "conf/ic-nc",
+  "title": "International Conference on Networking and Computing (ICNC)",
+  "kind": "conference",
+  "top10": 0.0251,
+  "penalty": 0.879,
+  "sample": 199,
+  "papers": 98
+ },
+ {
+  "stream": "conf/dependsys",
+  "title": "International Conference on Dependability in Sensor, Cloud, and Big Data Systems and Applications (DependSys)",
+  "kind": "conference",
+  "top10": 0.0276,
+  "penalty": 0.867,
+  "sample": 398,
+  "papers": 7
+ },
+ {
+  "stream": "conf/bigcom",
+  "title": "International Conference on Big Data Computing and Communications (BigCom)",
+  "kind": "conference",
+  "top10": 0.0278,
+  "penalty": 0.866,
+  "sample": 216,
+  "papers": 9
+ },
+ {
+  "stream": "conf/colcom",
+  "title": "International Conference on Collaborative Computing: Networking, Applications and Worksharing (CollaborateCom)",
+  "kind": "conference",
+  "top10": 0.0284,
+  "penalty": 0.863,
+  "sample": 317,
+  "papers": 5
+ },
+ {
+  "stream": "journals/sigmobile",
+  "title": "GetMobile: Mobile Computing and Communications",
+  "kind": "journal",
+  "top10": 0.0292,
+  "penalty": 0.86,
+  "sample": 137,
+  "papers": 17
+ },
+ {
+  "stream": "conf/ispacs",
+  "title": "International Symposium on Intelligent Signal Processing and Communication Systems (ISPACS)",
+  "kind": "conference",
+  "top10": 0.03,
+  "penalty": 0.856,
+  "sample": 400,
+  "papers": 74
+ },
+ {
+  "stream": "journals/jcsc",
+  "title": "Journal of Circuits, Systems, and Computers",
+  "kind": "journal",
+  "top10": 0.03,
+  "penalty": 0.856,
+  "sample": 400,
+  "papers": 13
+ },
+ {
+  "stream": "conf/hpcc",
+  "title": "IEEE International Conference on High Performance Computing and Communications (HPCC)",
+  "kind": "conference",
+  "top10": 0.03,
+  "penalty": 0.856,
+  "sample": 400,
+  "papers": 12
+ },
+ {
+  "stream": "conf/msn",
+  "title": "International Conference on Mobility, Sensing and Networking (MSN)",
+  "kind": "conference",
+  "top10": 0.0302,
+  "penalty": 0.855,
+  "sample": 398,
+  "papers": 50
+ },
+ {
+  "stream": "conf/dsa",
+  "title": "International Conferences on Dependable Systems and Their Applications (DSA)",
+  "kind": "conference",
+  "top10": 0.0302,
+  "penalty": 0.855,
+  "sample": 398,
+  "papers": 6
+ },
+ {
+  "stream": "conf/icnidc",
+  "title": "IEEE International Conference on Network Infrastructure and Digital Content (IC-NIDC)",
+  "kind": "conference",
+  "top10": 0.0306,
+  "penalty": 0.853,
+  "sample": 196,
+  "papers": 6
+ },
+ {
+  "stream": "journals/jmmis",
+  "title": "Journal of Multimedia Information System (JMIS)",
+  "kind": "journal",
+  "top10": 0.0305,
+  "penalty": 0.853,
+  "sample": 197,
+  "papers": 5
+ },
+ {
+  "stream": "conf/nbis",
+  "title": "International Conference on Network-Based Information Systems (NBiS)",
+  "kind": "conference",
+  "top10": 0.0323,
+  "penalty": 0.845,
+  "sample": 372,
+  "papers": 36
+ },
+ {
+  "stream": "journals/itiis",
+  "title": "KSII Transactions on Internet and Information Systems",
+  "kind": "journal",
+  "top10": 0.0325,
+  "penalty": 0.844,
+  "sample": 400,
+  "papers": 10
+ },
+ {
+  "stream": "journals/questa",
+  "title": "Queueing Systems - Theory and Applications (QUESTA)",
+  "kind": "journal",
+  "top10": 0.0328,
+  "penalty": 0.842,
+  "sample": 305,
+  "papers": 28
+ },
+ {
+  "stream": "journals/pnc",
+  "title": "Photonic Network Communications",
+  "kind": "journal",
+  "top10": 0.0329,
+  "penalty": 0.842,
+  "sample": 213,
+  "papers": 18
+ },
+ {
+  "stream": "conf/icete",
+  "title": "International Conference on E-Business and Telecommunication Networks (ICETE)",
+  "kind": "conference",
+  "top10": 0.0346,
+  "penalty": 0.834,
+  "sample": 260,
+  "papers": 6
+ },
+ {
+  "stream": "journals/iet-com",
+  "title": "IET Communications",
+  "kind": "journal",
+  "top10": 0.035,
+  "penalty": 0.832,
+  "sample": 400,
+  "papers": 61
+ },
+ {
+  "stream": "conf/icct",
+  "title": "International Conference on Communication Technology (ICCT)",
+  "kind": "conference",
+  "top10": 0.035,
+  "penalty": 0.832,
+  "sample": 400,
+  "papers": 21
+ },
+ {
+  "stream": "conf/imis",
+  "title": "International Conference on Innovative Mobile and Internet Services in Ubiquitous Computing (IMIS)",
+  "kind": "conference",
+  "top10": 0.0367,
+  "penalty": 0.824,
+  "sample": 381,
+  "papers": 7
+ },
+ {
+  "stream": "conf/iiaiaai",
+  "title": "IIAI International Congress on Advanced Applied Informatics (IIAI-AAI)",
+  "kind": "conference",
+  "top10": 0.0375,
+  "penalty": 0.82,
+  "sample": 400,
+  "papers": 9
+ },
+ {
+  "stream": "journals/itsr",
+  "title": "International Journal of Intelligent Transportation Systems Research",
+  "kind": "journal",
+  "top10": 0.0379,
+  "penalty": 0.818,
+  "sample": 211,
+  "papers": 9
+ },
+ {
+  "stream": "conf/mcsoc",
+  "title": "International Symposium on Embedded Multicore/Many-core Systems-on-Chip (MCSoC)",
+  "kind": "conference",
+  "top10": 0.0388,
+  "penalty": 0.813,
+  "sample": 258,
+  "papers": 26
+ },
+ {
+  "stream": "conf/apccas",
+  "title": "Asia Pacific Conference on Circuits and Systems (APCCAS)",
+  "kind": "conference",
+  "top10": 0.0402,
+  "penalty": 0.807,
+  "sample": 398,
+  "papers": 31
+ },
+ {
+  "stream": "conf/bwcca",
+  "title": "Broadband and Wireless Computing, Communication and Applications (BWCCA)",
+  "kind": "conference",
+  "top10": 0.0404,
+  "penalty": 0.806,
+  "sample": 272,
+  "papers": 23
+ },
+ {
+  "stream": "conf/apsipa",
+  "title": "Asia-Pacific Signal and Information Processing Association Annual Summit and Conference (APSIPA)",
+  "kind": "conference",
+  "top10": 0.0425,
+  "penalty": 0.796,
+  "sample": 400,
+  "papers": 75
+ },
+ {
+  "stream": "conf/ism",
+  "title": "IEEE International Symposium on Multimedia (ISM)",
+  "kind": "conference",
+  "top10": 0.0444,
+  "penalty": 0.787,
+  "sample": 270,
+  "papers": 21
+ },
+ {
+  "stream": "conf/dasfaa",
+  "title": "International Conference on Database Systems for Advanced Applications (DASFAA)",
+  "kind": "conference",
+  "top10": 0.045,
+  "penalty": 0.784,
+  "sample": 400,
+  "papers": 7
+ },
+ {
+  "stream": "conf/ps",
+  "title": "Photonics in Switching and Computing (PSC)",
+  "kind": "conference",
+  "top10": 0.0468,
+  "penalty": 0.775,
+  "sample": 385,
+  "papers": 91
+ },
+ {
+  "stream": "journals/qic",
+  "title": "Quantum Information & Computation",
+  "kind": "journal",
+  "top10": 0.0471,
+  "penalty": 0.774,
+  "sample": 170,
+  "papers": 8
+ },
+ {
+  "stream": "conf/IEEEants",
+  "title": "International Conference on Advanced Networks and Telecommuncations Systems (ANTS)",
+  "kind": "conference",
+  "top10": 0.0475,
+  "penalty": 0.772,
+  "sample": 400,
+  "papers": 5
+ },
+ {
+  "stream": "conf/aciids",
+  "title": "Asian Conference on Intelligent Information and Database Systems (ACIIDS)",
+  "kind": "conference",
+  "top10": 0.0475,
+  "penalty": 0.772,
+  "sample": 400,
+  "papers": 3
+ },
+ {
+  "stream": "conf/apsec",
+  "title": "Asia-Pacific Software Engineering Conference (APSEC)",
+  "kind": "conference",
+  "top10": 0.0477,
+  "penalty": 0.771,
+  "sample": 377,
+  "papers": 5
+ },
+ {
+  "stream": "conf/icmu",
+  "title": "International Conference on Mobile Computing and Ubiquitous Networking (ICMU)",
+  "kind": "conference",
+  "top10": 0.0488,
+  "penalty": 0.765,
+  "sample": 123,
+  "papers": 43
+ },
+ {
+  "stream": "conf/IEEEicci",
+  "title": "IEEE International Conference on Cognitive Informatics and Cognitive Computing (ICCI*CC)",
+  "kind": "conference",
+  "top10": 0.0492,
+  "penalty": 0.763,
+  "sample": 183,
+  "papers": 8
+ },
+ {
+  "stream": "conf/soict",
+  "title": "Symposium on Information and Communication Technology (SoICT)",
+  "kind": "conference",
+  "top10": 0.0509,
+  "penalty": 0.755,
+  "sample": 275,
+  "papers": 15
+ },
+ {
+  "stream": "conf/3pgcic",
+  "title": "International Conference on P2P, Parallel, Grid, Cloud and Internet Computing (3PGCIC)",
+  "kind": "conference",
+  "top10": 0.0524,
+  "penalty": 0.748,
+  "sample": 248,
+  "papers": 23
+ },
+ {
+  "stream": "conf/iconip",
+  "title": "International Conference on Neural Information Processing (ICONIP)",
+  "kind": "conference",
+  "top10": 0.0525,
+  "penalty": 0.748,
+  "sample": 400,
+  "papers": 22
+ },
+ {
+  "stream": "journals/cj",
+  "title": "The Computer Journal",
+  "kind": "journal",
+  "top10": 0.0525,
+  "penalty": 0.748,
+  "sample": 400,
+  "papers": 12
+ },
+ {
+  "stream": "journals/pe",
+  "title": "Performance Evaluation",
+  "kind": "journal",
+  "top10": 0.0526,
+  "penalty": 0.747,
+  "sample": 171,
+  "papers": 30
+ },
+ {
+  "stream": "conf/iscit",
+  "title": "International Symposium on Communications and Information Technologies (ISCIT)",
+  "kind": "conference",
+  "top10": 0.053,
+  "penalty": 0.745,
+  "sample": 302,
+  "papers": 24
+ },
+ {
+  "stream": "conf/trustcom",
+  "title": "International Conference on Trust, Security and Privacy in Computing and Communications (TrustCom)",
+  "kind": "conference",
+  "top10": 0.055,
+  "penalty": 0.736,
+  "sample": 400,
+  "papers": 14
+ },
+ {
+  "stream": "conf/elinfocom",
+  "title": "International Conference on Electronics, Information and Communications (ICEIC)",
+  "kind": "conference",
+  "top10": 0.055,
+  "penalty": 0.736,
+  "sample": 400,
+  "papers": 8
+ },
+ {
+  "stream": "journals/ar",
+  "title": "Advanced Robotics",
+  "kind": "journal",
+  "top10": 0.0575,
+  "penalty": 0.724,
+  "sample": 400,
+  "papers": 11
+ },
+ {
+  "stream": "journals/tcs",
+  "title": "Theoretical Computer Science",
+  "kind": "journal",
+  "top10": 0.0575,
+  "penalty": 0.724,
+  "sample": 400,
+  "papers": 5
+ },
+ {
+  "stream": "conf/racs",
+  "title": "Research in Adaptive and Convergent Systems (RACS)",
+  "kind": "conference",
+  "top10": 0.0585,
+  "penalty": 0.719,
+  "sample": 188,
+  "papers": 7
+ },
+ {
+  "stream": "conf/cloudcom",
+  "title": "International Conference on Cloud Computing (CloudCom)",
+  "kind": "conference",
+  "top10": 0.0588,
+  "penalty": 0.717,
+  "sample": 153,
+  "papers": 13
+ },
+ {
+  "stream": "conf/euc",
+  "title": "International Conference on Embedded and Ubiquitous Computing (EUC)",
+  "kind": "conference",
+  "top10": 0.0596,
+  "penalty": 0.713,
+  "sample": 151,
+  "papers": 11
+ },
+ {
+  "stream": "journals/ijcomsys",
+  "title": "International Journal of Communication Systems",
+  "kind": "journal",
+  "top10": 0.06,
+  "penalty": 0.712,
+  "sample": 400,
+  "papers": 55
+ },
+ {
+  "stream": "journals/phycomm",
+  "title": "Physical Communication",
+  "kind": "journal",
+  "top10": 0.06,
+  "penalty": 0.712,
+  "sample": 400,
+  "papers": 40
+ },
+ {
+  "stream": "journals/telsys",
+  "title": "Telecommunication Systems",
+  "kind": "journal",
+  "top10": 0.06,
+  "penalty": 0.712,
+  "sample": 400,
+  "papers": 39
+ },
+ {
+  "stream": "journals/simulation",
+  "title": "Simulation",
+  "kind": "journal",
+  "top10": 0.0619,
+  "penalty": 0.702,
+  "sample": 339,
+  "papers": 5
+ },
+ {
+  "stream": "conf/dexa",
+  "title": "International Conference on Database and Expert Systems Applications (DEXA)",
+  "kind": "conference",
+  "top10": 0.062,
+  "penalty": 0.702,
+  "sample": 355,
+  "papers": 3
+ },
+ {
+  "stream": "conf/icip",
+  "title": "IEEE International Conference on Image Processing (ICIP)",
+  "kind": "conference",
+  "top10": 0.0625,
+  "penalty": 0.7,
+  "sample": 400,
+  "papers": 38
+ },
+ {
+  "stream": "conf/ipccc",
+  "title": "IEEE International Performance, Computing, and Communications Conference  (IPCCC)",
+  "kind": "conference",
+  "top10": 0.064,
+  "penalty": 0.692,
+  "sample": 328,
+  "papers": 12
+ },
+ {
+  "stream": "conf/icce-berlin",
+  "title": "International Conference on Consumer Electronics (ICCE-Berlin)",
+  "kind": "conference",
+  "top10": 0.064,
+  "penalty": 0.692,
+  "sample": 250,
+  "papers": 7
+ },
+ {
+  "stream": "conf/icton",
+  "title": "International Conference on Transparent Optical Networks (ICTON)",
+  "kind": "conference",
+  "top10": 0.0646,
+  "penalty": 0.689,
+  "sample": 387,
+  "papers": 52
+ },
+ {
+  "stream": "conf/ictc",
+  "title": "Information and Communication Technology Convergence (ICTC)",
+  "kind": "conference",
+  "top10": 0.065,
+  "penalty": 0.688,
+  "sample": 400,
+  "papers": 69
+ },
+ {
+  "stream": "conf/lifetech",
+  "title": "Global Conference on Life Sciences and Technologies (LifeTech)",
+  "kind": "conference",
+  "top10": 0.0653,
+  "penalty": 0.686,
+  "sample": 398,
+  "papers": 15
+ },
+ {
+  "stream": "conf/incos",
+  "title": "International Workshop on Intelligent Networking and Collaborative Systems (INCoS)",
+  "kind": "conference",
+  "top10": 0.0653,
+  "penalty": 0.686,
+  "sample": 291,
+  "papers": 0
+ },
+ {
+  "stream": "conf/snpd",
+  "title": "IEEE/ACIS International Conference on Software Engineering, Artificial Intelligence, Networking and Parallel/Distributed Computing (SNPD)",
+  "kind": "conference",
+  "top10": 0.0655,
+  "penalty": 0.685,
+  "sample": 336,
+  "papers": 5
+ },
+ {
+  "stream": "conf/icspcs",
+  "title": "International Conference on Signal Processing and Communication Systems (ICSPCS)",
+  "kind": "conference",
+  "top10": 0.0675,
+  "penalty": 0.675,
+  "sample": 237,
+  "papers": 45
+ },
+ {
+  "stream": "conf/bmsb",
+  "title": "IEEE International Symposium on Broadband Multimedia Systems and Broadcasting (BMSB)",
+  "kind": "conference",
+  "top10": 0.0675,
+  "penalty": 0.675,
+  "sample": 400,
+  "papers": 5
+ },
+ {
+  "stream": "conf/cse",
+  "title": "IEEE International Conference on Computational Science and Engineering (CSE)",
+  "kind": "conference",
+  "top10": 0.068,
+  "penalty": 0.673,
+  "sample": 147,
+  "papers": 8
+ },
+ {
+  "stream": "conf/iat",
+  "title": "ACM International Conference on International Agent Technology (IAT)",
+  "kind": "conference",
+  "top10": 0.068,
+  "penalty": 0.673,
+  "sample": 397,
+  "papers": 5
+ },
+ {
+  "stream": "journals/ijscn",
+  "title": "International Journal of Satellite Communications and Networking",
+  "kind": "journal",
+  "top10": 0.0693,
+  "penalty": 0.667,
+  "sample": 202,
+  "papers": 5
+ },
+ {
+  "stream": "journals/nc",
+  "title": "Natural Computing",
+  "kind": "journal",
+  "top10": 0.0693,
+  "penalty": 0.667,
+  "sample": 274,
+  "papers": 5
+ },
+ {
+  "stream": "conf/valuetools",
+  "title": "International Conference on Performance Evaluation Methodolgies and Tools (VALUETOOLS)",
+  "kind": "conference",
+  "top10": 0.07,
+  "penalty": 0.663,
+  "sample": 100,
+  "papers": 5
+ },
+ {
+  "stream": "conf/mmsp",
+  "title": "IEEE International Workshop on Multimedia Signal Processing (MMSP)",
+  "kind": "conference",
+  "top10": 0.0702,
+  "penalty": 0.662,
+  "sample": 399,
+  "papers": 0
+ },
+ {
+  "stream": "journals/ijwin",
+  "title": "International Journal of Wireless Information Networks",
+  "kind": "journal",
+  "top10": 0.0707,
+  "penalty": 0.66,
+  "sample": 184,
+  "papers": 11
+ },
+ {
+  "stream": "conf/mmm",
+  "title": "International Conference on MultiMedia Modeling (MMM)",
+  "kind": "conference",
+  "top10": 0.0725,
+  "penalty": 0.651,
+  "sample": 400,
+  "papers": 10
+ },
+ {
+  "stream": "journals/jzusc",
+  "title": "Frontiers of Information Technology & Electronic Engineering",
+  "kind": "journal",
+  "top10": 0.0725,
+  "penalty": 0.651,
+  "sample": 400,
+  "papers": 10
+ },
+ {
+  "stream": "conf/aiccsa",
+  "title": "ACS/IEEE International Conference on Computer Systems and Applications (AICCSA)",
+  "kind": "conference",
+  "top10": 0.073,
+  "penalty": 0.649,
+  "sample": 397,
+  "papers": 4
+ },
+ {
+  "stream": "conf/nof",
+  "title": "International Conference on Network of the Future (NOF)",
+  "kind": "conference",
+  "top10": 0.0738,
+  "penalty": 0.645,
+  "sample": 122,
+  "papers": 7
+ },
+ {
+  "stream": "conf/apnoms",
+  "title": "Asia-Pacific Network Operations and Management Symposium (APNOMS)",
+  "kind": "conference",
+  "top10": 0.0751,
+  "penalty": 0.639,
+  "sample": 386,
+  "papers": 72
+ },
+ {
+  "stream": "journals/csse",
+  "title": "Computer Systems: Science & Engineering (CSSE)",
+  "kind": "journal",
+  "top10": 0.075,
+  "penalty": 0.639,
+  "sample": 400,
+  "papers": 8
+ },
+ {
+  "stream": "journals/ejasp",
+  "title": "EURASIP Journal on Advances in Signal Processing",
+  "kind": "journal",
+  "top10": 0.0775,
+  "penalty": 0.627,
+  "sample": 400,
+  "papers": 25
+ },
+ {
+  "stream": "conf/icic",
+  "title": "International Conference on Intelligent Computing (ICIC)",
+  "kind": "conference",
+  "top10": 0.0775,
+  "penalty": 0.627,
+  "sample": 400,
+  "papers": 6
+ },
+ {
+  "stream": "journals/vlsisp",
+  "title": "Journal of Signal Processing Systems",
+  "kind": "journal",
+  "top10": 0.0775,
+  "penalty": 0.627,
+  "sample": 400,
+  "papers": 6
+ },
+ {
+  "stream": "journals/adt",
+  "title": "Annales des Télécommunications",
+  "kind": "journal",
+  "top10": 0.0792,
+  "penalty": 0.619,
+  "sample": 303,
+  "papers": 11
+ },
+ {
+  "stream": "conf/apcc",
+  "title": "Asia-Pacific Conference on Communications (APCC)",
+  "kind": "conference",
+  "top10": 0.0797,
+  "penalty": 0.617,
+  "sample": 389,
+  "papers": 163
+ },
+ {
+  "stream": "conf/icecsys",
+  "title": "International Conference on Electronics, Circuits, and Systems (ICECS)",
+  "kind": "conference",
+  "top10": 0.08,
+  "penalty": 0.615,
+  "sample": 400,
+  "papers": 10
+ },
+ {
+  "stream": "conf/wicon",
+  "title": "International Wireless Internet Conference (WiCON)",
+  "kind": "conference",
+  "top10": 0.0806,
+  "penalty": 0.612,
+  "sample": 124,
+  "papers": 6
+ },
+ {
+  "stream": "conf/itnac",
+  "title": "International Telecommunication Networks and Applications Conference (ITNAC)",
+  "kind": "conference",
+  "top10": 0.0817,
+  "penalty": 0.607,
+  "sample": 257,
+  "papers": 16
+ },
+ {
+  "stream": "journals/ijnm",
+  "title": "International Journal of Network Management",
+  "kind": "journal",
+  "top10": 0.0819,
+  "penalty": 0.606,
+  "sample": 171,
+  "papers": 27
+ },
+ {
+  "stream": "conf/latincom",
+  "title": "IEEE Latin-American Conference on Communications (LATINCOM)",
+  "kind": "conference",
+  "top10": 0.0819,
+  "penalty": 0.606,
+  "sample": 293,
+  "papers": 5
+ },
+ {
+  "stream": "conf/wpmc",
+  "title": "International Symposium on Wireless Personal Multimedia Communications (WPMC)",
+  "kind": "conference",
+  "top10": 0.0829,
+  "penalty": 0.601,
+  "sample": 386,
+  "papers": 270
+ },
+ {
+  "stream": "conf/robocup",
+  "title": "Robot Soccer World Cup (RoboCup)",
+  "kind": "conference",
+  "top10": 0.0833,
+  "penalty": 0.6,
+  "sample": 156,
+  "papers": 7
+ },
+ {
+  "stream": "conf/pdp",
+  "title": "International Euromicro Conference on Parallel, Distributed and Network-Based Processing (PDP)",
+  "kind": "conference",
+  "top10": 0.0852,
+  "penalty": 0.59,
+  "sample": 270,
+  "papers": 15
+ },
+ {
+  "stream": "conf/pcs",
+  "title": "Picture Coding Symposium (PCS)",
+  "kind": "conference",
+  "top10": 0.0859,
+  "penalty": 0.587,
+  "sample": 198,
+  "papers": 8
+ },
+ {
+  "stream": "conf/atc",
+  "title": "International Conference on Autonomic and Trusted Computing (ATC)",
+  "kind": "conference",
+  "top10": 0.0872,
+  "penalty": 0.581,
+  "sample": 390,
+  "papers": 25
+ },
+ {
+  "stream": "conf/mva",
+  "title": "IAPR International Workshop on Machine Vision Applications (MVA)",
+  "kind": "conference",
+  "top10": 0.0874,
+  "penalty": 0.58,
+  "sample": 206,
+  "papers": 0
+ },
+ {
+  "stream": "journals/dsp",
+  "title": "Digital Signal Processing",
+  "kind": "journal",
+  "top10": 0.0875,
+  "penalty": 0.579,
+  "sample": 400,
+  "papers": 15
+ },
+ {
+  "stream": "journals/jcst",
+  "title": "Journal of Computer Science and Technology (JCST)",
+  "kind": "journal",
+  "top10": 0.0875,
+  "penalty": 0.579,
+  "sample": 400,
+  "papers": 10
+ },
+ {
+  "stream": "conf/bodynets",
+  "title": "International Conference on Body Area Networks (BODYNETS)",
+  "kind": "conference",
+  "top10": 0.0885,
+  "penalty": 0.575,
+  "sample": 113,
+  "papers": 5
+ },
+ {
+  "stream": "conf/icawst",
+  "title": "International Conference on Awareness Science and Technology (iCAST)",
+  "kind": "conference",
+  "top10": 0.0896,
+  "penalty": 0.569,
+  "sample": 201,
+  "papers": 7
+ },
+ {
+  "stream": "conf/iccchina",
+  "title": "IEEE International Conference on Communications in China (ICCC)",
+  "kind": "conference",
+  "top10": 0.09,
+  "penalty": 0.567,
+  "sample": 400,
+  "papers": 97
+ },
+ {
+  "stream": "conf/isncc",
+  "title": "International Symposium on Networks, Computers and Communications (ISNCC)",
+  "kind": "conference",
+  "top10": 0.09,
+  "penalty": 0.567,
+  "sample": 400,
+  "papers": 7
+ },
+ {
+  "stream": "conf/pakdd",
+  "title": "Pacific-Asia Conference on Knowledge Discovery and Data Mining (PAKDD)",
+  "kind": "conference",
+  "top10": 0.09,
+  "penalty": 0.567,
+  "sample": 400,
+  "papers": 6
+ },
+ {
+  "stream": "conf/cloudnet",
+  "title": "IEEE International Conference on Cloud Networking (CloudNet)",
+  "kind": "conference",
+  "top10": 0.0918,
+  "penalty": 0.559,
+  "sample": 207,
+  "papers": 41
+ },
+ {
+  "stream": "conf/ict",
+  "title": "International Conference on Telecommunications (ICT)",
+  "kind": "conference",
+  "top10": 0.092,
+  "penalty": 0.558,
+  "sample": 250,
+  "papers": 17
+ },
+ {
+  "stream": "conf/wcsp",
+  "title": "International Conference on Wireless Communications and Signal Processing (WCSP)",
+  "kind": "conference",
+  "top10": 0.0925,
+  "penalty": 0.555,
+  "sample": 400,
+  "papers": 111
+ },
+ {
+  "stream": "journals/concurrency",
+  "title": "Concurrency and Computation: Practice and Experience",
+  "kind": "journal",
+  "top10": 0.0925,
+  "penalty": 0.555,
+  "sample": 400,
+  "papers": 19
+ },
+ {
+  "stream": "conf/icpr",
+  "title": "International Conference on Pattern Recognition (ICPR)",
+  "kind": "conference",
+  "top10": 0.0925,
+  "penalty": 0.555,
+  "sample": 400,
+  "papers": 14
+ },
+ {
+  "stream": "journals/iet-net",
+  "title": "IET Networks",
+  "kind": "journal",
+  "top10": 0.0926,
+  "penalty": 0.555,
+  "sample": 162,
+  "papers": 11
+ },
+ {
+  "stream": "conf/rivf",
+  "title": "RIVF International Conference on Computing and Communication Technologies (RIVF)",
+  "kind": "conference",
+  "top10": 0.0934,
+  "penalty": 0.551,
+  "sample": 396,
+  "papers": 9
+ },
+ {
+  "stream": "journals/vc",
+  "title": "The Visual Computer",
+  "kind": "journal",
+  "top10": 0.095,
+  "penalty": 0.543,
+  "sample": 400,
+  "papers": 15
+ },
+ {
+  "stream": "conf/fpt",
+  "title": "International Conference on Field-Programmable Technology (FPT)",
+  "kind": "conference",
+  "top10": 0.0963,
+  "penalty": 0.537,
+  "sample": 301,
+  "papers": 11
+ },
+ {
+  "stream": "journals/ejwcn",
+  "title": "EURASIP Journal on Wireless Communications and Networking",
+  "kind": "journal",
+  "top10": 0.0975,
+  "penalty": 0.531,
+  "sample": 400,
+  "papers": 99
+ },
+ {
+  "stream": "conf/hci",
+  "title": "International Conference on Human-Computer Interaction (HCI International)",
+  "kind": "conference",
+  "top10": 0.0975,
+  "penalty": 0.531,
+  "sample": 400,
+  "papers": 33
+ },
+ {
+  "stream": "conf/icmcs",
+  "title": "IEEE International Conference on Multimedia and Expo (ICME)",
+  "kind": "conference",
+  "top10": 0.0975,
+  "penalty": 0.531,
+  "sample": 400,
+  "papers": 24
+ },
+ {
+  "stream": "conf/cisis",
+  "title": "International Conference on Complex, Intelligent and Software Intensive Systems (CISIS)",
+  "kind": "conference",
+  "top10": 0.0975,
+  "penalty": 0.531,
+  "sample": 400,
+  "papers": 23
+ },
+ {
+  "stream": "conf/wocc",
+  "title": "Wireless and Optical Communications Conference (WOCC)",
+  "kind": "conference",
+  "top10": 0.0997,
+  "penalty": 0.521,
+  "sample": 301,
+  "papers": 9
+ },
+ {
+  "stream": "journals/pc",
+  "title": "Parallel Computing",
+  "kind": "journal",
+  "top10": 0.1007,
+  "penalty": 0.516,
+  "sample": 268,
+  "papers": 5
+ },
+ {
+  "stream": "conf/hpsr",
+  "title": "International Conference on High Performance Switching and Routing (HPSR)",
+  "kind": "conference",
+  "top10": 0.1009,
+  "penalty": 0.515,
+  "sample": 228,
+  "papers": 72
+ },
+ {
+  "stream": "journals/fcsc",
+  "title": "Frontiers of Computer Science",
+  "kind": "journal",
+  "top10": 0.1025,
+  "penalty": 0.507,
+  "sample": 400,
+  "papers": 8
+ },
+ {
+  "stream": "conf/icufn",
+  "title": "International Conference on Ubiquitous and Future Networks (ICUFN)",
+  "kind": "conference",
+  "top10": 0.105,
+  "penalty": 0.495,
+  "sample": 400,
+  "papers": 80
+ },
+ {
+  "stream": "conf/smc",
+  "title": "IEEE International Conference on Systems, Man and Cybernetics (SMC)",
+  "kind": "conference",
+  "top10": 0.105,
+  "penalty": 0.495,
+  "sample": 400,
+  "papers": 62
+ },
+ {
+  "stream": "conf/iecon",
+  "title": "Annual Conference of the IEEE Industrial Electronics Society (IECON)",
+  "kind": "conference",
+  "top10": 0.105,
+  "penalty": 0.495,
+  "sample": 400,
+  "papers": 18
+ },
+ {
+  "stream": "conf/eusipco",
+  "title": "European Signal Processing Conference (EUSIPCO)",
+  "kind": "conference",
+  "top10": 0.105,
+  "penalty": 0.495,
+  "sample": 400,
+  "papers": 17
+ },
+ {
+  "stream": "conf/milcom",
+  "title": "IEEE Military Communications Conference (MILCOM)",
+  "kind": "conference",
+  "top10": 0.105,
+  "penalty": 0.495,
+  "sample": 400,
+  "papers": 17
+ },
+ {
+  "stream": "journals/algorithms",
+  "title": "Algorithms",
+  "kind": "journal",
+  "top10": 0.105,
+  "penalty": 0.495,
+  "sample": 400,
+  "papers": 7
+ },
+ {
+  "stream": "conf/cec",
+  "title": "IEEE Congress on Evolutionary Computation (CEC)",
+  "kind": "conference",
+  "top10": 0.105,
+  "penalty": 0.495,
+  "sample": 400,
+  "papers": 6
+ },
+ {
+  "stream": "journals/complexity",
+  "title": "Complexity",
+  "kind": "journal",
+  "top10": 0.105,
+  "penalty": 0.495,
+  "sample": 400,
+  "papers": 6
+ },
+ {
+  "stream": "conf/ieem",
+  "title": "IEEE International Conference on Industrial Engineering and Engineering Management (IEEM)",
+  "kind": "conference",
+  "top10": 0.105,
+  "penalty": 0.495,
+  "sample": 400,
+  "papers": 5
+ },
+ {
+  "stream": "conf/dyspan",
+  "title": "International Symposium on Dynamic Spectrum Access Networks (DySPAN)",
+  "kind": "conference",
+  "top10": 0.1057,
+  "penalty": 0.492,
+  "sample": 123,
+  "papers": 24
+ },
+ {
+  "stream": "conf/rfidta",
+  "title": "IEEE International Conference on RFID-Technologies and Applications (RFID-TA)",
+  "kind": "conference",
+  "top10": 0.1056,
+  "penalty": 0.492,
+  "sample": 322,
+  "papers": 8
+ },
+ {
+  "stream": "conf/csndsp",
+  "title": "International Symposium on Communication Systems, Networks and Digital Signal Processing (CSNDSP)",
+  "kind": "conference",
+  "top10": 0.1065,
+  "penalty": 0.488,
+  "sample": 338,
+  "papers": 25
+ },
+ {
+  "stream": "conf/apwcs2",
+  "title": "Asia Pacific Wireless Communications Symposium (APWCS)",
+  "kind": "conference",
+  "top10": 0.1068,
+  "penalty": 0.487,
+  "sample": 206,
+  "papers": 52
+ },
+ {
+  "stream": "conf/mobiquitous",
+  "title": "International Conference on Mobile and Ubiquitous Systems: Networking and Services (MobiQuitous)",
+  "kind": "conference",
+  "top10": 0.1073,
+  "penalty": 0.484,
+  "sample": 205,
+  "papers": 17
+ },
+ {
+  "stream": "conf/nfvsdn",
+  "title": "Conference on Network Function Virtualization and Software Defined Network (NFV-SDN)",
+  "kind": "conference",
+  "top10": 0.1073,
+  "penalty": 0.484,
+  "sample": 177,
+  "papers": 5
+ },
+ {
+  "stream": "journals/wpc",
+  "title": "Wireless Personal Communications",
+  "kind": "journal",
+  "top10": 0.1075,
+  "penalty": 0.483,
+  "sample": 400,
+  "papers": 87
+ },
+ {
+  "stream": "journals/jvcir",
+  "title": "Journal of Visual Communication and Image Representation",
+  "kind": "journal",
+  "top10": 0.1075,
+  "penalty": 0.483,
+  "sample": 400,
+  "papers": 10
+ },
+ {
+  "stream": "journals/jcss",
+  "title": "Journal of Computer and System Sciences (JCSS)",
+  "kind": "journal",
+  "top10": 0.1089,
+  "penalty": 0.476,
+  "sample": 303,
+  "papers": 6
+ },
+ {
+  "stream": "journals/tcasII",
+  "title": "IEEE Transactions on Circuits and Systems II: Express Briefs",
+  "kind": "journal",
+  "top10": 0.11,
+  "penalty": 0.471,
+  "sample": 400,
+  "papers": 9
+ },
+ {
+  "stream": "conf/iccd",
+  "title": "International Conference on Computer Design (ICCD)",
+  "kind": "conference",
+  "top10": 0.11,
+  "penalty": 0.471,
+  "sample": 400,
+  "papers": 7
+ },
+ {
+  "stream": "journals/jcin",
+  "title": "Journal of Communications and Information Networks",
+  "kind": "journal",
+  "top10": 0.1105,
+  "penalty": 0.469,
+  "sample": 172,
+  "papers": 13
+ },
+ {
+  "stream": "conf/doceis",
+  "title": "Doctoral Conference on Computing, Electrical and Industrial Systems (DoCEIS)",
+  "kind": "conference",
+  "top10": 0.1104,
+  "penalty": 0.469,
+  "sample": 163,
+  "papers": 0
+ },
+ {
+  "stream": "journals/ett",
+  "title": "Transactions on Emerging Telecommunications Technologies",
+  "kind": "journal",
+  "top10": 0.1125,
+  "penalty": 0.459,
+  "sample": 400,
+  "papers": 55
+ },
+ {
+  "stream": "conf/icit2",
+  "title": "International Conference on Industrial Technology (ICIT)",
+  "kind": "conference",
+  "top10": 0.1125,
+  "penalty": 0.459,
+  "sample": 400,
+  "papers": 8
+ },
+ {
+  "stream": "journals/mms",
+  "title": "Multimedia Systems",
+  "kind": "journal",
+  "top10": 0.1125,
+  "penalty": 0.459,
+  "sample": 400,
+  "papers": 7
+ },
+ {
+  "stream": "conf/iccel",
+  "title": "IEEE International Conference on Consumer Electronics (ICCE)",
+  "kind": "conference",
+  "top10": 0.1131,
+  "penalty": 0.456,
+  "sample": 398,
+  "papers": 98
+ },
+ {
+  "stream": "conf/micad",
+  "title": "Computer-Aided Diagnosis",
+  "kind": "conference",
+  "top10": 0.1134,
+  "penalty": 0.455,
+  "sample": 397,
+  "papers": 16
+ },
+ {
+  "stream": "conf/jcsse",
+  "title": "International Joint Conference on Computer Science and Software Engineering (JCSSE)",
+  "kind": "conference",
+  "top10": 0.1136,
+  "penalty": 0.454,
+  "sample": 308,
+  "papers": 5
+ },
+ {
+  "stream": "conf/bigdatasec",
+  "title": "IEEE International Conference on Big Data Security on Cloud (BigDataSecurity)",
+  "kind": "conference",
+  "top10": 0.1147,
+  "penalty": 0.449,
+  "sample": 218,
+  "papers": 4
+ },
+ {
+  "stream": "journals/ijdsn",
+  "title": "International Journal of Distributed Sensor Networks",
+  "kind": "journal",
+  "top10": 0.115,
+  "penalty": 0.447,
+  "sample": 400,
+  "papers": 26
+ },
+ {
+  "stream": "conf/tencon",
+  "title": "IEEE Region 10 Conference (TENCON)",
+  "kind": "conference",
+  "top10": 0.115,
+  "penalty": 0.447,
+  "sample": 400,
+  "papers": 8
+ },
+ {
+  "stream": "journals/tcbb",
+  "title": "IEEE Transactions on Computational Biology and Bioinformatics (TCBB)",
+  "kind": "journal",
+  "top10": 0.115,
+  "penalty": 0.447,
+  "sample": 400,
+  "papers": 6
+ },
+ {
+  "stream": "conf/wincom",
+  "title": "International Conference on Wireless Networks and Mobile Communications (WINCOM)",
+  "kind": "conference",
+  "top10": 0.1163,
+  "penalty": 0.441,
+  "sample": 258,
+  "papers": 8
+ },
+ {
+  "stream": "journals/wicomm",
+  "title": "Wireless Communications and Mobile Computing",
+  "kind": "journal",
+  "top10": 0.1175,
+  "penalty": 0.435,
+  "sample": 400,
+  "papers": 132
+ },
+ {
+  "stream": "conf/mwscas",
+  "title": "Midwest Symposium on Circuits and Systems (MWSCAS)",
+  "kind": "conference",
+  "top10": 0.1175,
+  "penalty": 0.435,
+  "sample": 400,
+  "papers": 8
+ },
+ {
+  "stream": "conf/iscc",
+  "title": "International Symposium on Computers and Communications (ISCC)",
+  "kind": "conference",
+  "top10": 0.1178,
+  "penalty": 0.434,
+  "sample": 399,
+  "papers": 34
+ },
+ {
+  "stream": "journals/monet",
+  "title": "Mobile Networks and Applications (MONET)",
+  "kind": "journal",
+  "top10": 0.12,
+  "penalty": 0.423,
+  "sample": 400,
+  "papers": 70
+ },
+ {
+  "stream": "conf/icuimc",
+  "title": "International Conference on Ubiquitous Information Management and Communication (IMCOM)",
+  "kind": "conference",
+  "top10": 0.1203,
+  "penalty": 0.422,
+  "sample": 399,
+  "papers": 56
+ },
+ {
+  "stream": "journals/mlc",
+  "title": "International Journal of Machine Learning and Cybernetics",
+  "kind": "journal",
+  "top10": 0.1225,
+  "penalty": 0.411,
+  "sample": 400,
+  "papers": 5
+ },
+ {
+  "stream": "conf/acmicn",
+  "title": "Information-Centric Networking (ICN)",
+  "kind": "conference",
+  "top10": 0.124,
+  "penalty": 0.404,
+  "sample": 121,
+  "papers": 19
+ },
+ {
+  "stream": "conf/icumt",
+  "title": "International Conference on Ultra Modern Telecommunications and Control Systems (ICUMT)",
+  "kind": "conference",
+  "top10": 0.1241,
+  "penalty": 0.403,
+  "sample": 266,
+  "papers": 12
+ },
+ {
+  "stream": "conf/kst",
+  "title": "International Conference on Knowledge and Smart Technology (KST)",
+  "kind": "conference",
+  "top10": 0.1244,
+  "penalty": 0.402,
+  "sample": 193,
+  "papers": 10
+ },
+ {
+  "stream": "journals/spic",
+  "title": "Signal Processing: Image Communication",
+  "kind": "journal",
+  "top10": 0.125,
+  "penalty": 0.399,
+  "sample": 400,
+  "papers": 7
+ },
+ {
+  "stream": "journals/ieeenl",
+  "title": "IEEE Networking Letters",
+  "kind": "journal",
+  "top10": 0.126,
+  "penalty": 0.394,
+  "sample": 254,
+  "papers": 42
+ },
+ {
+  "stream": "conf/icin",
+  "title": "Conference on Innovation in Clouds, Internet and Networks (ICIN)",
+  "kind": "conference",
+  "top10": 0.1269,
+  "penalty": 0.39,
+  "sample": 197,
+  "papers": 28
+ },
+ {
+  "stream": "journals/tjs",
+  "title": "The Journal of Supercomputing",
+  "kind": "journal",
+  "top10": 0.1275,
+  "penalty": 0.387,
+  "sample": 400,
+  "papers": 18
+ },
+ {
+  "stream": "conf/iscas",
+  "title": "IEEE International Symposium on Circuits and Systems (ISCAS)",
+  "kind": "conference",
+  "top10": 0.1294,
+  "penalty": 0.378,
+  "sample": 394,
+  "papers": 97
+ },
+ {
+  "stream": "conf/drcn",
+  "title": "International Conference on the Design of Reliable Communication Networks (DRCN)",
+  "kind": "conference",
+  "top10": 0.1298,
+  "penalty": 0.376,
+  "sample": 131,
+  "papers": 18
+ },
+ {
+  "stream": "conf/ijcnn",
+  "title": "IEEE International Joint Conference on Neural Network (IJCNN)",
+  "kind": "conference",
+  "top10": 0.13,
+  "penalty": 0.375,
+  "sample": 400,
+  "papers": 20
+ },
+ {
+  "stream": "journals/chinaf",
+  "title": "Science China Information Sciences",
+  "kind": "journal",
+  "top10": 0.13,
+  "penalty": 0.375,
+  "sample": 400,
+  "papers": 18
+ },
+ {
+  "stream": "conf/ciss",
+  "title": "Annual Conference on Information Sciences and Systems (CISS)",
+  "kind": "conference",
+  "top10": 0.1299,
+  "penalty": 0.375,
+  "sample": 385,
+  "papers": 15
+ },
+ {
+  "stream": "journals/tcad",
+  "title": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
+  "kind": "journal",
+  "top10": 0.13,
+  "penalty": 0.375,
+  "sample": 400,
+  "papers": 6
+ },
+ {
+  "stream": "conf/ismvl",
+  "title": "IEEE International Symposium on Multiple-Valued Logic (ISMVL)",
+  "kind": "conference",
+  "top10": 0.1309,
+  "penalty": 0.371,
+  "sample": 191,
+  "papers": 6
+ },
+ {
+  "stream": "journals/winet",
+  "title": "Wireless Networks",
+  "kind": "journal",
+  "top10": 0.1325,
+  "penalty": 0.363,
+  "sample": 400,
+  "papers": 203
+ },
+ {
+  "stream": "conf/acssc",
+  "title": "Asilomar Conference on Signals, Systems and Computers (ACSCC)",
+  "kind": "conference",
+  "top10": 0.1325,
+  "penalty": 0.363,
+  "sample": 400,
+  "papers": 27
+ },
+ {
+  "stream": "conf/icact",
+  "title": "International Conference on Advanced Communication Technology (ICACT)",
+  "kind": "conference",
+  "top10": 0.1325,
+  "penalty": 0.363,
+  "sample": 400,
+  "papers": 24
+ },
+ {
+  "stream": "journals/mta",
+  "title": "Multimedia Tools and Applications",
+  "kind": "journal",
+  "top10": 0.1325,
+  "penalty": 0.363,
+  "sample": 400,
+  "papers": 10
+ },
+ {
+  "stream": "conf/isit",
+  "title": "International Symposium on Information Theory (ISIT)",
+  "kind": "conference",
+  "top10": 0.1325,
+  "penalty": 0.363,
+  "sample": 400,
+  "papers": 8
+ },
+ {
+  "stream": "conf/icdar",
+  "title": "International Conference on Document Analysis and Recognition (ICDAR)",
+  "kind": "conference",
+  "top10": 0.135,
+  "penalty": 0.351,
+  "sample": 400,
+  "papers": 5
+ },
+ {
+  "stream": "journals/entropy",
+  "title": "Entropy",
+  "kind": "journal",
+  "top10": 0.135,
+  "penalty": 0.351,
+  "sample": 400,
+  "papers": 5
+ },
+ {
+  "stream": "journals/computer",
+  "title": "IEEE Computer",
+  "kind": "journal",
+  "top10": 0.1353,
+  "penalty": 0.35,
+  "sample": 399,
+  "papers": 6
+ },
+ {
+  "stream": "conf/sii",
+  "title": "IEEE/SICE International Symposium on System Integration (SII)",
+  "kind": "conference",
+  "top10": 0.1375,
+  "penalty": 0.339,
+  "sample": 400,
+  "papers": 10
+ },
+ {
+  "stream": "journals/lgrs",
+  "title": "IEEE Geoscience and Remote Sensing Letters",
+  "kind": "journal",
+  "top10": 0.1375,
+  "penalty": 0.339,
+  "sample": 400,
+  "papers": 7
+ },
+ {
+  "stream": "conf/uemcom",
+  "title": "Ubiquitous Computing, Electronics & Mobile Communication Conference (UEMCON)",
+  "kind": "conference",
+  "top10": 0.1375,
+  "penalty": 0.339,
+  "sample": 400,
+  "papers": 6
+ },
+ {
+  "stream": "journals/ieeemm",
+  "title": "IEEE MultiMedia",
+  "kind": "journal",
+  "top10": 0.1388,
+  "penalty": 0.333,
+  "sample": 209,
+  "papers": 5
+ },
+ {
+  "stream": "conf/igarss",
+  "title": "IEEE International Geoscience and Remote Sensing Symposium (IGARSS)",
+  "kind": "conference",
+  "top10": 0.14,
+  "penalty": 0.327,
+  "sample": 400,
+  "papers": 17
+ },
+ {
+  "stream": "journals/jfi",
+  "title": "Journal of the Franklin Institute",
+  "kind": "journal",
+  "top10": 0.14,
+  "penalty": 0.327,
+  "sample": 400,
+  "papers": 15
+ },
+ {
+  "stream": "journals/sigpro",
+  "title": "Signal Processing",
+  "kind": "journal",
+  "top10": 0.14,
+  "penalty": 0.327,
+  "sample": 400,
+  "papers": 13
+ },
+ {
+  "stream": "conf/ccece",
+  "title": "Canadian Conference on Electrical and Computer Engineering (CCECE)",
+  "kind": "conference",
+  "top10": 0.14,
+  "penalty": 0.327,
+  "sample": 400,
+  "papers": 6
+ },
+ {
+  "stream": "conf/compsac",
+  "title": "Annual International Computer Software and Applications Conference (COMPSAC)",
+  "kind": "conference",
+  "top10": 0.1404,
+  "penalty": 0.325,
+  "sample": 399,
+  "papers": 85
+ },
+ {
+  "stream": "conf/miip",
+  "title": "Image Processing",
+  "kind": "conference",
+  "top10": 0.1403,
+  "penalty": 0.325,
+  "sample": 392,
+  "papers": 9
+ },
+ {
+  "stream": "conf/ucc",
+  "title": "International Conference on Utility and Cloud Computing (UCC)",
+  "kind": "conference",
+  "top10": 0.141,
+  "penalty": 0.322,
+  "sample": 234,
+  "papers": 3
+ },
+ {
+  "stream": "conf/cluster",
+  "title": "IEEE International Conference on Cluster Computing (CLUSTER)",
+  "kind": "conference",
+  "top10": 0.1416,
+  "penalty": 0.319,
+  "sample": 332,
+  "papers": 10
+ },
+ {
+  "stream": "conf/camad",
+  "title": "IEEE International Workshop on Computer Aided Modeling and Design of Communication Links and Networks (CAMAD)",
+  "kind": "conference",
+  "top10": 0.1423,
+  "penalty": 0.316,
+  "sample": 239,
+  "papers": 0
+ },
+ {
+  "stream": "conf/iccnc",
+  "title": "International Conference on Computing, Networking and Communications (ICNC)",
+  "kind": "conference",
+  "top10": 0.1425,
+  "penalty": 0.315,
+  "sample": 400,
+  "papers": 122
+ },
+ {
+  "stream": "journals/scn",
+  "title": "Security and Communication Networks",
+  "kind": "journal",
+  "top10": 0.1425,
+  "penalty": 0.315,
+  "sample": 400,
+  "papers": 25
+ },
+ {
+  "stream": "journals/ngc",
+  "title": "New Generation Computing",
+  "kind": "journal",
+  "top10": 0.1429,
+  "penalty": 0.313,
+  "sample": 182,
+  "papers": 8
+ },
+ {
+  "stream": "conf/smartnets",
+  "title": "International Conference on Smart Communications and Networking (SmartNets)",
+  "kind": "conference",
+  "top10": 0.1435,
+  "penalty": 0.31,
+  "sample": 223,
+  "papers": 7
+ },
+ {
+  "stream": "conf/isvlsi",
+  "title": "IEEE Computer Society Annual Symposium on VLSI (ISVLSI)",
+  "kind": "conference",
+  "top10": 0.1436,
+  "penalty": 0.31,
+  "sample": 397,
+  "papers": 5
+ },
+ {
+  "stream": "conf/mir",
+  "title": "International Conference on Multimedia Retrieval (ICMR)",
+  "kind": "conference",
+  "top10": 0.1439,
+  "penalty": 0.308,
+  "sample": 396,
+  "papers": 6
+ },
+ {
+  "stream": "conf/iotais",
+  "title": "International Conference on Internet of Things and Intelligence System (IOTAIS)",
+  "kind": "conference",
+  "top10": 0.1452,
+  "penalty": 0.302,
+  "sample": 241,
+  "papers": 12
+ },
+ {
+  "stream": "conf/sac",
+  "title": "ACM Symposium on Applied Computing (SAC)",
+  "kind": "conference",
+  "top10": 0.1476,
+  "penalty": 0.29,
+  "sample": 393,
+  "papers": 9
+ },
+ {
+  "stream": "conf/allerton",
+  "title": "Allerton Conference on Communication, Control, and Computing (Allerton)",
+  "kind": "conference",
+  "top10": 0.1496,
+  "penalty": 0.281,
+  "sample": 341,
+  "papers": 5
+ },
+ {
+  "stream": "journals/spl",
+  "title": "IEEE Signal Processing Letters",
+  "kind": "journal",
+  "top10": 0.155,
+  "penalty": 0.255,
+  "sample": 400,
+  "papers": 20
+ },
+ {
+  "stream": "conf/rws",
+  "title": "IEEE Radio and Wireless Symposium (RWS)",
+  "kind": "conference",
+  "top10": 0.1554,
+  "penalty": 0.253,
+  "sample": 341,
+  "papers": 33
+ },
+ {
+  "stream": "conf/metacom",
+  "title": "IEEE International Conference on Metaverse Computing, Networking and Applications (MetaCom)",
+  "kind": "conference",
+  "top10": 0.1556,
+  "penalty": 0.252,
+  "sample": 135,
+  "papers": 25
+ },
+ {
+  "stream": "journals/icl",
+  "title": "IEEE Communications Letters",
+  "kind": "journal",
+  "top10": 0.1579,
+  "penalty": 0.241,
+  "sample": 399,
+  "papers": 201
+ },
+ {
+  "stream": "conf/bigdataconf",
+  "title": "IEEE International Conference on Big Data (BigData)",
+  "kind": "conference",
+  "top10": 0.1583,
+  "penalty": 0.239,
+  "sample": 398,
+  "papers": 25
+ },
+ {
+  "stream": "conf/iccsa",
+  "title": "International Conference on Computational Science and Its Applications (ICCSA)",
+  "kind": "conference",
+  "top10": 0.1604,
+  "penalty": 0.229,
+  "sample": 399,
+  "papers": 9
+ },
+ {
+  "stream": "conf/asap",
+  "title": "IEEE International Conference on Application-Specific Systems, Architectures, and Processors (ASAP)",
+  "kind": "conference",
+  "top10": 0.1639,
+  "penalty": 0.212,
+  "sample": 183,
+  "papers": 5
+ },
+ {
+  "stream": "journals/sensors",
+  "title": "Sensors",
+  "kind": "journal",
+  "top10": 0.165,
+  "penalty": 0.207,
+  "sample": 400,
+  "papers": 168
+ },
+ {
+  "stream": "conf/bigdatase",
+  "title": "International Conference on Big Data Science and Engineering (BigDataSE)",
+  "kind": "conference",
+  "top10": 0.1667,
+  "penalty": 0.199,
+  "sample": 156,
+  "papers": 11
+ },
+ {
+  "stream": "conf/meditcom",
+  "title": "International Mediterranean Conference on Communications and Networking (MeditCom)",
+  "kind": "conference",
+  "top10": 0.1681,
+  "penalty": 0.192,
+  "sample": 226,
+  "papers": 14
+ },
+ {
+  "stream": "conf/globalsip",
+  "title": "IEEE Global Conference on Signal and Information Processing (GlobalSIP)",
+  "kind": "conference",
+  "top10": 0.1699,
+  "penalty": 0.183,
+  "sample": 206,
+  "papers": 17
+ },
+ {
+  "stream": "journals/jcn",
+  "title": "Journal of Communications and Networks",
+  "kind": "journal",
+  "top10": 0.1713,
+  "penalty": 0.176,
+  "sample": 251,
+  "papers": 38
+ },
+ {
+  "stream": "conf/comsnets",
+  "title": "International Conference on Communication Systems and Networks (COMSNETS)",
+  "kind": "conference",
+  "top10": 0.1725,
+  "penalty": 0.171,
+  "sample": 400,
+  "papers": 7
+ },
+ {
+  "stream": "conf/ieeesensors",
+  "title": "IEEE SENSORS",
+  "kind": "conference",
+  "top10": 0.1725,
+  "penalty": 0.171,
+  "sample": 400,
+  "papers": 6
+ },
+ {
+  "stream": "journals/micro",
+  "title": "IEEE Micro",
+  "kind": "journal",
+  "top10": 0.175,
+  "penalty": 0.159,
+  "sample": 400,
+  "papers": 6
+ },
+ {
+  "stream": "journals/iotm",
+  "title": "IEEE Internet of Things Magazine",
+  "kind": "journal",
+  "top10": 0.1766,
+  "penalty": 0.151,
+  "sample": 385,
+  "papers": 58
+ },
+ {
+  "stream": "journals/tcasI",
+  "title": "IEEE Transactions on Circuits and Systems I: Regular Papers",
+  "kind": "journal",
+  "top10": 0.1775,
+  "penalty": 0.147,
+  "sample": 400,
+  "papers": 29
+ },
+ {
+  "stream": "journals/apin",
+  "title": "Applied Intelligence",
+  "kind": "journal",
+  "top10": 0.1775,
+  "penalty": 0.147,
+  "sample": 400,
+  "papers": 7
+ },
+ {
+  "stream": "journals/mis",
+  "title": "Mobile Information Systems",
+  "kind": "journal",
+  "top10": 0.18,
+  "penalty": 0.135,
+  "sample": 400,
+  "papers": 13
+ },
+ {
+  "stream": "conf/healthcom",
+  "title": "International Conference on e-Health Networking, Applications and Services (Healthcom)",
+  "kind": "conference",
+  "top10": 0.1814,
+  "penalty": 0.128,
+  "sample": 237,
+  "papers": 18
+ },
+ {
+  "stream": "conf/icoin",
+  "title": "International Conference on Information Networking (ICOIN)",
+  "kind": "conference",
+  "top10": 0.185,
+  "penalty": 0.111,
+  "sample": 400,
+  "papers": 160
+ },
+ {
+  "stream": "journals/ppna",
+  "title": "Peer-to-Peer Networking and Applications",
+  "kind": "journal",
+  "top10": 0.185,
+  "penalty": 0.111,
+  "sample": 400,
+  "papers": 43
+ },
+ {
+  "stream": "journals/cem",
+  "title": "IEEE Consumer Electronics Magazine",
+  "kind": "journal",
+  "top10": 0.185,
+  "penalty": 0.111,
+  "sample": 400,
+  "papers": 18
+ },
+ {
+  "stream": "conf/icdm",
+  "title": "IEEE International Conference on Data Mining (ICDM)",
+  "kind": "conference",
+  "top10": 0.1875,
+  "penalty": 0.099,
+  "sample": 400,
+  "papers": 12
+ },
+ {
+  "stream": "conf/asunam",
+  "title": "International Conference on Advances in Social Networks Analysis and Mining (ASONAM)",
+  "kind": "conference",
+  "top10": 0.1889,
+  "penalty": 0.092,
+  "sample": 397,
+  "papers": 6
+ },
+ {
+  "stream": "conf/fpl",
+  "title": "International Conference on Field-Programmable Logic and Applications (FPL)",
+  "kind": "conference",
+  "top10": 0.1894,
+  "penalty": 0.089,
+  "sample": 359,
+  "papers": 11
+ },
+ {
+  "stream": "conf/cscn",
+  "title": "IEEE Conference on Standards for Communications and Networking (CSCN)",
+  "kind": "conference",
+  "top10": 0.191,
+  "penalty": 0.082,
+  "sample": 199,
+  "papers": 37
+ },
+ {
+  "stream": "conf/ismict",
+  "title": "International Symposium on Medical Information and Communication Technology (ISMICT)",
+  "kind": "conference",
+  "top10": 0.195,
+  "penalty": 0.062,
+  "sample": 159,
+  "papers": 9
+ },
+ {
+  "stream": "conf/isbi",
+  "title": "IEEE International Symposium on Biomedical Imaging (ISBI)",
+  "kind": "conference",
+  "top10": 0.1975,
+  "penalty": 0.05,
+  "sample": 400,
+  "papers": 13
+ },
+ {
+  "stream": "conf/5gwf",
+  "title": "5G World Forum (5GWF)",
+  "kind": "conference",
+  "top10": 0.1975,
+  "penalty": 0.05,
+  "sample": 400,
+  "papers": 9
+ },
+ {
+  "stream": "conf/wf-iot",
+  "title": "World Forum on Internet of Things (WF-IoT)",
+  "kind": "conference",
+  "top10": 0.198,
+  "penalty": 0.048,
+  "sample": 399,
+  "papers": 39
+ },
+ {
+  "stream": "conf/ntms",
+  "title": "International Conference on New Technologies, Mobility and Security (NTMS)",
+  "kind": "conference",
+  "top10": 0.2019,
+  "penalty": 0.029,
+  "sample": 104,
+  "papers": 6
+ },
+ {
+  "stream": "conf/ecoc",
+  "title": "European Conference on Optical Communication (ECOC)",
+  "kind": "conference",
+  "top10": 0.2025,
+  "penalty": 0.026,
+  "sample": 400,
+  "papers": 148
+ },
+ {
+  "stream": "conf/icaiic",
+  "title": "International Conference on Artificial Intelligence in Information and Communication (ICAIIC)",
+  "kind": "conference",
+  "top10": 0.2025,
+  "penalty": 0.026,
+  "sample": 400,
+  "papers": 69
+ },
+ {
+  "stream": "journals/access",
+  "title": "IEEE Access",
+  "kind": "journal",
+  "top10": 0.205,
+  "penalty": 0.014,
+  "sample": 400,
+  "papers": 912
+ },
+ {
+  "stream": "journals/tbe",
+  "title": "IEEE Transactions on Biomedical Engineering",
+  "kind": "journal",
+  "top10": 0.205,
+  "penalty": 0.014,
+  "sample": 400,
+  "papers": 10
+ }
+]

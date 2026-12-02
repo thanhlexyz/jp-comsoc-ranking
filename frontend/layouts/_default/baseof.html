@@ -13,7 +13,7 @@
 	<link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}">
 	{{- end }}
 </head>
-<body>
+<body data-pop="{{ (resources.FromString "pop.json" (jsonify hugo.Data.pop)).RelPermalink }}">
 <nav>
 	{{- $page := . }}<span class="lang" aria-label="{{ T "lang_switch" }}">
 	{{- range site.Home.AllTranslations }}{{ $lang := .Language.Lang }}{{ $target := . }}{{ range $page.AllTranslations }}{{ if eq .Language.Lang $lang }}{{ $target = . }}{{ end }}{{ end }}

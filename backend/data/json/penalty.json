@@ -1,0 +1,2898 @@
+{
+ "years": [
+  2019,
+  2023
+ ],
+ "base": 0.1,
+ "min_works": 100,
+ "covered": 15941,
+ "uncounted": 17710,
+ "venues": {
+  "journals/ieicetb": {
+   "n": 400,
+   "top10": 0.0075,
+   "penalty": 0.925,
+   "records": 1338
+  },
+  "journals/access": {
+   "n": 400,
+   "top10": 0.205,
+   "penalty": 0.0,
+   "records": 893
+  },
+  "journals/network": {
+   "n": 400,
+   "top10": 0.4,
+   "penalty": 0.0,
+   "records": 493
+  },
+  "journals/cm": {
+   "n": 400,
+   "top10": 0.325,
+   "penalty": 0.0,
+   "records": 467
+  },
+  "journals/wc": {
+   "n": 400,
+   "top10": 0.5175,
+   "penalty": 0.0,
+   "records": 406
+  },
+  "conf/ofc": {
+   "n": 400,
+   "top10": 0.2375,
+   "penalty": 0.0,
+   "records": 349
+  },
+  "journals/ieiceta": {
+   "n": 400,
+   "top10": 0.01,
+   "penalty": 0.9,
+   "records": 282
+  },
+  "conf/wpmc": {
+   "n": 386,
+   "top10": 0.0829,
+   "penalty": 0.171,
+   "records": 270
+  },
+  "journals/wcl": {
+   "n": 400,
+   "top10": 0.2125,
+   "penalty": 0.0,
+   "records": 235
+  },
+  "journals/comsur": {
+   "n": 400,
+   "top10": 0.89,
+   "penalty": 0.0,
+   "records": 204
+  },
+  "journals/icl": {
+   "n": 399,
+   "top10": 0.1579,
+   "penalty": 0.0,
+   "records": 197
+  },
+  "journals/ieicetd": {
+   "n": 400,
+   "top10": 0.0225,
+   "penalty": 0.775,
+   "records": 194
+  },
+  "journals/tits": {
+   "n": 400,
+   "top10": 0.4275,
+   "penalty": 0.0,
+   "records": 180
+  },
+  "journals/cn": {
+   "n": 400,
+   "top10": 0.215,
+   "penalty": 0.0,
+   "records": 179
+  },
+  "conf/apcc": {
+   "n": 389,
+   "top10": 0.0797,
+   "penalty": 0.203,
+   "records": 163
+  },
+  "conf/icoin": {
+   "n": 400,
+   "top10": 0.185,
+   "penalty": 0.0,
+   "records": 160
+  },
+  "conf/ecoc": {
+   "n": 400,
+   "top10": 0.2025,
+   "penalty": 0.0,
+   "records": 150
+  },
+  "journals/sensors": {
+   "n": 400,
+   "top10": 0.165,
+   "penalty": 0.0,
+   "records": 149
+  },
+  "conf/ic-nc": {
+   "n": 199,
+   "top10": 0.0251,
+   "penalty": 0.749,
+   "records": 144
+  },
+  "journals/tpds": {
+   "n": 400,
+   "top10": 0.335,
+   "penalty": 0.0,
+   "records": 137
+  },
+  "journals/tii": {
+   "n": 400,
+   "top10": 0.51,
+   "penalty": 0.0,
+   "records": 134
+  },
+  "conf/gcce": {
+   "n": 400,
+   "top10": 0.0225,
+   "penalty": 0.775,
+   "records": 128
+  },
+  "journals/wicomm": {
+   "n": 400,
+   "top10": 0.1175,
+   "penalty": 0.0,
+   "records": 123
+  },
+  "conf/iccnc": {
+   "n": 400,
+   "top10": 0.1425,
+   "penalty": 0.0,
+   "records": 122
+  },
+  "conf/wcsp": {
+   "n": 400,
+   "top10": 0.0925,
+   "penalty": 0.075,
+   "records": 111
+  },
+  "conf/compsac": {
+   "n": 399,
+   "top10": 0.1404,
+   "penalty": 0.0,
+   "records": 104
+  },
+  "journals/comcom": {
+   "n": 400,
+   "top10": 0.275,
+   "penalty": 0.0,
+   "records": 103
+  },
+  "conf/iccchina": {
+   "n": 400,
+   "top10": 0.09,
+   "penalty": 0.1,
+   "records": 101
+  },
+  "conf/iccel": {
+   "n": 398,
+   "top10": 0.1131,
+   "penalty": 0.0,
+   "records": 100
+  },
+  "conf/ps": {
+   "n": 385,
+   "top10": 0.0468,
+   "penalty": 0.532,
+   "records": 98
+  },
+  "journals/ejwcn": {
+   "n": 400,
+   "top10": 0.0975,
+   "penalty": 0.025,
+   "records": 98
+  },
+  "conf/iscas": {
+   "n": 394,
+   "top10": 0.1294,
+   "penalty": 0.0,
+   "records": 97
+  },
+  "conf/saint": {
+   "n": 0,
+   "top10": null,
+   "penalty": 0.0,
+   "records": 92
+  },
+  "journals/jip": {
+   "n": 400,
+   "top10": 0.0225,
+   "penalty": 0.775,
+   "records": 92
+  },
+  "journals/ieicetc": {
+   "n": 400,
+   "top10": 0.0025,
+   "penalty": 0.975,
+   "records": 91
+  },
+  "journals/tifs": {
+   "n": 400,
+   "top10": 0.4475,
+   "penalty": 0.0,
+   "records": 91
+  },
+  "conf/iswcs": {
+   "n": 311,
+   "top10": 0.2251,
+   "penalty": 0.0,
+   "records": 87
+  },
+  "journals/tc": {
+   "n": 399,
+   "top10": 0.2231,
+   "penalty": 0.0,
+   "records": 82
+  },
+  "journals/wpc": {
+   "n": 400,
+   "top10": 0.1075,
+   "penalty": 0.0,
+   "records": 82
+  },
+  "conf/icassp": {
+   "n": 400,
+   "top10": 0.2375,
+   "penalty": 0.0,
+   "records": 79
+  },
+  "conf/hpsr": {
+   "n": 228,
+   "top10": 0.1009,
+   "penalty": 0.0,
+   "records": 75
+  },
+  "conf/apnoms": {
+   "n": 386,
+   "top10": 0.0751,
+   "penalty": 0.249,
+   "records": 74
+  },
+  "conf/apsipa": {
+   "n": 400,
+   "top10": 0.0425,
+   "penalty": 0.575,
+   "records": 74
+  },
+  "conf/ispacs": {
+   "n": 400,
+   "top10": 0.03,
+   "penalty": 0.7,
+   "records": 74
+  },
+  "journals/ieiceee": {
+   "n": 400,
+   "top10": 0.0025,
+   "penalty": 0.975,
+   "records": 74
+  },
+  "conf/icce-tw": {
+   "n": 400,
+   "top10": 0.015,
+   "penalty": 0.85,
+   "records": 73
+  },
+  "journals/tetc": {
+   "n": 398,
+   "top10": 0.304,
+   "penalty": 0.0,
+   "records": 73
+  },
+  "conf/icufn": {
+   "n": 400,
+   "top10": 0.105,
+   "penalty": 0.0,
+   "records": 71
+  },
+  "conf/icaiic": {
+   "n": 400,
+   "top10": 0.2025,
+   "penalty": 0.0,
+   "records": 69
+  },
+  "conf/ictc": {
+   "n": 400,
+   "top10": 0.065,
+   "penalty": 0.35,
+   "records": 69
+  },
+  "journals/monet": {
+   "n": 400,
+   "top10": 0.12,
+   "penalty": 0.0,
+   "records": 69
+  },
+  "journals/tce": {
+   "n": 294,
+   "top10": 0.3435,
+   "penalty": 0.0,
+   "records": 67
+  },
+  "journals/fgcs": {
+   "n": 400,
+   "top10": 0.38,
+   "penalty": 0.0,
+   "records": 66
+  },
+  "conf/smc": {
+   "n": 400,
+   "top10": 0.105,
+   "penalty": 0.0,
+   "records": 63
+  },
+  "journals/tdsc": {
+   "n": 400,
+   "top10": 0.335,
+   "penalty": 0.0,
+   "records": 58
+  },
+  "journals/iet-com": {
+   "n": 400,
+   "top10": 0.035,
+   "penalty": 0.65,
+   "records": 57
+  },
+  "journals/iotm": {
+   "n": 385,
+   "top10": 0.1766,
+   "penalty": 0.0,
+   "records": 57
+  },
+  "conf/icuimc": {
+   "n": 399,
+   "top10": 0.1203,
+   "penalty": 0.0,
+   "records": 56
+  },
+  "journals/ett": {
+   "n": 400,
+   "top10": 0.1125,
+   "penalty": 0.0,
+   "records": 55
+  },
+  "journals/vtm": {
+   "n": 289,
+   "top10": 0.3218,
+   "penalty": 0.0,
+   "records": 55
+  },
+  "conf/apwcs2": {
+   "n": 206,
+   "top10": 0.1068,
+   "penalty": 0.0,
+   "records": 52
+  },
+  "conf/icton": {
+   "n": 387,
+   "top10": 0.0646,
+   "penalty": 0.354,
+   "records": 52
+  },
+  "conf/msn": {
+   "n": 398,
+   "top10": 0.0302,
+   "penalty": 0.698,
+   "records": 50
+  },
+  "journals/adhoc": {
+   "n": 400,
+   "top10": 0.2575,
+   "penalty": 0.0,
+   "records": 50
+  },
+  "journals/ijcomsys": {
+   "n": 400,
+   "top10": 0.06,
+   "penalty": 0.4,
+   "records": 49
+  },
+  "journals/tsg": {
+   "n": 400,
+   "top10": 0.4775,
+   "penalty": 0.0,
+   "records": 48
+  },
+  "conf/icspcs": {
+   "n": 237,
+   "top10": 0.0675,
+   "penalty": 0.325,
+   "records": 45
+  },
+  "conf/incos": {
+   "n": 291,
+   "top10": 0.0653,
+   "penalty": 0.347,
+   "records": 44
+  },
+  "journals/imt": {
+   "n": 0,
+   "top10": null,
+   "penalty": 0.0,
+   "records": 44
+  },
+  "conf/icmu": {
+   "n": 123,
+   "top10": 0.0488,
+   "penalty": 0.512,
+   "records": 43
+  },
+  "journals/dcan": {
+   "n": 400,
+   "top10": 0.2925,
+   "penalty": 0.0,
+   "records": 43
+  },
+  "journals/tmm": {
+   "n": 400,
+   "top10": 0.345,
+   "penalty": 0.0,
+   "records": 43
+  },
+  "conf/crowncom": {
+   "n": 92,
+   "top10": 0.0761,
+   "penalty": 0.0,
+   "records": 42
+  },
+  "conf/smartgridcomm": {
+   "n": 399,
+   "top10": 0.2832,
+   "penalty": 0.0,
+   "records": 42
+  },
+  "journals/tcss": {
+   "n": 400,
+   "top10": 0.3725,
+   "penalty": 0.0,
+   "records": 42
+  },
+  "conf/cloudnet": {
+   "n": 207,
+   "top10": 0.0918,
+   "penalty": 0.082,
+   "records": 41
+  },
+  "journals/ieeenl": {
+   "n": 254,
+   "top10": 0.126,
+   "penalty": 0.0,
+   "records": 41
+  },
+  "journals/ppna": {
+   "n": 400,
+   "top10": 0.185,
+   "penalty": 0.0,
+   "records": 41
+  },
+  "journals/winet": {
+   "n": 400,
+   "top10": 0.1325,
+   "penalty": 0.0,
+   "records": 40
+  },
+  "conf/wf-iot": {
+   "n": 399,
+   "top10": 0.198,
+   "penalty": 0.0,
+   "records": 39
+  },
+  "conf/aintec": {
+   "n": 44,
+   "top10": 0.1136,
+   "penalty": 0.0,
+   "records": 38
+  },
+  "conf/icip": {
+   "n": 400,
+   "top10": 0.0625,
+   "penalty": 0.375,
+   "records": 38
+  },
+  "journals/jcn": {
+   "n": 251,
+   "top10": 0.1713,
+   "penalty": 0.0,
+   "records": 38
+  },
+  "journals/phycomm": {
+   "n": 400,
+   "top10": 0.06,
+   "penalty": 0.4,
+   "records": 38
+  },
+  "journals/pieee": {
+   "n": 400,
+   "top10": 0.6375,
+   "penalty": 0.0,
+   "records": 38
+  },
+  "journals/telsys": {
+   "n": 400,
+   "top10": 0.06,
+   "penalty": 0.4,
+   "records": 38
+  },
+  "conf/cscn": {
+   "n": 199,
+   "top10": 0.191,
+   "penalty": 0.0,
+   "records": 37
+  },
+  "conf/vnc": {
+   "n": 196,
+   "top10": 0.2755,
+   "penalty": 0.0,
+   "records": 37
+  },
+  "conf/nbis": {
+   "n": 372,
+   "top10": 0.0323,
+   "penalty": 0.677,
+   "records": 36
+  },
+  "conf/iccoms": {
+   "n": 0,
+   "top10": null,
+   "penalty": 0.0,
+   "records": 35
+  },
+  "conf/iscc": {
+   "n": 399,
+   "top10": 0.1178,
+   "penalty": 0.0,
+   "records": 34
+  },
+  "conf/itsc": {
+   "n": 400,
+   "top10": 0.21,
+   "penalty": 0.0,
+   "records": 34
+  },
+  "conf/hci": {
+   "n": 400,
+   "top10": 0.0975,
+   "penalty": 0.025,
+   "records": 33
+  },
+  "conf/lanman": {
+   "n": 92,
+   "top10": 0.0761,
+   "penalty": 0.0,
+   "records": 33
+  },
+  "conf/rws": {
+   "n": 341,
+   "top10": 0.1554,
+   "penalty": 0.0,
+   "records": 33
+  },
+  "journals/titb": {
+   "n": 400,
+   "top10": 0.375,
+   "penalty": 0.0,
+   "records": 32
+  },
+  "conf/apccas": {
+   "n": 398,
+   "top10": 0.0402,
+   "penalty": 0.598,
+   "records": 31
+  },
+  "conf/ondm": {
+   "n": 183,
+   "top10": 0.2295,
+   "penalty": 0.0,
+   "records": 31
+  },
+  "journals/csm": {
+   "n": 283,
+   "top10": 0.2191,
+   "penalty": 0.0,
+   "records": 31
+  },
+  "journals/fi": {
+   "n": 400,
+   "top10": 0.2725,
+   "penalty": 0.0,
+   "records": 31
+  },
+  "journals/jstsp": {
+   "n": 400,
+   "top10": 0.39,
+   "penalty": 0.0,
+   "records": 31
+  },
+  "conf/icmcs": {
+   "n": 400,
+   "top10": 0.0975,
+   "penalty": 0.025,
+   "records": 30
+  },
+  "conf/kaleidoscope": {
+   "n": 61,
+   "top10": 0.1639,
+   "penalty": 0.0,
+   "records": 30
+  },
+  "conf/spawc": {
+   "n": 400,
+   "top10": 0.2575,
+   "penalty": 0.0,
+   "records": 30
+  },
+  "conf/broadnets": {
+   "n": 96,
+   "top10": 0.0729,
+   "penalty": 0.0,
+   "records": 29
+  },
+  "conf/ivs": {
+   "n": 398,
+   "top10": 0.3492,
+   "penalty": 0.0,
+   "records": 29
+  },
+  "journals/pe": {
+   "n": 171,
+   "top10": 0.0526,
+   "penalty": 0.474,
+   "records": 29
+  },
+  "conf/3pgcic": {
+   "n": 248,
+   "top10": 0.0524,
+   "penalty": 0.476,
+   "records": 28
+  },
+  "conf/eucnc": {
+   "n": 399,
+   "top10": 0.3158,
+   "penalty": 0.0,
+   "records": 28
+  },
+  "conf/icin": {
+   "n": 197,
+   "top10": 0.1269,
+   "penalty": 0.0,
+   "records": 28
+  },
+  "conf/isads": {
+   "n": 53,
+   "top10": 0.0377,
+   "penalty": 0.0,
+   "records": 28
+  },
+  "journals/questa": {
+   "n": 305,
+   "top10": 0.0328,
+   "penalty": 0.672,
+   "records": 28
+  },
+  "journals/tcasI": {
+   "n": 400,
+   "top10": 0.1775,
+   "penalty": 0.0,
+   "records": 28
+  },
+  "conf/acssc": {
+   "n": 400,
+   "top10": 0.1325,
+   "penalty": 0.0,
+   "records": 27
+  },
+  "conf/bigdataconf": {
+   "n": 398,
+   "top10": 0.1583,
+   "penalty": 0.0,
+   "records": 27
+  },
+  "conf/mcsoc": {
+   "n": 258,
+   "top10": 0.0388,
+   "penalty": 0.612,
+   "records": 27
+  },
+  "journals/ijnm": {
+   "n": 171,
+   "top10": 0.0819,
+   "penalty": 0.181,
+   "records": 27
+  },
+  "journals/osn": {
+   "n": 164,
+   "top10": 0.0244,
+   "penalty": 0.756,
+   "records": 27
+  },
+  "journals/scjapan": {
+   "n": 0,
+   "top10": null,
+   "penalty": 0.0,
+   "records": 27
+  },
+  "conf/vcip": {
+   "n": 398,
+   "top10": 0.0226,
+   "penalty": 0.774,
+   "records": 26
+  },
+  "journals/csur": {
+   "n": 400,
+   "top10": 0.8125,
+   "penalty": 0.0,
+   "records": 26
+  },
+  "journals/jcm": {
+   "n": 398,
+   "top10": 0.0226,
+   "penalty": 0.774,
+   "records": 26
+  },
+  "conf/csndsp": {
+   "n": 338,
+   "top10": 0.1065,
+   "penalty": 0.0,
+   "records": 25
+  },
+  "conf/embc": {
+   "n": 400,
+   "top10": 0.27,
+   "penalty": 0.0,
+   "records": 25
+  },
+  "conf/metacom": {
+   "n": 135,
+   "top10": 0.1556,
+   "penalty": 0.0,
+   "records": 25
+  },
+  "journals/ijdsn": {
+   "n": 400,
+   "top10": 0.115,
+   "penalty": 0.0,
+   "records": 25
+  },
+  "journals/isci": {
+   "n": 400,
+   "top10": 0.385,
+   "penalty": 0.0,
+   "records": 25
+  },
+  "journals/tbd": {
+   "n": 400,
+   "top10": 0.2925,
+   "penalty": 0.0,
+   "records": 25
+  },
+  "conf/candar": {
+   "n": 96,
+   "top10": 0.0208,
+   "penalty": 0.0,
+   "records": 24
+  },
+  "conf/dyspan": {
+   "n": 123,
+   "top10": 0.1057,
+   "penalty": 0.0,
+   "records": 24
+  },
+  "conf/icact": {
+   "n": 400,
+   "top10": 0.1325,
+   "penalty": 0.0,
+   "records": 24
+  },
+  "journals/ejasp": {
+   "n": 400,
+   "top10": 0.0775,
+   "penalty": 0.225,
+   "records": 24
+  },
+  "journals/taes": {
+   "n": 399,
+   "top10": 0.2581,
+   "penalty": 0.0,
+   "records": 24
+  },
+  "conf/bwcca": {
+   "n": 272,
+   "top10": 0.0404,
+   "penalty": 0.596,
+   "records": 23
+  },
+  "conf/cisis": {
+   "n": 400,
+   "top10": 0.0975,
+   "penalty": 0.025,
+   "records": 23
+  },
+  "conf/ict-dm": {
+   "n": 73,
+   "top10": 0.1781,
+   "penalty": 0.0,
+   "records": 23
+  },
+  "conf/iscit": {
+   "n": 302,
+   "top10": 0.053,
+   "penalty": 0.47,
+   "records": 23
+  },
+  "conf/mobiquitous": {
+   "n": 205,
+   "top10": 0.1073,
+   "penalty": 0.0,
+   "records": 23
+  },
+  "journals/scn": {
+   "n": 400,
+   "top10": 0.1425,
+   "penalty": 0.0,
+   "records": 23
+  },
+  "journals/tnn": {
+   "n": 400,
+   "top10": 0.44,
+   "penalty": 0.0,
+   "records": 23
+  },
+  "journals/tsp": {
+   "n": 400,
+   "top10": 0.29,
+   "penalty": 0.0,
+   "records": 23
+  },
+  "conf/atc": {
+   "n": 390,
+   "top10": 0.0872,
+   "penalty": 0.128,
+   "records": 22
+  },
+  "conf/iconip": {
+   "n": 400,
+   "top10": 0.0525,
+   "penalty": 0.475,
+   "records": 22
+  },
+  "conf/mm": {
+   "n": 398,
+   "top10": 0.2915,
+   "penalty": 0.0,
+   "records": 22
+  },
+  "conf/tridentcom": {
+   "n": 77,
+   "top10": 0.0519,
+   "penalty": 0.0,
+   "records": 22
+  },
+  "conf/wasa": {
+   "n": 400,
+   "top10": 0.02,
+   "penalty": 0.8,
+   "records": 22
+  },
+  "journals/eswa": {
+   "n": 400,
+   "top10": 0.45,
+   "penalty": 0.0,
+   "records": 22
+  },
+  "journals/sigmetrics": {
+   "n": 253,
+   "top10": 0.0237,
+   "penalty": 0.763,
+   "records": 22
+  },
+  "journals/tcsv": {
+   "n": 400,
+   "top10": 0.365,
+   "penalty": 0.0,
+   "records": 22
+  },
+  "journals/tkde": {
+   "n": 400,
+   "top10": 0.34,
+   "penalty": 0.0,
+   "records": 22
+  },
+  "conf/icct": {
+   "n": 400,
+   "top10": 0.035,
+   "penalty": 0.65,
+   "records": 21
+  },
+  "conf/ijcnn": {
+   "n": 400,
+   "top10": 0.13,
+   "penalty": 0.0,
+   "records": 21
+  },
+  "conf/ism": {
+   "n": 270,
+   "top10": 0.0444,
+   "penalty": 0.556,
+   "records": 21
+  },
+  "conf/ispa": {
+   "n": 0,
+   "top10": null,
+   "penalty": 0.0,
+   "records": 21
+  },
+  "journals/tsusc": {
+   "n": 274,
+   "top10": 0.2445,
+   "penalty": 0.0,
+   "records": 21
+  },
+  "journals/concurrency": {
+   "n": 400,
+   "top10": 0.0925,
+   "penalty": 0.075,
+   "records": 20
+  },
+  "journals/ojcomps": {
+   "n": 112,
+   "top10": 0.3393,
+   "penalty": 0.0,
+   "records": 20
+  },
+  "conf/acmicn": {
+   "n": 121,
+   "top10": 0.124,
+   "penalty": 0.0,
+   "records": 19
+  },
+  "conf/bionetics": {
+   "n": 67,
+   "top10": 0.0746,
+   "penalty": 0.0,
+   "records": 19
+  },
+  "conf/isita": {
+   "n": 0,
+   "top10": null,
+   "penalty": 0.0,
+   "records": 19
+  },
+  "conf/isocc": {
+   "n": 399,
+   "top10": 0.0175,
+   "penalty": 0.825,
+   "records": 19
+  },
+  "conf/teletraffic": {
+   "n": 55,
+   "top10": 0.0727,
+   "penalty": 0.0,
+   "records": 19
+  },
+  "journals/ijsnet": {
+   "n": 339,
+   "top10": 0.0059,
+   "penalty": 0.941,
+   "records": 19
+  },
+  "conf/csps": {
+   "n": 400,
+   "top10": 0.0,
+   "penalty": 1.0,
+   "records": 18
+  },
+  "conf/drcn": {
+   "n": 131,
+   "top10": 0.1298,
+   "penalty": 0.0,
+   "records": 18
+  },
+  "conf/healthcom": {
+   "n": 237,
+   "top10": 0.1814,
+   "penalty": 0.0,
+   "records": 18
+  },
+  "conf/iecon": {
+   "n": 400,
+   "top10": 0.105,
+   "penalty": 0.0,
+   "records": 18
+  },
+  "journals/chinaf": {
+   "n": 400,
+   "top10": 0.13,
+   "penalty": 0.0,
+   "records": 18
+  },
+  "journals/jssc": {
+   "n": 400,
+   "top10": 0.215,
+   "penalty": 0.0,
+   "records": 18
+  },
+  "journals/pnc": {
+   "n": 213,
+   "top10": 0.0329,
+   "penalty": 0.671,
+   "records": 18
+  },
+  "journals/spl": {
+   "n": 400,
+   "top10": 0.155,
+   "penalty": 0.0,
+   "records": 18
+  },
+  "journals/staeors": {
+   "n": 400,
+   "top10": 0.215,
+   "penalty": 0.0,
+   "records": 18
+  },
+  "journals/tbc": {
+   "n": 372,
+   "top10": 0.2151,
+   "penalty": 0.0,
+   "records": 18
+  },
+  "conf/cdc": {
+   "n": 397,
+   "top10": 0.2217,
+   "penalty": 0.0,
+   "records": 17
+  },
+  "conf/cfi": {
+   "n": 8,
+   "top10": 0.0,
+   "penalty": 0.0,
+   "records": 17
+  },
+  "conf/eusipco": {
+   "n": 400,
+   "top10": 0.105,
+   "penalty": 0.0,
+   "records": 17
+  },
+  "conf/globalsip": {
+   "n": 206,
+   "top10": 0.1699,
+   "penalty": 0.0,
+   "records": 17
+  },
+  "conf/igarss": {
+   "n": 400,
+   "top10": 0.14,
+   "penalty": 0.0,
+   "records": 17
+  },
+  "conf/milcom": {
+   "n": 400,
+   "top10": 0.105,
+   "penalty": 0.0,
+   "records": 17
+  },
+  "conf/qshine": {
+   "n": 52,
+   "top10": 0.0385,
+   "penalty": 0.0,
+   "records": 17
+  },
+  "journals/cee": {
+   "n": 400,
+   "top10": 0.255,
+   "penalty": 0.0,
+   "records": 17
+  },
+  "journals/cem": {
+   "n": 400,
+   "top10": 0.185,
+   "penalty": 0.0,
+   "records": 17
+  },
+  "journals/jpdc": {
+   "n": 400,
+   "top10": 0.2175,
+   "penalty": 0.0,
+   "records": 17
+  },
+  "journals/sigmobile": {
+   "n": 137,
+   "top10": 0.0292,
+   "penalty": 0.708,
+   "records": 17
+  },
+  "journals/tjs": {
+   "n": 400,
+   "top10": 0.1275,
+   "penalty": 0.0,
+   "records": 17
+  },
+  "conf/IEEEcit": {
+   "n": 12,
+   "top10": 0.0,
+   "penalty": 0.0,
+   "records": 16
+  },
+  "conf/IEEEicics": {
+   "n": 0,
+   "top10": null,
+   "penalty": 0.0,
+   "records": 16
+  },
+  "conf/doceis": {
+   "n": 163,
+   "top10": 0.1104,
+   "penalty": 0.0,
+   "records": 16
+  },
+  "conf/cpscom": {
+   "n": 0,
+   "top10": null,
+   "penalty": 0.0,
+   "records": 16
+  },
+  "conf/icdm": {
+   "n": 400,
+   "top10": 0.1875,
+   "penalty": 0.0,
+   "records": 16
+  },
+  "conf/icea": {
+   "n": 129,
+   "top10": 0.0078,
+   "penalty": 0.922,
+   "records": 16
+  },
+  "conf/icon": {
+   "n": 0,
+   "top10": null,
+   "penalty": 0.0,
+   "records": 16
+  },
+  "conf/ict": {
+   "n": 250,
+   "top10": 0.092,
+   "penalty": 0.08,
+   "records": 16
+  },
+  "conf/itnac": {
+   "n": 257,
+   "top10": 0.0817,
+   "penalty": 0.183,
+   "records": 16
+  },
+  "conf/micad": {
+   "n": 397,
+   "top10": 0.1134,
+   "penalty": 0.0,
+   "records": 16
+  },
+  "conf/nana": {
+   "n": 398,
+   "top10": 0.0226,
+   "penalty": 0.774,
+   "records": 16
+  },
+  "conf/ciss": {
+   "n": 385,
+   "top10": 0.1299,
+   "penalty": 0.0,
+   "records": 15
+  },
+  "conf/dasc": {
+   "n": 0,
+   "top10": null,
+   "penalty": 0.0,
+   "records": 15
+  },
+  "conf/lifetech": {
+   "n": 398,
+   "top10": 0.0653,
+   "penalty": 0.347,
+   "records": 15
+  },
+  "conf/monami": {
+   "n": 59,
+   "top10": 0.0169,
+   "penalty": 0.0,
+   "records": 15
+  },
+  "conf/pdp": {
+   "n": 270,
+   "top10": 0.0852,
+   "penalty": 0.148,
+   "records": 15
+  },
+  "conf/soict": {
+   "n": 275,
+   "top10": 0.0509,
+   "penalty": 0.491,
+   "records": 15
+  },
+  "journals/cluster": {
+   "n": 400,
+   "top10": 0.2175,
+   "penalty": 0.0,
+   "records": 15
+  },
+  "journals/dsp": {
+   "n": 400,
+   "top10": 0.0875,
+   "penalty": 0.125,
+   "records": 15
+  },
+  "conf/ifaamas": {
+   "n": 1,
+   "top10": 0.0,
+   "penalty": 0.0,
+   "records": 14
+  },
+  "conf/dexa": {
+   "n": 355,
+   "top10": 0.062,
+   "penalty": 0.38,
+   "records": 14
+  },
+  "conf/icpr": {
+   "n": 400,
+   "top10": 0.0925,
+   "penalty": 0.075,
+   "records": 14
+  },
+  "conf/kes": {
+   "n": 400,
+   "top10": 0.29,
+   "penalty": 0.0,
+   "records": 14
+  },
+  "conf/meditcom": {
+   "n": 226,
+   "top10": 0.1681,
+   "penalty": 0.0,
+   "records": 14
+  },
+  "conf/trustcom": {
+   "n": 400,
+   "top10": 0.055,
+   "penalty": 0.45,
+   "records": 14
+  },
+  "conf/wowmom": {
+   "n": 350,
+   "top10": 0.2343,
+   "penalty": 0.0,
+   "records": 14
+  },
+  "journals/eaai": {
+   "n": 400,
+   "top10": 0.385,
+   "penalty": 0.0,
+   "records": 14
+  },
+  "journals/imwut": {
+   "n": 400,
+   "top10": 0.315,
+   "penalty": 0.0,
+   "records": 14
+  },
+  "journals/jnw": {
+   "n": 0,
+   "top10": null,
+   "penalty": 0.0,
+   "records": 14
+  },
+  "conf/acri": {
+   "n": 61,
+   "top10": 0.0984,
+   "penalty": 0.0,
+   "records": 13
+  },
+  "conf/cloudcom": {
+   "n": 153,
+   "top10": 0.0588,
+   "penalty": 0.412,
+   "records": 13
+  },
+  "conf/ica3pp": {
+   "n": 400,
+   "top10": 0.0175,
+   "penalty": 0.825,
+   "records": 13
+  },
+  "conf/iccsa": {
+   "n": 399,
+   "top10": 0.1604,
+   "penalty": 0.0,
+   "records": 13
+  },
+  "conf/isbi": {
+   "n": 400,
+   "top10": 0.1975,
+   "penalty": 0.0,
+   "records": 13
+  },
+  "conf/pacrim": {
+   "n": 79,
+   "top10": 0.038,
+   "penalty": 0.0,
+   "records": 13
+  },
+  "conf/pdpta": {
+   "n": 0,
+   "top10": null,
+   "penalty": 0.0,
+   "records": 13
+  },
+  "journals/ijon": {
+   "n": 400,
+   "top10": 0.26,
+   "penalty": 0.0,
+   "records": 13
+  },
+  "journals/iot": {
+   "n": 400,
+   "top10": 0.3875,
+   "penalty": 0.0,
+   "records": 13
+  },
+  "journals/jcin": {
+   "n": 172,
+   "top10": 0.1105,
+   "penalty": 0.0,
+   "records": 13
+  },
+  "journals/mis": {
+   "n": 400,
+   "top10": 0.18,
+   "penalty": 0.0,
+   "records": 13
+  },
+  "journals/sigpro": {
+   "n": 400,
+   "top10": 0.14,
+   "penalty": 0.0,
+   "records": 13
+  },
+  "journals/tetci": {
+   "n": 400,
+   "top10": 0.2875,
+   "penalty": 0.0,
+   "records": 13
+  },
+  "journals/tie": {
+   "n": 400,
+   "top10": 0.33,
+   "penalty": 0.0,
+   "records": 13
+  },
+  "journals/tim": {
+   "n": 400,
+   "top10": 0.2225,
+   "penalty": 0.0,
+   "records": 13
+  },
+  "conf/camad": {
+   "n": 239,
+   "top10": 0.1423,
+   "penalty": 0.0,
+   "records": 12
+  },
+  "conf/chinacom": {
+   "n": 265,
+   "top10": 0.0075,
+   "penalty": 0.925,
+   "records": 12
+  },
+  "conf/euc": {
+   "n": 151,
+   "top10": 0.0596,
+   "penalty": 0.404,
+   "records": 12
+  },
+  "conf/hpcc": {
+   "n": 400,
+   "top10": 0.03,
+   "penalty": 0.7,
+   "records": 12
+  },
+  "conf/icn": {
+   "n": 0,
+   "top10": null,
+   "penalty": 0.0,
+   "records": 12
+  },
+  "conf/icumt": {
+   "n": 266,
+   "top10": 0.1241,
+   "penalty": 0.0,
+   "records": 12
+  },
+  "conf/iotais": {
+   "n": 241,
+   "top10": 0.1452,
+   "penalty": 0.0,
+   "records": 12
+  },
+  "conf/ipccc": {
+   "n": 328,
+   "top10": 0.064,
+   "penalty": 0.36,
+   "records": 12
+  },
+  "journals/ijnc": {
+   "n": 0,
+   "top10": null,
+   "penalty": 0.0,
+   "records": 12
+  },
+  "journals/jfi": {
+   "n": 400,
+   "top10": 0.14,
+   "penalty": 0.0,
+   "records": 12
+  },
+  "journals/nca": {
+   "n": 400,
+   "top10": 0.245,
+   "penalty": 0.0,
+   "records": 12
+  },
+  "journals/pr": {
+   "n": 400,
+   "top10": 0.315,
+   "penalty": 0.0,
+   "records": 12
+  },
+  "journals/tgrs": {
+   "n": 400,
+   "top10": 0.3175,
+   "penalty": 0.0,
+   "records": 12
+  },
+  "journals/tip": {
+   "n": 400,
+   "top10": 0.47,
+   "penalty": 0.0,
+   "records": 12
+  },
+  "journals/tiv": {
+   "n": 400,
+   "top10": 0.52,
+   "penalty": 0.0,
+   "records": 12
+  },
+  "journals/tmlr": {
+   "n": 0,
+   "top10": null,
+   "penalty": 0.0,
+   "records": 12
+  },
+  "journals/vcomm": {
+   "n": 333,
+   "top10": 0.2372,
+   "penalty": 0.0,
+   "records": 12
+  },
+  "conf/bigdatase": {
+   "n": 156,
+   "top10": 0.1667,
+   "penalty": 0.0,
+   "records": 11
+  },
+  "conf/ccwc": {
+   "n": 400,
+   "top10": 0.2175,
+   "penalty": 0.0,
+   "records": 11
+  },
+  "conf/fpl": {
+   "n": 359,
+   "top10": 0.1894,
+   "penalty": 0.0,
+   "records": 11
+  },
+  "conf/fpt": {
+   "n": 301,
+   "top10": 0.0963,
+   "penalty": 0.037,
+   "records": 11
+  },
+  "conf/iccve": {
+   "n": 116,
+   "top10": 0.2414,
+   "penalty": 0.0,
+   "records": 11
+  },
+  "conf/ipin": {
+   "n": 322,
+   "top10": 0.3199,
+   "penalty": 0.0,
+   "records": 11
+  },
+  "conf/mmsp": {
+   "n": 399,
+   "top10": 0.0702,
+   "penalty": 0.298,
+   "records": 11
+  },
+  "journals/adt": {
+   "n": 303,
+   "top10": 0.0792,
+   "penalty": 0.208,
+   "records": 11
+  },
+  "journals/ar": {
+   "n": 400,
+   "top10": 0.0575,
+   "penalty": 0.425,
+   "records": 11
+  },
+  "journals/compsec": {
+   "n": 400,
+   "top10": 0.465,
+   "penalty": 0.0,
+   "records": 11
+  },
+  "journals/iet-net": {
+   "n": 162,
+   "top10": 0.0926,
+   "penalty": 0.074,
+   "records": 11
+  },
+  "journals/ijwin": {
+   "n": 184,
+   "top10": 0.0707,
+   "penalty": 0.293,
+   "records": 11
+  },
+  "journals/jcsc": {
+   "n": 400,
+   "top10": 0.03,
+   "penalty": 0.7,
+   "records": 11
+  },
+  "journals/tkdd": {
+   "n": 400,
+   "top10": 0.23,
+   "penalty": 0.0,
+   "records": 11
+  },
+  "conf/amcc": {
+   "n": 396,
+   "top10": 0.2424,
+   "penalty": 0.0,
+   "records": 10
+  },
+  "conf/cluster": {
+   "n": 332,
+   "top10": 0.1416,
+   "penalty": 0.0,
+   "records": 10
+  },
+  "conf/ecctd": {
+   "n": 59,
+   "top10": 0.0,
+   "penalty": 0.0,
+   "records": 10
+  },
+  "conf/gamenets": {
+   "n": 38,
+   "top10": 0.0263,
+   "penalty": 0.0,
+   "records": 10
+  },
+  "conf/icecsys": {
+   "n": 400,
+   "top10": 0.08,
+   "penalty": 0.2,
+   "records": 10
+  },
+  "conf/interspeech": {
+   "n": 399,
+   "top10": 0.2456,
+   "penalty": 0.0,
+   "records": 10
+  },
+  "conf/kst": {
+   "n": 193,
+   "top10": 0.1244,
+   "penalty": 0.0,
+   "records": 10
+  },
+  "conf/mmm": {
+   "n": 400,
+   "top10": 0.0725,
+   "penalty": 0.275,
+   "records": 10
+  },
+  "conf/nocs": {
+   "n": 48,
+   "top10": 0.125,
+   "penalty": 0.0,
+   "records": 10
+  },
+  "conf/performance": {
+   "n": 53,
+   "top10": 0.0943,
+   "penalty": 0.0,
+   "records": 10
+  },
+  "conf/sii": {
+   "n": 400,
+   "top10": 0.1375,
+   "penalty": 0.0,
+   "records": 10
+  },
+  "conf/wd": {
+   "n": 82,
+   "top10": 0.1707,
+   "penalty": 0.0,
+   "records": 10
+  },
+  "journals/cj": {
+   "n": 400,
+   "top10": 0.0525,
+   "penalty": 0.475,
+   "records": 10
+  },
+  "journals/ict-express": {
+   "n": 400,
+   "top10": 0.2225,
+   "penalty": 0.0,
+   "records": 10
+  },
+  "journals/ijat": {
+   "n": 399,
+   "top10": 0.01,
+   "penalty": 0.9,
+   "records": 10
+  },
+  "journals/jcst": {
+   "n": 400,
+   "top10": 0.0875,
+   "penalty": 0.125,
+   "records": 10
+  },
+  "journals/jvcir": {
+   "n": 400,
+   "top10": 0.1075,
+   "penalty": 0.0,
+   "records": 10
+  },
+  "journals/kbs": {
+   "n": 400,
+   "top10": 0.3575,
+   "penalty": 0.0,
+   "records": 10
+  },
+  "journals/nn": {
+   "n": 400,
+   "top10": 0.3075,
+   "penalty": 0.0,
+   "records": 10
+  },
+  "journals/percom": {
+   "n": 362,
+   "top10": 0.2127,
+   "penalty": 0.0,
+   "records": 10
+  },
+  "journals/tac": {
+   "n": 400,
+   "top10": 0.3175,
+   "penalty": 0.0,
+   "records": 10
+  },
+  "journals/tit": {
+   "n": 400,
+   "top10": 0.25,
+   "penalty": 0.0,
+   "records": 10
+  },
+  "conf/5gwf": {
+   "n": 400,
+   "top10": 0.1975,
+   "penalty": 0.0,
+   "records": 9
+  },
+  "conf/bigcom": {
+   "n": 216,
+   "top10": 0.0278,
+   "penalty": 0.722,
+   "records": 9
+  },
+  "conf/fcst": {
+   "n": 0,
+   "top10": null,
+   "penalty": 0.0,
+   "records": 9
+  },
+  "conf/iiaiaai": {
+   "n": 400,
+   "top10": 0.0375,
+   "penalty": 0.625,
+   "records": 9
+  },
+  "conf/ismict": {
+   "n": 159,
+   "top10": 0.195,
+   "penalty": 0.0,
+   "records": 9
+  },
+  "conf/miip": {
+   "n": 392,
+   "top10": 0.1403,
+   "penalty": 0.0,
+   "records": 9
+  },
+  "conf/qce": {
+   "n": 400,
+   "top10": 0.6025,
+   "penalty": 0.0,
+   "records": 9
+  },
+  "conf/rivf": {
+   "n": 396,
+   "top10": 0.0934,
+   "penalty": 0.066,
+   "records": 9
+  },
+  "conf/sac": {
+   "n": 393,
+   "top10": 0.1476,
+   "penalty": 0.0,
+   "records": 9
+  },
+  "conf/vcc": {
+   "n": 59,
+   "top10": 0.0847,
+   "penalty": 0.0,
+   "records": 9
+  },
+  "conf/wocc": {
+   "n": 301,
+   "top10": 0.0997,
+   "penalty": 0.003,
+   "records": 9
+  },
+  "journals/ahswn": {
+   "n": 0,
+   "top10": null,
+   "penalty": 0.0,
+   "records": 9
+  },
+  "journals/computing": {
+   "n": 400,
+   "top10": 0.2125,
+   "penalty": 0.0,
+   "records": 9
+  },
+  "journals/esticas": {
+   "n": 373,
+   "top10": 0.2279,
+   "penalty": 0.0,
+   "records": 9
+  },
+  "journals/itsr": {
+   "n": 211,
+   "top10": 0.0379,
+   "penalty": 0.621,
+   "records": 9
+  },
+  "journals/jrm": {
+   "n": 400,
+   "top10": 0.015,
+   "penalty": 0.85,
+   "records": 9
+  },
+  "journals/jsan": {
+   "n": 356,
+   "top10": 0.2163,
+   "penalty": 0.0,
+   "records": 9
+  },
+  "journals/mta": {
+   "n": 400,
+   "top10": 0.1325,
+   "penalty": 0.0,
+   "records": 9
+  },
+  "journals/tcasII": {
+   "n": 400,
+   "top10": 0.11,
+   "penalty": 0.0,
+   "records": 9
+  },
+  "journals/tsmc": {
+   "n": 400,
+   "top10": 0.44,
+   "penalty": 0.0,
+   "records": 9
+  },
+  "conf/ACISicis": {
+   "n": 257,
+   "top10": 0.0195,
+   "penalty": 0.805,
+   "records": 8
+  },
+  "conf/IEEEicci": {
+   "n": 183,
+   "top10": 0.0492,
+   "penalty": 0.508,
+   "records": 8
+  },
+  "conf/apsitt": {
+   "n": 0,
+   "top10": null,
+   "penalty": 0.0,
+   "records": 8
+  },
+  "conf/case": {
+   "n": 399,
+   "top10": 0.2356,
+   "penalty": 0.0,
+   "records": 8
+  },
+  "conf/coolchips": {
+   "n": 61,
+   "top10": 0.0328,
+   "penalty": 0.0,
+   "records": 8
+  },
+  "conf/cse": {
+   "n": 147,
+   "top10": 0.068,
+   "penalty": 0.32,
+   "records": 8
+  },
+  "conf/ei-sda": {
+   "n": 63,
+   "top10": 0.0,
+   "penalty": 0.0,
+   "records": 8
+  },
+  "conf/elinfocom": {
+   "n": 400,
+   "top10": 0.055,
+   "penalty": 0.45,
+   "records": 8
+  },
+  "conf/icas": {
+   "n": 0,
+   "top10": null,
+   "penalty": 0.0,
+   "records": 8
+  },
+  "conf/icit2": {
+   "n": 400,
+   "top10": 0.1125,
+   "penalty": 0.0,
+   "records": 8
+  },
+  "conf/isit": {
+   "n": 400,
+   "top10": 0.1325,
+   "penalty": 0.0,
+   "records": 8
+  },
+  "conf/isscc": {
+   "n": 398,
+   "top10": 0.7764,
+   "penalty": 0.0,
+   "records": 8
+  },
+  "conf/medinfo": {
+   "n": 400,
+   "top10": 0.2725,
+   "penalty": 0.0,
+   "records": 8
+  },
+  "conf/mwcn": {
+   "n": 65,
+   "top10": 0.1538,
+   "penalty": 0.0,
+   "records": 8
+  },
+  "conf/mwscas": {
+   "n": 400,
+   "top10": 0.1175,
+   "penalty": 0.0,
+   "records": 8
+  },
+  "conf/npc": {
+   "n": 131,
+   "top10": 0.0076,
+   "penalty": 0.924,
+   "records": 8
+  },
+  "conf/pcs": {
+   "n": 198,
+   "top10": 0.0859,
+   "penalty": 0.141,
+   "records": 8
+  },
+  "conf/pdcat": {
+   "n": 280,
+   "top10": 0.0179,
+   "penalty": 0.821,
+   "records": 8
+  },
+  "conf/rfidta": {
+   "n": 322,
+   "top10": 0.1056,
+   "penalty": 0.0,
+   "records": 8
+  },
+  "conf/scisisis": {
+   "n": 320,
+   "top10": 0.0187,
+   "penalty": 0.812,
+   "records": 8
+  },
+  "conf/temu": {
+   "n": 0,
+   "top10": null,
+   "penalty": 0.0,
+   "records": 8
+  },
+  "conf/tencon": {
+   "n": 400,
+   "top10": 0.115,
+   "penalty": 0.0,
+   "records": 8
+  },
+  "conf/wincom": {
+   "n": 258,
+   "top10": 0.1163,
+   "penalty": 0.0,
+   "records": 8
+  },
+  "journals/alr": {
+   "n": 400,
+   "top10": 0.0075,
+   "penalty": 0.925,
+   "records": 8
+  },
+  "journals/automatica": {
+   "n": 400,
+   "top10": 0.2675,
+   "penalty": 0.0,
+   "records": 8
+  },
+  "journals/cim": {
+   "n": 247,
+   "top10": 0.2227,
+   "penalty": 0.0,
+   "records": 8
+  },
+  "journals/csse": {
+   "n": 400,
+   "top10": 0.075,
+   "penalty": 0.25,
+   "records": 8
+  },
+  "journals/ipsj": {
+   "n": 39,
+   "top10": 0.0,
+   "penalty": 0.0,
+   "records": 8
+  },
+  "journals/itiis": {
+   "n": 400,
+   "top10": 0.0325,
+   "penalty": 0.675,
+   "records": 8
+  },
+  "journals/jaciii": {
+   "n": 400,
+   "top10": 0.005,
+   "penalty": 0.95,
+   "records": 8
+  },
+  "journals/jsa": {
+   "n": 400,
+   "top10": 0.2225,
+   "penalty": 0.0,
+   "records": 8
+  },
+  "journals/ngc": {
+   "n": 182,
+   "top10": 0.1429,
+   "penalty": 0.0,
+   "records": 8
+  },
+  "journals/pami": {
+   "n": 400,
+   "top10": 0.515,
+   "penalty": 0.0,
+   "records": 8
+  },
+  "journals/qic": {
+   "n": 170,
+   "top10": 0.0471,
+   "penalty": 0.529,
+   "records": 8
+  },
+  "journals/simpra": {
+   "n": 400,
+   "top10": 0.2825,
+   "penalty": 0.0,
+   "records": 8
+  },
+  "journals/tbe": {
+   "n": 400,
+   "top10": 0.205,
+   "penalty": 0.0,
+   "records": 8
+  },
+  "journals/tcyb": {
+   "n": 400,
+   "top10": 0.5225,
+   "penalty": 0.0,
+   "records": 8
+  },
+  "conf/IEEEares": {
+   "n": 397,
+   "top10": 0.2821,
+   "penalty": 0.0,
+   "records": 7
+  },
+  "conf/adhip": {
+   "n": 370,
+   "top10": 0.0162,
+   "penalty": 0.838,
+   "records": 7
+  },
+  "conf/ant": {
+   "n": 400,
+   "top10": 0.405,
+   "penalty": 0.0,
+   "records": 7
+  },
+  "conf/cikm": {
+   "n": 393,
+   "top10": 0.2926,
+   "penalty": 0.0,
+   "records": 7
+  },
+  "conf/comsnets": {
+   "n": 400,
+   "top10": 0.1725,
+   "penalty": 0.0,
+   "records": 7
+  },
+  "conf/cyberscitech": {
+   "n": 0,
+   "top10": null,
+   "penalty": 0.0,
+   "records": 7
+  },
+  "conf/dasfaa": {
+   "n": 400,
+   "top10": 0.045,
+   "penalty": 0.55,
+   "records": 7
+  },
+  "conf/date": {
+   "n": 400,
+   "top10": 0.29,
+   "penalty": 0.0,
+   "records": 7
+  },
+  "conf/dependsys": {
+   "n": 398,
+   "top10": 0.0276,
+   "penalty": 0.724,
+   "records": 7
+  },
+  "conf/fnms": {
+   "n": 0,
+   "top10": null,
+   "penalty": 0.0,
+   "records": 7
+  },
+  "conf/iat": {
+   "n": 397,
+   "top10": 0.068,
+   "penalty": 0.32,
+   "records": 7
+  },
+  "conf/icawst": {
+   "n": 201,
+   "top10": 0.0896,
+   "penalty": 0.104,
+   "records": 7
+  },
+  "conf/iccd": {
+   "n": 400,
+   "top10": 0.11,
+   "penalty": 0.0,
+   "records": 7
+  },
+  "conf/icce-berlin": {
+   "n": 250,
+   "top10": 0.064,
+   "penalty": 0.36,
+   "records": 7
+  },
+  "conf/ifip6-8": {
+   "n": 0,
+   "top10": null,
+   "penalty": 0.0,
+   "records": 7
+  },
+  "conf/imis": {
+   "n": 381,
+   "top10": 0.0367,
+   "penalty": 0.633,
+   "records": 7
+  },
+  "conf/isncc": {
+   "n": 400,
+   "top10": 0.09,
+   "penalty": 0.1,
+   "records": 7
+  },
+  "conf/bdcloud": {
+   "n": 0,
+   "top10": null,
+   "penalty": 0.0,
+   "records": 7
+  },
+  "conf/miccai": {
+   "n": 400,
+   "top10": 0.3775,
+   "penalty": 0.0,
+   "records": 7
+  },
+  "conf/nof": {
+   "n": 122,
+   "top10": 0.0738,
+   "penalty": 0.262,
+   "records": 7
+  },
+  "conf/opnetec": {
+   "n": 0,
+   "top10": null,
+   "penalty": 0.0,
+   "records": 7
+  },
+  "conf/pakdd": {
+   "n": 400,
+   "top10": 0.09,
+   "penalty": 0.1,
+   "records": 7
+  },
+  "conf/racs": {
+   "n": 188,
+   "top10": 0.0585,
+   "penalty": 0.415,
+   "records": 7
+  },
+  "conf/robocup": {
+   "n": 156,
+   "top10": 0.0833,
+   "penalty": 0.167,
+   "records": 7
+  },
+  "conf/smartnets": {
+   "n": 223,
+   "top10": 0.1435,
+   "penalty": 0.0,
+   "records": 7
+  },
+  "conf/tma": {
+   "n": 61,
+   "top10": 0.2295,
+   "penalty": 0.0,
+   "records": 7
+  },
+  "conf/wisnet": {
+   "n": 92,
+   "top10": 0.2065,
+   "penalty": 0.0,
+   "records": 7
+  },
+  "journals/algorithms": {
+   "n": 400,
+   "top10": 0.105,
+   "penalty": 0.0,
+   "records": 7
+  },
+  "journals/asc": {
+   "n": 400,
+   "top10": 0.4175,
+   "penalty": 0.0,
+   "records": 7
+  },
+  "journals/ijis": {
+   "n": 400,
+   "top10": 0.27,
+   "penalty": 0.0,
+   "records": 7
+  },
+  "journals/inffus": {
+   "n": 400,
+   "top10": 0.605,
+   "penalty": 0.0,
+   "records": 7
+  },
+  "journals/jfr": {
+   "n": 367,
+   "top10": 0.3787,
+   "penalty": 0.0,
+   "records": 7
+  },
+  "journals/jss": {
+   "n": 400,
+   "top10": 0.42,
+   "penalty": 0.0,
+   "records": 7
+  },
+  "journals/lgrs": {
+   "n": 400,
+   "top10": 0.1375,
+   "penalty": 0.0,
+   "records": 7
+  },
+  "journals/mms": {
+   "n": 400,
+   "top10": 0.1125,
+   "penalty": 0.0,
+   "records": 7
+  },
+  "journals/ral": {
+   "n": 400,
+   "top10": 0.2675,
+   "penalty": 0.0,
+   "records": 7
+  },
+  "journals/taas": {
+   "n": 69,
+   "top10": 0.2319,
+   "penalty": 0.0,
+   "records": 7
+  },
+  "journals/tai": {
+   "n": 299,
+   "top10": 0.2274,
+   "penalty": 0.0,
+   "records": 7
+  },
+  "conf/apscc": {
+   "n": 0,
+   "top10": null,
+   "penalty": 0.0,
+   "records": 6
+  },
+  "conf/asunam": {
+   "n": 397,
+   "top10": 0.1889,
+   "penalty": 0.0,
+   "records": 6
+  },
+  "conf/bioadit": {
+   "n": 0,
+   "top10": null,
+   "penalty": 0.0,
+   "records": 6
+  },
+  "conf/ccece": {
+   "n": 400,
+   "top10": 0.14,
+   "penalty": 0.0,
+   "records": 6
+  },
+  "conf/cec": {
+   "n": 400,
+   "top10": 0.105,
+   "penalty": 0.0,
+   "records": 6
+  },
+  "conf/dsa": {
+   "n": 398,
+   "top10": 0.0302,
+   "penalty": 0.698,
+   "records": 6
+  },
+  "conf/gis": {
+   "n": 399,
+   "top10": 0.2356,
+   "penalty": 0.0,
+   "records": 6
+  },
+  "conf/heart": {
+   "n": 72,
+   "top10": 0.0139,
+   "penalty": 0.0,
+   "records": 6
+  },
+  "conf/icete": {
+   "n": 260,
+   "top10": 0.0346,
+   "penalty": 0.654,
+   "records": 6
+  },
+  "conf/icic": {
+   "n": 400,
+   "top10": 0.0775,
+   "penalty": 0.225,
+   "records": 6
+  },
+  "conf/icnidc": {
+   "n": 196,
+   "top10": 0.0306,
+   "penalty": 0.694,
+   "records": 6
+  },
+  "conf/icnn": {
+   "n": 0,
+   "top10": null,
+   "penalty": 0.0,
+   "records": 6
+  },
+  "conf/icves": {
+   "n": 71,
+   "top10": 0.0563,
+   "penalty": 0.0,
+   "records": 6
+  },
+  "conf/ieeesensors": {
+   "n": 400,
+   "top10": 0.1725,
+   "penalty": 0.0,
+   "records": 6
+  },
+  "conf/eurospeech": {
+   "n": 0,
+   "top10": null,
+   "penalty": 0.0,
+   "records": 6
+  },
+  "conf/ismvl": {
+   "n": 191,
+   "top10": 0.1309,
+   "penalty": 0.0,
+   "records": 6
+  },
+  "conf/ispan": {
+   "n": 33,
+   "top10": 0.0606,
+   "penalty": 0.0,
+   "records": 6
+  },
+  "conf/itst": {
+   "n": 0,
+   "top10": null,
+   "penalty": 0.0,
+   "records": 6
+  },
+  "conf/mir": {
+   "n": 396,
+   "top10": 0.1439,
+   "penalty": 0.0,
+   "records": 6
+  },
+  "conf/wintech": {
+   "n": 73,
+   "top10": 0.3699,
+   "penalty": 0.0,
+   "records": 6
+  },
+  "conf/ntms": {
+   "n": 104,
+   "top10": 0.2019,
+   "penalty": 0.0,
+   "records": 6
+  },
+  "conf/p2p": {
+   "n": 0,
+   "top10": null,
+   "penalty": 0.0,
+   "records": 6
+  },
+  "conf/prima": {
+   "n": 132,
+   "top10": 0.0227,
+   "penalty": 0.773,
+   "records": 6
+  },
+  "conf/uemcom": {
+   "n": 400,
+   "top10": 0.1375,
+   "penalty": 0.0,
+   "records": 6
+  },
+  "conf/wicon": {
+   "n": 124,
+   "top10": 0.0806,
+   "penalty": 0.194,
+   "records": 6
+  },
+  "conf/wpnc": {
+   "n": 24,
+   "top10": 0.1667,
+   "penalty": 0.0,
+   "records": 6
+  },
+  "journals/complexity": {
+   "n": 400,
+   "top10": 0.105,
+   "penalty": 0.0,
+   "records": 6
+  },
+  "journals/computer": {
+   "n": 399,
+   "top10": 0.1353,
+   "penalty": 0.0,
+   "records": 6
+  },
+  "journals/expert": {
+   "n": 289,
+   "top10": 0.2388,
+   "penalty": 0.0,
+   "records": 6
+  },
+  "journals/fcsc": {
+   "n": 400,
+   "top10": 0.1025,
+   "penalty": 0.0,
+   "records": 6
+  },
+  "journals/ijcnds": {
+   "n": 182,
+   "top10": 0.0055,
+   "penalty": 0.945,
+   "records": 6
+  },
+  "journals/ijsn": {
+   "n": 115,
+   "top10": 0.0,
+   "penalty": 1.0,
+   "records": 6
+  },
+  "journals/istr": {
+   "n": 400,
+   "top10": 0.31,
+   "penalty": 0.0,
+   "records": 6
+  },
+  "journals/jcss": {
+   "n": 303,
+   "top10": 0.1089,
+   "penalty": 0.0,
+   "records": 6
+  },
+  "journals/jzusc": {
+   "n": 400,
+   "top10": 0.0725,
+   "penalty": 0.275,
+   "records": 6
+  },
+  "journals/micro": {
+   "n": 400,
+   "top10": 0.175,
+   "penalty": 0.0,
+   "records": 6
+  },
+  "journals/remotesensing": {
+   "n": 400,
+   "top10": 0.2375,
+   "penalty": 0.0,
+   "records": 6
+  },
+  "journals/ress": {
+   "n": 400,
+   "top10": 0.6325,
+   "penalty": 0.0,
+   "records": 6
+  },
+  "journals/spic": {
+   "n": 400,
+   "top10": 0.125,
+   "penalty": 0.0,
+   "records": 6
+  },
+  "journals/taffco": {
+   "n": 400,
+   "top10": 0.37,
+   "penalty": 0.0,
+   "records": 6
+  },
+  "journals/tfs": {
+   "n": 400,
+   "top10": 0.41,
+   "penalty": 0.0,
+   "records": 6
+  },
+  "journals/tr": {
+   "n": 400,
+   "top10": 0.395,
+   "penalty": 0.0,
+   "records": 6
+  },
+  "conf/IEEEants": {
+   "n": 400,
+   "top10": 0.0475,
+   "penalty": 0.525,
+   "records": 5
+  },
+  "conf/aciids": {
+   "n": 400,
+   "top10": 0.0475,
+   "penalty": 0.525,
+   "records": 5
+  },
+  "conf/adhocnets": {
+   "n": 96,
+   "top10": 0.0417,
+   "penalty": 0.0,
+   "records": 5
+  },
+  "conf/allerton": {
+   "n": 341,
+   "top10": 0.1496,
+   "penalty": 0.0,
+   "records": 5
+  },
+  "conf/apsec": {
+   "n": 377,
+   "top10": 0.0477,
+   "penalty": 0.523,
+   "records": 5
+  },
+  "conf/asap": {
+   "n": 183,
+   "top10": 0.1639,
+   "penalty": 0.0,
+   "records": 5
+  },
+  "conf/asicon": {
+   "n": 400,
+   "top10": 0.025,
+   "penalty": 0.75,
+   "records": 5
+  },
+  "conf/bmsb": {
+   "n": 400,
+   "top10": 0.0675,
+   "penalty": 0.325,
+   "records": 5
+  },
+  "conf/bodynets": {
+   "n": 113,
+   "top10": 0.0885,
+   "penalty": 0.115,
+   "records": 5
+  },
+  "conf/buildsys": {
+   "n": 396,
+   "top10": 0.298,
+   "penalty": 0.0,
+   "records": 5
+  },
+  "conf/colcom": {
+   "n": 317,
+   "top10": 0.0284,
+   "penalty": 0.716,
+   "records": 5
+  },
+  "conf/collabtech": {
+   "n": 91,
+   "top10": 0.1319,
+   "penalty": 0.0,
+   "records": 5
+  },
+  "conf/dnis": {
+   "n": 0,
+   "top10": null,
+   "penalty": 0.0,
+   "records": 5
+  },
+  "conf/icdar": {
+   "n": 400,
+   "top10": 0.135,
+   "penalty": 0.0,
+   "records": 5
+  },
+  "conf/icdsp": {
+   "n": 79,
+   "top10": 0.1013,
+   "penalty": 0.0,
+   "records": 5
+  },
+  "conf/iciot3": {
+   "n": 106,
+   "top10": 0.3585,
+   "penalty": 0.0,
+   "records": 5
+  },
+  "conf/ieem": {
+   "n": 400,
+   "top10": 0.105,
+   "penalty": 0.0,
+   "records": 5
+  },
+  "conf/isvlsi": {
+   "n": 397,
+   "top10": 0.1436,
+   "penalty": 0.0,
+   "records": 5
+  },
+  "conf/itng": {
+   "n": 0,
+   "top10": null,
+   "penalty": 0.0,
+   "records": 5
+  },
+  "conf/jcsse": {
+   "n": 308,
+   "top10": 0.1136,
+   "penalty": 0.0,
+   "records": 5
+  },
+  "conf/latincom": {
+   "n": 293,
+   "top10": 0.0819,
+   "penalty": 0.181,
+   "records": 5
+  },
+  "conf/mva": {
+   "n": 206,
+   "top10": 0.0874,
+   "penalty": 0.126,
+   "records": 5
+  },
+  "conf/nfvsdn": {
+   "n": 177,
+   "top10": 0.1073,
+   "penalty": 0.0,
+   "records": 5
+  },
+  "conf/pcm": {
+   "n": 0,
+   "top10": null,
+   "penalty": 0.0,
+   "records": 5
+  },
+  "conf/pe-wasun": {
+   "n": 79,
+   "top10": 0.1013,
+   "penalty": 0.0,
+   "records": 5
+  },
+  "conf/siggrapha": {
+   "n": 356,
+   "top10": 0.323,
+   "penalty": 0.0,
+   "records": 5
+  },
+  "conf/simutools": {
+   "n": 242,
+   "top10": 0.0083,
+   "penalty": 0.917,
+   "records": 5
+  },
+  "conf/snpd": {
+   "n": 336,
+   "top10": 0.0655,
+   "penalty": 0.345,
+   "records": 5
+  },
+  "conf/ucc": {
+   "n": 234,
+   "top10": 0.141,
+   "penalty": 0.0,
+   "records": 5
+  },
+  "conf/ucs": {
+   "n": 0,
+   "top10": null,
+   "penalty": 0.0,
+   "records": 5
+  },
+  "conf/uic": {
+   "n": 0,
+   "top10": null,
+   "penalty": 0.0,
+   "records": 5
+  },
+  "conf/valuetools": {
+   "n": 100,
+   "top10": 0.07,
+   "penalty": 0.3,
+   "records": 5
+  },
+  "conf/winsys": {
+   "n": 25,
+   "top10": 0.0,
+   "penalty": 0.0,
+   "records": 5
+  },
+  "conf/wts": {
+   "n": 94,
+   "top10": 0.1064,
+   "penalty": 0.0,
+   "records": 5
+  },
+  "journals/apin": {
+   "n": 400,
+   "top10": 0.1775,
+   "penalty": 0.0,
+   "records": 5
+  },
+  "journals/bdcc": {
+   "n": 400,
+   "top10": 0.3375,
+   "penalty": 0.0,
+   "records": 5
+  },
+  "journals/cbm": {
+   "n": 400,
+   "top10": 0.3475,
+   "penalty": 0.0,
+   "records": 5
+  },
+  "journals/eetws": {
+   "n": 6,
+   "top10": 0.0,
+   "penalty": 0.0,
+   "records": 5
+  },
+  "journals/entropy": {
+   "n": 400,
+   "top10": 0.135,
+   "penalty": 0.0,
+   "records": 5
+  },
+  "journals/ieeejas": {
+   "n": 400,
+   "top10": 0.4375,
+   "penalty": 0.0,
+   "records": 5
+  },
+  "journals/ieeemm": {
+   "n": 209,
+   "top10": 0.1388,
+   "penalty": 0.0,
+   "records": 5
+  },
+  "journals/ijipt": {
+   "n": 121,
+   "top10": 0.0,
+   "penalty": 1.0,
+   "records": 5
+  },
+  "journals/ijscn": {
+   "n": 202,
+   "top10": 0.0693,
+   "penalty": 0.307,
+   "records": 5
+  },
+  "journals/jhsn": {
+   "n": 120,
+   "top10": 0.0167,
+   "penalty": 0.833,
+   "records": 5
+  },
+  "journals/jise": {
+   "n": 0,
+   "top10": null,
+   "penalty": 0.0,
+   "records": 5
+  },
+  "journals/jmmis": {
+   "n": 197,
+   "top10": 0.0305,
+   "penalty": 0.695,
+   "records": 5
+  },
+  "journals/mlc": {
+   "n": 400,
+   "top10": 0.1225,
+   "penalty": 0.0,
+   "records": 5
+  },
+  "journals/nc": {
+   "n": 274,
+   "top10": 0.0693,
+   "penalty": 0.307,
+   "records": 5
+  },
+  "journals/pc": {
+   "n": 268,
+   "top10": 0.1007,
+   "penalty": 0.0,
+   "records": 5
+  },
+  "journals/simulation": {
+   "n": 339,
+   "top10": 0.0619,
+   "penalty": 0.381,
+   "records": 5
+  },
+  "journals/spm": {
+   "n": 400,
+   "top10": 0.345,
+   "penalty": 0.0,
+   "records": 5
+  },
+  "journals/taslp": {
+   "n": 400,
+   "top10": 0.28,
+   "penalty": 0.0,
+   "records": 5
+  },
+  "journals/tcad": {
+   "n": 400,
+   "top10": 0.13,
+   "penalty": 0.0,
+   "records": 5
+  },
+  "journals/tcbb": {
+   "n": 400,
+   "top10": 0.115,
+   "penalty": 0.0,
+   "records": 5
+  },
+  "journals/tcs": {
+   "n": 400,
+   "top10": 0.0575,
+   "penalty": 0.425,
+   "records": 5
+  },
+  "journals/tmi": {
+   "n": 400,
+   "top10": 0.465,
+   "penalty": 0.0,
+   "records": 5
+  },
+  "journals/vc": {
+   "n": 400,
+   "top10": 0.095,
+   "penalty": 0.05,
+   "records": 5
+  },
+  "journals/vlsisp": {
+   "n": 400,
+   "top10": 0.0775,
+   "penalty": 0.225,
+   "records": 5
+  },
+  "conf/aiccsa": {
+   "n": 397,
+   "top10": 0.073,
+   "penalty": 0.27,
+   "records": 4
+  },
+  "conf/aistats": {
+   "n": 0,
+   "top10": null,
+   "penalty": 0.0,
+   "records": 4
+  },
+  "conf/animalci": {
+   "n": 113,
+   "top10": 0.2743,
+   "penalty": 0.0,
+   "records": 4
+  },
+  "conf/bigdatasec": {
+   "n": 218,
+   "top10": 0.1147,
+   "penalty": 0.0,
+   "records": 4
+  }
+ }
+}

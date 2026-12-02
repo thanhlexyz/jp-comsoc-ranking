@@ -4,11 +4,33 @@
 {{ partial "tier-key.html" . }}
 <h2 id="astar">{{ T "astar_confs" }}</h2>
 <p class="note">{{ T "venues_astar_note" (dict "Core" hugo.Data.meta.core_edition) }}</p>
+<details class="fold"><summary>{{ T "show_table" (dict "N" (len (where $v "group" "astar"))) }}</summary>
 {{ partial "venue-table.html" (dict "id" "venues-astar" "rows" (where $v "group" "astar")) }}
+</details>
 <h2 id="journals">{{ T "journals" }}</h2>
 <p class="note">{{ T "venues_journal_note" }}</p>
+<details class="fold"><summary>{{ T "show_table" (dict "N" (len (where $v "group" "journal"))) }}</summary>
 {{ partial "venue-table.html" (dict "id" "venues-journal" "rows" (where $v "group" "journal")) }}
+</details>
 <h2 id="other">{{ T "other_confs" }}</h2>
 <p class="note">{{ T "venues_other_note" (dict "Core" hugo.Data.meta.core_edition) }}</p>
+<details class="fold"><summary>{{ T "show_table" (dict "N" (len (where $v "group" "other"))) }}</summary>
 {{ partial "venue-table.html" (dict "id" "venues-other" "rows" (where $v "group" "other")) }}
+</details>
+{{- with hugo.Data.weak }}
+<h2 id="weak">{{ T "weak_title" }}</h2>
+<p class="note">{{ T "weak_intro" }}</p>
+<details class="fold"><summary>{{ T "show_table" (dict "N" (len .)) }}</summary>
+<div class="scroll">
+<table id="weak-venues">
+	<thead><tr><th>#</th><th class="l">{{ T "venue" }}</th><th class="l">{{ T "kind" }}</th><th title="{{ T "weak_top10_tip" }}">{{ T "weak_top10" }}</th><th>{{ T "weak_papers" }}</th><th>{{ T "weak_sample" }}</th></tr></thead>
+	<tbody>
+	{{- range $i, $w := . }}
+	<tr><td>{{ add $i 1 }}</td><td class="l"><a href="https://dblp.org/streams/{{ $w.stream }}">{{ $w.title }}</a> <span class="note">{{ $w.stream }}</span></td><td class="l">{{ T (printf "kind_%s" ($w.kind | default "conference")) }}</td><td>{{ with $w.top10 }}{{ mul . 100 | lang.FormatNumber 1 }}%{{ end }}</td><td>{{ $w.papers }}</td><td>{{ $w.sample }}</td></tr>
+	{{- end }}
+	</tbody>
+</table>
+</div>
+</details>
+{{- end }}
 {{ end }}

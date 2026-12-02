@@ -1,16 +1,20 @@
 {{ define "main" -}}{{ $a := hugo.Data.analysis }}
 {{ .Content }}
+<div class="page-tools">{{ partial "period-tools.html" "researchers" }}
+<p class="table-tools"><span class="graph-view agg-view" role="group" aria-label="{{ T "agg_label" }}" data-for="origins"><button type="button" data-a="sum" aria-pressed="true" title="{{ T "agg_sum_tip" }}">{{ T "agg_sum" }}</button><button type="button" data-a="avg" aria-pressed="false" title="{{ T "agg_avg_tip" }}">{{ T "agg_avg" }}</button></span></p>
+</div>
 <section>
-<table id="origins">
-	<thead><tr><th class="l">{{ T "origin_label" }}</th><th>{{ T "researchers" }}</th><th>{{ T "rank_professor" }}</th><th>{{ T "rank_associate-professor" }}</th><th>{{ T "rank_assistant-professor" }}</th><th>{{ T "rank_postdoc" }}</th><th>?</th><th>{{ T "papers" }}</th><th>{{ T "score" }}</th></tr></thead>
+<p class="note">{{ T "origin_sums" }} <span class="top-period" data-for="researchers">{{ T "total" }}</span></p>
+<table id="origins" class="agg" data-for="researchers">
+	<thead><tr><th class="l">{{ T "origin_label" }}</th><th>{{ T "researchers" }}</th><th>{{ T "rank_professor" }}</th><th>{{ T "rank_associate-professor" }}</th><th>{{ T "rank_assistant-professor" }}</th><th>{{ T "rank_researcher" }}</th><th>?</th><th title="{{ T "origin_papers_tip" }}">{{ T "papers" }}</th><th class="good" title="{{ T "zscore_tip" }}">{{ T "zscore" }}</th><th title="{{ T "weighted_tip" }}">{{ T "weighted" }}</th><th title="{{ T "penalty_tip" }}">{{ T "penalty_button" }}</th></tr></thead>
 	<tbody>
 	{{- range $a.origins }}
-	<tr id="{{ lower .origin }}"><td class="l">{{ T (printf "origin_%s" (lower .origin)) }}</td><td>{{ .researchers }}</td><td>{{ .professors }}</td><td>{{ .associate }}</td><td>{{ .assistant }}</td><td>{{ .postdoc }}</td><td>{{ .unknown }}</td><td>{{ .papers }}</td><td>{{ printf "%.2f" .score }}</td></tr>
+	<tr id="{{ lower .origin }}" data-origin="{{ .origin }}"><td class="l">{{ T (printf "origin_%s" (lower .origin)) }}</td><td>{{ .researchers }}</td><td>{{ .professors }}</td><td>{{ .associate }}</td><td>{{ .assistant }}</td><td>{{ .researcher }}</td><td>{{ .unknown }}</td><td>{{ .papers }}</td><td class="total good" data-agg="z">&ndash;</td><td data-agg="w">{{ printf "%.2f" .reward }}</td><td data-agg="n">&ndash;</td></tr>
 	{{- end }}
 	</tbody>
 </table>
 </section>
 <figure class="pie-block">{{ partial "svg.html" $a.origin_pie }}</figure>
 <p class="graph-view origin-view" role="group" aria-label="{{ T "origin_label" }}" data-for="researchers"><button type="button" data-o="" aria-pressed="true">{{ T "all" }}</button>{{ range $a.origins }}<button type="button" data-o="{{ .origin }}" aria-pressed="false">{{ T (printf "origin_%s" (lower .origin)) }}</button>{{ end }}</p>
-{{ partial "researcher-table.html" (dict "id" "researchers" "rows" (where (where hugo.Data.researchers "papers" "gt" 0) "honorary" false)) }}
+{{ partial "researcher-table.html" (dict "id" "researchers" "notools" true "page" 30 "rows" (where (where hugo.Data.researchers "shown" true) "honorary" false)) }}
 {{- end }}

@@ -68,13 +68,13 @@ other = "過去10年"
 other = "対象の発表先"
 
 [q1_journals]
-other = "Q1 ジャーナル"
+other = "Q1"
 
 [astar_confs]
-other = "A* 国際会議"
+other = "A*"
 
 [ab_confs]
-other = "A/B 国際会議"
+other = "A/B"
 
 [q1_tip]
 other = "SJR で Q1 のジャーナル"
@@ -140,13 +140,13 @@ other = "氏名からの推定"
 other = "すべての対象論文"
 
 [pct_journal]
-other = "Q1 ジャーナル"
+other = "Q1"
 
 [pct_astar]
-other = "A* 国際会議"
+other = "A*"
 
 [pct_other]
-other = "A/B 国際会議"
+other = "A/B"
 
 [kind_university]
 other = "大学"
@@ -223,7 +223,7 @@ other = "助教・講師"
 [rank_emeritus-professor]
 other = "名誉教授"
 
-[rank_postdoc]
+[rank_researcher]
 other = "研究員"
 
 [origin_japan]
@@ -332,7 +332,7 @@ other = "スコアの重み付け"
 other = "重みなし"
 
 [weighted]
-other = "重み付き"
+other = "加点"
 
 [weight]
 other = "重み"
@@ -344,19 +344,19 @@ other = "採択率"
 other = "CSRankings 方式のスコア：対象論文ごとに 1 / 著者数。"
 
 [weighted_tip]
-other = "各論文の 1/N に発表先の重み min(1, 0.20 / 採択率) を掛けた値（概要参照）。"
+other = "加点: 各論文の 1/N に、引用影響度（OpenAlex）から求めた発表先の重みを掛けた値。詳しくは概要を参照。"
 
 [moved_up]
-other = "重み付きより {n} 位上昇"
+other = "総合より {n} 位上"
 
 [moved_down]
-other = "重み付きより {n} 位下降"
+other = "総合より {n} 位下"
 
 [moved_up_one]
-other = "重み付きより 1 位上昇"
+other = "総合より 1 位上"
 
 [moved_down_one]
-other = "重み付きより 1 位下降"
+other = "総合より 1 位下"
 
 [show_more]
 other = "この表示で対象論文のない {n} 件を表示"
@@ -422,7 +422,7 @@ other = "対象発表先の上位 60%"
 other = "対象発表先の下位 40%"
 
 [tier_key]
-other = "ランクの色は、対象発表先全体の中での引用影響度（重み付きスコアでの重み）を表します:"
+other = "ランクの色は、対象発表先全体の中での引用影響度（加点スコアでの重み）を表します:"
 
 [tier4_short]
 other = "上位 10%"
@@ -443,16 +443,16 @@ other = "研究者名で検索"
 other = "区分別トップ10"
 
 [top_intro]
-other = "上の表の期間ボタンと重みなし／重み付きボタンに連動します。A* には CORE が格付けしていない CSRankings 対象会議も含みます。"
+other = "上の表の期間ボタンと国際ボタンに連動します（3 区分は加点、その他は低水準会場の論文数）。A* には CORE が格付けしていない CSRankings 対象会議も含みます。"
 
 [top_astar]
-other = "A* 国際会議"
+other = "A*"
 
 [top_journal]
-other = "Q1 ジャーナル"
+other = "Q1"
 
 [top_other]
-other = "A・B 国際会議"
+other = "A/B"
 
 [other_tag]
 other = "その他"
@@ -468,3 +468,111 @@ other = "海外"
 
 [honorary_tip]
 other = "海外共同研究者: 日本国外に所属し、日本の研究者と密接に共同研究している研究者。ボタンを押したときだけ表示し、機関・研究室・発表先・サイト全体の集計には含めません"
+
+[pscore_tip]
+other = "この論文が掲載著者それぞれに加えるスコア: 重み付き = 1 / 著者数 × 発表先の重み、重みなし = 1 / 著者数"
+
+[num_weight_tip]
+other = "発表先の重み（引用影響度）"
+
+[num_weighted_tip]
+other = "この論文が掲載著者それぞれに加える重み付きスコア: 1 / 著者数 × 発表先の重み"
+
+[num_plain_tip]
+other = "この論文が掲載著者それぞれに加える重みなしスコア: 1 / 著者数"
+
+[num_not_counted_tip]
+other = "集計対象外: スコアは加わりません"
+
+[penalty_button]
+other = "減点"
+
+[penalty_tip]
+other = "減点: VTC より弱い集計対象外の発表先（分野の被引用上位 10% に入る論文の割合が VTC の 20.8% 未満、OpenAlex）の論文数をマイナスで数えます。ワークショップは追跡しません。"
+
+[top_none]
+other = "ペナルティの大きい研究者（弱い発表先）"
+
+[num_penalty_tip]
+other = "発表先の減点: 1 − 分野上位 10% に入る論文の割合 / VTC の割合（VTC 以上なら 0）"
+
+[num_penalty_share_tip]
+other = "この論文が掲載著者それぞれに与えるペナルティ: 1 / 著者数 × 発表先のペナルティ（ペナルティボタン使用時のみ）"
+
+[rank_short_emeritus-professor]
+other = "名誉教授"
+
+[rank_short_professor]
+other = "教授"
+
+[rank_short_associate-professor]
+other = "准教授"
+
+[rank_short_assistant-professor]
+other = "助教"
+
+[rank_short_researcher]
+other = "研究員"
+
+[num_other_plain_tip]
+other = "重みなしの減点: −1 / 著者数（減点表示では、タイトル行の発表先ペナルティを使います）"
+
+[weak_title]
+other = "弱い発表先（減点）"
+
+[weak_intro]
+other = "集計対象外の発表先のうち、引用が VTC を下回るもの: 2019〜2023 年の論文の標本で分野の被引用上位 10% に入る割合が VTC の 20.8% 未満（OpenAlex）。減点表示では、ここでの論文 1 本につき −1。論文 = 掲載研究者のその発表先での対象外論文数。測定は進行中です。"
+
+[weak_top10]
+other = "上位 10% の割合"
+
+[weak_top10_tip]
+other = "2019〜2023 年の標本論文のうち、被引用数で分野上位 10% に入る割合（分野平均は約 10%）"
+
+[weak_papers]
+other = "論文"
+
+[weak_sample]
+other = "標本"
+
+[show_table]
+other = "表を表示（{{ .N }} 件）"
+
+[weak_tag]
+other = "弱い発表先"
+
+[weak_tag_tip]
+other = "引用で VTC より弱い発表先: 減点表示でこの論文は −1"
+
+[zscore]
+other = "総合"
+
+[zscore_tip]
+other = "総合 = 100 × (加点の順位 − 減点の順位)。それぞれ表示中の研究者で 0〜1 に正規化: 加点が厳密に低い研究者の割合から、VTC より弱い発表先の論文が厳密に少ない研究者の割合を引きます。−100〜100。弱い発表先の論文がなければ減点は 0。期間ボタン（両方）と区分ボタン（加点側）に連動し、絞り込み（海外・出身国）でも変わります。"
+
+[origin_sums]
+other = "スコア・報酬・ペナルティは、上で選んだ期間と会場区分について、出身国ごとの研究者の値の合計（合計）または平均（平均）です:"
+
+[origin_papers_tip]
+other = "この出身グループの研究者が 1 人以上含まれる集計対象論文の数（全期間、共著は 1 本として数える）"
+
+[agg_label]
+other = "合計か平均か"
+
+[agg_sum]
+other = "合計"
+
+[agg_avg]
+other = "平均"
+
+[agg_sum_tip]
+other = "グループの研究者の値を合計します"
+
+[agg_avg_tip]
+other = "研究者 1 人あたりの平均。人数の違うグループを公平に比べられます"
+
+[cats_label]
+other = "会場（複数可）:"
+
+[view_label]
+other = "表示（1 つ）:"

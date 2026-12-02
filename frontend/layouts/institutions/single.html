@@ -20,7 +20,7 @@
 {{- end }}
 <section id="people">
 <h2>{{ T "researchers" }}</h2>
-{{ partial "researcher-table.html" (dict "id" "members" "rows" (where (where hugo.Data.researchers "slug" "in" $i.members) "papers" "gt" 0) "lab" true) }}
+{{ partial "researcher-table.html" (dict "id" "members" "rows" (where (where hugo.Data.researchers "slug" "in" $i.members) "shown" true) "lab" true) }}
 </section>
 </div>
 <h2>{{ T "papers" }}</h2>

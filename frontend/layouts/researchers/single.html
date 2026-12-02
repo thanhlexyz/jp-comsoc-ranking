@@ -4,7 +4,7 @@
 <p class="links">{{ with $r.homepage }}<a href="{{ . }}">{{ T "homepage" }}</a> &middot; {{ end }}{{ range $k, $d := $r.dblp }}{{ if $k }} &middot; {{ end }}<a href="{{ $d }}">dblp</a>{{ end }}{{ with $r.orcid }} &middot; <a href="https://orcid.org/{{ . }}">ORCID</a>{{ end }}{{ with $r.openreview }} &middot; <a href="https://openreview.net/profile?id={{ . }}">OpenReview</a>{{ end }}</p>
 {{- with $r.lab_inferred }}<p class="note">{{ T "lab_inferred" (dict "Why" .) }}</p>{{ end }}
 {{- if $r.honorary }}<p class="note"><span class="tag honor-tag">{{ T "honorary_short" }}</span> {{ T "honorary_tip" }}</p>{{ end }}
-<p class="rank-line"><strong>{{ T (printf "rank_%s" ($r.rank | default "Postdoc" | urlize)) }}</strong>{{ with $r.origin }} &middot; <span class="note">{{ T "origin_label" }}: {{ T (printf "origin_%s" (lower .)) }}{{ if hasPrefix $r.origin_source "name" }} ({{ T "origin_estimate" }}){{ end }}</span>{{ end }}</p>
+{{ $rk := $r.rank | default "Researcher" | urlize }}<p class="rank-line"><span class="tag role role-{{ $rk }}" title="{{ T (printf "rank_%s" $rk) }}">{{ T (printf "rank_short_%s" $rk) }}</span>{{ with $r.origin }} &middot; <span class="note">{{ T "origin_label" }}: {{ T (printf "origin_%s" (lower .)) }}{{ if hasPrefix $r.origin_source "name" }} ({{ T "origin_estimate" }}){{ end }}</span>{{ end }}</p>
 <p>{{ T "person_summary" (dict "Name" (partial "loc.html" (slice $r.name $r.name_ja)) "P" $r.papers "J" $r.journal "C" $r.conference "S" (printf "%.2f" $r.score)) }}</p>
 {{- with $r.pct }}
 <h2>{{ T "standing" }}</h2>

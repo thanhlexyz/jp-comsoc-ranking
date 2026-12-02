@@ -43,13 +43,13 @@ disableKinds = ['taxonomy', 'term', 'rss']
   weight = 3
 
 [[languages.en.menus.main]]
-  name = 'International'
+  name = 'International collaboration'
   identifier = 'collaborators'
   pageRef = '/collaborators'
-  weight = 3
+  weight = 5
 
 [[languages.en.menus.main]]
-  name = 'Collaboration'
+  name = 'Domestic collaboration'
   identifier = 'collaboration'
   pageRef = '/collaboration'
   weight = 4
@@ -58,31 +58,31 @@ disableKinds = ['taxonomy', 'term', 'rss']
   name = 'Venues'
   identifier = 'venues'
   pageRef = '/venues'
-  weight = 4
+  weight = 6
 
 [[languages.en.menus.main]]
   name = 'Analysis'
   identifier = 'analysis'
   pageRef = '/analysis'
-  weight = 6
+  weight = 7
 
 [[languages.en.menus.main]]
   name = 'Nationalities'
   identifier = 'nationalities'
   pageRef = '/nationalities'
-  weight = 7
+  weight = 8
 
 [[languages.en.menus.main]]
   name = 'Papers'
   identifier = 'papers'
   pageRef = '/papers'
-  weight = 8
+  weight = 9
 
 [[languages.en.menus.main]]
   name = 'About'
   identifier = 'about'
   pageRef = '/about'
-  weight = 9
+  weight = 10
 
 [[languages.ja.menus.main]]
   name = '研究者'
@@ -103,13 +103,13 @@ disableKinds = ['taxonomy', 'term', 'rss']
   weight = 3
 
 [[languages.ja.menus.main]]
-  name = '海外共同研究者'
+  name = '国際共同研究'
   identifier = 'collaborators'
   pageRef = '/collaborators'
-  weight = 3
+  weight = 5
 
 [[languages.ja.menus.main]]
-  name = '共同研究'
+  name = '国内共同研究'
   identifier = 'collaboration'
   pageRef = '/collaboration'
   weight = 4
@@ -118,28 +118,28 @@ disableKinds = ['taxonomy', 'term', 'rss']
   name = '発表先'
   identifier = 'venues'
   pageRef = '/venues'
-  weight = 4
+  weight = 6
 
 [[languages.ja.menus.main]]
   name = '分析'
   identifier = 'analysis'
   pageRef = '/analysis'
-  weight = 6
+  weight = 7
 
 [[languages.ja.menus.main]]
   name = '出身国'
   identifier = 'nationalities'
   pageRef = '/nationalities'
-  weight = 7
+  weight = 8
 
 [[languages.ja.menus.main]]
   name = '論文'
   identifier = 'papers'
   pageRef = '/papers'
-  weight = 8
+  weight = 9
 
 [[languages.ja.menus.main]]
   name = '概要'
   identifier = 'about'
   pageRef = '/about'
-  weight = 9
+  weight = 10

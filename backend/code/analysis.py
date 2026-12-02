@@ -84,7 +84,7 @@ def year_series(papers):
 
 def enrich(researchers, inst_rows, lab_rows, paper_rows, lab_names):
     lab_ja_names = {l["key"]: l.get("name_ja", "") for l in lab_rows}
-    shown = [r for r in researchers if r["papers"] and not r.get("honorary")]
+    shown = [r for r in researchers if r.get("shown", r["papers"]) and not r.get("honorary")]
     overrides = {norm(r["name"]): r["origin"] for r in read_csv("origin.csv")}
     for r in researchers:
         r["origin"], r["origin_source"] = origin_of(r["name"], overrides)
@@ -118,12 +118,12 @@ def enrich(researchers, inst_rows, lab_rows, paper_rows, lab_names):
     }
     for o in ORIGINS:
         rs = [r for r in shown if r["origin"] == o]
-        overall["origins"].append({"origin": o, "researchers": len(rs), "score": round(sum(r["score"] for r in rs), 2),
+        overall["origins"].append({"origin": o, "researchers": len(rs), "score": round(sum(r["score"] for r in rs), 2), "reward": round(sum(r["wscore"] for r in rs), 2),
                                    "papers": sum(1 for p in paper_rows if set(p["listed"]) & {r["slug"] for r in rs}),
                                    "professors": sum(1 for r in rs if r["rank"] in ("Professor", "Emeritus Professor")),
                                    "associate": sum(1 for r in rs if r["rank"] == "Associate Professor"),
                                    "assistant": sum(1 for r in rs if r["rank"] == "Assistant Professor"),
-                                   "postdoc": sum(1 for r in rs if r["rank"] == "Postdoc"),
+                                   "researcher": sum(1 for r in rs if r["rank"] == "Researcher"),
                                    "unknown": sum(1 for r in rs if not r["rank"])})
     overall["origin_pie"] = pie_of("Score by country of origin (estimate)",
                                    [(o["origin"].lower(), o["origin"], o["score"], f"#{o['origin'].lower()}") for o in overall["origins"]],

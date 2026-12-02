@@ -75,7 +75,7 @@ The top level holds only `backend/`, `frontend/`, `README.md` (when written), `m
   sources, `make fetch data`, report the papers. Google Scholar and researchmap links from the maintainer are for
   identification only: Scholar answers scripts with a bot check, never scrape it. If someone is not eligible (e.g. a
   student), add `approved = no` with the reason and tell the maintainer.
-- A person with no counted paper is hidden (the report names them).
+- A person with neither a counted paper nor an Other paper is hidden (the report names them); people with only Other (uncounted or weak-venue) papers are shown (`shown` in `researchers.json`; the maintainer, 2026-12-02, for Ekolle Zie Eya).
 - **Simply counting** (the maintainer's rule, 2026-12-01): the site counts papers and never judges their substance or
   topic. A ranked venue counts whatever the paper is about; no topic filter, no "is this communications?" check.
 
@@ -166,7 +166,7 @@ Result on 2026-12-01: 146 people added, the largest cluster went from 87 to abou
 
 - **Rank** next to every name (the maintainer's rule): Professor, Associate Professor, Emeritus Professor, Assistant
   Professor (lecturers too); every other known title (researcher, research manager, project researcher, postdoc, ...)
-  shows as Postdoc, and so does an unknown title (the maintainer's rule, 2026-12-01). `rank_of` in `build_site_data.py`
+  shows as Researcher (研究員), and so does an unknown title (the maintainer's rule, 2026-12-01). `rank_of` in `build_site_data.py`
   reads the current post's `role`. Roles come from ORCID employment `role-title`, then `fetch_kaken.py`: KAKEN's
   researcher search (nrid.nii.ac.jp, public HTML, cached in `raw/kaken/`), accepted only when the romanized name
   matches and the KAKEN institution (`JA` map of Japanese names) is the person's current one; the first affiliation
@@ -336,7 +336,7 @@ results; NOMS/CNSM/NetSoft/IM count full papers only), several venues have only 
 ## Paper lines, rank colours and OpenReview records (2026-12-02)
 
 - **Paper line format** (the maintainer's): line 1 year, venue, rank tag, decision tag ("accepted" at ICLR, NeurIPS and
-  ICML); line 2 the title; line 3 all authors, tracked ones bold and linked, then the share (1/N, or "not counted").
+  ICML), then "· venue weight"; line 2 ends "· weighted score" (1/N x weight), line 3 "· plain score" (1/N); all dimmed (`.dimnum`), two decimals; 0.00 for Other and rejected/withdrawn (the maintainer, 2026-12-02); line 2 the title; line 3 all authors, tracked ones bold and linked, then the share (1/N, or "not counted").
   `partials/paper-list.html` and `partials/submission-list.html` (public rejected and withdrawn submissions on
   researcher pages and on the venue's page; `rejected` in `venues.json`; ICLR, NeurIPS and ICML main tracks).
 - **Rank colour = selectivity** (`partials/rank-tag.html`, `.tag.tier1`-`.tier4`, key in `partials/tier-key.html`): one
@@ -409,3 +409,56 @@ results; NOMS/CNSM/NetSoft/IM count full papers only), several venues have only 
 - **Rank colours by position** (2026-12-02): `tier` in `papers.json` and `venues.json` from the venue's place among all counted venues by weight: top 10% (4), top 30% (3), top 60% (2), rest (1); the key says so. The old fixed cut-offs and the acceptance-rate wording are gone.
 - **International button on the front page** (the maintainer, 2026-12-02): the main table also carries the international collaborators, hidden until "International" is pressed (`intl` in `researcher-table.html`, `id|intl` passed to `period-tools.html`), so Japan-based researchers can be compared with them; the top-10 tables follow the button. Other tables (researchers list, nationalities, labs, institutions) never show them.
 - With International on, every institution cell reads flag + short name link: 🇯🇵 + institution page for Japan (`.jp-flag`, shown only when `table.intl-on`), the collaborator's flag + the university's website (`institutions.csv` `url`) for international rows.
+- **Menu** (the maintainer, 2026-12-02, as vn-ai-ranking's Domestic / International cooperation tabs): Researchers, Labs, Institutions, Domestic collaboration (`/collaboration/`, the graph), International collaboration (`/collaborators/`), Venues, Analysis, Nationalities, Papers, About; Japanese 国内共同研究, 国際共同研究.
+- **Rank tags** (the maintainer, 2026-12-02): the rank next to a name is a tag (`.tag.role.role-<rank>`) on one amber
+  ramp, darkest for Emeritus Professor, then Professor (both white text), Associate (mid), Assistant (pale), Postdoc
+  unfilled; `--role1..4` and `--role1..4-fg` in all three theme blocks (light dark-to-pale, dark bright-to-dim). The
+  maintainer asked for strong contrast between steps.
+- **Penalty** (the maintainer, 2026-12-02; to flag people who publish many papers at weak venues): `fetch_penalty.py`
+  measures each uncounted venue holding 90% of the roster's uncounted records (OpenAlex, up to 400 papers of
+  2019-2023): penalty = max(0, 1 - share of its papers in their field's top 10% / 0.10) (0.10 is OpenAlex's measured
+  average, 10.2%); under 100 sampled works or unmeasured = 0; workshop/short papers at counted venues = 0. Each Other
+  paper at a penalised venue gives -(1/N) x penalty to every listed author (`penalty` per period, `n` in `mix_json`, never
+  in `mix_score`/`mix_wscore`). Weighted / Plain / Penalty is one three-way choice (`data-w` w/s/n): under Penalty the Score columns show
+  the penalty alone, most negative first (the score column gets `data-asc`), rank markers show only under Plain; the fourth bottom table "Most penalised" lists the ten most negative (follows period and
+  International). Bottom tables are a 2 x 2 grid.
+- **Researcher, not Postdoc** (the maintainer, 2026-12-02, to match 研究員): the lowest rank is shown as Researcher / 研究員 (`rank_of`, `rank_researcher`, `.tag.role-researcher`); KAKEN-derived roles read "Researcher (KAKEN: ...)".
+- Rank tags show short codes (Emer., Prof., Assoc., Assist., Res.; Japanese keeps 名誉教授, 教授, 准教授, 助教, 研究員) with the full title on hover (`rank_short_*`).
+- The maintainer chose (2026-12-02) to keep the penalty as measured, IEICE Transactions included, after seeing that IEICE journals drive most of it; no venue is exempted, and it stays a sum (not per paper).
+- Other papers' author line shows -1/N (dimmed red), the plain counterpart of the title line's -(1/N) x venue penalty (the maintainer, 2026-12-02). Rejected/withdrawn submissions keep 0.00.
+- Researcher pages open with Other pressed, so the paper list shows uncounted papers too (the maintainer, 2026-12-02); ranking tables keep Other off.
+- **CCNC short papers count** (the maintainer, 2026-12-02: "CCNC ... can be in rank B"): `VENUE_MIN_PAGES` gives conf/ccnc a 2-page minimum, so its 2-3 page short papers count as CORE B main-track papers (151 records; demo/poster titles still never count).
+- **Weak venues** (the maintainer, 2026-12-02): the Venues page lists measured uncounted venues with a penalty (`weak.json`, `#weak`). `backend/data/csv/weak_flags.csv` holds every measured uncounted venue with an empty `flag` (`weak` / `ok`) and `note` for the maintainer; once flagged, derive a data-driven rule from the flags (fit the penalty baseline or features to them) and report its agreement.
+- Venues page: each section shows its heading and explanation; the table is folded in `<details class="fold">` ("Show the table (N venues)"), the maintainer's request for an overview.
+- **Weak = weaker than VTC** (the maintainer, 2026-12-02: "only flag conference or journal weaker than VTC"): the penalty reference is VTC's top-10% share (`PENALTY_REF`, 20.8% in `impact.json`), not the field average. penalty = max(0, 1 - top10 / VTC's); computed in the build from the `top10` that `fetch_penalty.py` stores (its own `penalty` field is ignored). Counted venues are never penalised, even those below VTC (PIMRC, CCNC).
+- Rank numbers after each filter change are competition ranks on the Score column of the current view (ties share a rank; under Penalty the most negative is 1), over every row the filters keep, folded or not, so a search shows the person's rank in that view.
+- **Penalty = count** (the maintainer, 2026-12-02): penalty = minus the number of papers at uncounted venues weaker than VTC (top-10% share below VTC's); no 1/N split and no venue-specific size (too noisy). Labs and institutions count a shared paper once. Such papers carry a red "weak venue" tag and "· −1" on the title and author lines. **Workshop papers are not tracked at all** (not in Other, no penalty), the maintainer's rule.
+- **Score view** (the maintainer, 2026-12-02; the default): Score = R - P over the N rows the filters keep (folded or not): R = rows with strictly lower Reward / (N-1), P = rows with strictly fewer weak-venue papers / (N-1); shown x100 with one decimal (-100 to 100), no weak paper = no deduction; both parts follow the period, the Reward part follows the categories; ranks and sorting use the unrounded value (replaced the first 0.5 z + 0.5 z version, which the maintainer found wrong); computed in `apply()` (`data-w="z"`); buttons Score / Reward / Plain / Penalty, one choice. Penalty values are shown as integers. Score / paper shows a dash under Score.
+- **Own publication pages beat dblp** (the maintainer, 2026-12-02: "dblp miss a lot"): `homepage_lists.csv` (slug, url) names
+  pages to read; `fetch_homepages.py` (run under `zsh -ic` for the OpenAlex key) splits each page into entries, skips
+  workshop, poster, demo, PhD-forum, talk and unpublished entries, finds each paper in OpenAlex by DOI or exact title
+  (the owner's surname must be among the authors), and writes those dblp lacks to `homepage_papers.csv` with full
+  authors, pages and DOI. Venues map by ISSN (journals) or an upper-case acronym in OpenAlex's venue name
+  (conferences); unknown venues get a `homepage/<name>` stream and land in Other. `common.accepted_papers` loads them.
+  First run: Kien Nguyen +43, Jin Nakazato +38, Wencan Mao +6.
+- Homepage import: an author is the page owner only if both given name and surname appear (catches Vietnamese order, rejects same-surname co-authors); repository/arXiv copies are skipped; unknown venues are matched to venues.csv by title before falling back to `homepage/<name>`.
+- **Rank markers against Score** (the maintainer, 2026-12-02: "score should be the base"): under Reward, Plain or Penalty each shown row gets ▲n/▼n, its rank among the shown rows under Score minus its rank in the current view (Penalty ranks most penalised first); none under Score. `zmap()` in `apply()` computes Score for every view.
+
+## One Score everywhere, more paper sources, Nationalities sums (2026-12-02)
+
+- **One Score population** (the maintainer: "the score isn't consistent throughout the website"): every researcher table (home, researchers list, labs, institutions, nationalities, collaborators) computes Score against the same population, all shown Japan-based researchers (`frontend/data/pop.json`, written by the build; published through `resources.FromString` and named in `body[data-pop]`; tables carry `data-pop`). R and P are counted against that population (capped at 1 for international collaborators), so a person's Score is the same on every page for the same period and categories. Lab and institution ranking tables still compare their own rows.
+- **Other is on by default** on every table and paper list (the maintainer, 2026-12-02: "enable other tag for all pages").
+- **Category buttons look like checkboxes** (advisor design, 2026-12-02): A*/Q1/A/B/Other and International are separate chips with a ☐/☑ glyph and the label "Venues (any):"; the single-choice groups (period, Score/Reward/Plain/Penalty "Show (one):") stay joined pills.
+- **More paper sources** (the maintainer: "take the union of all paper from all available public website"):
+  - `fetch_orcid_works.py`: OpenAlex works by each approved person's ORCID (articles, chapters, letters, reviews; no repositories, preprints or SKIP matches; the person must appear once by given name and surname), those no other source has, into `orcid_papers.csv`. Cursor pages are cached by an md5 of the cursor (a cut cursor collided and looped).
+  - `fetch_researchmap.py`: researchmap permalink from the person's KAKEN record page (`nrid.nii.ac.jp/en/nrid/10000<id>/`, its researchmap banner link), the KAKEN hit chosen as in `fetch_kaken.py` from its cached search page (no new KAKEN searches: `nrid.nii.ac.jp/*/search` is disallowed in robots.txt, and so is researchmap's own `/researchers` search); then `api.researchmap.jp/<permalink>/published_papers` (public); journal and international-conference items with an English title, not marked non-refereed, found in OpenAlex by DOI or exact title, into `researchmap_papers.csv`; permalinks in `researchmap.csv` (`slug,permalink,source`). Writes what it has if the OpenAlex budget runs out.
+  - `common.accepted_papers` loads homepage, ORCID and researchmap rows; a person with no dblp pid is matched through a `slug:<slug>` pseudo-pid.
+- **Ekolle Zie Eya** approved 2026-12-02 (ORCID 0009-0005-5502-9091 from OpenAlex A5015678479, NICT; start year to confirm), papers from ORCID only.
+- **Nationalities** (the maintainer, 2026-12-02): the country table shows Score, Reward and Penalty of each country's members, for the period and categories chosen in the tools row at the top of the page (moved there from the researcher table, `notools` in `researcher-table.html`), with a Sum / Average switch (`.agg-view`; Average divides by the members counted, so countries of different size compare fairly), sorted by Score. Papers stays all years, a shared paper once. The pie below is still all-years plain score.
+- **No Plain button** (the maintainer, 2026-12-02: "redundant as we already have reward and penalty"): the view buttons are Score / Reward / Penalty; the Nationalities country table has no Plain column. Plain (1/N) figures stay in the data and on paper lines.
+- **No workshop papers in any list** (the maintainer, 2026-12-02): besides the `workshop` reasons, a record is left out of Other when `is_workshop` matches it (booktitle, table-of-contents page) or its stream's title matches `WORKSHOP` (e.g. "ACNS Workshops", "ICASSP Workshops" filed under unranked streams). 552 records dropped.
+- **Homepage entries OpenAlex lacks** (the maintainer, 2026-12-02, Kien Nguyen's CITA papers): `fetch_homepages.py` keeps an entry found nowhere else when it has a quoted title, the owner among the authors before it and a year; authors, venue acronym (in brackets) and year come from the page text; the venue maps to `venues.csv` by acronym or title, else `homepage/<acronym>` (Other). CITA (Conference on Information Technology and its Applications, Vietnam) is a conference, not a workshop.
+- **Imported papers are deduplicated** against dblp in `load_papers` by the title with spaces, hyphens and punctuation removed (titles of 25+ such characters match across years; "Multiconnectivity" = "multi-connectivity").
+- **Penalty = (weak + 1) / (recognized + 1)** (the maintainer, 2026-12-02: 1 weak paper among 2 should weigh more than 1 among 10): per period, weak = papers at uncounted venues weaker than VTC, recognized = counted papers in the chosen categories (Other excluded). Shown negative with two decimals under Penalty; P in Score ranks this ratio (strictly lower ratios / (N-1)), so every row has a P part, smaller with more recognized papers. `penOf` in `site.js`; `pop.json` carries `p` for it. "Most penalised" lists people with a weak paper by this ratio. Under Penalty a row folds only with no weak and no recognized paper.
+- Megumi Kaneko's origin is French (the maintainer, 2026-12-02), grouped under Other in `origin.csv`.
+- Category labels are just A\*, Q1, A/B, Other on buttons, top-10 headings, standing and the Venues headings (the maintainer, 2026-12-02: no "conferences"/"journals"); tooltips keep the full description.

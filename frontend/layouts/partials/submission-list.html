@@ -1,5 +1,5 @@
 <ul class="iclr-list">
-{{- range . }}<li><span class="year">{{ .year }}</span> <a href="{{ printf "venues/%s/" .venue_slug | relLangURL }}">{{ .conf }}</a> {{ $v := index (where hugo.Data.venues "slug" .venue_slug) 0 }}{{ partial "rank-tag.html" (dict "rank" ($v.rank | default "A*") "w" $v.weight "tier" $v.tier) }} <span class="tag {{ .status }}">{{ T (printf "status_%s" .status) }}</span><br>
-	<cite><a href="{{ .url }}">{{ .title }}</a></cite><br>
-	<span class="note">{{ range $i, $a := .authors }}{{ if $i }}, {{ end }}{{ if $a.slug }}<a href="{{ printf "researchers/%s/" $a.slug | relLangURL }}"><strong>{{ $a.name }}</strong></a>{{ else }}{{ $a.name }}{{ end }}{{ end }} &middot; {{ T "not_counted" }}</span></li>{{ end }}
+{{- range . }}<li><span class="year">{{ .year }}</span> <a href="{{ printf "venues/%s/" .venue_slug | relLangURL }}">{{ .conf }}</a> {{ $v := index (where hugo.Data.venues "slug" .venue_slug) 0 }}{{ partial "rank-tag.html" (dict "rank" ($v.rank | default "A*") "w" $v.weight "tier" $v.tier) }} <span class="tag {{ .status }}">{{ T (printf "status_%s" .status) }}</span> <span class="dimnum" title="{{ T "num_weight_tip" }}">&middot; {{ with $v.weight }}{{ printf "%.2f" . }}{{ end }}</span><br>
+	<cite><a href="{{ .url }}">{{ .title }}</a></cite> <span class="dimnum" title="{{ T "num_not_counted_tip" }}">&middot; 0.00</span><br>
+	<span class="note">{{ range $i, $a := .authors }}{{ if $i }}, {{ end }}{{ if $a.slug }}<a href="{{ printf "researchers/%s/" $a.slug | relLangURL }}"><strong>{{ $a.name }}</strong></a>{{ else }}{{ $a.name }}{{ end }}{{ end }}</span> <span class="dimnum" title="{{ T "num_not_counted_tip" }}">&middot; 0.00</span></li>{{ end }}
 </ul>

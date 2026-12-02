@@ -27,11 +27,12 @@ JA_TITLES = {"Researchers": "研究者", "Institutions": "機関", "Labs": "研�
 def load_papers():
     with gzip.open(WORK / "papers.jsonl.gz", "rt", encoding="utf-8") as f:
         ps = [json.loads(l) for l in f]
-    seen = {(p["year"], norm(p["title"])) for p in ps}
+    key = lambda p: re.sub(r"[^a-z0-9]", "", norm(p["title"]))
+    seen = {key(p) for p in ps} | {(p["year"], key(p)) for p in ps}
     extra = []
     for p in accepted_papers() + openreview_papers(roster()):
-        k = (p["year"], norm(p["title"]))
-        if k not in seen:
+        k = key(p) if len(key(p)) >= 25 else (p["year"], key(p))
+        if k not in seen and (p["year"], key(p)) not in seen:
             seen.add(k)
             extra.append(p)
     return ps + extra
@@ -73,7 +74,7 @@ def classify(p, venues, csr_names):
 def rank_of(role):
     r = (role or "").lower()
     if not r or r.startswith("unknown") or r in ("faculty",):
-        return "Postdoc"
+        return "Researcher"
     if "emerit" in r:
         return "Emeritus Professor"
     if "associate professor" in r:
@@ -82,7 +83,7 @@ def rank_of(role):
         return "Assistant Professor"
     if "professor" in r:
         return "Professor"
-    return "Postdoc"
+    return "Researcher"
 
 
 def infer_labs(people, lab_of, papers, own, current, inst):
@@ -155,6 +156,9 @@ def venue_name(v):
     return v["title"]
 
 
+PENALTY_REF = "conf/vtc"
+
+
 def period(year):
     return {"recent": year >= RECENT_FROM, "five": year >= FIVE_FROM, "ten": year >= TEN_FROM}
 
@@ -166,6 +170,8 @@ def main():
     all_posts = posts()
     venues = venue_table()
     decisions = {(r["slug"], r["key"]): r for r in read_csv("paper_decisions.csv")}
+    compact = lambda t: re.sub(r"[^a-z0-9]", "", norm(t))
+    renounced = {(r["slug"], compact(r["key"][6:])) for r in read_csv("paper_decisions.csv") if r["decision"] == "no" and r["key"].startswith("title:")}
     papers = load_papers()
     venue_w, peer_means = weights.venue_weights(venue_table())
     csr_names = set(json.loads((JSON_DIR / "ranks.json").read_text())["csrankings"])
@@ -173,7 +179,7 @@ def main():
     pending = []
     own = {}
     for r in people:
-        own[r["slug"]] = (set(pids(r["dblp_pids"])), set(pids(r["shared_pids"])))
+        own[r["slug"]] = (set(pids(r["dblp_pids"])) | {"slug:" + r["slug"]}, set(pids(r["shared_pids"])))
 
     def current(slug):
         if slug in honor:
@@ -193,6 +199,8 @@ def main():
         for r in people:
             mine, shared = own[r["slug"]]
             pos = [i for i, a in enumerate(p["authors"]) if a["pid"] in mine]
+            if (r["slug"], compact(p["title"])) in renounced or decisions.get((r["slug"], p["key"]), {}).get("decision") == "no":
+                continue
             if not pos:
                 spos = [i for i, a in enumerate(p["authors"]) if a["pid"] in shared]
                 if not spos:
@@ -207,7 +215,8 @@ def main():
                 pos = spos
             if not v:
                 skipped[why] += 1
-                if why != "preprint (CoRR)":
+                st = (p["streams"] or [""])[0]
+                if why != "preprint (CoRR)" and not why.startswith("workshop") and not is_workshop(p) and not WORKSHOP.search(venues.get(st, {}).get("title", "")):
                     others[p["key"]] = (p, why)
                     other_credit[p["key"]].append({"slug": r["slug"], "pos": pos[0]})
                 continue
@@ -326,8 +335,11 @@ def main():
             "years": {str(y): years[s][y] for y in sorted(years[s])},
             "coauthors": [{"slug": o, "name": by_slug[o]["name"], "papers": n} for o, n in coauthors[s].most_common()],
             **rounded(stats[s])})
+    with_other = {c["slug"] for k in others for c in other_credit[k]}
+    for x in researchers:
+        x["shown"] = bool(x["papers"]) or x["slug"] in with_other
     researchers.sort(key=lambda x: (-x["score"], -x["papers"], x["name"]))
-    hidden = [x["name"] for x in researchers if not x["papers"]]
+    hidden = [x["name"] for x in researchers if not x["shown"]]
 
     lab_def = {r["key"]: r for r in read_csv("labs.csv")}
     lab_stats = collections.defaultdict(blank)
@@ -377,7 +389,7 @@ def main():
                            **rounded(venue_stats[k])})
     venue_rows.sort(key=lambda x: (-x["papers"], x["name"]))
     sched = schedule.sessions(paper_rows, {r["slug"]: r for r in researchers})
-    shown = {r["slug"]: r for r in researchers if r["papers"]}
+    shown = {r["slug"]: r for r in researchers if r["shown"]}
     rej = {}
     for slug, r in shown.items():
         for n in r["iclr"].get("not_accepted", []):
@@ -406,15 +418,20 @@ def main():
                          if v["counted"] != "yes"), reverse=True)
     meta = {"first_year": FIRST_YEAR, "last_year": LAST_YEAR, "recent_from": RECENT_FROM, "five_from": FIVE_FROM, "ten_from": TEN_FROM,
             "core_edition": CORE_EDITION, "weight_target": weights.TARGET, "peer_rates": peer_means, "generated_date": datetime.date.today().isoformat(),
-            "papers": sum(1 for x in paper_rows if not x["honor_only"]), "researchers": len([x for x in researchers if x["papers"] and not x["honorary"]]),
-            "honorary": len([x for x in researchers if x["papers"] and x["honorary"]]),
+            "papers": sum(1 for x in paper_rows if not x["honor_only"]), "researchers": len([x for x in researchers if x["shown"] and not x["honorary"]]),
+            "honorary": len([x for x in researchers if x["shown"] and x["honorary"]]),
             "journals": sum(1 for x in paper_rows if x["kind"] == "journal" and not x["honor_only"]),
             "conferences": sum(1 for x in paper_rows if x["kind"] == "conference" and not x["honor_only"])}
 
     overall = analysis.enrich(researchers, inst_rows, lab_rows, [x for x in paper_rows if not x["honor_only"]], {l["key"]: l["name"] for l in lab_rows})
-    [f.unlink() for f in SITE_DATA.glob("*.json") if f.name not in ("researchers.json", "institutions.json", "labs.json", "venues.json", "graph.json", "papers.json", "meta.json", "analysis.json")]
+    [f.unlink() for f in SITE_DATA.glob("*.json") if f.name not in ("researchers.json", "institutions.json", "labs.json", "venues.json", "graph.json", "papers.json", "meta.json", "analysis.json", "pop.json")]
     write_json(SITE_DATA / "analysis.json", overall)
-    other_n = {}
+    pen_path = JSON_DIR / "penalty.json"
+    imp = json.loads((JSON_DIR / "impact.json").read_text())["venues"] if (JSON_DIR / "impact.json").exists() else {}
+    ref = imp.get(PENALTY_REF, {}).get("top10") or 0.10
+    pen_raw = json.loads(pen_path.read_text())["venues"] if pen_path.exists() else {}
+    pen_of = {k: round(max(0.0, 1 - v["top10"] / ref), 3) for k, v in pen_raw.items() if v.get("top10") is not None and v["n"] >= 100}
+    other_n, other_pen = {}, {}
     for key, (p, why) in others.items():
         on = [y for y in (p["year"] >= RECENT_FROM, p["year"] >= FIVE_FROM, p["year"] >= TEN_FROM, True)]
         slugs = {c["slug"] for c in other_credit[key]}
@@ -424,36 +441,53 @@ def main():
             c = other_n.setdefault(t, [0, 0, 0, 0])
             for i, x in enumerate(on):
                 c[i] += int(x)
+        if why.startswith("venue not ranked") and pen_of.get((p["streams"] or [""])[0], 0.0) > 0:
+            for t in targets:
+                c = other_pen.setdefault(t, [0.0, 0.0, 0.0, 0.0])
+                for i, x in enumerate(on):
+                    if x:
+                        c[i] -= 1
     for kind, rows_ in (("r", researchers), ("l", lab_rows), ("i", inst_rows)):
         for r in rows_:
             r["mix_papers"]["none"] = other_n.get((kind, r["slug"]), [0, 0, 0, 0])
             r["mix_score"]["none"] = [0.0, 0.0, 0.0, 0.0]
             r["mix_wscore"]["none"] = [0.0, 0.0, 0.0, 0.0]
-            r["mix_json"] = json.dumps({"s": r["mix_score"], "w": r["mix_wscore"], "p": r["mix_papers"]}, separators=(",", ":"))
+            r["penalty"] = [round(x, 4) for x in other_pen.get((kind, r["slug"]), [0.0, 0.0, 0.0, 0.0])]
+            r["mix_json"] = json.dumps({"s": r["mix_score"], "w": r["mix_wscore"], "p": r["mix_papers"], "n": r["penalty"]}, separators=(",", ":"))
     write_json(SITE_DATA / "researchers.json", researchers)
+    write_json(SITE_DATA / "pop.json", [{"w": r["mix_wscore"], "p": r["mix_papers"], "n": r["penalty"]} for r in researchers if r["shown"] and not r["honorary"]])
     write_json(SITE_DATA / "tops.json", {c: [{"slug": r["slug"], "name": r["name"], "name_ja": r["name_ja"], "institution": r["institution"],
                                                "institution_short": r["institution_short"], "institution_short_ja": r["institution_short_ja"],
                                                "score": r["mix_score"][c][3], "papers": r["mix_papers"][c][3]}
                                               for r in sorted(researchers, key=lambda r: (-r["mix_score"][c][3], r["name"]))[:10] if r["mix_papers"][c][3]]
-                                          for c in ("astar", "journal", "other")})
+                                          for c in ("astar", "journal", "other")} | {"none": [
+                                              {"slug": r["slug"], "name": r["name"], "name_ja": r["name_ja"], "institution": r["institution"],
+                                               "institution_short": r["institution_short"], "institution_short_ja": r["institution_short_ja"],
+                                               "score": r["penalty"][3], "papers": r["mix_papers"]["none"][3]}
+                                              for r in sorted((x for x in researchers if x["shown"] and not x["honorary"]), key=lambda r: (r["penalty"][3], r["name"]))[:10] if r["penalty"][3] < 0]})
     write_json(SITE_DATA / "institutions.json", inst_rows)
     write_json(SITE_DATA / "labs.json", lab_rows)
     write_json(SITE_DATA / "venues.json", venue_rows)
     write_json(SITE_DATA / "papers.json", paper_rows)
-    shown_slugs = {r["slug"] for r in researchers if r["papers"]}
+    shown_slugs = {r["slug"] for r in researchers if r["shown"]}
     other_rows = []
     for key, (p, why) in others.items():
         listed = {c["pos"]: c for c in other_credit[key] if c["slug"] in shown_slugs}
         if not listed:
             continue
         other_rows.append({"key": key, "title": p["title"], "year": p["year"], "venue": p["venue"] or (p["streams"] or [""])[0],
-                           "why": why, "group": "none", "doi": p["doi"], "url": p.get("source", ""), "n": max(p["n"], len(p["authors"])),
+                           "why": why, "group": "none", "weak": why.startswith("venue not ranked") and pen_of.get((p["streams"] or [""])[0], 0.0) > 0, "doi": p["doi"], "url": p.get("source", ""), "n": max(p["n"], len(p["authors"])),
                            "authors": [{"name": by_slug[listed[i]["slug"]]["name"] if i in listed else a["name"], "slug": listed[i]["slug"] if i in listed else ""}
                                        for i, a in enumerate(p["authors"])],
                            "listed": sorted({c["slug"] for c in listed.values()}),
                            "insts": sorted({(current(c["slug"]) or {}).get("institution", "") for c in listed.values()} - {""})})
     other_rows.sort(key=lambda x: (-x["year"], x["venue"], x["title"]))
     write_json(SITE_DATA / "others.json", other_rows)
+    on_roster = collections.Counter((others[o["key"]][0]["streams"] or [""])[0] for o in other_rows if o["why"].startswith("venue not ranked"))
+    write_json(SITE_DATA / "weak.json", sorted(({"stream": s, "title": venues.get(s, {}).get("title", s), "kind": venues.get(s, {}).get("kind", ""),
+                                                 "top10": pen_raw[s]["top10"], "penalty": pen, "sample": pen_raw[s]["n"], "papers": on_roster.get(s, 0)}
+                                                for s, pen in pen_of.items() if pen > 0),
+                                               key=lambda x: (-x["penalty"], -x["papers"])))
     print(f"uncounted papers listed under Other: {len(other_rows)}; shared-pid records with no decision left out: {left_out}")
     write_json(SITE_DATA / "meta.json", meta)
     shown = [x for x in researchers if x["papers"]]
@@ -484,7 +518,7 @@ def main():
             for suffix, title in (("", name), (".ja", ja)):
                 (d / f"{x['slug']}{suffix}.md").write_text(f"---\ntitle: \"{title}\"\nkey: \"{x['slug']}\"\n---\n")
 
-    stubs("researchers", [x for x in researchers if x["papers"]], "Researchers")
+    stubs("researchers", [x for x in researchers if x["shown"]], "Researchers")
     stubs("institutions", inst_rows, "Institutions")
     stubs("labs", lab_rows, "Labs")
     stubs("venues", venue_rows, "Venues")

@@ -89,3 +89,5 @@ yusuke-hirota,conf/ccnc/TakahashiHTM11,yes,2026-12-02: optical/network paper of 
 yusuke-hirota,conf/im/YamazakiYHKTM11,yes,2026-12-02: optical/network paper of the NICT researcher (dblp 25/799 merges a vision namesake)
 yusuke-hirota,conf/cnsm/KinoshitaYHTM10,yes,2026-12-02: optical/network paper of the NICT researcher (dblp 25/799 merges a vision namesake)
 yusuke-hirota,conf/ccnc/HisadaYHTM10,yes,2026-12-02: optical/network paper of the NICT researcher (dblp 25/799 merges a vision namesake)
+thanh-le,conf/icaiic/LeM26,yes,2026-12-02: the maintainer's own ICAIIC 2026 paper (listed in their citations file; maintainer reported it missing) | 2026 ICAIIC: Formal Verification for Deep Learning-Based Mobile Network Traffic Prediction
+thanh-le,title:Cost-Aware Uplink MPQUIC Scheduling via Multi-Objective Bayesian Optimization,no,"2026-12-02: the maintainer does not recognize this CITA 2026 paper (listed on Kien Nguyen's homepage with Thanh Le as an author); never credit it to Thanh Le, from any source"

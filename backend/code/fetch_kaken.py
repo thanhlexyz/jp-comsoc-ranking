@@ -40,7 +40,7 @@ def search(name):
 def title_of(aff):
     parts = [x.strip() for x in aff.split(",")]
     job = parts[2].split(" ")[0] if len(parts) >= 3 else (parts[-1] if parts else "")
-    return next((en for ja, en in TITLE if ja in job), "Postdoc"), job
+    return next((en for ja, en in TITLE if ja in job), "Researcher"), job
 
 
 def main():

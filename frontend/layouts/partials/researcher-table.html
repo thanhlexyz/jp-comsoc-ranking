@@ -1,9 +1,9 @@
 {{- $id := .id }}{{ $rows := .rows }}
 <div class="table-box">
-{{ partial "period-tools.html" (cond (and $.intl (where $rows "honorary" true)) (printf "%s|intl" $id) $id) }}
+{{ if not $.notools }}{{ partial "period-tools.html" (cond (and $.intl (where $rows "honorary" true)) (printf "%s|intl" $id) $id) }}{{ end }}
 {{- if $.page }}<p class="table-search"><input type="search" data-search-for="{{ $id }}" placeholder="{{ T "search_researcher" }}" aria-label="{{ T "search_researcher" }}"></p>{{ end }}
 <div class="scroll pinned top">
-<table class="podium rows-collapsed" id="{{ $id }}" data-mix data-rows-collapsible{{ with $.page }} data-page-size="{{ . }}"{{ end }}>
+<table class="podium rows-collapsed" id="{{ $id }}" data-mix data-pop data-rows-collapsible{{ with $.page }} data-page-size="{{ . }}"{{ end }}>
 	<thead>
 	<tr>
 		<th rowspan="2" class="pin0 rank" data-nosort>#</th>
@@ -24,7 +24,7 @@
 	{{- range $n, $r := $rows }}
 	<tr data-origin="{{ .origin }}" data-lab="{{ .lab }}" data-name="{{ lower .name }} {{ .name_ja }}"{{ if .honorary }} class="honor{{ if $.intl }} off-honor{{ end }}"{{ end }}>
 		<td class="pin0 rank"><span class="cup"></span><span class="n">{{ add $n 1 }}</span></td>
-		<td class="l pin1"><a href="{{ printf "researchers/%s/" .slug | relLangURL }}">{{ partial "loc.html" (slice .name .name_ja) }}</a> <span class="rank-tag">{{ T (printf "rank_%s" (.rank | default "Postdoc" | urlize)) }}</span>{{ if .honorary }} <span class="tag honor-tag" title="{{ T "honorary_tip" }}">{{ T "honorary_short" }}</span>{{ end }}</td>
+		<td class="l pin1"><a href="{{ printf "researchers/%s/" .slug | relLangURL }}">{{ partial "loc.html" (slice .name .name_ja) }}</a> {{ $rk := .rank | default "Researcher" | urlize }}<span class="tag role role-{{ $rk }}" title="{{ T (printf "rank_%s" $rk) }}">{{ T (printf "rank_short_%s" $rk) }}</span>{{ if .honorary }} <span class="tag honor-tag" title="{{ T "honorary_tip" }}">{{ T "honorary_short" }}</span>{{ end }}</td>
 		{{- if $.lab }}<td class="l">{{ with .lab }}{{ $lb := index (where hugo.Data.labs "slug" .) 0 }}{{ $ln := partial "loc.html" (slice $lb.name $lb.name_ja) }}<a class="lab-tag" href="{{ printf "labs/%s/" . | relLangURL }}" title="{{ $ln }}">{{ replace (replace $ln "Laboratory" "Lab") "Communication" "Comm." }}</a>{{ else }}<span class="note">{{ T "no_lab" }}</span>{{ end }}</td>{{ else }}<td class="l">{{ if .honorary }}{{ with .flag }}<span class="flag">{{ . }}</span> {{ end }}{{ if .institution_url }}<a href="{{ .institution_url }}" title="{{ partial "loc.html" (slice .institution_name .institution_name_ja) }}">{{ partial "loc.html" (slice .institution_short .institution_short_ja) }}</a>{{ else }}<span title="{{ partial "loc.html" (slice .institution_name .institution_name_ja) }}">{{ partial "loc.html" (slice .institution_short .institution_short_ja) }}</span>{{ end }}{{ else }}{{ if $.intl }}<span class="flag jp-flag">🇯🇵</span> {{ end }}<a href="{{ printf "institutions/%s/" .institution | relLangURL }}" title="{{ partial "loc.html" (slice .institution_name .institution_name_ja) }}">{{ partial "loc.html" (slice .institution_short .institution_short_ja) }}</a>{{ end }}</td>{{ end }}
 		{{ partial "period-cells.html" . }}
 		{{- if not $.lab }}<td>{{ .journal }}</td>
