@@ -453,6 +453,10 @@ def main():
     ref = imp.get(PENALTY_REF, {}).get("top10") or 0.10
     pen_raw = json.loads(pen_path.read_text())["venues"] if pen_path.exists() else {}
     pen_of = {k: round(max(0.0, 1 - v["top10"] / ref), 3) for k, v in pen_raw.items() if v.get("top10") is not None and v["n"] >= 100}
+    for r in read_csv("venue_measured.csv"):
+        pen_of[r["stream"]] = round(max(0.0, 1 - float(r["top10"]) / float(r["ref_top10"])), 3)
+        pen_raw[r["stream"]] = {"top10": float(r["top10"]), "n": int(r["n"])}
+        venues.setdefault(r["stream"], {})["title"] = venues.get(r["stream"], {}).get("title") or r["title"]
     src_raw = json.loads(pen_path.read_text()).get("sources", {}) if pen_path.exists() else {}
     pen_src = {k: round(max(0.0, 1 - v["top10"] / ref), 3) for k, v in src_raw.items() if v.get("top10") is not None and v["n"] >= 100}
     weak_of = lambda p: pen_of.get((p["streams"] or [""])[0], 0.0) > 0 or ((p["streams"] or [""])[0] not in pen_of and pen_src.get(p.get("oa_source", ""), 0.0) > 0)
@@ -506,7 +510,6 @@ def main():
         l["collaborators"] = sorted(c for c, n in joint.items() if n >= 2 and c in ok and c not in mem and c not in l["alumni"])
     write_json(SITE_DATA / "labs.json", lab_rows)
     write_json(SITE_DATA / "venues.json", venue_rows)
-    write_json(SITE_DATA / "papers.json", paper_rows)
     shown_slugs = {r["slug"] for r in researchers if r["shown"]}
     other_rows = []
     for key, (p, why) in others.items():
@@ -527,6 +530,7 @@ def main():
         x["date"] = d if d[:4] == str(x["year"]) else f"{x['year']}-07-01"
         x["date"] = (x["date"] + "-01-01")[:10] if len(x["date"]) < 10 else x["date"]
     paper_rows.sort(key=lambda x: (x["date"], x["title"]), reverse=True)
+    write_json(SITE_DATA / "papers.json", paper_rows)
     other_rows.sort(key=lambda x: (-x["year"], x["venue"], x["title"]))
     write_json(SITE_DATA / "others.json", other_rows)
     on_roster = collections.Counter((others[o["key"]][0]["streams"] or [""])[0] for o in other_rows if o["why"].startswith("venue not ranked"))

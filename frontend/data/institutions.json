@@ -2397,7 +2397,7 @@
    ]
   },
   "wscore": 12.4445,
-  "mix_json": "{\"s\":{\"journal\":[3.4524,6.5523,9.5191,11.7691],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[1.0333,6.3024,11.6381,32.471],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[1.3342,2.6797,3.8401,4.6794],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.2887,1.4909,2.5076,7.7651],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[9,18,29,33],\"astar\":[0,0,0,0],\"other\":[4,19,36,84],\"none\":[42,231,430,794]},\"n\":[-29.0,-162.0,-310.0,-587.0]}",
+  "mix_json": "{\"s\":{\"journal\":[3.4524,6.5523,9.5191,11.7691],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[1.0333,6.3024,11.6381,32.471],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[1.3342,2.6797,3.8401,4.6794],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.2887,1.4909,2.5076,7.7651],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[9,18,29,33],\"astar\":[0,0,0,0],\"other\":[4,19,36,84],\"none\":[42,231,430,794]},\"n\":[-31.0,-164.0,-312.0,-589.0]}",
   "lab_table": [
    {
     "key": "shioda-lab",
@@ -2438,10 +2438,10 @@
    "partners": "<svg class=\"chart bars\" viewBox=\"0 0 640 270\" role=\"img\" aria-label=\"Chiba University: papers shared with other institutions&#x27; researchers\"><g class=\"key\" data-series=\"hue7 cat\" tabindex=\"0\"><rect class=\"key-hit\" x=\"227\" y=\"3\" width=\"158.4\" height=\"18\"/><rect class=\"hue7 cat\" x=\"230\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"248\" y=\"16\">Shared counted papers</text></g><a href=\"/institutions/tus/\"><text x=\"222\" y=\"38\" text-anchor=\"end\">TUS</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"26\" width=\"357.0\" height=\"14\"><title>TUS, Shared counted papers: 13 papers</title></rect><text class=\"value\" x=\"594.0\" y=\"38\">13</text><a href=\"/institutions/nict/\"><text x=\"222\" y=\"62\" text-anchor=\"end\">NICT</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"50\" width=\"219.3\" height=\"14\"><title>NICT, Shared counted papers: 8 papers</title></rect><text class=\"value\" x=\"456.3\" y=\"62\">8</text><a href=\"/institutions/nii/\"><text x=\"222\" y=\"86\" text-anchor=\"end\">NII</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"74\" width=\"164.2\" height=\"14\"><title>NII, Shared counted papers: 6 papers</title></rect><text class=\"value\" x=\"401.2\" y=\"86\">6</text><a href=\"/institutions/nagoya/\"><text x=\"222\" y=\"110\" text-anchor=\"end\">Nagoya U</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"98\" width=\"109.2\" height=\"14\"><title>Nagoya U, Shared counted papers: 4 papers</title></rect><text class=\"value\" x=\"346.2\" y=\"110\">4</text><a href=\"/institutions/utokyo/\"><text x=\"222\" y=\"134\" text-anchor=\"end\">UTokyo</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"122\" width=\"109.2\" height=\"14\"><title>UTokyo, Shared counted papers: 4 papers</title></rect><text class=\"value\" x=\"346.2\" y=\"134\">4</text><a href=\"/institutions/aizu/\"><text x=\"222\" y=\"158\" text-anchor=\"end\">Aizu U</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"146\" width=\"81.6\" height=\"14\"><title>Aizu U, Shared counted papers: 3 papers</title></rect><text class=\"value\" x=\"318.6\" y=\"158\">3</text><a href=\"/institutions/kyoto/\"><text x=\"222\" y=\"182\" text-anchor=\"end\">Kyoto U</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"170\" width=\"81.6\" height=\"14\"><title>Kyoto U, Shared counted papers: 3 papers</title></rect><text class=\"value\" x=\"318.6\" y=\"182\">3</text><a href=\"/institutions/mie/\"><text x=\"222\" y=\"206\" text-anchor=\"end\">Mie U</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"194\" width=\"81.6\" height=\"14\"><title>Mie U, Shared counted papers: 3 papers</title></rect><text class=\"value\" x=\"318.6\" y=\"206\">3</text><a href=\"/institutions/keio/\"><text x=\"222\" y=\"230\" text-anchor=\"end\">Keio U</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"218\" width=\"54.1\" height=\"14\"><title>Keio U, Shared counted papers: 2 papers</title></rect><text class=\"value\" x=\"291.1\" y=\"230\">2</text><a href=\"/institutions/osaka/\"><text x=\"222\" y=\"254\" text-anchor=\"end\">Osaka U</text></a><rect class=\"hue7 cat seg\" x=\"230.0\" y=\"242\" width=\"54.1\" height=\"14\"><title>Osaka U, Shared counted papers: 2 papers</title></rect><text class=\"value\" x=\"291.1\" y=\"254\">2</text></svg>"
   },
   "penalty": [
-   -29.0,
-   -162.0,
-   -310.0,
-   -587.0
+   -31.0,
+   -164.0,
+   -312.0,
+   -589.0
   ]
  },
  {

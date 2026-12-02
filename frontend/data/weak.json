@@ -828,6 +828,15 @@
   "papers": 9
  },
  {
+  "stream": "homepage/cita",
+  "title": "Conference on Information Technology and its Applications (CITA, Vietnam)",
+  "kind": "other",
+  "top10": 0.053,
+  "penalty": 0.69,
+  "sample": 76,
+  "papers": 2
+ },
+ {
   "stream": "conf/icton",
   "title": "International Conference on Transparent Optical Networks (ICTON)",
   "kind": "conference",
