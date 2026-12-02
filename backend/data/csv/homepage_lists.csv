@@ -1,4 +1,41 @@
-slug,url
-kien-nguyen,https://www.s-lab.nd.chiba-u.jp/nguyen/pubs.html
-jin-nakazato,https://www.jinnakazato.com/publication
-wencan-mao,https://wencanmao.github.io/
+slug,url,render,found_via
+kien-nguyen,https://www.s-lab.nd.chiba-u.jp/nguyen/pubs.html,,the maintainer
+jin-nakazato,https://www.jinnakazato.com/publication,,the maintainer
+wencan-mao,https://wencanmao.github.io/,,the maintainer
+takayuki-nishio,https://www.nishiolab.com/Publications-2d104425222181b49a7fd3394792f2c5,yes,the maintainer
+akihiro-nakao,https://www.nakao-lab.org/publications/international-conferences/,,roster
+aohan-li,https://sites.google.com/view/aohanli/publications,,researchmap url
+celimuge-wu,http://comp.lab.uec.ac.jp/wp/clmg-en,,researchmap url
+daiki-nobayashi,https://www.net.ecs.kyutech.ac.jp/?page_id=1550,,researchmap url
+daisuke-hisano,https://sites.google.com/site/hisanodaisuke/yan-jiutema,,researchmap url
+go-hasegawa,http://www.riec.tohoku.ac.jp/~hasegawa/cv.html,,researchmap url
+hidenori-nakazato,https://www.nz.comm.waseda.ac.jp/publication-2/,,researchmap url
+hideya-ochiai,https://www.hongo.wide.ad.jp/~jo2lxq/,,researchmap url
+hideya-so,https://www.solab.jp/publications,,researchmap url
+hiroki-matsutani,https://www.arc.ics.keio.ac.jp/~matutani/index.html,,researchmap url_en
+hiroyuki-morikawa,https://www.mlab.t.u-tokyo.ac.jp/publication/,,researchmap url
+jianwen-xu,https://u.muroran-it.ac.jp/enes/~jwxu/publications.html,,researchmap url_en
+kaoru-ota,https://u.muroran-it.ac.jp/enes/~ota/publications.html,,researchmap url_en
+katsuya-suto,https://sites.google.com/view/katsuyasuto/about-me,,researchmap url
+kazuki-maruta,https://www.rs.tus.ac.jp/maruta/publication.html,,researchmap url
+kazuya-sakai,https://kazuyasakai.fpark.tmu.ac.jp/publications.html,,researchmap url
+kazuya-tsukamoto,https://tsuka-lab.csn.kyutech.ac.jp/?page_id=9,,researchmap url
+kenichi-higuchi,https://www.rs.noda.tus.ac.jp/~higuchik/publications.html,,researchmap url
+koji-ishibashi,https://d-wise.awcc.uec.ac.jp/?page_id=15,,researchmap url
+koya-sato,https://www.ksatolab.aix.uec.ac.jp/publications,,researchmap url
+masaaki-yamauchi,https://masaaki-yamauchi.net/index.php?lang=en,,researchmap url_en
+masaki-ogura,https://csslab.jp/publications,,ORCID
+minseok-kim,http://radio.eng.niigata-u.ac.jp/publications/international-conf/,,researchmap url
+ruidong-li,https://sites.google.com/site/liruidong/publications,,researchmap url_en
+ryo-yamamoto,https://www.net.lab.uec.ac.jp/yamamoto/publications,,researchmap url
+shigeo-shioda,http://www.qos.tu.chiba-u.jp/research_result_ver_eng.html,,researchmap url
+shun-kojima,https://sites.google.com/faculty.gs.chiba-u.jp/kojimalab/publications,,researchmap url
+shusuke-narieda,https://narieda-lab.csn.kyutech.ac.jp/publication/index.html,,researchmap url
+suhua-tang,http://www.tang.cs.uec.ac.jp/publications-e.html,,researchmap url_en
+takahiko-saba,http://www.saba.cs.it-chiba.ac.jp/pbl/index.html,,researchmap url
+tetsuya-takine,http://www2b.comm.eng.osaka-u.ac.jp/~takine/publications.html,,researchmap url
+thanh-v-pham,https://lete143.wixsite.com/home/publication,,roster
+van-an-le,https://sites.google.com/view/vananle/publications,,roster
+ved-p-kafle,https://vedkafle.com.np/publications.html,,ORCID https://vedkafle.com.np/
+xiaoyan-wang,https://sites.google.com/site/xiaoyanshawn/publications,,researchmap url
+zhi-liu,https://liuzhiabc.github.io/pub.html,,researchmap url

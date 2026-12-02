@@ -15,7 +15,7 @@
   "top10": 0.0,
   "penalty": 1.0,
   "sample": 115,
-  "papers": 7
+  "papers": 6
  },
  {
   "stream": "journals/ijipt",
@@ -33,7 +33,7 @@
   "top10": 0.0025,
   "penalty": 0.988,
   "sample": 400,
-  "papers": 96
+  "papers": 94
  },
  {
   "stream": "journals/ieiceee",
@@ -51,7 +51,7 @@
   "top10": 0.005,
   "penalty": 0.976,
   "sample": 400,
-  "papers": 9
+  "papers": 8
  },
  {
   "stream": "journals/ijcnds",
@@ -78,7 +78,7 @@
   "top10": 0.0075,
   "penalty": 0.964,
   "sample": 400,
-  "papers": 1526
+  "papers": 1513
  },
  {
   "stream": "conf/chinacom",
@@ -132,7 +132,7 @@
   "top10": 0.01,
   "penalty": 0.952,
   "sample": 400,
-  "papers": 320
+  "papers": 348
  },
  {
   "stream": "journals/ijat",
@@ -150,7 +150,7 @@
   "top10": 0.015,
   "penalty": 0.928,
   "sample": 400,
-  "papers": 73
+  "papers": 74
  },
  {
   "stream": "journals/jrm",
@@ -231,7 +231,7 @@
   "top10": 0.02,
   "penalty": 0.904,
   "sample": 400,
-  "papers": 22
+  "papers": 24
  },
  {
   "stream": "journals/ieicetd",
@@ -249,7 +249,7 @@
   "top10": 0.0225,
   "penalty": 0.892,
   "sample": 400,
-  "papers": 128
+  "papers": 134
  },
  {
   "stream": "journals/jip",
@@ -258,7 +258,16 @@
   "top10": 0.0225,
   "penalty": 0.892,
   "sample": 400,
-  "papers": 92
+  "papers": 93
+ },
+ {
+  "stream": "conf/vcip",
+  "title": "Visual Communications and Image Processing (VCIP)",
+  "kind": "conference",
+  "top10": 0.0226,
+  "penalty": 0.891,
+  "sample": 398,
+  "papers": 27
  },
  {
   "stream": "journals/jcm",
@@ -268,15 +277,6 @@
   "penalty": 0.891,
   "sample": 398,
   "papers": 27
- },
- {
-  "stream": "conf/vcip",
-  "title": "Visual Communications and Image Processing (VCIP)",
-  "kind": "conference",
-  "top10": 0.0226,
-  "penalty": 0.891,
-  "sample": 398,
-  "papers": 26
  },
  {
   "stream": "conf/nana",
@@ -348,7 +348,7 @@
   "top10": 0.0278,
   "penalty": 0.866,
   "sample": 216,
-  "papers": 9
+  "papers": 11
  },
  {
   "stream": "conf/colcom",
@@ -357,7 +357,7 @@
   "top10": 0.0284,
   "penalty": 0.863,
   "sample": 317,
-  "papers": 5
+  "papers": 6
  },
  {
   "stream": "journals/sigmobile",
@@ -375,16 +375,7 @@
   "top10": 0.03,
   "penalty": 0.856,
   "sample": 400,
-  "papers": 74
- },
- {
-  "stream": "journals/jcsc",
-  "title": "Journal of Circuits, Systems, and Computers",
-  "kind": "journal",
-  "top10": 0.03,
-  "penalty": 0.856,
-  "sample": 400,
-  "papers": 13
+  "papers": 92
  },
  {
   "stream": "conf/hpcc",
@@ -393,7 +384,16 @@
   "top10": 0.03,
   "penalty": 0.856,
   "sample": 400,
-  "papers": 12
+  "papers": 13
+ },
+ {
+  "stream": "journals/jcsc",
+  "title": "Journal of Circuits, Systems, and Computers",
+  "kind": "journal",
+  "top10": 0.03,
+  "penalty": 0.856,
+  "sample": 400,
+  "papers": 11
  },
  {
   "stream": "conf/msn",
@@ -420,7 +420,7 @@
   "top10": 0.0306,
   "penalty": 0.853,
   "sample": 196,
-  "papers": 6
+  "papers": 18
  },
  {
   "stream": "journals/jmmis",
@@ -447,7 +447,7 @@
   "top10": 0.0325,
   "penalty": 0.844,
   "sample": 400,
-  "papers": 10
+  "papers": 8
  },
  {
   "stream": "journals/questa",
@@ -483,7 +483,7 @@
   "top10": 0.035,
   "penalty": 0.832,
   "sample": 400,
-  "papers": 61
+  "papers": 58
  },
  {
   "stream": "conf/icct",
@@ -492,7 +492,7 @@
   "top10": 0.035,
   "penalty": 0.832,
   "sample": 400,
-  "papers": 21
+  "papers": 34
  },
  {
   "stream": "conf/imis",
@@ -537,7 +537,7 @@
   "top10": 0.0402,
   "penalty": 0.807,
   "sample": 398,
-  "papers": 31
+  "papers": 34
  },
  {
   "stream": "conf/bwcca",
@@ -546,7 +546,7 @@
   "top10": 0.0404,
   "penalty": 0.806,
   "sample": 272,
-  "papers": 23
+  "papers": 24
  },
  {
   "stream": "conf/apsipa",
@@ -555,7 +555,7 @@
   "top10": 0.0425,
   "penalty": 0.796,
   "sample": 400,
-  "papers": 75
+  "papers": 79
  },
  {
   "stream": "conf/ism",
@@ -564,7 +564,7 @@
   "top10": 0.0444,
   "penalty": 0.787,
   "sample": 270,
-  "papers": 21
+  "papers": 22
  },
  {
   "stream": "conf/dasfaa",
@@ -582,7 +582,7 @@
   "top10": 0.0468,
   "penalty": 0.775,
   "sample": 385,
-  "papers": 91
+  "papers": 93
  },
  {
   "stream": "journals/qic",
@@ -663,7 +663,7 @@
   "top10": 0.0525,
   "penalty": 0.748,
   "sample": 400,
-  "papers": 22
+  "papers": 23
  },
  {
   "stream": "journals/cj",
@@ -672,7 +672,7 @@
   "top10": 0.0525,
   "penalty": 0.748,
   "sample": 400,
-  "papers": 12
+  "papers": 11
  },
  {
   "stream": "journals/pe",
@@ -681,7 +681,7 @@
   "top10": 0.0526,
   "penalty": 0.747,
   "sample": 171,
-  "papers": 30
+  "papers": 29
  },
  {
   "stream": "conf/iscit",
@@ -690,7 +690,7 @@
   "top10": 0.053,
   "penalty": 0.745,
   "sample": 302,
-  "papers": 24
+  "papers": 46
  },
  {
   "stream": "conf/trustcom",
@@ -762,7 +762,7 @@
   "top10": 0.06,
   "penalty": 0.712,
   "sample": 400,
-  "papers": 55
+  "papers": 53
  },
  {
   "stream": "journals/phycomm",
@@ -771,7 +771,7 @@
   "top10": 0.06,
   "penalty": 0.712,
   "sample": 400,
-  "papers": 40
+  "papers": 39
  },
  {
   "stream": "journals/telsys",
@@ -780,7 +780,7 @@
   "top10": 0.06,
   "penalty": 0.712,
   "sample": 400,
-  "papers": 39
+  "papers": 38
  },
  {
   "stream": "journals/simulation",
@@ -825,7 +825,7 @@
   "top10": 0.064,
   "penalty": 0.692,
   "sample": 250,
-  "papers": 7
+  "papers": 9
  },
  {
   "stream": "conf/icton",
@@ -834,7 +834,7 @@
   "top10": 0.0646,
   "penalty": 0.689,
   "sample": 387,
-  "papers": 52
+  "papers": 60
  },
  {
   "stream": "conf/ictc",
@@ -879,7 +879,7 @@
   "top10": 0.0675,
   "penalty": 0.675,
   "sample": 237,
-  "papers": 45
+  "papers": 68
  },
  {
   "stream": "conf/bmsb",
@@ -888,7 +888,7 @@
   "top10": 0.0675,
   "penalty": 0.675,
   "sample": 400,
-  "papers": 5
+  "papers": 6
  },
  {
   "stream": "conf/cse",
@@ -951,7 +951,7 @@
   "top10": 0.0707,
   "penalty": 0.66,
   "sample": 184,
-  "papers": 11
+  "papers": 13
  },
  {
   "stream": "conf/mmm",
@@ -969,7 +969,7 @@
   "top10": 0.0725,
   "penalty": 0.651,
   "sample": 400,
-  "papers": 10
+  "papers": 6
  },
  {
   "stream": "conf/aiccsa",
@@ -996,7 +996,7 @@
   "top10": 0.0751,
   "penalty": 0.639,
   "sample": 386,
-  "papers": 72
+  "papers": 73
  },
  {
   "stream": "journals/csse",
@@ -1014,7 +1014,7 @@
   "top10": 0.0775,
   "penalty": 0.627,
   "sample": 400,
-  "papers": 25
+  "papers": 27
  },
  {
   "stream": "conf/icic",
@@ -1032,7 +1032,7 @@
   "top10": 0.0775,
   "penalty": 0.627,
   "sample": 400,
-  "papers": 6
+  "papers": 5
  },
  {
   "stream": "journals/adt",
@@ -1041,7 +1041,7 @@
   "top10": 0.0792,
   "penalty": 0.619,
   "sample": 303,
-  "papers": 11
+  "papers": 12
  },
  {
   "stream": "conf/apcc",
@@ -1050,7 +1050,7 @@
   "top10": 0.0797,
   "penalty": 0.617,
   "sample": 389,
-  "papers": 163
+  "papers": 234
  },
  {
   "stream": "conf/icecsys",
@@ -1077,7 +1077,7 @@
   "top10": 0.0817,
   "penalty": 0.607,
   "sample": 257,
-  "papers": 16
+  "papers": 24
  },
  {
   "stream": "journals/ijnm",
@@ -1095,7 +1095,7 @@
   "top10": 0.0819,
   "penalty": 0.606,
   "sample": 293,
-  "papers": 5
+  "papers": 6
  },
  {
   "stream": "conf/wpmc",
@@ -1104,7 +1104,7 @@
   "top10": 0.0829,
   "penalty": 0.601,
   "sample": 386,
-  "papers": 270
+  "papers": 295
  },
  {
   "stream": "conf/robocup",
@@ -1131,7 +1131,7 @@
   "top10": 0.0859,
   "penalty": 0.587,
   "sample": 198,
-  "papers": 8
+  "papers": 9
  },
  {
   "stream": "conf/atc",
@@ -1176,7 +1176,7 @@
   "top10": 0.0885,
   "penalty": 0.575,
   "sample": 113,
-  "papers": 5
+  "papers": 11
  },
  {
   "stream": "conf/icawst",
@@ -1230,7 +1230,7 @@
   "top10": 0.092,
   "penalty": 0.558,
   "sample": 250,
-  "papers": 17
+  "papers": 18
  },
  {
   "stream": "conf/wcsp",
@@ -1239,7 +1239,7 @@
   "top10": 0.0925,
   "penalty": 0.555,
   "sample": 400,
-  "papers": 111
+  "papers": 112
  },
  {
   "stream": "journals/concurrency",
@@ -1266,7 +1266,7 @@
   "top10": 0.0926,
   "penalty": 0.555,
   "sample": 162,
-  "papers": 11
+  "papers": 12
  },
  {
   "stream": "conf/rivf",
@@ -1284,7 +1284,7 @@
   "top10": 0.095,
   "penalty": 0.543,
   "sample": 400,
-  "papers": 15
+  "papers": 5
  },
  {
   "stream": "conf/fpt",
@@ -1293,7 +1293,7 @@
   "top10": 0.0963,
   "penalty": 0.537,
   "sample": 301,
-  "papers": 11
+  "papers": 12
  },
  {
   "stream": "journals/ejwcn",
@@ -1302,7 +1302,7 @@
   "top10": 0.0975,
   "penalty": 0.531,
   "sample": 400,
-  "papers": 99
+  "papers": 106
  },
  {
   "stream": "conf/hci",
@@ -1320,7 +1320,7 @@
   "top10": 0.0975,
   "penalty": 0.531,
   "sample": 400,
-  "papers": 24
+  "papers": 26
  },
  {
   "stream": "conf/cisis",
@@ -1356,7 +1356,7 @@
   "top10": 0.1009,
   "penalty": 0.515,
   "sample": 228,
-  "papers": 72
+  "papers": 80
  },
  {
   "stream": "journals/fcsc",
@@ -1365,7 +1365,7 @@
   "top10": 0.1025,
   "penalty": 0.507,
   "sample": 400,
-  "papers": 8
+  "papers": 6
  },
  {
   "stream": "conf/icufn",
@@ -1374,7 +1374,7 @@
   "top10": 0.105,
   "penalty": 0.495,
   "sample": 400,
-  "papers": 80
+  "papers": 134
  },
  {
   "stream": "conf/smc",
@@ -1386,26 +1386,26 @@
   "papers": 62
  },
  {
+  "stream": "conf/milcom",
+  "title": "IEEE Military Communications Conference (MILCOM)",
+  "kind": "conference",
+  "top10": 0.105,
+  "penalty": 0.495,
+  "sample": 400,
+  "papers": 26
+ },
+ {
   "stream": "conf/iecon",
   "title": "Annual Conference of the IEEE Industrial Electronics Society (IECON)",
   "kind": "conference",
   "top10": 0.105,
   "penalty": 0.495,
   "sample": 400,
-  "papers": 18
+  "papers": 22
  },
  {
   "stream": "conf/eusipco",
   "title": "European Signal Processing Conference (EUSIPCO)",
-  "kind": "conference",
-  "top10": 0.105,
-  "penalty": 0.495,
-  "sample": 400,
-  "papers": 17
- },
- {
-  "stream": "conf/milcom",
-  "title": "IEEE Military Communications Conference (MILCOM)",
   "kind": "conference",
   "top10": 0.105,
   "penalty": 0.495,
@@ -1419,7 +1419,7 @@
   "top10": 0.105,
   "penalty": 0.495,
   "sample": 400,
-  "papers": 7
+  "papers": 6
  },
  {
   "stream": "conf/cec",
@@ -1455,7 +1455,7 @@
   "top10": 0.1057,
   "penalty": 0.492,
   "sample": 123,
-  "papers": 24
+  "papers": 25
  },
  {
   "stream": "conf/rfidta",
@@ -1473,7 +1473,7 @@
   "top10": 0.1065,
   "penalty": 0.488,
   "sample": 338,
-  "papers": 25
+  "papers": 27
  },
  {
   "stream": "conf/apwcs2",
@@ -1509,7 +1509,7 @@
   "top10": 0.1075,
   "penalty": 0.483,
   "sample": 400,
-  "papers": 87
+  "papers": 95
  },
  {
   "stream": "journals/jvcir",
@@ -1572,7 +1572,7 @@
   "top10": 0.1125,
   "penalty": 0.459,
   "sample": 400,
-  "papers": 55
+  "papers": 58
  },
  {
   "stream": "conf/icit2",
@@ -1617,7 +1617,7 @@
   "top10": 0.1136,
   "penalty": 0.454,
   "sample": 308,
-  "papers": 5
+  "papers": 7
  },
  {
   "stream": "conf/bigdatasec",
@@ -1629,6 +1629,15 @@
   "papers": 4
  },
  {
+  "stream": "conf/tencon",
+  "title": "IEEE Region 10 Conference (TENCON)",
+  "kind": "conference",
+  "top10": 0.115,
+  "penalty": 0.447,
+  "sample": 400,
+  "papers": 46
+ },
+ {
   "stream": "journals/ijdsn",
   "title": "International Journal of Distributed Sensor Networks",
   "kind": "journal",
@@ -1638,22 +1647,13 @@
   "papers": 26
  },
  {
-  "stream": "conf/tencon",
-  "title": "IEEE Region 10 Conference (TENCON)",
-  "kind": "conference",
-  "top10": 0.115,
-  "penalty": 0.447,
-  "sample": 400,
-  "papers": 8
- },
- {
   "stream": "journals/tcbb",
   "title": "IEEE Transactions on Computational Biology and Bioinformatics (TCBB)",
   "kind": "journal",
   "top10": 0.115,
   "penalty": 0.447,
   "sample": 400,
-  "papers": 6
+  "papers": 5
  },
  {
   "stream": "conf/wincom",
@@ -1671,7 +1671,7 @@
   "top10": 0.1175,
   "penalty": 0.435,
   "sample": 400,
-  "papers": 132
+  "papers": 130
  },
  {
   "stream": "conf/mwscas",
@@ -1680,7 +1680,7 @@
   "top10": 0.1175,
   "penalty": 0.435,
   "sample": 400,
-  "papers": 8
+  "papers": 13
  },
  {
   "stream": "conf/iscc",
@@ -1698,7 +1698,7 @@
   "top10": 0.12,
   "penalty": 0.423,
   "sample": 400,
-  "papers": 70
+  "papers": 69
  },
  {
   "stream": "conf/icuimc",
@@ -1761,7 +1761,7 @@
   "top10": 0.126,
   "penalty": 0.394,
   "sample": 254,
-  "papers": 42
+  "papers": 43
  },
  {
   "stream": "conf/icin",
@@ -1770,7 +1770,7 @@
   "top10": 0.1269,
   "penalty": 0.39,
   "sample": 197,
-  "papers": 28
+  "papers": 29
  },
  {
   "stream": "journals/tjs",
@@ -1779,7 +1779,7 @@
   "top10": 0.1275,
   "penalty": 0.387,
   "sample": 400,
-  "papers": 18
+  "papers": 17
  },
  {
   "stream": "conf/iscas",
@@ -1833,7 +1833,7 @@
   "top10": 0.13,
   "penalty": 0.375,
   "sample": 400,
-  "papers": 6
+  "papers": 5
  },
  {
   "stream": "conf/ismvl",
@@ -1845,13 +1845,22 @@
   "papers": 6
  },
  {
+  "stream": "conf/icact",
+  "title": "International Conference on Advanced Communication Technology (ICACT)",
+  "kind": "conference",
+  "top10": 0.1325,
+  "penalty": 0.363,
+  "sample": 400,
+  "papers": 45
+ },
+ {
   "stream": "journals/winet",
   "title": "Wireless Networks",
   "kind": "journal",
   "top10": 0.1325,
   "penalty": 0.363,
   "sample": 400,
-  "papers": 203
+  "papers": 41
  },
  {
   "stream": "conf/acssc",
@@ -1860,25 +1869,7 @@
   "top10": 0.1325,
   "penalty": 0.363,
   "sample": 400,
-  "papers": 27
- },
- {
-  "stream": "conf/icact",
-  "title": "International Conference on Advanced Communication Technology (ICACT)",
-  "kind": "conference",
-  "top10": 0.1325,
-  "penalty": 0.363,
-  "sample": 400,
-  "papers": 24
- },
- {
-  "stream": "journals/mta",
-  "title": "Multimedia Tools and Applications",
-  "kind": "journal",
-  "top10": 0.1325,
-  "penalty": 0.363,
-  "sample": 400,
-  "papers": 10
+  "papers": 33
  },
  {
   "stream": "conf/isit",
@@ -1887,7 +1878,16 @@
   "top10": 0.1325,
   "penalty": 0.363,
   "sample": 400,
-  "papers": 8
+  "papers": 30
+ },
+ {
+  "stream": "journals/mta",
+  "title": "Multimedia Tools and Applications",
+  "kind": "journal",
+  "top10": 0.1325,
+  "penalty": 0.363,
+  "sample": 400,
+  "papers": 9
  },
  {
   "stream": "conf/icdar",
@@ -1905,7 +1905,7 @@
   "top10": 0.135,
   "penalty": 0.351,
   "sample": 400,
-  "papers": 5
+  "papers": 4
  },
  {
   "stream": "journals/computer",
@@ -1950,7 +1950,7 @@
   "top10": 0.1388,
   "penalty": 0.333,
   "sample": 209,
-  "papers": 5
+  "papers": 6
  },
  {
   "stream": "conf/igarss",
@@ -1959,7 +1959,7 @@
   "top10": 0.14,
   "penalty": 0.327,
   "sample": 400,
-  "papers": 17
+  "papers": 18
  },
  {
   "stream": "journals/jfi",
@@ -1968,7 +1968,7 @@
   "top10": 0.14,
   "penalty": 0.327,
   "sample": 400,
-  "papers": 15
+  "papers": 14
  },
  {
   "stream": "journals/sigpro",
@@ -2121,7 +2121,7 @@
   "top10": 0.155,
   "penalty": 0.255,
   "sample": 400,
-  "papers": 20
+  "papers": 19
  },
  {
   "stream": "conf/rws",
@@ -2130,7 +2130,7 @@
   "top10": 0.1554,
   "penalty": 0.253,
   "sample": 341,
-  "papers": 33
+  "papers": 55
  },
  {
   "stream": "conf/metacom",
@@ -2139,7 +2139,7 @@
   "top10": 0.1556,
   "penalty": 0.252,
   "sample": 135,
-  "papers": 25
+  "papers": 26
  },
  {
   "stream": "journals/icl",
@@ -2148,7 +2148,7 @@
   "top10": 0.1579,
   "penalty": 0.241,
   "sample": 399,
-  "papers": 201
+  "papers": 204
  },
  {
   "stream": "conf/bigdataconf",
@@ -2184,7 +2184,7 @@
   "top10": 0.165,
   "penalty": 0.207,
   "sample": 400,
-  "papers": 168
+  "papers": 166
  },
  {
   "stream": "conf/bigdatase",
@@ -2220,7 +2220,7 @@
   "top10": 0.1713,
   "penalty": 0.176,
   "sample": 251,
-  "papers": 38
+  "papers": 42
  },
  {
   "stream": "conf/comsnets",
@@ -2229,7 +2229,7 @@
   "top10": 0.1725,
   "penalty": 0.171,
   "sample": 400,
-  "papers": 7
+  "papers": 8
  },
  {
   "stream": "conf/ieeesensors",
@@ -2247,7 +2247,7 @@
   "top10": 0.175,
   "penalty": 0.159,
   "sample": 400,
-  "papers": 6
+  "papers": 7
  },
  {
   "stream": "journals/iotm",
@@ -2265,7 +2265,7 @@
   "top10": 0.1775,
   "penalty": 0.147,
   "sample": 400,
-  "papers": 29
+  "papers": 28
  },
  {
   "stream": "journals/apin",
@@ -2274,7 +2274,7 @@
   "top10": 0.1775,
   "penalty": 0.147,
   "sample": 400,
-  "papers": 7
+  "papers": 5
  },
  {
   "stream": "journals/mis",
@@ -2301,7 +2301,7 @@
   "top10": 0.185,
   "penalty": 0.111,
   "sample": 400,
-  "papers": 160
+  "papers": 163
  },
  {
   "stream": "journals/ppna",
@@ -2310,7 +2310,7 @@
   "top10": 0.185,
   "penalty": 0.111,
   "sample": 400,
-  "papers": 43
+  "papers": 41
  },
  {
   "stream": "journals/cem",
@@ -2319,7 +2319,7 @@
   "top10": 0.185,
   "penalty": 0.111,
   "sample": 400,
-  "papers": 18
+  "papers": 17
  },
  {
   "stream": "conf/icdm",
@@ -2364,7 +2364,7 @@
   "top10": 0.195,
   "penalty": 0.062,
   "sample": 159,
-  "papers": 9
+  "papers": 44
  },
  {
   "stream": "conf/isbi",
@@ -2409,7 +2409,7 @@
   "top10": 0.2025,
   "penalty": 0.026,
   "sample": 400,
-  "papers": 148
+  "papers": 203
  },
  {
   "stream": "conf/icaiic",
@@ -2427,7 +2427,7 @@
   "top10": 0.205,
   "penalty": 0.014,
   "sample": 400,
-  "papers": 912
+  "papers": 903
  },
  {
   "stream": "journals/tbe",
@@ -2436,6 +2436,6 @@
   "top10": 0.205,
   "penalty": 0.014,
   "sample": 400,
-  "papers": 10
+  "papers": 8
  }
 ]

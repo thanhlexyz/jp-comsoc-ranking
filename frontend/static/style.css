@@ -965,6 +965,7 @@ tr.off-honor { display: none ; }
 .tag.honor-tag { background: var(--same) ; }
 .table-tools .honor-view { display: inline-flex ; margin: 0 ; }
 table:not(.intl-on) .jp-flag { display: none ; }
+table.intl-on .origin-flag { display: none ; }
 .papers .pscore, .iclr-list .pscore { margin-left: 0.3em ; font-weight: 600 ; white-space: nowrap ; }
 .pscore .note { font-weight: 400 ; }
 #collaborators .honor-tag { display: none ; }
@@ -989,3 +990,6 @@ details.fold > summary { cursor: pointer ; color: var(--link) ; }
 .graph-view.cat-view button::before, .graph-view.honor-view button::before { content: "\2610" ; margin-right: 0.35em ; font-weight: 400 ; }
 .graph-view.cat-view button[aria-pressed="true"]::before, .graph-view.honor-view button[aria-pressed="true"]::before { content: "\2611" ; }
 .group-label { opacity: 0.75 ; white-space: nowrap ; font-size: 0.85em ; margin-right: 0.4em ; align-self: center ; }
+blockquote { margin: 1.5em 0 ; padding: 0.8em 1.1em ; background: var(--callout) ; border-left: 4px solid var(--callout-bar) ; border-radius: 0 6px 6px 0 ; max-width: 48rem ; }
+blockquote p { margin: 0 ; line-height: 1.55 ; }
+.toc nav { border: 0 ; padding: 0 ; margin: 0 ; display: block ; }

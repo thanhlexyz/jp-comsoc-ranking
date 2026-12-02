@@ -152,14 +152,28 @@ def accepted_papers():
                     "title": r["title"], "year": int(r["year"]), "venue": r["venue"], "streams": [r["stream"]],
                     "toc": "", "doi": "", "pages": r["pages"], "n": len(names), "source": r["source_url"],
                     "authors": [{"name": a, "pid": by_name.get(norm(a), "")} for a in names]})
-    owner = {r["slug"]: (pids(r["dblp_pids"]) or ["slug:" + r["slug"]])[0] for r in roster()}
+    people = roster()
+    owner = {r["slug"]: (pids(r["dblp_pids"]) or ["slug:" + r["slug"]])[0] for r in people}
+    by_orcid = {r["orcid"]: owner[r["slug"]] for r in people if r["orcid"]}
+    name_of = {r["slug"]: norm(r["name"]) for r in people}
+    merged = {}
     for r in read_csv("homepage_papers.csv") + read_csv("orcid_papers.csv") + read_csv("researchmap_papers.csv"):
+        if not r["year"]:
+            continue
         names = [a.strip() for a in r["authors"].split(";") if a.strip()]
-        me = norm(next((x["name"] for x in roster() if x["slug"] == r["slug"]), ""))
-        out.append({"key": f"{'orcid' if 'orcid.org' in r['source_url'] else 'researchmap' if 'researchmap.jp' in r['source_url'] else 'homepage'}/{r['slug']}/{r['year']}/{slugify(r['title'])}", "type": r["kind"],
-                    "title": r["title"], "year": int(r["year"]), "venue": r["venue"], "streams": [r["stream"]],
-                    "toc": "", "doi": r["doi"], "pages": r["pages"], "n": len(names), "source": r["source_url"],
-                    "authors": [{"name": a, "pid": owner[r["slug"]] if norm(a) == me else by_name.get(norm(a), "")} for a in names]})
+        ids = [x.strip() for x in (r.get("orcids") or "").split(";")]
+        k = re.sub(r"[^a-z0-9]", "", norm(r["title"]))
+        if k in merged:
+            hit = [a for a in merged[k]["authors"] if norm(a["name"]) == name_of[r["slug"]] and not a["pid"]]
+            if hit:
+                hit[0]["pid"] = owner[r["slug"]]
+            continue
+        merged[k] = {"key": f"{'orcid' if 'orcid.org' in r['source_url'] else 'researchmap' if 'researchmap.jp' in r['source_url'] else 'homepage'}/{r['slug']}/{r['year']}/{slugify(r['title'])}", "type": r["kind"],
+                     "title": r["title"], "year": int(r["year"]), "venue": r["venue"], "streams": [r["stream"]],
+                     "toc": "", "doi": r["doi"], "pages": r["pages"], "n": len(names), "source": r["source_url"], "oa_source": r.get("oa_source") or "",
+                     "authors": [{"name": a, "pid": owner[r["slug"]] if norm(a) == name_of[r["slug"]] else by_orcid.get(ids[i] if i < len(ids) else "", "")}
+                                 for i, a in enumerate(names)]}
+    out += merged.values()
     return out
 
 

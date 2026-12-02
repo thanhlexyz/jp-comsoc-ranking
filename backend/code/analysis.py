@@ -86,8 +86,15 @@ def enrich(researchers, inst_rows, lab_rows, paper_rows, lab_names):
     lab_ja_names = {l["key"]: l.get("name_ja", "") for l in lab_rows}
     shown = [r for r in researchers if r.get("shown", r["papers"]) and not r.get("honorary")]
     overrides = {norm(r["name"]): r["origin"] for r in read_csv("origin.csv")}
+    country = {norm(r["name"]): (r.get("country") or "", r["source"]) for r in read_csv("origin.csv")}
     for r in researchers:
         r["origin"], r["origin_source"] = origin_of(r["name"], overrides)
+        c, src = country.get(norm(r["name"]), ("", ""))
+        c = c or {"Japan": "JP", "China": "CN", "Vietnam": "VN"}.get(r["origin"]) or ("KR" if "Korea" in r["origin_source"] else "")
+        c = "TW" if "likely Taiwan" in r["origin_source"] and not country.get(norm(r["name"]), ("", ""))[0] else c
+        r["country"] = c
+        r["origin_flag"] = "".join(chr(0x1F1E6 + ord(x) - 65) for x in c) if c else "\U0001F310"
+        r["origin_country_source"] = src or r["origin_source"]
     pct = {}
     for k, period in ((0, "recent"), (3, "total")):
         for cat in ("all", "journal", "astar", "other"):

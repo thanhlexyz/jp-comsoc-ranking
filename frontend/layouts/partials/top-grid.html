@@ -1,0 +1,18 @@
+{{- $id := .id }}{{ $lab := .lab }}{{ $fallback := .fallback }}{{ $first := .first | default "researcher" }}{{ $second := .second | default (cond (eq $lab true) "lab" "institution") }}
+<h2>{{ T "top_title" }}: <span class="top-period" data-for="{{ $id }}">{{ T "total" }}</span></h2>
+<p class="note">{{ T "top_intro" }}</p>
+<div class="top-grid">
+{{- range $c := slice "astar" "journal" "other" "none" }}
+<div>
+<h3>{{ T (printf "top_%s" $c) }}</h3>
+<table class="top10" data-for="{{ $id }}" data-cat="{{ $c }}">
+	<thead><tr><th>#</th><th class="l">{{ T $first }}</th><th class="l">{{ T $second }}</th><th class="good">{{ T "score" }}</th><th>{{ T "papers" }}</th></tr></thead>
+	<tbody>
+	{{- if $fallback }}{{ range $n, $r := index hugo.Data.tops $c }}
+	<tr><td>{{ add $n 1 }}</td><td class="l">{{ partial "origin-flag.html" (index (where hugo.Data.researchers "slug" .slug) 0) }}<a href="{{ printf "researchers/%s/" .slug | relLangURL }}">{{ partial "loc.html" (slice .name .name_ja) }}</a></td><td class="l"><a href="{{ printf "institutions/%s/" .institution | relLangURL }}">{{ partial "loc.html" (slice .institution_short .institution_short_ja) }}</a></td><td class="total good{{ if lt .score 0.0 }} neg{{ end }}">{{ if eq $c "none" }}{{ printf "%.0f" .score }}{{ else }}{{ printf "%.2f" .score }}{{ end }}</td><td>{{ .papers }}</td></tr>
+	{{- end }}{{ end }}
+	</tbody>
+</table>
+</div>
+{{- end }}
+</div>

@@ -1,10 +1,10 @@
 import argparse
 import csv
+import gzip
 import html
 import re
-import urllib.parse
 
-from common import CSV_DIR, fetch, norm, read_csv
+from common import CSV_DIR, RAW, norm, read_csv
 
 JA = {"東北大学": "tohoku", "東京大学": "utokyo", "情報通信研究機構": "nict", "国立情報学研究所": "nii", "電気通信大学": "uec",
       "慶應義塾大学": "keio", "大阪大学": "osaka", "京都大学": "kyoto", "東京理科大学": "tus", "東京科学大学": "sciencetokyo",
@@ -25,10 +25,10 @@ TITLE = [("名誉教授", "Emeritus Professor"), ("准教授", "Associate Profes
 
 
 def search(name):
-    url = "https://nrid.nii.ac.jp/en/search/?" + urllib.parse.urlencode({"kw": name})
-    page = fetch(url, f"kaken/{norm(name).replace(' ', '_')}.html")
-    if not page:
+    path = RAW / "kaken" / f"{norm(name).replace(' ', '_')}.html.gz"
+    if not path.exists():
         return []
+    page = gzip.decompress(path.read_bytes())
     t = re.sub(r"<script.*?</script>|<style.*?</style>", "", page.decode("utf-8", "replace"), flags=re.S)
     t = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", t)))
     out = []
@@ -44,7 +44,7 @@ def title_of(aff):
 
 
 def main():
-    ap = argparse.ArgumentParser(description="Fill unknown current roles from KAKEN's researcher search (current affiliation and title).")
+    ap = argparse.ArgumentParser(description="Fill unknown current roles from saved KAKEN researcher search pages (current affiliation and title); the search itself is disallowed by robots.txt and is not fetched.")
     ap.parse_args()
     roster = {r["slug"]: r for r in read_csv("roster.csv") if r["approved"] == "yes"}
     posts = read_csv("posts.csv")

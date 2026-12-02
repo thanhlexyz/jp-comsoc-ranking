@@ -1,16 +1,33 @@
 import argparse
 import csv
 import gzip
+import hashlib
 import html
 import json
 import re
+import subprocess
+import time
 
-from common import CSV_DIR, WORK, fetch, norm, read_csv
+from common import CSV_DIR, RAW, WORK, fetch, norm, read_csv
 from fetch_impact import get
 
 DOI = re.compile(r"10\.\d{4,9}/[^\s\"<>,;]+[^\s\"<>,;.)]")
 QUOTED = re.compile(r"[\"“”‘’'`]{1,2}([^\"“”]{20,260}?)[,.]?[\"“”’']{1,2}")
-SKIP = re.compile(r"workshop|\bWK\b|poster|demo|phd forum|doctoral|invited talk|keynote|tutorial|under review|submitted|under preparation|panel", re.I)
+SKIP = re.compile(r"workshop|\bWK\b|poster|demo|phd forum|doctoral|invited talk|keynote|tutorial|under review|in review|under submission|in submission|to be submitted|"
+                  r"submitted|under preparation|in preparation|manuscript|preprint|arxiv|panel|seminar|lecture|patent|特許|チュートリアル|\bWO[- ]?\d|"
+                  r"technical report|tech\. ?rep|技術研究報告|研究報告|講演論文集|大会|annual meeting|全国大会|ieice technical", re.I)
+
+
+def rendered(url, name):
+    path = RAW / (name + ".gz")
+    if path.exists() and time.time() - path.stat().st_mtime < 7 * 86400:
+        return gzip.decompress(path.read_bytes())
+    out = subprocess.run(["chromium", "--headless", "--disable-gpu", "--virtual-time-budget=20000", "--dump-dom", url],
+                         capture_output=True, timeout=180).stdout
+    if out:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_bytes(gzip.compress(out))
+    return out or None
 
 
 def text_of(page):
@@ -82,7 +99,9 @@ def from_page(e, q, person, me, venues, url):
     names = [re.sub(r"^\W*(\[[^\]]*\]|\d+\.)?\s*", "", n).strip(" .*").removeprefix("and ").strip() for n in re.split(r",\s*|\s+and\s+|\s*&\s*", e[:q.start()])]
     names = [n for n in names if 1 < len(n.split()) <= 5 and not re.search(r"\d", n)]
     years = re.findall(r"\b(?:19|20)\d\d\b", e[q.end():])
-    if sum(1 for n in names if me(n)) != 1 or not years:
+    parts = norm(person["name"]).split()
+    me = (lambda f: lambda n: f(n) or (parts[-1] in norm(n).split() and norm(n).split()[0] == parts[0][0]))(me)
+    if sum(1 for n in names if me(n)) != 1 or not years or len(names) < 2 or re.search(r"et al", e[:q.start()], re.I):
         return None
     after = re.sub(r"\((?:accepted|to appear|in press)\)", "", e[q.end():], flags=re.I).strip(" ,\"”’'")
     m = re.search(r"\(([A-Z][A-Za-z-]{2,15})(?:[ '’]*\d{2,4})?\)", after)
@@ -95,7 +114,7 @@ def from_page(e, q, person, me, venues, url):
     journal = re.search(r"journal|transactions|letters|magazine|access\b", after.split(",")[0], re.I)
     return {"slug": person["slug"], "stream": stream, "venue": acr or venue, "year": years[0], "title": q.group(1).strip(" ,."),
             "authors": "; ".join(person["name"] if me(n) else n for n in names), "pages": "", "doi": "",
-            "kind": "Article" if journal else "Inproceedings", "source_url": url}
+            "kind": "Article" if journal else "Inproceedings", "source_url": url, "orcids": "", "oa_source": ""}
 
 
 def main():
@@ -110,14 +129,15 @@ def main():
             if d.get("doi"):
                 known_doi.add(d["doi"].lower().replace("https://doi.org/", ""))
             known_title.add(norm(d["title"].rstrip(".")))
-    rows, report = [], []
+    rows, report, first = [], [], {}
     for h in read_csv("homepage_lists.csv"):
         slug, url = h["slug"], h["url"]
         person = roster[slug]
         parts = norm(person["name"]).split()
         surname, given = parts[-1], parts[0]
         me = lambda n: surname in norm(n).split() and given in norm(n).split()
-        page = fetch(url, f"homepages/{slug}.html", max_age=7, headers={"User-Agent": "Mozilla/5.0"})
+        name = f"homepages/{slug}.html" if url == first.setdefault(slug, url) else f"homepages/{slug}_{hashlib.md5(url.encode()).hexdigest()[:8]}.html"
+        page = rendered(url, name) if h.get("render") == "yes" else fetch(url, name, max_age=7, headers={"User-Agent": "Mozilla/5.0"})
         if not page:
             print(f"{slug}: page not read")
             continue
@@ -142,11 +162,11 @@ def main():
                     unmatched += 1
                 continue
             src = ((w.get("primary_location") or {}).get("source") or {})
-            if src.get("type") == "repository" or re.search(r"repository|arxiv|repositor|irdb|ssrn|preprint", src.get("display_name") or "", re.I):
+            if w.get("type") not in ("article", "conference-paper") or src.get("type") == "repository" or re.search(r"repository|arxiv|repositor|irdb|ssrn|preprint", src.get("display_name") or "", re.I):
                 skipped += 1
                 continue
             names = [a["author"]["display_name"] for a in w.get("authorships") or []]
-            if sum(1 for n in names if me(n)) != 1:
+            if sum(1 for n in names if me(n)) != 1 or not w.get("publication_year"):
                 unmatched += 1
                 continue
             doi = (w.get("doi") or "").lower().replace("https://doi.org/", "")
@@ -160,14 +180,14 @@ def main():
             rows.append({"slug": slug, "stream": s, "venue": (v or {}).get("acronym", "").upper() if v and v["kind"] == "conference" else ((w.get("primary_location") or {}).get("source") or {}).get("display_name") or "",
                          "year": w.get("publication_year") or "", "title": w.get("title") or "", "authors": "; ".join(authors), "pages": pages,
                          "doi": doi, "kind": "Article" if (v or {}).get("kind") == "journal" or w.get("type") == "article" and not v else "Inproceedings",
-                         "source_url": url})
+                         "source_url": url, "orcids": "; ".join(((a.get("author") or {}).get("orcid") or "").replace("https://orcid.org/", "") for a in w.get("authorships") or []), "oa_source": ((w.get("primary_location") or {}).get("source") or {}).get("id", "").split("/")[-1]})
             known_title.add(norm((w.get("title") or "").rstrip(".")))
             if doi:
                 known_doi.add(doi)
             added += 1
         report.append(f"{slug}: {added} added ({paged} from the page text alone), {seen} already in dblp, {skipped} skipped (workshop, poster, talk, unpublished), {unmatched} not found in OpenAlex")
     with (CSV_DIR / "homepage_papers.csv").open("w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=["slug", "stream", "venue", "year", "title", "authors", "pages", "doi", "kind", "source_url"])
+        w = csv.DictWriter(f, fieldnames=["slug", "stream", "venue", "year", "title", "authors", "pages", "doi", "kind", "source_url", "orcids", "oa_source"])
         w.writeheader()
         w.writerows(rows)
     print("\n".join(report))

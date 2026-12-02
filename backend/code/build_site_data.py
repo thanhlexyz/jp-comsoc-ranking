@@ -1,3 +1,4 @@
+import difflib
 import collections
 import datetime
 import gzip
@@ -29,12 +30,33 @@ def load_papers():
         ps = [json.loads(l) for l in f]
     key = lambda p: re.sub(r"[^a-z0-9]", "", norm(p["title"]))
     seen = {key(p) for p in ps} | {(p["year"], key(p)) for p in ps}
+    by_key = {}
+    for p in ps:
+        by_key.setdefault(key(p), p)
+    by_head = {}
+    for p in ps:
+        by_head.setdefault(key(p)[:12], []).append(p)
+    listed = {x for r in roster() for x in pids(r["dblp_pids"]) + pids(r["shared_pids"])}
+    tokens = lambda n: sorted(norm(n).replace("-", " ").split())
     extra = []
     for p in accepted_papers() + openreview_papers(roster()):
         k = key(p) if len(key(p)) >= 25 else (p["year"], key(p))
+        near = [q for q in by_head.get(key(p)[:12], []) if abs(q["year"] - p["year"]) <= 1 and q["streams"][:1] == p["streams"][:1]
+                and difflib.SequenceMatcher(None, key(p), key(q)).ratio() >= 0.9]
+        if near and k not in seen:
+            seen.add(k)
+            by_key.setdefault(key(p), near[0])
         if k not in seen and (p["year"], key(p)) not in seen:
             seen.add(k)
             extra.append(p)
+            by_head.setdefault(key(p)[:12], []).append(p)
+            continue
+        d = by_key.get(key(p))
+        for a in p["authors"] if d else []:
+            if a["pid"].startswith("slug:"):
+                hit = [b for b in d["authors"] if tokens(b["name"]) == tokens(a["name"]) and b["pid"] not in listed]
+                if len(hit) == 1:
+                    hit[0]["pid"] = a["pid"]
     return ps + extra
 
 
@@ -431,6 +453,9 @@ def main():
     ref = imp.get(PENALTY_REF, {}).get("top10") or 0.10
     pen_raw = json.loads(pen_path.read_text())["venues"] if pen_path.exists() else {}
     pen_of = {k: round(max(0.0, 1 - v["top10"] / ref), 3) for k, v in pen_raw.items() if v.get("top10") is not None and v["n"] >= 100}
+    src_raw = json.loads(pen_path.read_text()).get("sources", {}) if pen_path.exists() else {}
+    pen_src = {k: round(max(0.0, 1 - v["top10"] / ref), 3) for k, v in src_raw.items() if v.get("top10") is not None and v["n"] >= 100}
+    weak_of = lambda p: pen_of.get((p["streams"] or [""])[0], 0.0) > 0 or ((p["streams"] or [""])[0] not in pen_of and pen_src.get(p.get("oa_source", ""), 0.0) > 0)
     other_n, other_pen = {}, {}
     for key, (p, why) in others.items():
         on = [y for y in (p["year"] >= RECENT_FROM, p["year"] >= FIVE_FROM, p["year"] >= TEN_FROM, True)]
@@ -441,7 +466,7 @@ def main():
             c = other_n.setdefault(t, [0, 0, 0, 0])
             for i, x in enumerate(on):
                 c[i] += int(x)
-        if why.startswith("venue not ranked") and pen_of.get((p["streams"] or [""])[0], 0.0) > 0:
+        if why.startswith("venue not") and weak_of(p):
             for t in targets:
                 c = other_pen.setdefault(t, [0.0, 0.0, 0.0, 0.0])
                 for i, x in enumerate(on):
@@ -476,7 +501,7 @@ def main():
         if not listed:
             continue
         other_rows.append({"key": key, "title": p["title"], "year": p["year"], "venue": p["venue"] or (p["streams"] or [""])[0],
-                           "why": why, "group": "none", "weak": why.startswith("venue not ranked") and pen_of.get((p["streams"] or [""])[0], 0.0) > 0, "doi": p["doi"], "url": p.get("source", ""), "n": max(p["n"], len(p["authors"])),
+                           "why": why, "group": "none", "weak": why.startswith("venue not") and weak_of(p), "doi": p["doi"], "url": p.get("source", ""), "n": max(p["n"], len(p["authors"])),
                            "authors": [{"name": by_slug[listed[i]["slug"]]["name"] if i in listed else a["name"], "slug": listed[i]["slug"] if i in listed else ""}
                                        for i, a in enumerate(p["authors"])],
                            "listed": sorted({c["slug"] for c in listed.values()}),

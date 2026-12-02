@@ -1,7 +1,38 @@
-name,origin,source
-Huan-Bang Li,China,NICT roster gives the name 李 還幇 (nict-rankings roster.csv name_ja)
-Nei Kato,China,"the maintainer, 2026-12-01"
-Jun-Hwan Huh,Korea,"the maintainer, 2026-12-01"
-Yi-Han Chiang,China,"the maintainer, 2026-12-01: from Taiwan, grouped with China"
-Suhua Tang,China,"the maintainer,  2026-12-01: not Vietnamese"
-Megumi Kaneko,Other,"the maintainer, 2026-12-02: French, not Japanese (France is grouped under Other)"
+name,origin,country,source
+Huan-Bang Li,China,,NICT roster gives the name 李 還幇 (nict-rankings roster.csv name_ja)
+Nei Kato,China,,"the maintainer, 2026-12-01"
+Jun-Hwan Huh,Korea,,"the maintainer, 2026-12-01"
+Yi-Han Chiang,China,,"the maintainer, 2026-12-01: from Taiwan, grouped with China"
+Suhua Tang,China,,"the maintainer,  2026-12-01: not Vietnamese"
+Megumi Kaneko,Other,FR,"the maintainer, 2026-12-02: French, not Japanese (France is grouped under Other)"
+Ved P. Kafle,Other,NP,"estimate: own site vedkafle.com.np; ORCID education India, Korea, Japan (2026-12-02)"
+Pedro Martinez-Julia,Other,ES,"ORCID 0000-0001-9627-3078: education and first post at the University of Murcia, Spain"
+Ferdinand Peper,Other,NL,"ORCID 0000-0002-8576-7934: education at Delft University of Technology, Netherlands"
+Rodrigo Matos Carnier,Other,BR,ORCID 0000-0002-0843-3033: education at Universidade de São Paulo and first post in Brazil
+Alberto Carrasco-Casado,Other,ES,estimate from the name (2026-12-02)
+Gabriel Porto Villardi,Other,BR,estimate from the name (2026-12-02)
+Tiago Koketsu Rodrigues,Other,BR,estimate from the name (2026-12-02)
+Kenji Leibnitz,Other,DE,estimate from the name (2026-12-02)
+Werner Klaus,Other,DE,estimate from the name (2026-12-02)
+Ruben S. Luis,Other,PT,estimate from the name (2026-12-02)
+Dimitar Kolev,Other,BG,estimate from the name (2026-12-02)
+Stefano Gaiani,Other,IT,estimate from the name (2026-12-02)
+Mondher Bouazizi,Other,TN,estimate from the name (2026-12-02)
+Chedlia Ben Naila,Other,TN,estimate from the name (2026-12-02)
+Ehsan Javanmardi,Other,IR,estimate from the name (2026-12-02)
+Htet Htet Hlaing,Other,MM,estimate from the name (2026-12-02)
+Nann Win Moe Thet,Other,MM,estimate from the name (2026-12-02)
+Nopphon Keerativoranan,Other,TH,estimate from the name (2026-12-02)
+Vishal Chauhan,Other,IN,estimate from the name (2026-12-02)
+Cheikh Saliou Mbacke Babou,Other,SN,estimate from the name (2026-12-02)
+Salahuddin Muhammad Salim Zabir,Other,BD,estimate from the name (2026-12-02)
+Azril Haniz,Other,MY,estimate from the name (2026-12-02)
+Arif Dataesatu,Other,TH,estimate from the name (2026-12-02)
+Reham Wafaee Ibrahim,Other,EG,estimate from the name (2026-12-02)
+Ekolle Zie Eya,Other,CM,estimate from the name (2026-12-02)
+Song Hang,China,CN,estimate: Chinese name written surname-first on the lab page (2026-12-02)
+Xia Sijie,China,CN,estimate: Chinese name written surname-first on the lab page (2026-12-02)
+Wang Kui,China,CN,estimate: Chinese name written surname-first on the lab page (2026-12-02)
+Suxing Lyu,China,CN,estimate from the name (2026-12-02)
+Hill Hiroki Kobayashi,Japan,JP,estimate from the name (2026-12-02)
+Yousef N. Shnaiwer,Other,JO,"the maintainer, 2026-12-02: from Jordan"

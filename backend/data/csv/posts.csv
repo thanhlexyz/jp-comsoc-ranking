@@ -82,9 +82,6 @@ takeshi-hirai,osaka,2022,,Assistant Professor (KAKEN: 助教),yes,"dblp signatur
 takeshi-hirai,nagoya,2019,2021,unknown (doctoral study?),,dblp signature affiliations (Nagoya 2019-2021)
 norisato-suga,shibaura,2022,,Associate Professor (KAKEN: 准教授),yes,"dblp signature affiliations (Shibaura 2022-2026); KAKEN researcher 10793763: 芝浦工業大学, 工学部, 准教授"
 norisato-suga,tus,2013,2022,unknown,,dblp signature affiliations (Tokyo University of Science 2013-2022)
-kentaro-saito,tottori,2024,,unknown (to confirm),yes,dblp signature affiliations (Tottori 2024-2026)
-kentaro-saito,sciencetokyo,2016,2024,unknown,yes,dblp signature affiliations (Tokyo Tech 2016-2024)
-kentaro-saito,ntt,2010,2016,unknown,no,dblp signature affiliations (NTT 2014-2016)
 yusuke-koda,kyoto,2023,,Assistant Professor (KAKEN: 助教),yes,"dblp signature affiliations (Kyoto 2023-2026); KAKEN researcher 40971601: 京都大学, 情報学研究科, 助教"
 yusuke-koda,oulu,2021,2023,unknown,no,dblp signature affiliations (University of Oulu 2021-2023)
 yusuke-koda,kyoto,2017,2021,unknown (doctoral study?),,dblp signature affiliations (Kyoto 2017-2021)
@@ -442,3 +439,11 @@ rui-yin,hzcu,2017,,Professor,no,"ORCID employment: Hangzhou City University, Pro
 shiwen-mao,auburn,2006,,Professor,no,"ORCID employment: Auburn University, Professor, 2006-"
 rui-dinis,nova,2020,,Professor (to confirm),no,ORCID employment: Universidade NOVA de Lisboa (no title)
 ekolle-zie-eya,nict,2024,,Researcher,yes,OpenAlex A5015678479 last known institution NICT; nict-rankings roster (Wireless Systems Lab); start year to confirm
+kentaro-saito,tottori,2024,,Professor,yes,ORCID 0000-0002-0913-0835 employments; J-GLOBAL 201601019966070249
+kentaro-saito,tokyo-denki-university,2021,2023,Associate Professor,yes,ORCID 0000-0002-0913-0835 employments
+kentaro-saito,sciencetokyo,2015,2021,Assistant Professor,yes,ORCID 0000-0002-0913-0835 employments (Tokyo Institute of Technology)
+kentaro-saito,ntt,2002,2015,NTT DOCOMO,no,ORCID 0000-0002-0913-0835 employments (NTT DOCOMO)
+ryuji-kohno,ynu,2021,,Professor Emeritus,yes,ORCID 0000-0002-8612-1537 employments
+ryuji-kohno,ynu,1988,2021,Professor,yes,ORCID 0000-0002-8612-1537 employments (Associate Professor 1988-1998)
+hideki-ochiai,osaka,2024,,Professor,yes,ORCID 0000-0001-9303-5250 employments; dblp signatures (The University of Osaka from 2024)
+hideki-ochiai,ynu,2015,2023,unknown,yes,dblp signature affiliations (Yokohama National University 2015-2025)

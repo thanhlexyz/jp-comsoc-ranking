@@ -9,7 +9,7 @@ from common import CSV_DIR, RAW, WORK, fetch, norm, read_csv
 from fetch_homepages import SKIP, stream_of, work_by_doi, work_by_title
 from fetch_kaken import JA
 
-TYPES = {"scientific_journal", "international_conference_proceedings", None}
+TYPES = {"scientific_journal", "international_conference_proceedings"}
 
 
 def kaken_hits(name):
@@ -94,25 +94,25 @@ def collect(roster, links, posts, venues, known_doi, known_title, rows, report):
             doi = ((it.get("identifiers") or {}).get("doi") or [""])[0].lower()
             if not title or re.search(r"[\u3040-\u30ff\u4e00-\u9fff]", title) or it.get("published_paper_type") not in TYPES or it.get("referee") is False or SKIP.search(f"{pub} {title}"):
                 continue
-            if (doi and doi in known_doi) or norm(title.rstrip(".")) in known_title:
+            if person["dblp_pids"] and ((doi and doi in known_doi) or norm(title.rstrip(".")) in known_title):
                 continue
             w = work_by_doi(doi) if doi else work_by_title(title)
             if not w:
                 continue
             src = ((w.get("primary_location") or {}).get("source") or {})
-            if src.get("type") in (None, "repository", "ebook platform") or re.search(r"repository|arxiv|ssrn|preprint|research square", src.get("display_name") or "", re.I):
+            if w.get("type") not in ("article", "conference-paper") or src.get("type") in (None, "repository", "ebook platform") or re.search(r"repository|arxiv|ssrn|preprint|research square", src.get("display_name") or "", re.I):
                 continue
             names = [a["author"]["display_name"] for a in w.get("authorships") or []]
             wdoi = (w.get("doi") or "").lower().replace("https://doi.org/", "")
             wt = (w.get("title") or "").strip()
-            if sum(1 for n in names if me(n)) != 1 or not w.get("publication_year") or (wdoi and wdoi in known_doi) or norm(wt.rstrip(".")) in known_title:
+            if sum(1 for n in names if me(n)) != 1 or not w.get("publication_year") or person["dblp_pids"] and ((wdoi and wdoi in known_doi) or norm(wt.rstrip(".")) in known_title):
                 continue
             s, v = stream_of(w, "", venues)
             b = w.get("biblio") or {}
             rows.append({"slug": slug, "stream": s, "venue": v["acronym"].upper() if v and v["kind"] == "conference" else src.get("display_name") or "",
                          "year": w["publication_year"], "title": wt, "authors": "; ".join(person["name"] if me(n) else n for n in names),
                          "pages": f"{b['first_page']}-{b['last_page']}" if b.get("first_page") and b.get("last_page") else "", "doi": wdoi,
-                         "kind": "Article" if src.get("type") == "journal" else "Inproceedings", "source_url": f"https://researchmap.jp/{link}"})
+                         "kind": "Article" if src.get("type") == "journal" else "Inproceedings", "source_url": f"https://researchmap.jp/{link}", "orcids": "; ".join(((a.get("author") or {}).get("orcid") or "").replace("https://orcid.org/", "") for a in w.get("authorships") or []), "oa_source": ((w.get("primary_location") or {}).get("source") or {}).get("id", "").split("/")[-1]})
             known_title.add(norm(wt.rstrip(".")))
             if wdoi:
                 known_doi.add(wdoi)
@@ -127,7 +127,7 @@ def write(links, rows):
         w.writeheader()
         w.writerows(sorted(links.values(), key=lambda r: r["slug"]))
     with (CSV_DIR / "researchmap_papers.csv").open("w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=["slug", "stream", "venue", "year", "title", "authors", "pages", "doi", "kind", "source_url"])
+        w = csv.DictWriter(f, fieldnames=["slug", "stream", "venue", "year", "title", "authors", "pages", "doi", "kind", "source_url", "orcids", "oa_source"])
         w.writeheader()
         w.writerows(rows)
     print(f"{sum(1 for r in links.values() if r['permalink'])} researchmap pages, {len(rows)} papers added")

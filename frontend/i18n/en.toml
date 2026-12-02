@@ -391,12 +391,6 @@ other = "Paper"
 [where_tip]
 other = "Where to find this paper at the conference (official schedule, local time)"
 
-[per_paper]
-other = "Score / paper"
-
-[per_paper_tip]
-other = "Score divided by counted papers, for the period, categories and weighting chosen above: the average share per paper (1 = always the only listed author)."
-
 [public_rejected]
 other = "Public rejected and withdrawn submissions"
 
@@ -576,3 +570,9 @@ other = "Venues (any):"
 
 [view_label]
 other = "Show (one):"
+
+[origin_flag_tip]
+other = "Country of origin: {{ .O }} (an estimate from the name or a public record; not citizenship)"
+
+[on_this_page]
+other = "On this page"

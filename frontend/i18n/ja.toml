@@ -391,12 +391,6 @@ other = "論文"
 [where_tip]
 other = "会議での発表場所（公式スケジュール、現地時刻）"
 
-[per_paper]
-other = "スコア / 論文"
-
-[per_paper_tip]
-other = "上で選んだ期間・区分・重み付けでのスコアを対象論文数で割った値。論文 1 本あたりの平均の取り分（1 = 常に単独の掲載著者）。"
-
 [public_rejected]
 other = "公開されている不採択・取り下げ投稿"
 
@@ -576,3 +570,9 @@ other = "会場（複数可）:"
 
 [view_label]
 other = "表示（1 つ）:"
+
+[origin_flag_tip]
+other = "出身国: {{ .O }}（氏名または公開記録からの推定。国籍ではありません）"
+
+[on_this_page]
+other = "このページの内容"

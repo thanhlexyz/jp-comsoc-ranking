@@ -5,8 +5,8 @@
 <div class="scroll pinned top">
 <table class="podium rows-collapsed" id="labs" data-mix data-rows-collapsible>
 	<thead>
-	<tr><th rowspan="2" class="pin0 rank" data-nosort>#</th><th rowspan="2" class="l pin1">{{ T "lab" }}</th><th rowspan="2" class="l">{{ T "institution" }}</th><th rowspan="2">{{ T "researchers" }}</th><th colspan="3" class="period">{{ T "total" }}</th><th colspan="2">{{ T "all_years" }}</th></tr>
-	<tr><th class="good" data-podium>{{ T "score" }}</th><th>{{ T "papers" }}</th><th title="{{ T "per_paper_tip" }}">{{ T "per_paper" }}</th><th>{{ T "journal" }}</th><th>{{ T "conf" }}</th></tr>
+	<tr><th rowspan="2" class="pin0 rank" data-nosort>#</th><th rowspan="2" class="l pin1">{{ T "lab" }}</th><th rowspan="2" class="l">{{ T "institution" }}</th><th rowspan="2">{{ T "researchers" }}</th><th colspan="2" class="period">{{ T "total" }}</th><th colspan="2">{{ T "all_years" }}</th></tr>
+	<tr><th class="good" data-podium>{{ T "score" }}</th><th>{{ T "papers" }}</th><th>{{ T "journal" }}</th><th>{{ T "conf" }}</th></tr>
 	</thead>
 	<tbody>
 	{{- range $n, $i := hugo.Data.labs }}
@@ -24,4 +24,5 @@
 </div>
 <p class="more-rows-box"><button type="button" class="more-rows" aria-controls="labs" aria-expanded="false" data-show="{{ T "show_more" }}" data-hide="{{ T "hide_more" }}" hidden></button></p>
 </div>
+{{ partial "top-grid.html" (dict "id" "labs" "first" "lab" "second" "institution") }}
 {{ end }}
