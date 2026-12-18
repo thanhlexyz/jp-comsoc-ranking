@@ -37,6 +37,15 @@ def text_of(page):
     return [re.sub(r"\s+", " ", x).strip() for x in t.split("\n")]
 
 
+def structured(page):
+    out = []
+    for kind, title, authors, venue in re.findall(r'<span class="badge[^"]*">([^<]*)</span><span class="title">(.*?)</span>.*?<span class="pub-authors">(.*?)</span></span>\s*—\s*(.*?)<span class="acts">', page, re.S):
+        if html.unescape(kind).strip() in ("Journal", "Int'l conference"):
+            plain = lambda x: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", x))).strip(" ,")
+            out.append(f'{plain(authors)}, "{plain(title)}", {plain(venue)}.')
+    return out
+
+
 def entries(lines):
     out, cur = [], ""
     for line in lines:
@@ -119,7 +128,8 @@ def from_page(e, q, person, me, venues, url):
 
 def main():
     ap = argparse.ArgumentParser(description="Add papers listed on researchers' own publication pages that dblp lacks (homepage_lists.csv -> homepage_papers.csv), with authors from OpenAlex.")
-    ap.parse_args()
+    ap.add_argument("--only", nargs="*", help="slugs to read again; other people's rows are kept")
+    a = ap.parse_args()
     venues = {r["stream"]: r for r in read_csv("venues.csv")}
     roster = {r["slug"]: r for r in read_csv("roster.csv")}
     known_doi, known_title = set(), set()
@@ -129,9 +139,13 @@ def main():
             if d.get("doi"):
                 known_doi.add(d["doi"].lower().replace("https://doi.org/", ""))
             known_title.add(norm(d["title"].rstrip(".")))
-    rows, report, first = [], [], {}
+    rows, report, first, mine = [], [], {}, set()
+    if a.only:
+        rows = [r for r in read_csv("homepage_papers.csv") if r["slug"] not in a.only]
     for h in read_csv("homepage_lists.csv"):
         slug, url = h["slug"], h["url"]
+        if a.only and slug not in a.only:
+            continue
         person = roster[slug]
         parts = norm(person["name"]).split()
         surname, given = parts[-1], parts[0]
@@ -142,7 +156,8 @@ def main():
             print(f"{slug}: page not read")
             continue
         added = seen = skipped = unmatched = paged = 0
-        for e in entries(text_of(page.decode("utf-8", "replace"))):
+        body = page.decode("utf-8", "replace")
+        for e in structured(body) or entries(text_of(body)):
             if SKIP.search(e):
                 skipped += 1
                 continue
@@ -153,9 +168,9 @@ def main():
                 w = work_by_title(q.group(1)) if q else None
             if w is None:
                 row = from_page(e, q, person, me, venues, url) if q else None
-                if row and norm(row["title"].rstrip(".")) not in known_title:
+                if row and norm(row["title"].rstrip(".")) not in known_title and (slug, norm(row["title"].rstrip("."))) not in mine:
                     rows.append(row)
-                    known_title.add(norm(row["title"].rstrip(".")))
+                    mine.add((slug, norm(row["title"].rstrip("."))))
                     added += 1
                     paged += 1
                 else:
@@ -173,6 +188,8 @@ def main():
             if (doi and doi in known_doi) or norm((w.get("title") or "").rstrip(".")) in known_title:
                 seen += 1
                 continue
+            if (slug, norm((w.get("title") or "").rstrip("."))) in mine:
+                continue
             s, v = stream_of(w, e, venues)
             b = w.get("biblio") or {}
             pages = f"{b['first_page']}-{b['last_page']}" if b.get("first_page") and b.get("last_page") else ""
@@ -181,9 +198,7 @@ def main():
                          "year": w.get("publication_year") or "", "title": w.get("title") or "", "authors": "; ".join(authors), "pages": pages,
                          "doi": doi, "kind": "Article" if (v or {}).get("kind") == "journal" or w.get("type") == "article" and not v else "Inproceedings",
                          "source_url": url, "orcids": "; ".join(((a.get("author") or {}).get("orcid") or "").replace("https://orcid.org/", "") for a in w.get("authorships") or []), "oa_source": ((w.get("primary_location") or {}).get("source") or {}).get("id", "").split("/")[-1]})
-            known_title.add(norm((w.get("title") or "").rstrip(".")))
-            if doi:
-                known_doi.add(doi)
+            mine.add((slug, norm((w.get("title") or "").rstrip("."))))
             added += 1
         report.append(f"{slug}: {added} added ({paged} from the page text alone), {seen} already in dblp, {skipped} skipped (workshop, poster, talk, unpublished), {unmatched} not found in OpenAlex")
     with (CSV_DIR / "homepage_papers.csv").open("w", newline="", encoding="utf-8") as f:

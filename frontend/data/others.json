@@ -3382,6 +3382,57 @@
   "date": "2026-02-19"
  },
  {
+  "key": "homepage/manabu-tsukada/2026/llm-and-blockchain-empowered-vibe-manufacturing-framework-operation-and-incentive-design",
+  "title": "LLM and blockchain-empowered vibe manufacturing: Framework, operation and incentive design",
+  "year": 2026,
+  "venue": "Advanced Engineering Informatics",
+  "why": "venue not ranked: journal not SJR Q1",
+  "group": "none",
+  "kind": "conference",
+  "weak": false,
+  "doi": "10.1016/j.aei.2026.105484",
+  "url": "https://tlab.hongo.wide.ad.jp/publications/",
+  "n": 7,
+  "authors": [
+   {
+    "name": "Bo Qian",
+    "slug": "bo-qian"
+   },
+   {
+    "name": "Jiacheng Chen",
+    "slug": ""
+   },
+   {
+    "name": "Hanlin Wu",
+    "slug": ""
+   },
+   {
+    "name": "Zeyu Sun",
+    "slug": ""
+   },
+   {
+    "name": "Jingbo Liu",
+    "slug": ""
+   },
+   {
+    "name": "Manabu Tsukada",
+    "slug": "manabu-tsukada"
+   },
+   {
+    "name": "Yusheng Ji",
+    "slug": ""
+   }
+  ],
+  "listed": [
+   "bo-qian",
+   "manabu-tsukada"
+  ],
+  "insts": [
+   "utokyo"
+  ],
+  "date": "2026-07-01"
+ },
+ {
   "key": "researchmap/kouichi-akahane/2026/securityenhanced-differential-binaryphaseshiftkeying-quantum-key-distribution-with-a-wavelengthswitchable-singlephoton-carrier",
   "title": "Security‐Enhanced Differential Binary‐Phase‐Shift‐Keying Quantum Key Distribution With a Wavelength‐Switchable Single‐Photon Carrier",
   "year": 2026,
@@ -6203,6 +6254,63 @@
   "date": "2026-07-01"
  },
  {
+  "key": "homepage/thanh-le/2026/sac-mp-a-soft-actor-critic-based-mpquic-scheduler-in-heterogeneous-wireless-networks",
+  "title": "SAC-MP: A Soft Actor-Critic-based MPQUIC scheduler in heterogeneous wireless networks",
+  "year": 2026,
+  "venue": "Computer Communications",
+  "why": "venue not ranked: journal not SJR Q1",
+  "group": "none",
+  "kind": "conference",
+  "weak": false,
+  "doi": "10.1016/j.comcom.2026.108742",
+  "url": "https://thanhle.xyz/",
+  "n": 8,
+  "authors": [
+   {
+    "name": "Thanh Trung Nguyen",
+    "slug": ""
+   },
+   {
+    "name": "Minh Hai Vu",
+    "slug": ""
+   },
+   {
+    "name": "Thanh Le",
+    "slug": "thanh-le"
+   },
+   {
+    "name": "Thi Ha Ly Dinh",
+    "slug": ""
+   },
+   {
+    "name": "Phi Le Nguyen",
+    "slug": ""
+   },
+   {
+    "name": "Kien Nguyen",
+    "slug": "kien-nguyen"
+   },
+   {
+    "name": "Hiroo Sekiya",
+    "slug": "hiroo-sekiya"
+   },
+   {
+    "name": "Yusheng Ji",
+    "slug": ""
+   }
+  ],
+  "listed": [
+   "hiroo-sekiya",
+   "kien-nguyen",
+   "thanh-le"
+  ],
+  "insts": [
+   "chiba",
+   "nict"
+  ],
+  "date": "2026-07-01"
+ },
+ {
   "key": "orcid/song-guo/2026/joint-optimization-for-star-ris-aided-energy-efficient-uav-mec-networks",
   "title": "Joint optimization for STAR-RIS-aided energy-efficient UAV-MEC networks",
   "year": 2026,
@@ -8571,6 +8679,44 @@
   ],
   "insts": [
    "keio"
+  ],
+  "date": "2026-07-01"
+ },
+ {
+  "key": "homepage/manabu-tsukada/2026/joint-capacity-planning-and-resource-allocation-for-uav-assisted-vehicular-fog-computing-using-deep-reinforcement-learning",
+  "title": "Joint Capacity Planning and Resource Allocation for UAV-Assisted Vehicular Fog Computing Using Deep Reinforcement Learning",
+  "year": 2026,
+  "venue": "FMLDS",
+  "why": "venue not in venues.csv",
+  "group": "none",
+  "kind": "conference",
+  "weak": false,
+  "doi": "",
+  "url": "https://tlab.hongo.wide.ad.jp/publications/",
+  "n": 4,
+  "authors": [
+   {
+    "name": "Quanxi Zhou",
+    "slug": ""
+   },
+   {
+    "name": "Wencan Mao",
+    "slug": ""
+   },
+   {
+    "name": "Manabu Tsukada",
+    "slug": "manabu-tsukada"
+   },
+   {
+    "name": "Yu Xiao",
+    "slug": ""
+   }
+  ],
+  "listed": [
+   "manabu-tsukada"
+  ],
+  "insts": [
+   "utokyo"
   ],
   "date": "2026-07-01"
  },
@@ -11017,6 +11163,41 @@
   "date": "2026-07-01"
  },
  {
+  "key": "homepage/manabu-tsukada/2026/a-gamut-independent-saturated-red-test-for-photosensitive-epilepsy-detection-in-hdr-video",
+  "title": "A Gamut-Independent Saturated-Red Test for Photosensitive Epilepsy Detection in HDR Video",
+  "year": 2026,
+  "venue": "ICCE-Berlin",
+  "why": "venue not ranked: conference",
+  "group": "none",
+  "kind": "conference",
+  "weak": true,
+  "doi": "",
+  "url": "https://tlab.hongo.wide.ad.jp/publications/",
+  "n": 3,
+  "authors": [
+   {
+    "name": "Yige Tong",
+    "slug": ""
+   },
+   {
+    "name": "Ye Tao",
+    "slug": "ye-tao"
+   },
+   {
+    "name": "Manabu Tsukada",
+    "slug": "manabu-tsukada"
+   }
+  ],
+  "listed": [
+   "manabu-tsukada",
+   "ye-tao"
+  ],
+  "insts": [
+   "utokyo"
+  ],
+  "date": "2026-07-01"
+ },
+ {
   "key": "homepage/ryo-yamamoto/2026/a-ga-based-task-offloading-destination-assignment-for-reducing-total-energy-consumption-in-multi-access-edge-computing",
   "title": "A Ga-Based Task Offloading Destination Assignment for Reducing Total Energy Consumption in Multi-Access Edge Computing",
   "year": 2026,
@@ -11122,6 +11303,40 @@
    "shibaura"
   ],
   "date": "2026-03-28"
+ },
+ {
+  "key": "homepage/manabu-tsukada/2026/deliberation-trace-based-commitment-control-for-multi-agent-systems-under-partial-observability",
+  "title": "Deliberation Trace-Based Commitment Control for Multi-Agent Systems under Partial Observability",
+  "year": 2026,
+  "venue": "ICEA",
+  "why": "venue not ranked: conference",
+  "group": "none",
+  "kind": "conference",
+  "weak": true,
+  "doi": "",
+  "url": "https://tlab.hongo.wide.ad.jp/publications/",
+  "n": 3,
+  "authors": [
+   {
+    "name": "Hyeonbin Kang",
+    "slug": ""
+   },
+   {
+    "name": "Wencan Mao",
+    "slug": ""
+   },
+   {
+    "name": "Manabu Tsukada",
+    "slug": "manabu-tsukada"
+   }
+  ],
+  "listed": [
+   "manabu-tsukada"
+  ],
+  "insts": [
+   "utokyo"
+  ],
+  "date": "2026-07-01"
  },
  {
   "key": "homepage/minseok-kim/2026/improved-path-gain-modeling-for-ris-channelsincorporating-specular-reflection-and-wrapped-phase-bragg-diffraction",
@@ -13707,6 +13922,37 @@
    "kyushu-institute-of-technology"
   ],
   "date": "2026-07-07"
+ },
+ {
+  "key": "homepage/manabu-tsukada/2026/tiled-hybrid-wave-geometric-acoustic-fields-for-city-scale-outdoor-mixed-reality-auralisation",
+  "title": "Tiled Hybrid Wave-Geometric Acoustic Fields for City-Scale Outdoor Mixed-Reality Auralisation",
+  "year": 2026,
+  "venue": "ICXR",
+  "why": "venue not in venues.csv",
+  "group": "none",
+  "kind": "conference",
+  "weak": false,
+  "doi": "",
+  "url": "https://tlab.hongo.wide.ad.jp/publications/",
+  "n": 2,
+  "authors": [
+   {
+    "name": "Alex Orsholits",
+    "slug": "alex-orsholits"
+   },
+   {
+    "name": "Manabu Tsukada",
+    "slug": "manabu-tsukada"
+   }
+  ],
+  "listed": [
+   "alex-orsholits",
+   "manabu-tsukada"
+  ],
+  "insts": [
+   "utokyo"
+  ],
+  "date": "2026-07-01"
  },
  {
   "key": "conf/acmidc/ShimaIMKTMASAW26",
@@ -25672,6 +25918,53 @@
   "date": "2026-07-01"
  },
  {
+  "key": "homepage/manabu-tsukada/2026/ai-empowered-multi-operator-resource-sharing-for-resilient-6g-and-beyond-architecture-enabling-technologies-and-opportunities",
+  "title": "AI-Empowered Multi-Operator Resource Sharing for Resilient 6G and Beyond: Architecture, Enabling Technologies, and Opportunities",
+  "year": 2026,
+  "venue": "IEEE Network",
+  "why": "venue not ranked: journal not SJR Q1",
+  "group": "none",
+  "kind": "conference",
+  "weak": false,
+  "doi": "",
+  "url": "https://tlab.hongo.wide.ad.jp/publications/",
+  "n": 6,
+  "authors": [
+   {
+    "name": "Bo Qian",
+    "slug": "bo-qian"
+   },
+   {
+    "name": "Hanlin Wu",
+    "slug": ""
+   },
+   {
+    "name": "Xinyu Wang",
+    "slug": ""
+   },
+   {
+    "name": "Ben Li",
+    "slug": ""
+   },
+   {
+    "name": "Shaofeng Li",
+    "slug": ""
+   },
+   {
+    "name": "Manabu Tsukada",
+    "slug": "manabu-tsukada"
+   }
+  ],
+  "listed": [
+   "bo-qian",
+   "manabu-tsukada"
+  ],
+  "insts": [
+   "utokyo"
+  ],
+  "date": "2026-07-01"
+ },
+ {
   "key": "homepage/wencan-mao/2026/comllm-toward-a-general-large-language-model-for-semantic-aware-network-optimization",
   "title": "ComLLM: Toward A General Large Language Model for Semantic-Aware Network Optimization",
   "year": 2026,
@@ -26435,7 +26728,7 @@
   "date": "2026-01-01"
  },
  {
-  "key": "orcid/manabu-tsukada/2026/enhancing-autonomous-vehicle-localization-through-cooperative-lidar-and-smart-infrastructure-integration",
+  "key": "homepage/manabu-tsukada/2026/enhancing-autonomous-vehicle-localization-through-cooperative-lidar-and-smart-infrastructure-integration",
   "title": "Enhancing Autonomous Vehicle Localization Through Cooperative LiDAR and Smart Infrastructure Integration",
   "year": 2026,
   "venue": "IEEE Open Journal of Intelligent Transportation Systems",
@@ -26444,7 +26737,7 @@
   "kind": "conference",
   "weak": false,
   "doi": "10.1109/ojits.2026.3664106",
-  "url": "https://orcid.org/0000-0001-8045-3939",
+  "url": "https://tlab.hongo.wide.ad.jp/publications/",
   "n": 4,
   "authors": [
    {
@@ -26453,7 +26746,7 @@
    },
    {
     "name": "Ehsan Javanmardi",
-    "slug": ""
+    "slug": "ehsan-javanmardi"
    },
    {
     "name": "Manabu Tsukada",
@@ -26465,6 +26758,7 @@
    }
   ],
   "listed": [
+   "ehsan-javanmardi",
    "hiroshi-esaki",
    "manabu-tsukada"
   ],
@@ -27596,6 +27890,44 @@
    "keio"
   ],
   "date": "2026-01-01"
+ },
+ {
+  "key": "homepage/manabu-tsukada/2026/hsga-harmonic-structure-guided-attention-for-efficient-speech-separation",
+  "title": "HSGA: Harmonic Structure-Guided Attention for Efficient Speech Separation",
+  "year": 2026,
+  "venue": "IEEE Signal Processing Letters",
+  "why": "venue not ranked: journal not SJR Q1",
+  "group": "none",
+  "kind": "conference",
+  "weak": true,
+  "doi": "",
+  "url": "https://tlab.hongo.wide.ad.jp/publications/",
+  "n": 4,
+  "authors": [
+   {
+    "name": "Chenyang Wu",
+    "slug": ""
+   },
+   {
+    "name": "Huan Meng",
+    "slug": ""
+   },
+   {
+    "name": "Jinhui Zhang",
+    "slug": ""
+   },
+   {
+    "name": "Manabu Tsukada",
+    "slug": "manabu-tsukada"
+   }
+  ],
+  "listed": [
+   "manabu-tsukada"
+  ],
+  "insts": [
+   "utokyo"
+  ],
+  "date": "2026-07-01"
  },
  {
   "key": "journals/tase/ShiOWCP26",
@@ -43119,6 +43451,99 @@
   "date": "2026-07-01"
  },
  {
+  "key": "homepage/manabu-tsukada/2026/at-the-limits-sim-to-real-and-community-lessons-from-the-autonomous-driving-ai-challenge",
+  "title": "At the Limits: Sim-to-Real and Community Lessons from the Autonomous Driving AI Challenge",
+  "year": 2026,
+  "venue": "ITSC",
+  "why": "venue not ranked: conference",
+  "group": "none",
+  "kind": "conference",
+  "weak": false,
+  "doi": "",
+  "url": "https://tlab.hongo.wide.ad.jp/publications/",
+  "n": 7,
+  "authors": [
+   {
+    "name": "Yu Asabe",
+    "slug": ""
+   },
+   {
+    "name": "Shintaro Tomie",
+    "slug": ""
+   },
+   {
+    "name": "Taiki Tanaka",
+    "slug": ""
+   },
+   {
+    "name": "Masahiro Kubota",
+    "slug": ""
+   },
+   {
+    "name": "Shinpei Kato",
+    "slug": ""
+   },
+   {
+    "name": "Manabu Tsukada",
+    "slug": "manabu-tsukada"
+   },
+   {
+    "name": "Hiroshi Esaki",
+    "slug": ""
+   }
+  ],
+  "listed": [
+   "manabu-tsukada"
+  ],
+  "insts": [
+   "utokyo"
+  ],
+  "date": "2026-07-01"
+ },
+ {
+  "key": "homepage/manabu-tsukada/2026/collaborative-semantic-occupancy-prediction-with-probabilistic-gaussian",
+  "title": "Collaborative Semantic Occupancy Prediction with Probabilistic Gaussian",
+  "year": 2026,
+  "venue": "ITSC",
+  "why": "venue not ranked: conference",
+  "group": "none",
+  "kind": "conference",
+  "weak": false,
+  "doi": "",
+  "url": "https://tlab.hongo.wide.ad.jp/publications/",
+  "n": 5,
+  "authors": [
+   {
+    "name": "Sibing Yang",
+    "slug": ""
+   },
+   {
+    "name": "Kimihiko Nakano",
+    "slug": ""
+   },
+   {
+    "name": "Manabu Tsukada",
+    "slug": "manabu-tsukada"
+   },
+   {
+    "name": "Wei Wang",
+    "slug": ""
+   },
+   {
+    "name": "Ehsan Javanmardi",
+    "slug": "ehsan-javanmardi"
+   }
+  ],
+  "listed": [
+   "ehsan-javanmardi",
+   "manabu-tsukada"
+  ],
+  "insts": [
+   "utokyo"
+  ],
+  "date": "2026-07-01"
+ },
+ {
   "key": "homepage/ved-p-kafle/2026/fixed-mobile-and-satellite-convergence-through-integrated-network-control-system",
   "title": "Fixed, Mobile, and Satellite Convergence through Integrated Network Control System",
   "year": 2026,
@@ -44053,6 +44478,53 @@
    "utokyo"
   ],
   "date": "2026-03-27"
+ },
+ {
+  "key": "homepage/manabu-tsukada/2026/uav-leo-collaborative-task-offloading-in-edge-computing-for-internet-of-remote-things",
+  "title": "UAV-LEO Collaborative Task Offloading in Edge Computing for Internet of Remote Things",
+  "year": 2026,
+  "venue": "International Conference on Meta-Networking (MEET)",
+  "why": "venue not ranked: other",
+  "group": "none",
+  "kind": "conference",
+  "weak": false,
+  "doi": "10.1109/meet71461.2026.11824101",
+  "url": "https://tlab.hongo.wide.ad.jp/publications/",
+  "n": 6,
+  "authors": [
+   {
+    "name": "Songyuan Ma",
+    "slug": ""
+   },
+   {
+    "name": "Bo Qian",
+    "slug": "bo-qian"
+   },
+   {
+    "name": "Yuanyu Nan",
+    "slug": ""
+   },
+   {
+    "name": "Weiqi Chi",
+    "slug": ""
+   },
+   {
+    "name": "Ting Ma",
+    "slug": ""
+   },
+   {
+    "name": "Manabu Tsukada",
+    "slug": "manabu-tsukada"
+   }
+  ],
+  "listed": [
+   "bo-qian",
+   "manabu-tsukada"
+  ],
+  "insts": [
+   "utokyo"
+  ],
+  "date": "2026-07-01"
  },
  {
   "key": "homepage/kazuya-sakai/2026/scene-text-detection-based-on-attention-convnext",
@@ -46640,6 +47112,41 @@
   "date": "2026-11-09"
  },
  {
+  "key": "homepage/manabu-tsukada/2026/pse-risk-as-streaming-metadata-a-sidecar-schema-bridging-qc-reports-and-client-side-mitigation",
+  "title": "PSE Risk as Streaming Metadata: A Sidecar Schema Bridging QC Reports and Client-Side Mitigation",
+  "year": 2026,
+  "venue": "MTS",
+  "why": "venue not in venues.csv",
+  "group": "none",
+  "kind": "conference",
+  "weak": false,
+  "doi": "",
+  "url": "https://tlab.hongo.wide.ad.jp/publications/",
+  "n": 3,
+  "authors": [
+   {
+    "name": "Yige Tong",
+    "slug": ""
+   },
+   {
+    "name": "Ye Tao",
+    "slug": "ye-tao"
+   },
+   {
+    "name": "Manabu Tsukada",
+    "slug": "manabu-tsukada"
+   }
+  ],
+  "listed": [
+   "manabu-tsukada",
+   "ye-tao"
+  ],
+  "insts": [
+   "utokyo"
+  ],
+  "date": "2026-07-01"
+ },
+ {
   "key": "homepage/daisuke-hisano/2026/a-simulator-for-collaborative-uuv-inspection-of-offshore-wind-turbines-under-dynamic-conditions",
   "title": "A Simulator for Collaborative UUV Inspection of Offshore Wind Turbines Under Dynamic Conditions",
   "year": 2026,
@@ -46906,6 +47413,37 @@
   ],
   "insts": [],
   "date": "2026-07-06"
+ },
+ {
+  "key": "homepage/manabu-tsukada/2026/gp-02-a-sub-50-g-head-mounted-rtk-gnss-imu-barometer-pose-estimator-with-on-board-gnss-denied-recovery",
+  "title": "GP-02: A Sub-50 g Head-Mounted RTK-GNSS/IMU/Barometer Pose Estimator with On-Board GNSS-Denied Recovery",
+  "year": 2026,
+  "venue": "MetaCom",
+  "why": "venue not ranked: conference",
+  "group": "none",
+  "kind": "conference",
+  "weak": true,
+  "doi": "",
+  "url": "https://tlab.hongo.wide.ad.jp/publications/",
+  "n": 2,
+  "authors": [
+   {
+    "name": "Alex Orsholits",
+    "slug": "alex-orsholits"
+   },
+   {
+    "name": "Manabu Tsukada",
+    "slug": "manabu-tsukada"
+   }
+  ],
+  "listed": [
+   "alex-orsholits",
+   "manabu-tsukada"
+  ],
+  "insts": [
+   "utokyo"
+  ],
+  "date": "2026-07-01"
  },
  {
   "key": "journals/mms/LiLCD26",
@@ -50875,7 +51413,7 @@
   "date": "2026-01-18"
  },
  {
-  "key": "orcid/wencan-mao/2026/cliff-a-multi-modal-remote-sensing-model-for-geological-hazard-monitoring-based-on-bitemporal-uav-images",
+  "key": "homepage/manabu-tsukada/2026/cliff-a-multi-modal-remote-sensing-model-for-geological-hazard-monitoring-based-on-bitemporal-uav-images",
   "title": "CLIFF: A Multi-Modal Remote Sensing Model for Geological Hazard Monitoring Based on Bitemporal UAV Images",
   "year": 2026,
   "venue": "Remote Sensing",
@@ -50884,7 +51422,7 @@
   "kind": "conference",
   "weak": false,
   "doi": "10.3390/rs18142432",
-  "url": "https://orcid.org/0000-0002-3971-8314",
+  "url": "https://tlab.hongo.wide.ad.jp/publications/",
   "n": 9,
   "authors": [
    {
@@ -53808,6 +54346,47 @@
   ],
   "insts": [
    "ibaraki"
+  ],
+  "date": "2026-07-01"
+ },
+ {
+  "key": "accepted/conf/wpmc/2026/implementation-of-zero-shot-semantic-communication-on-software-defined-radio",
+  "title": "Implementation of Zero-shot Semantic Communication on Software Defined Radio",
+  "year": 2026,
+  "venue": "WPMC",
+  "why": "venue not ranked: conference",
+  "group": "none",
+  "kind": "conference",
+  "weak": true,
+  "doi": "",
+  "url": "https://thanhle.xyz/",
+  "n": 4,
+  "authors": [
+   {
+    "name": "Thanh Le",
+    "slug": "thanh-le"
+   },
+   {
+    "name": "Arif Dataesatu",
+    "slug": "arif-dataesatu"
+   },
+   {
+    "name": "Homare Murakami",
+    "slug": "homare-murakami"
+   },
+   {
+    "name": "Takeshi Matsumura",
+    "slug": "takeshi-matsumura"
+   }
+  ],
+  "listed": [
+   "arif-dataesatu",
+   "homare-murakami",
+   "takeshi-matsumura",
+   "thanh-le"
+  ],
+  "insts": [
+   "nict"
   ],
   "date": "2026-07-01"
  },
@@ -62067,7 +62646,7 @@
   "date": "2025-02-21"
  },
  {
-  "key": "orcid/manabu-tsukada/2025/a-feature-aware-elite-imitation-marl-for-multi-uav-trajectory-optimization-in-mountain-terrain-detection",
+  "key": "homepage/manabu-tsukada/2025/a-feature-aware-elite-imitation-marl-for-multi-uav-trajectory-optimization-in-mountain-terrain-detection",
   "title": "A Feature-Aware Elite Imitation MARL for Multi-UAV Trajectory Optimization in Mountain Terrain Detection",
   "year": 2025,
   "venue": "Drones",
@@ -62076,7 +62655,7 @@
   "kind": "conference",
   "weak": false,
   "doi": "10.3390/drones9090645",
-  "url": "https://orcid.org/0000-0001-8045-3939",
+  "url": "https://tlab.hongo.wide.ad.jp/publications/",
   "n": 4,
   "authors": [
    {
@@ -79450,6 +80029,41 @@
    "okayama-university"
   ],
   "date": "2025-03-14"
+ },
+ {
+  "key": "homepage/manabu-tsukada/2025/state-guided-spatial-cross-attention-for-enhanced-end-to-end-autonomous-driving",
+  "title": "State-Guided Spatial Cross-Attention for Enhanced End-to-End Autonomous Driving",
+  "year": 2025,
+  "venue": "IEEE International Automated Vehicle Validation Conference (IAVVC)",
+  "why": "venue not in venues.csv",
+  "group": "none",
+  "kind": "conference",
+  "weak": true,
+  "doi": "10.1109/iavvc61942.2025.11219456",
+  "url": "https://tlab.hongo.wide.ad.jp/publications/",
+  "n": 3,
+  "authors": [
+   {
+    "name": "Dongyang Li",
+    "slug": ""
+   },
+   {
+    "name": "Ehsan Javanmardi",
+    "slug": "ehsan-javanmardi"
+   },
+   {
+    "name": "Manabu Tsukada",
+    "slug": "manabu-tsukada"
+   }
+  ],
+  "listed": [
+   "ehsan-javanmardi",
+   "manabu-tsukada"
+  ],
+  "insts": [
+   "utokyo"
+  ],
+  "date": "2025-07-01"
  },
  {
   "key": "homepage/kaoru-ota/2025/adverse-weather-image-restoration-method-based-on-conditional-diffusion-models",
@@ -130514,7 +131128,7 @@
    },
    {
     "name": "Ehsan Javanmardi",
-    "slug": ""
+    "slug": "ehsan-javanmardi"
    },
    {
     "name": "Jin Nakazato",
@@ -130538,14 +131152,17 @@
    },
    {
     "name": "Manabu Tsukada",
-    "slug": ""
+    "slug": "manabu-tsukada"
    }
   ],
   "listed": [
-   "jin-nakazato"
+   "ehsan-javanmardi",
+   "jin-nakazato",
+   "manabu-tsukada"
   ],
   "insts": [
-   "tus"
+   "tus",
+   "utokyo"
   ],
   "date": "2024-07-01"
  },
@@ -144166,7 +144783,7 @@
    },
    {
     "name": "Ehsan Javanmardi",
-    "slug": ""
+    "slug": "ehsan-javanmardi"
    },
    {
     "name": "Jin Nakazato",
@@ -144182,6 +144799,7 @@
    }
   ],
   "listed": [
+   "ehsan-javanmardi",
    "hiroshi-esaki",
    "jin-nakazato",
    "manabu-tsukada"
@@ -177385,7 +178003,7 @@
    },
    {
     "name": "Ehsan Javanmardi",
-    "slug": ""
+    "slug": "ehsan-javanmardi"
    },
    {
     "name": "Jin Nakazato",
@@ -177397,6 +178015,7 @@
    }
   ],
   "listed": [
+   "ehsan-javanmardi",
    "jin-nakazato",
    "manabu-tsukada"
   ],
@@ -181334,7 +181953,7 @@
   "authors": [
    {
     "name": "Vishal Chauhan",
-    "slug": ""
+    "slug": "vishal-chauhan"
    },
    {
     "name": "Chia-Ming Chang",
@@ -181342,7 +181961,7 @@
    },
    {
     "name": "Ehsan Javanmardi",
-    "slug": ""
+    "slug": "ehsan-javanmardi"
    },
    {
     "name": "Jin Nakazato",
@@ -181362,9 +181981,11 @@
    }
   ],
   "listed": [
+   "ehsan-javanmardi",
    "jin-nakazato",
    "manabu-tsukada",
-   "pengfei-lin"
+   "pengfei-lin",
+   "vishal-chauhan"
   ],
   "insts": [
    "tus",
@@ -380067,6 +380688,48 @@
   "date": "2020-10-11"
  },
  {
+  "key": "homepage/manabu-tsukada/2020/web360-2-an-interactive-web-application-for-viewing-3d-audio-visual-contents",
+  "title": "Web360^2: An Interactive Web Application for viewing 3D Audio-visual Contents",
+  "year": 2020,
+  "venue": "SMC",
+  "why": "venue not ranked: conference",
+  "group": "none",
+  "kind": "conference",
+  "weak": true,
+  "doi": "",
+  "url": "https://tlab.hongo.wide.ad.jp/publications/",
+  "n": 5,
+  "authors": [
+   {
+    "name": "Shin Kato",
+    "slug": ""
+   },
+   {
+    "name": "Tomohiro Ikeda",
+    "slug": ""
+   },
+   {
+    "name": "Mitsuaki Kawamorita",
+    "slug": ""
+   },
+   {
+    "name": "Manabu Tsukada",
+    "slug": "manabu-tsukada"
+   },
+   {
+    "name": "Hiroshi Esaki",
+    "slug": ""
+   }
+  ],
+  "listed": [
+   "manabu-tsukada"
+  ],
+  "insts": [
+   "utokyo"
+  ],
+  "date": "2020-10-11"
+ },
+ {
   "key": "journals/sncs/KoyasuT20",
   "title": "Performance and Security Evaluation of S-Box Using Current-Pass Optimized Symmetric Pass Gate Adiabatic Logic",
   "year": 2020,
@@ -483053,6 +483716,78 @@
   "date": "2018-03-22"
  },
  {
+  "key": "homepage/manabu-tsukada/2018/improvement-of-false-positives-in-misbehavoir-detection",
+  "title": "Improvement of False Positives in Misbehavoir Detection",
+  "year": 2018,
+  "venue": "VEHICULAR",
+  "why": "venue not in venues.csv",
+  "group": "none",
+  "kind": "conference",
+  "weak": false,
+  "doi": "",
+  "url": "https://tlab.hongo.wide.ad.jp/publications/",
+  "n": 3,
+  "authors": [
+   {
+    "name": "Shuntaro Azuma",
+    "slug": ""
+   },
+   {
+    "name": "Manabu Tsukada",
+    "slug": "manabu-tsukada"
+   },
+   {
+    "name": "Kenya Sato",
+    "slug": ""
+   }
+  ],
+  "listed": [
+   "manabu-tsukada"
+  ],
+  "insts": [
+   "utokyo"
+  ],
+  "date": "2018-07-01"
+ },
+ {
+  "key": "homepage/manabu-tsukada/2018/wide-transmission-of-proxy-cooperative-awareness-message",
+  "title": "Wide transmission of Proxy Cooperative Awareness Message",
+  "year": 2018,
+  "venue": "VEHICULAR",
+  "why": "venue not in venues.csv",
+  "group": "none",
+  "kind": "conference",
+  "weak": false,
+  "doi": "",
+  "url": "https://tlab.hongo.wide.ad.jp/publications/",
+  "n": 4,
+  "authors": [
+   {
+    "name": "Masahiro Kitazawa",
+    "slug": ""
+   },
+   {
+    "name": "Manabu Tsukada",
+    "slug": "manabu-tsukada"
+   },
+   {
+    "name": "Hideya Ochiai",
+    "slug": ""
+   },
+   {
+    "name": "Hiroshi Esaki",
+    "slug": ""
+   }
+  ],
+  "listed": [
+   "manabu-tsukada"
+  ],
+  "insts": [
+   "utokyo"
+  ],
+  "date": "2018-07-01"
+ },
+ {
   "key": "conf/vnc/0029S18",
   "title": "Applying Deep Recurrent Neural Network to Predict Vehicle Mobility",
   "year": 2018,
@@ -560076,7 +560811,7 @@
   "date": "2016-01-01"
  },
  {
-  "key": "orcid/manabu-tsukada/2016/new-recording-application-for-software-defined-media",
+  "key": "homepage/manabu-tsukada/2016/new-recording-application-for-software-defined-media",
   "title": "New Recording Application for Software Defined Media",
   "year": 2016,
   "venue": "Journal of the Audio Engineering Society",
@@ -560085,7 +560820,7 @@
   "kind": "conference",
   "weak": true,
   "doi": "",
-  "url": "https://orcid.org/0000-0001-8045-3939",
+  "url": "https://tlab.hongo.wide.ad.jp/publications/",
   "n": 6,
   "authors": [
    {
@@ -742711,7 +743446,7 @@
   "date": "2011-03-03"
  },
  {
-  "key": "orcid/manabu-tsukada/2011/experimental-evaluation-of-an-open-source-implementation-of-ipv6-geonetworking-in-vanets",
+  "key": "homepage/manabu-tsukada/2011/experimental-evaluation-of-an-open-source-implementation-of-ipv6-geonetworking-in-vanets",
   "title": "Experimental evaluation of an open source implementation of IPv6 GeoNetworking in VANETs",
   "year": 2011,
   "venue": "International Conference on ITS Telecommunications",
@@ -742720,7 +743455,7 @@
   "kind": "conference",
   "weak": true,
   "doi": "10.1109/itst.2011.6060060",
-  "url": "https://orcid.org/0000-0001-8045-3939",
+  "url": "https://tlab.hongo.wide.ad.jp/publications/",
   "n": 4,
   "authors": [
    {
@@ -742749,7 +743484,7 @@
   "date": "2011-08-23"
  },
  {
-  "key": "orcid/manabu-tsukada/2011/location-aware-service-discovery-on-ipv6-geonetworking-for-vanet",
+  "key": "homepage/manabu-tsukada/2011/location-aware-service-discovery-on-ipv6-geonetworking-for-vanet",
   "title": "Location-aware service discovery on IPv6 GeoNetworking for VANET",
   "year": 2011,
   "venue": "International Conference on ITS Telecommunications",
@@ -742758,7 +743493,7 @@
   "kind": "conference",
   "weak": true,
   "doi": "10.1109/itst.2011.6060058",
-  "url": "https://orcid.org/0000-0001-8045-3939",
+  "url": "https://tlab.hongo.wide.ad.jp/publications/",
   "n": 5,
   "authors": [
    {
@@ -779638,6 +780373,44 @@
   "date": "2010-07-01"
  },
  {
+  "key": "homepage/manabu-tsukada/2010/validation-and-evaluation-of-nemo-in-vanet-using-geographic-routing",
+  "title": "Validation and evaluation of NEMO in VANET using geographic routing",
+  "year": 2010,
+  "venue": "homepage/unknown",
+  "why": "venue not ranked: other",
+  "group": "none",
+  "kind": "conference",
+  "weak": false,
+  "doi": "",
+  "url": "https://tlab.hongo.wide.ad.jp/publications/",
+  "n": 4,
+  "authors": [
+   {
+    "name": "Inès Ben Jemaa",
+    "slug": ""
+   },
+   {
+    "name": "Manabu Tsukada",
+    "slug": "manabu-tsukada"
+   },
+   {
+    "name": "Hamid Menouar",
+    "slug": ""
+   },
+   {
+    "name": "Thierry Ernst",
+    "slug": ""
+   }
+  ],
+  "listed": [
+   "manabu-tsukada"
+  ],
+  "insts": [
+   "utokyo"
+  ],
+  "date": "2010-07-01"
+ },
+ {
   "key": "conf/iiwas/UchibayashiARS10",
   "title": "A grid application service framework for extracted sub-ontology update",
   "year": 2010,
@@ -795554,7 +796327,7 @@
   "date": "2009-10-20"
  },
  {
-  "key": "orcid/manabu-tsukada/2009/application-of-ipv6-multicast-to-vanet",
+  "key": "homepage/manabu-tsukada/2009/application-of-ipv6-multicast-to-vanet",
   "title": "Application of IPv6 multicast to VANET",
   "year": 2009,
   "venue": "ITST",
@@ -795563,7 +796336,7 @@
   "kind": "conference",
   "weak": false,
   "doi": "10.1109/itst.2009.5399356",
-  "url": "https://orcid.org/0000-0001-8045-3939",
+  "url": "https://tlab.hongo.wide.ad.jp/publications/",
   "n": 4,
   "authors": [
    {
@@ -795622,7 +796395,7 @@
   "date": "2009-10-20"
  },
  {
-  "key": "orcid/manabu-tsukada/2009/geographical-information-extension-for-ipv6-application-to-vanet",
+  "key": "homepage/manabu-tsukada/2009/geographical-information-extension-for-ipv6-application-to-vanet",
   "title": "Geographical information extension for IPv6: Application to VANET",
   "year": 2009,
   "venue": "ITST",
@@ -795631,7 +796404,7 @@
   "kind": "conference",
   "weak": false,
   "doi": "10.1109/itst.2009.5399339",
-  "url": "https://orcid.org/0000-0001-8045-3939",
+  "url": "https://tlab.hongo.wide.ad.jp/publications/",
   "n": 3,
   "authors": [
    {
@@ -820119,7 +820892,7 @@
   "date": "2008-12-20"
  },
  {
-  "key": "orcid/manabu-tsukada/2008/anemone-a-ready-to-go-testbed-for-ipv6-compliant-intelligent-transport-systems",
+  "key": "homepage/manabu-tsukada/2008/anemone-a-ready-to-go-testbed-for-ipv6-compliant-intelligent-transport-systems",
   "title": "Anemone: A ready-to-go testbed for IPv6 compliant intelligent transport systems",
   "year": 2008,
   "venue": "International Conference on ITS Telecommunications",
@@ -820128,7 +820901,7 @@
   "kind": "conference",
   "weak": true,
   "doi": "10.1109/itst.2008.4740262",
-  "url": "https://orcid.org/0000-0001-8045-3939",
+  "url": "https://tlab.hongo.wide.ad.jp/publications/",
   "n": 8,
   "authors": [
    {
@@ -820173,7 +820946,7 @@
   "date": "2008-10-24"
  },
  {
-  "key": "orcid/manabu-tsukada/2008/ipv6-support-for-vanet-with-geographical-routing",
+  "key": "homepage/manabu-tsukada/2008/ipv6-support-for-vanet-with-geographical-routing",
   "title": "IPv6 support for VANET with geographical routing",
   "year": 2008,
   "venue": "International Conference on ITS Telecommunications",
@@ -820182,7 +820955,7 @@
   "kind": "conference",
   "weak": true,
   "doi": "10.1109/itst.2008.4740261",
-  "url": "https://orcid.org/0000-0001-8045-3939",
+  "url": "https://tlab.hongo.wide.ad.jp/publications/",
   "n": 4,
   "authors": [
    {
@@ -862789,7 +863562,7 @@
   "date": "2006-03-01"
  },
  {
-  "key": "orcid/manabu-tsukada/2006/dynamic-management-of-multiple-mobile-routers",
+  "key": "homepage/manabu-tsukada/2006/dynamic-management-of-multiple-mobile-routers",
   "title": "Dynamic Management of Multiple Mobile Routers",
   "year": 2006,
   "venue": "The ... IEEE International Conference on Networks/The IEEE International Conference on Networks",
@@ -862798,7 +863571,7 @@
   "kind": "conference",
   "weak": true,
   "doi": "10.1109/icon.2005.1635682",
-  "url": "https://orcid.org/0000-0001-8045-3939",
+  "url": "https://tlab.hongo.wide.ad.jp/publications/",
   "n": 1,
   "authors": [
    {

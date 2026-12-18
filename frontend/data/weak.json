@@ -105,7 +105,7 @@
   "top10": 0.0078,
   "penalty": 0.963,
   "sample": 129,
-  "papers": 16
+  "papers": 17
  },
  {
   "stream": "conf/npc",
@@ -825,7 +825,7 @@
   "top10": 0.064,
   "penalty": 0.692,
   "sample": 250,
-  "papers": 9
+  "papers": 10
  },
  {
   "stream": "homepage/cita",
@@ -1113,7 +1113,7 @@
   "top10": 0.0829,
   "penalty": 0.601,
   "sample": 386,
-  "papers": 295
+  "papers": 296
  },
  {
   "stream": "conf/robocup",
@@ -1392,7 +1392,7 @@
   "top10": 0.105,
   "penalty": 0.495,
   "sample": 400,
-  "papers": 62
+  "papers": 63
  },
  {
   "stream": "conf/milcom",
@@ -2130,7 +2130,7 @@
   "top10": 0.155,
   "penalty": 0.255,
   "sample": 400,
-  "papers": 19
+  "papers": 20
  },
  {
   "stream": "conf/rws",
@@ -2148,7 +2148,7 @@
   "top10": 0.1556,
   "penalty": 0.252,
   "sample": 135,
-  "papers": 26
+  "papers": 27
  },
  {
   "stream": "journals/icl",

@@ -1419,7 +1419,7 @@
    "recent": {
     "all": 1,
     "journal": 1,
-    "astar": 1,
+    "astar": 2,
     "other": 1
    },
    "total": {
@@ -2432,7 +2432,7 @@
    "total": {
     "all": 1,
     "journal": 1,
-    "astar": 3,
+    "astar": 4,
     "other": 2
    }
   },
@@ -5492,7 +5492,7 @@
    "total": {
     "all": 2,
     "journal": 4,
-    "astar": 3,
+    "astar": 4,
     "other": 2
    }
   },
@@ -6741,7 +6741,7 @@
   "origin_country_source": "name (estimate)",
   "pct": {
    "recent": {
-    "all": 9,
+    "all": 10,
     "journal": 16,
     "astar": null,
     "other": 6
@@ -8684,13 +8684,13 @@
    "recent": {
     "all": 3,
     "journal": 3,
-    "astar": 3,
+    "astar": 4,
     "other": 17
    },
    "total": {
     "all": 6,
     "journal": 3,
-    "astar": 5,
+    "astar": 6,
     "other": 9
    }
   },
@@ -11101,7 +11101,7 @@
   "origin_country_source": "name (estimate)",
   "pct": {
    "recent": {
-    "all": 2,
+    "all": 3,
     "journal": 8,
     "astar": null,
     "other": 1
@@ -13847,7 +13847,7 @@
    },
    "total": {
     "all": 11,
-    "journal": 17,
+    "journal": 18,
     "astar": null,
     "other": 9
    }
@@ -14106,7 +14106,7 @@
   "origin_country_source": "name (estimate)",
   "pct": {
    "recent": {
-    "all": 8,
+    "all": 9,
     "journal": null,
     "astar": null,
     "other": 4
@@ -15901,7 +15901,7 @@
    "total": {
     "all": 13,
     "journal": 10,
-    "astar": 14,
+    "astar": 15,
     "other": 15
    }
   },
@@ -17869,6 +17869,342 @@
  },
  {
   "honorary": false,
+  "slug": "manabu-tsukada",
+  "name": "Manabu Tsukada",
+  "name_ja": "塚田 学",
+  "lab": "tsukada-lab",
+  "lab_inferred": "",
+  "institution": "utokyo",
+  "institution_name": "The University of Tokyo",
+  "institution_short": "UTokyo",
+  "institution_url": "",
+  "flag": "",
+  "institution_name_ja": "東京大学",
+  "institution_short_ja": "東大",
+  "role": "Associate Professor",
+  "rank": "Associate Professor",
+  "iclr": {
+   "profile": "~Manabu_Tsukada1",
+   "submitted": 2,
+   "accepted": 0,
+   "not_accepted": [
+    {
+     "year": 2027,
+     "title": "Capability Cards for Compiling Feature Interfaces between Heterogeneous, Independently Trained Collaborative Perception Systems",
+     "status": "withdrawn",
+     "conf": "ICLR",
+     "venue_slug": "conf-iclr",
+     "authors": [
+      {
+       "name": "Hao Si",
+       "slug": ""
+      },
+      {
+       "name": "Hanlin Wu",
+       "slug": ""
+      },
+      {
+       "name": "Ehsan Javanmardi",
+       "slug": "ehsan-javanmardi"
+      },
+      {
+       "name": "Manabu Tsukada",
+       "slug": "manabu-tsukada"
+      }
+     ],
+     "url": "https://openreview.net/forum?id=5Zny95OauM"
+    },
+    {
+     "year": 2026,
+     "title": "FM-EAC: Feature Model-based Enhanced Actor-Critic for Multi-Task Control in Dynamic Environments",
+     "status": "withdrawn",
+     "conf": "ICLR",
+     "venue_slug": "conf-iclr",
+     "authors": [
+      {
+       "name": "Quanxi Zhou",
+       "slug": ""
+      },
+      {
+       "name": "Wencan Mao",
+       "slug": "wencan-mao"
+      },
+      {
+       "name": "Manabu Tsukada",
+       "slug": "manabu-tsukada"
+      },
+      {
+       "name": "John C.S. Lui",
+       "slug": ""
+      },
+      {
+       "name": "Yusheng Ji",
+       "slug": "yusheng-ji"
+      }
+     ],
+     "url": "https://openreview.net/forum?id=vqVzEIYY6v"
+    }
+   ]
+  },
+  "posts": [
+   {
+    "institution": "The University of Tokyo",
+    "institution_ja": "東京大学",
+    "key": "utokyo",
+    "from": "2013",
+    "to": "",
+    "role": "Associate Professor",
+    "counted": true,
+    "source": "ORCID 0000-0001-8045-3939 (project associate professor 2013-2019)"
+   },
+   {
+    "institution": "Inria",
+    "institution_ja": "",
+    "key": "inria",
+    "from": "2007",
+    "to": "2013",
+    "role": "Researcher",
+    "counted": false,
+    "source": "ORCID 0000-0001-8045-3939"
+   }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/01/6950.html"
+  ],
+  "orcid": "0000-0001-8045-3939",
+  "homepage": "",
+  "to_confirm": "",
+  "openreview": "~Manabu_Tsukada1",
+  "years": {
+   "2009": 1,
+   "2010": 1,
+   "2011": 1,
+   "2017": 1,
+   "2020": 1,
+   "2021": 1,
+   "2022": 2,
+   "2023": 3,
+   "2024": 10,
+   "2025": 9,
+   "2026": 21,
+   "2027": 3
+  },
+  "coauthors": [
+   {
+    "slug": "ehsan-javanmardi",
+    "name": "Ehsan Javanmardi",
+    "papers": 18
+   },
+   {
+    "slug": "hiroshi-esaki",
+    "name": "Hiroshi Esaki",
+    "papers": 14
+   },
+   {
+    "slug": "jin-nakazato",
+    "name": "Jin Nakazato",
+    "papers": 14
+   },
+   {
+    "slug": "pengfei-lin",
+    "name": "Pengfei Lin",
+    "papers": 6
+   },
+   {
+    "slug": "kazuki-maruta",
+    "name": "Kazuki Maruta",
+    "papers": 6
+   },
+   {
+    "slug": "wencan-mao",
+    "name": "Wencan Mao",
+    "papers": 4
+   },
+   {
+    "slug": "bo-qian",
+    "name": "Bo Qian",
+    "papers": 3
+   },
+   {
+    "slug": "yusheng-ji",
+    "name": "Yusheng Ji",
+    "papers": 3
+   },
+   {
+    "slug": "alex-orsholits",
+    "name": "Alex Orsholits",
+    "papers": 3
+   },
+   {
+    "slug": "yuze-jiang",
+    "name": "Yuze Jiang",
+    "papers": 3
+   },
+   {
+    "slug": "yuki-sasaki",
+    "name": "Yuki Sasaki",
+    "papers": 3
+   },
+   {
+    "slug": "hideya-ochiai",
+    "name": "Hideya Ochiai",
+    "papers": 3
+   },
+   {
+    "slug": "vishal-chauhan",
+    "name": "Vishal Chauhan",
+    "papers": 2
+   },
+   {
+    "slug": "naren-bao",
+    "name": "Naren Bao",
+    "papers": 2
+   },
+   {
+    "slug": "tarik-taleb",
+    "name": "Tarik Taleb",
+    "papers": 2
+   },
+   {
+    "slug": "ye-tao",
+    "name": "Ye Tao",
+    "papers": 2
+   },
+   {
+    "slug": "rui-dinis",
+    "name": "Rui Dinis",
+    "papers": 2
+   },
+   {
+    "slug": "john-c-s-lui",
+    "name": "John C. S. Lui",
+    "papers": 1
+   },
+   {
+    "slug": "ryo-iwaki",
+    "name": "Ryo Iwaki",
+    "papers": 1
+   }
+  ],
+  "papers": 54,
+  "score": 11.3567,
+  "journal": 13,
+  "conference": 41,
+  "recent_papers": 24,
+  "recent_score": 4.9429,
+  "five_papers": 48,
+  "five_score": 10.2122,
+  "mix_score": {
+   "journal": [
+    1.1584,
+    2.4835,
+    2.4835,
+    2.4835
+   ],
+   "astar": [
+    1.2596,
+    1.5929,
+    1.5929,
+    1.5929
+   ],
+   "other": [
+    2.5249,
+    6.1358,
+    6.6136,
+    7.2803
+   ],
+   "none": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "mix_papers": {
+   "journal": [
+    6,
+    13,
+    13,
+    13
+   ],
+   "astar": [
+    9,
+    10,
+    10,
+    10
+   ],
+   "other": [
+    9,
+    25,
+    28,
+    31
+   ],
+   "none": [
+    24,
+    95,
+    108,
+    131
+   ]
+  },
+  "mix_wscore": {
+   "journal": [
+    0.4192,
+    0.9121,
+    0.9121,
+    0.9121
+   ],
+   "astar": [
+    0.9587,
+    1.1804,
+    1.1804,
+    1.1804
+   ],
+   "other": [
+    0.5633,
+    1.4281,
+    1.5394,
+    1.6621
+   ],
+   "none": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "wscore": 3.7545,
+  "mix_json": "{\"s\":{\"journal\":[1.1584,2.4835,2.4835,2.4835],\"astar\":[1.2596,1.5929,1.5929,1.5929],\"other\":[2.5249,6.1358,6.6136,7.2803],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.4192,0.9121,0.9121,0.9121],\"astar\":[0.9587,1.1804,1.1804,1.1804],\"other\":[0.5633,1.4281,1.5394,1.6621],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[6,13,13,13],\"astar\":[9,10,10,10],\"other\":[9,25,28,31],\"none\":[24,95,108,131]},\"n\":[-6.0,-42.0,-45.0,-56.0]}",
+  "shown": true,
+  "origin": "Japan",
+  "origin_source": "name (estimate)",
+  "country": "JP",
+  "origin_flag": "🇯🇵",
+  "origin_country_source": "name (estimate)",
+  "pct": {
+   "recent": {
+    "all": 2,
+    "journal": 7,
+    "astar": 1,
+    "other": 2
+   },
+   "total": {
+    "all": 16,
+    "journal": 16,
+    "astar": 2,
+    "other": 21
+   }
+  },
+  "pct_n": 359,
+  "country_group": "JP",
+  "penalty": [
+   -6.0,
+   -42.0,
+   -45.0,
+   -56.0
+  ]
+ },
+ {
+  "honorary": false,
   "slug": "kaoru-sezaki",
   "name": "Kaoru Sezaki",
   "name_ja": "瀬崎 薫",
@@ -18078,7 +18414,7 @@
    "total": {
     "all": 16,
     "journal": 39,
-    "astar": 2,
+    "astar": 3,
     "other": 16
    }
   },
@@ -18285,341 +18621,6 @@
    -10.0,
    -30.0,
    -100.0
-  ]
- },
- {
-  "honorary": false,
-  "slug": "manabu-tsukada",
-  "name": "Manabu Tsukada",
-  "name_ja": "塚田 学",
-  "lab": "tsukada-lab",
-  "lab_inferred": "",
-  "institution": "utokyo",
-  "institution_name": "The University of Tokyo",
-  "institution_short": "UTokyo",
-  "institution_url": "",
-  "flag": "",
-  "institution_name_ja": "東京大学",
-  "institution_short_ja": "東大",
-  "role": "Associate Professor",
-  "rank": "Associate Professor",
-  "iclr": {
-   "profile": "~Manabu_Tsukada1",
-   "submitted": 2,
-   "accepted": 0,
-   "not_accepted": [
-    {
-     "year": 2027,
-     "title": "Capability Cards for Compiling Feature Interfaces between Heterogeneous, Independently Trained Collaborative Perception Systems",
-     "status": "withdrawn",
-     "conf": "ICLR",
-     "venue_slug": "conf-iclr",
-     "authors": [
-      {
-       "name": "Hao Si",
-       "slug": ""
-      },
-      {
-       "name": "Hanlin Wu",
-       "slug": ""
-      },
-      {
-       "name": "Ehsan Javanmardi",
-       "slug": "ehsan-javanmardi"
-      },
-      {
-       "name": "Manabu Tsukada",
-       "slug": "manabu-tsukada"
-      }
-     ],
-     "url": "https://openreview.net/forum?id=5Zny95OauM"
-    },
-    {
-     "year": 2026,
-     "title": "FM-EAC: Feature Model-based Enhanced Actor-Critic for Multi-Task Control in Dynamic Environments",
-     "status": "withdrawn",
-     "conf": "ICLR",
-     "venue_slug": "conf-iclr",
-     "authors": [
-      {
-       "name": "Quanxi Zhou",
-       "slug": ""
-      },
-      {
-       "name": "Wencan Mao",
-       "slug": "wencan-mao"
-      },
-      {
-       "name": "Manabu Tsukada",
-       "slug": "manabu-tsukada"
-      },
-      {
-       "name": "John C.S. Lui",
-       "slug": ""
-      },
-      {
-       "name": "Yusheng Ji",
-       "slug": "yusheng-ji"
-      }
-     ],
-     "url": "https://openreview.net/forum?id=vqVzEIYY6v"
-    }
-   ]
-  },
-  "posts": [
-   {
-    "institution": "The University of Tokyo",
-    "institution_ja": "東京大学",
-    "key": "utokyo",
-    "from": "2013",
-    "to": "",
-    "role": "Associate Professor",
-    "counted": true,
-    "source": "ORCID 0000-0001-8045-3939 (project associate professor 2013-2019)"
-   },
-   {
-    "institution": "Inria",
-    "institution_ja": "",
-    "key": "inria",
-    "from": "2007",
-    "to": "2013",
-    "role": "Researcher",
-    "counted": false,
-    "source": "ORCID 0000-0001-8045-3939"
-   }
-  ],
-  "dblp": [
-   "https://dblp.org/pid/01/6950.html"
-  ],
-  "orcid": "0000-0001-8045-3939",
-  "homepage": "",
-  "to_confirm": "",
-  "openreview": "~Manabu_Tsukada1",
-  "years": {
-   "2009": 1,
-   "2010": 1,
-   "2011": 1,
-   "2017": 1,
-   "2020": 1,
-   "2021": 1,
-   "2022": 2,
-   "2023": 3,
-   "2024": 10,
-   "2025": 8,
-   "2026": 21
-  },
-  "coauthors": [
-   {
-    "slug": "ehsan-javanmardi",
-    "name": "Ehsan Javanmardi",
-    "papers": 16
-   },
-   {
-    "slug": "hiroshi-esaki",
-    "name": "Hiroshi Esaki",
-    "papers": 14
-   },
-   {
-    "slug": "jin-nakazato",
-    "name": "Jin Nakazato",
-    "papers": 14
-   },
-   {
-    "slug": "pengfei-lin",
-    "name": "Pengfei Lin",
-    "papers": 6
-   },
-   {
-    "slug": "kazuki-maruta",
-    "name": "Kazuki Maruta",
-    "papers": 6
-   },
-   {
-    "slug": "wencan-mao",
-    "name": "Wencan Mao",
-    "papers": 4
-   },
-   {
-    "slug": "yusheng-ji",
-    "name": "Yusheng Ji",
-    "papers": 3
-   },
-   {
-    "slug": "alex-orsholits",
-    "name": "Alex Orsholits",
-    "papers": 3
-   },
-   {
-    "slug": "yuze-jiang",
-    "name": "Yuze Jiang",
-    "papers": 3
-   },
-   {
-    "slug": "yuki-sasaki",
-    "name": "Yuki Sasaki",
-    "papers": 3
-   },
-   {
-    "slug": "hideya-ochiai",
-    "name": "Hideya Ochiai",
-    "papers": 3
-   },
-   {
-    "slug": "vishal-chauhan",
-    "name": "Vishal Chauhan",
-    "papers": 2
-   },
-   {
-    "slug": "bo-qian",
-    "name": "Bo Qian",
-    "papers": 2
-   },
-   {
-    "slug": "naren-bao",
-    "name": "Naren Bao",
-    "papers": 2
-   },
-   {
-    "slug": "tarik-taleb",
-    "name": "Tarik Taleb",
-    "papers": 2
-   },
-   {
-    "slug": "ye-tao",
-    "name": "Ye Tao",
-    "papers": 2
-   },
-   {
-    "slug": "rui-dinis",
-    "name": "Rui Dinis",
-    "papers": 2
-   },
-   {
-    "slug": "john-c-s-lui",
-    "name": "John C. S. Lui",
-    "papers": 1
-   },
-   {
-    "slug": "ryo-iwaki",
-    "name": "Ryo Iwaki",
-    "papers": 1
-   }
-  ],
-  "papers": 50,
-  "score": 10.7983,
-  "journal": 12,
-  "conference": 38,
-  "recent_papers": 21,
-  "recent_score": 4.5512,
-  "five_papers": 44,
-  "five_score": 9.6538,
-  "mix_score": {
-   "journal": [
-    1.1584,
-    2.3168,
-    2.3168,
-    2.3168
-   ],
-   "astar": [
-    0.8679,
-    1.2012,
-    1.2012,
-    1.2012
-   ],
-   "other": [
-    2.5249,
-    6.1358,
-    6.6136,
-    7.2803
-   ],
-   "none": [
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ]
-  },
-  "mix_papers": {
-   "journal": [
-    6,
-    12,
-    12,
-    12
-   ],
-   "astar": [
-    6,
-    7,
-    7,
-    7
-   ],
-   "other": [
-    9,
-    25,
-    28,
-    31
-   ],
-   "none": [
-    12,
-    81,
-    91,
-    113
-   ]
-  },
-  "mix_wscore": {
-   "journal": [
-    0.4192,
-    0.8557,
-    0.8557,
-    0.8557
-   ],
-   "astar": [
-    0.612,
-    0.8336,
-    0.8336,
-    0.8336
-   ],
-   "other": [
-    0.5633,
-    1.4281,
-    1.5394,
-    1.6621
-   ],
-   "none": [
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ]
-  },
-  "wscore": 3.3514,
-  "mix_json": "{\"s\":{\"journal\":[1.1584,2.3168,2.3168,2.3168],\"astar\":[0.8679,1.2012,1.2012,1.2012],\"other\":[2.5249,6.1358,6.6136,7.2803],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.4192,0.8557,0.8557,0.8557],\"astar\":[0.612,0.8336,0.8336,0.8336],\"other\":[0.5633,1.4281,1.5394,1.6621],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[6,12,12,12],\"astar\":[6,7,7,7],\"other\":[9,25,28,31],\"none\":[12,81,91,113]},\"n\":[-2.0,-37.0,-39.0,-50.0]}",
-  "shown": true,
-  "origin": "Japan",
-  "origin_source": "name (estimate)",
-  "country": "JP",
-  "origin_flag": "🇯🇵",
-  "origin_country_source": "name (estimate)",
-  "pct": {
-   "recent": {
-    "all": 3,
-    "journal": 7,
-    "astar": 1,
-    "other": 2
-   },
-   "total": {
-    "all": 16,
-    "journal": 18,
-    "astar": 4,
-    "other": 21
-   }
-  },
-  "pct_n": 359,
-  "country_group": "JP",
-  "penalty": [
-   -2.0,
-   -37.0,
-   -39.0,
-   -50.0
   ]
  },
  {
@@ -19570,10 +19571,10 @@
     41
    ],
    "none": [
-    5,
-    54,
-    102,
-    117
+    6,
+    55,
+    103,
+    118
    ]
   },
   "mix_wscore": {
@@ -19603,7 +19604,7 @@
    ]
   },
   "wscore": 2.469,
-  "mix_json": "{\"s\":{\"journal\":[0.1429,0.629,1.0457,1.0457],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[1.7,4.7159,8.1826,9.4499],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0526,0.2607,0.4141,0.4141],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.3213,1.0044,1.766,2.0549],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[1,4,6,6],\"astar\":[0,0,0,0],\"other\":[5,19,34,41],\"none\":[5,54,102,117]},\"n\":[-4.0,-49.0,-95.0,-100.0]}",
+  "mix_json": "{\"s\":{\"journal\":[0.1429,0.629,1.0457,1.0457],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[1.7,4.7159,8.1826,9.4499],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0526,0.2607,0.4141,0.4141],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.3213,1.0044,1.766,2.0549],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[1,4,6,6],\"astar\":[0,0,0,0],\"other\":[5,19,34,41],\"none\":[6,55,103,118]},\"n\":[-5.0,-50.0,-96.0,-101.0]}",
   "shown": true,
   "origin": "Japan",
   "origin_source": "name (estimate)",
@@ -19627,10 +19628,10 @@
   "pct_n": 359,
   "country_group": "JP",
   "penalty": [
-   -4.0,
-   -49.0,
-   -95.0,
-   -100.0
+   -5.0,
+   -50.0,
+   -96.0,
+   -101.0
   ]
  },
  {
@@ -20977,7 +20978,7 @@
   "origin_country_source": "name (estimate)",
   "pct": {
    "recent": {
-    "all": 10,
+    "all": 11,
     "journal": 25,
     "astar": null,
     "other": 6
@@ -22049,7 +22050,7 @@
    "total": {
     "all": 20,
     "journal": 9,
-    "astar": 4,
+    "astar": 5,
     "other": 35
    }
   },
@@ -23209,10 +23210,10 @@
     24
    ],
    "none": [
-    26,
-    110,
-    172,
-    204
+    27,
+    111,
+    173,
+    205
    ]
   },
   "mix_wscore": {
@@ -23242,7 +23243,7 @@
    ]
   },
   "wscore": 2.2953,
-  "mix_json": "{\"s\":{\"journal\":[0.3929,1.1262,2.4513,2.4513],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,1.5,3.75,6.3666],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.1278,0.4322,0.9791,0.9791],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,0.3986,0.8403,1.3161],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[2,5,12,12],\"astar\":[0,0,0,0],\"other\":[0,7,17,24],\"none\":[26,110,172,204]},\"n\":[-19.0,-70.0,-116.0,-133.0]}",
+  "mix_json": "{\"s\":{\"journal\":[0.3929,1.1262,2.4513,2.4513],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,1.5,3.75,6.3666],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.1278,0.4322,0.9791,0.9791],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,0.3986,0.8403,1.3161],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[2,5,12,12],\"astar\":[0,0,0,0],\"other\":[0,7,17,24],\"none\":[27,111,173,205]},\"n\":[-19.0,-70.0,-116.0,-133.0]}",
   "shown": true,
   "origin": "Vietnam",
   "origin_source": "name (estimate)",
@@ -32393,6 +32394,244 @@
  },
  {
   "honorary": false,
+  "slug": "bo-qian",
+  "name": "Bo Qian",
+  "name_ja": "",
+  "lab": "tsukada-lab",
+  "lab_inferred": "",
+  "institution": "utokyo",
+  "institution_name": "The University of Tokyo",
+  "institution_short": "UTokyo",
+  "institution_url": "",
+  "flag": "",
+  "institution_name_ja": "東京大学",
+  "institution_short_ja": "東大",
+  "role": "Assistant Professor (Special Appointment)",
+  "rank": "Assistant Professor",
+  "iclr": {
+   "profile": "~Bo_Qian3"
+  },
+  "posts": [
+   {
+    "institution": "The University of Tokyo",
+    "institution_ja": "東京大学",
+    "key": "utokyo",
+    "from": "2026",
+    "to": "",
+    "role": "Assistant Professor (Special Appointment)",
+    "counted": true,
+    "source": "ORCID 0000-0002-6964-220X"
+   },
+   {
+    "institution": "National Institute of Informatics",
+    "institution_ja": "国立情報学研究所",
+    "key": "nii",
+    "from": "2024",
+    "to": "2026",
+    "role": "Researcher / Assistant Professor (Special Appointment)",
+    "counted": true,
+    "source": "ORCID 0000-0002-6964-220X; Yusheng Ji lab page (Project Assistant Professor)"
+   },
+   {
+    "institution": "Peng Cheng Laboratory",
+    "institution_ja": "",
+    "key": "pcl",
+    "from": "2022",
+    "to": "2024",
+    "role": "Postdoctoral Fellow",
+    "counted": false,
+    "source": "ORCID 0000-0002-6964-220X"
+   }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/04/6584-1.html"
+  ],
+  "orcid": "0000-0002-6964-220X",
+  "homepage": "",
+  "to_confirm": "dblp 04/6584-1 mixes V2X and cell-free/FD-RAN work: check it is one person",
+  "openreview": "~Bo_Qian3",
+  "years": {
+   "2019": 2,
+   "2020": 5,
+   "2021": 3,
+   "2022": 4,
+   "2023": 7,
+   "2024": 2,
+   "2025": 2,
+   "2026": 8,
+   "2027": 1
+  },
+  "coauthors": [
+   {
+    "slug": "xuemin-shen",
+    "name": "Xuemin (Sherman) Shen",
+    "papers": 11
+   },
+   {
+    "slug": "manabu-tsukada",
+    "name": "Manabu Tsukada",
+    "papers": 3
+   },
+   {
+    "slug": "ehsan-javanmardi",
+    "name": "Ehsan Javanmardi",
+    "papers": 3
+   },
+   {
+    "slug": "yusheng-ji",
+    "name": "Yusheng Ji",
+    "papers": 3
+   },
+   {
+    "slug": "pengfei-lin",
+    "name": "Pengfei Lin",
+    "papers": 1
+   },
+   {
+    "slug": "naren-bao",
+    "name": "Naren Bao",
+    "papers": 1
+   },
+   {
+    "slug": "hao-zhou",
+    "name": "Hao Zhou",
+    "papers": 1
+   },
+   {
+    "slug": "hiroshi-esaki",
+    "name": "Hiroshi Esaki",
+    "papers": 1
+   },
+   {
+    "slug": "yuze-jiang",
+    "name": "Yuze Jiang",
+    "papers": 1
+   },
+   {
+    "slug": "dusit-niyato",
+    "name": "Dusit Niyato",
+    "papers": 1
+   }
+  ],
+  "papers": 34,
+  "score": 5.5093,
+  "journal": 22,
+  "conference": 12,
+  "recent_papers": 9,
+  "recent_score": 1.4538,
+  "five_papers": 24,
+  "five_score": 3.8566,
+  "mix_score": {
+   "journal": [
+    0.8192,
+    2.5552,
+    3.5078,
+    3.5078
+   ],
+   "astar": [
+    0.4346,
+    0.4346,
+    0.4346,
+    0.4346
+   ],
+   "other": [
+    0.2,
+    0.8668,
+    1.5669,
+    1.5669
+   ],
+   "none": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "mix_papers": {
+   "journal": [
+    5,
+    16,
+    22,
+    22
+   ],
+   "astar": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "other": [
+    1,
+    5,
+    9,
+    9
+   ],
+   "none": [
+    5,
+    13,
+    21,
+    21
+   ]
+  },
+  "mix_wscore": {
+   "journal": [
+    0.3311,
+    1.1016,
+    1.6221,
+    1.6221
+   ],
+   "astar": [
+    0.3175,
+    0.3175,
+    0.3175,
+    0.3175
+   ],
+   "other": [
+    0.0378,
+    0.1983,
+    0.3373,
+    0.3373
+   ],
+   "none": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "wscore": 2.2769,
+  "mix_json": "{\"s\":{\"journal\":[0.8192,2.5552,3.5078,3.5078],\"astar\":[0.4346,0.4346,0.4346,0.4346],\"other\":[0.2,0.8668,1.5669,1.5669],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.3311,1.1016,1.6221,1.6221],\"astar\":[0.3175,0.3175,0.3175,0.3175],\"other\":[0.0378,0.1983,0.3373,0.3373],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[5,16,22,22],\"astar\":[3,3,3,3],\"other\":[1,5,9,9],\"none\":[5,13,21,21]},\"n\":[0.0,-4.0,-11.0,-11.0]}",
+  "shown": true,
+  "origin": "China",
+  "origin_source": "name (estimate)",
+  "country": "CN",
+  "origin_flag": "🇨🇳",
+  "origin_country_source": "name (estimate)",
+  "pct": {
+   "recent": {
+    "all": 13,
+    "journal": 9,
+    "astar": 3,
+    "other": 35
+   },
+   "total": {
+    "all": 34,
+    "journal": 12,
+    "astar": 14,
+    "other": 56
+   }
+  },
+  "pct_n": 359,
+  "country_group": "CN",
+  "penalty": [
+   0.0,
+   -4.0,
+   -11.0,
+   -11.0
+  ]
+ },
+ {
+  "honorary": false,
   "slug": "hideya-ochiai",
   "name": "Hideya Ochiai",
   "name_ja": "落合 秀也",
@@ -32608,7 +32847,7 @@
    "total": {
     "all": 34,
     "journal": 47,
-    "astar": 5,
+    "astar": 6,
     "other": 35
    }
   },
@@ -32798,7 +33037,7 @@
    },
    "total": {
     "all": 34,
-    "journal": 16,
+    "journal": 17,
     "astar": null,
     "other": 41
    }
@@ -32993,7 +33232,7 @@
     "other": 15
    },
    "total": {
-    "all": 34,
+    "all": 35,
     "journal": 47,
     "astar": null,
     "other": 28
@@ -33230,243 +33469,6 @@
    -8.0,
    -17.0,
    -19.0
-  ]
- },
- {
-  "honorary": false,
-  "slug": "bo-qian",
-  "name": "Bo Qian",
-  "name_ja": "",
-  "lab": "tsukada-lab",
-  "lab_inferred": "",
-  "institution": "utokyo",
-  "institution_name": "The University of Tokyo",
-  "institution_short": "UTokyo",
-  "institution_url": "",
-  "flag": "",
-  "institution_name_ja": "東京大学",
-  "institution_short_ja": "東大",
-  "role": "Assistant Professor (Special Appointment)",
-  "rank": "Assistant Professor",
-  "iclr": {
-   "profile": "~Bo_Qian3"
-  },
-  "posts": [
-   {
-    "institution": "The University of Tokyo",
-    "institution_ja": "東京大学",
-    "key": "utokyo",
-    "from": "2026",
-    "to": "",
-    "role": "Assistant Professor (Special Appointment)",
-    "counted": true,
-    "source": "ORCID 0000-0002-6964-220X"
-   },
-   {
-    "institution": "National Institute of Informatics",
-    "institution_ja": "国立情報学研究所",
-    "key": "nii",
-    "from": "2024",
-    "to": "2026",
-    "role": "Researcher / Assistant Professor (Special Appointment)",
-    "counted": true,
-    "source": "ORCID 0000-0002-6964-220X; Yusheng Ji lab page (Project Assistant Professor)"
-   },
-   {
-    "institution": "Peng Cheng Laboratory",
-    "institution_ja": "",
-    "key": "pcl",
-    "from": "2022",
-    "to": "2024",
-    "role": "Postdoctoral Fellow",
-    "counted": false,
-    "source": "ORCID 0000-0002-6964-220X"
-   }
-  ],
-  "dblp": [
-   "https://dblp.org/pid/04/6584-1.html"
-  ],
-  "orcid": "0000-0002-6964-220X",
-  "homepage": "",
-  "to_confirm": "dblp 04/6584-1 mixes V2X and cell-free/FD-RAN work: check it is one person",
-  "openreview": "~Bo_Qian3",
-  "years": {
-   "2019": 2,
-   "2020": 5,
-   "2021": 3,
-   "2022": 4,
-   "2023": 7,
-   "2024": 2,
-   "2025": 2,
-   "2026": 8
-  },
-  "coauthors": [
-   {
-    "slug": "xuemin-shen",
-    "name": "Xuemin (Sherman) Shen",
-    "papers": 11
-   },
-   {
-    "slug": "yusheng-ji",
-    "name": "Yusheng Ji",
-    "papers": 3
-   },
-   {
-    "slug": "manabu-tsukada",
-    "name": "Manabu Tsukada",
-    "papers": 2
-   },
-   {
-    "slug": "ehsan-javanmardi",
-    "name": "Ehsan Javanmardi",
-    "papers": 2
-   },
-   {
-    "slug": "pengfei-lin",
-    "name": "Pengfei Lin",
-    "papers": 1
-   },
-   {
-    "slug": "naren-bao",
-    "name": "Naren Bao",
-    "papers": 1
-   },
-   {
-    "slug": "hao-zhou",
-    "name": "Hao Zhou",
-    "papers": 1
-   },
-   {
-    "slug": "hiroshi-esaki",
-    "name": "Hiroshi Esaki",
-    "papers": 1
-   },
-   {
-    "slug": "yuze-jiang",
-    "name": "Yuze Jiang",
-    "papers": 1
-   },
-   {
-    "slug": "dusit-niyato",
-    "name": "Dusit Niyato",
-    "papers": 1
-   }
-  ],
-  "papers": 33,
-  "score": 5.3426,
-  "journal": 22,
-  "conference": 11,
-  "recent_papers": 8,
-  "recent_score": 1.2871,
-  "five_papers": 23,
-  "five_score": 3.6899,
-  "mix_score": {
-   "journal": [
-    0.8192,
-    2.5552,
-    3.5078,
-    3.5078
-   ],
-   "astar": [
-    0.2679,
-    0.2679,
-    0.2679,
-    0.2679
-   ],
-   "other": [
-    0.2,
-    0.8668,
-    1.5669,
-    1.5669
-   ],
-   "none": [
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ]
-  },
-  "mix_papers": {
-   "journal": [
-    5,
-    16,
-    22,
-    22
-   ],
-   "astar": [
-    2,
-    2,
-    2,
-    2
-   ],
-   "other": [
-    1,
-    5,
-    9,
-    9
-   ],
-   "none": [
-    2,
-    10,
-    18,
-    18
-   ]
-  },
-  "mix_wscore": {
-   "journal": [
-    0.3311,
-    1.1016,
-    1.6221,
-    1.6221
-   ],
-   "astar": [
-    0.163,
-    0.163,
-    0.163,
-    0.163
-   ],
-   "other": [
-    0.0378,
-    0.1983,
-    0.3373,
-    0.3373
-   ],
-   "none": [
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ]
-  },
-  "wscore": 2.1224,
-  "mix_json": "{\"s\":{\"journal\":[0.8192,2.5552,3.5078,3.5078],\"astar\":[0.2679,0.2679,0.2679,0.2679],\"other\":[0.2,0.8668,1.5669,1.5669],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.3311,1.1016,1.6221,1.6221],\"astar\":[0.163,0.163,0.163,0.163],\"other\":[0.0378,0.1983,0.3373,0.3373],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[5,16,22,22],\"astar\":[2,2,2,2],\"other\":[1,5,9,9],\"none\":[2,10,18,18]},\"n\":[0.0,-4.0,-11.0,-11.0]}",
-  "shown": true,
-  "origin": "China",
-  "origin_source": "name (estimate)",
-  "country": "CN",
-  "origin_flag": "🇨🇳",
-  "origin_country_source": "name (estimate)",
-  "pct": {
-   "recent": {
-    "all": 13,
-    "journal": 9,
-    "astar": 5,
-    "other": 35
-   },
-   "total": {
-    "all": 35,
-    "journal": 12,
-    "astar": 17,
-    "other": 56
-   }
-  },
-  "pct_n": 359,
-  "country_group": "CN",
-  "penalty": [
-   0.0,
-   -4.0,
-   -11.0,
-   -11.0
   ]
  },
  {
@@ -36734,10 +36736,10 @@
     10
    ],
    "none": [
-    19,
-    93,
-    173,
-    312
+    20,
+    94,
+    174,
+    313
    ]
   },
   "mix_wscore": {
@@ -36767,7 +36769,7 @@
    ]
   },
   "wscore": 1.2309,
-  "mix_json": "{\"s\":{\"journal\":[0.7263,1.3596,1.9013,1.9013],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,1.15,1.6833,2.4666],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.2315,0.5599,0.7105,0.7105],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,0.2716,0.3724,0.5204],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[4,7,10,10],\"astar\":[0,0,0,0],\"other\":[0,5,7,10],\"none\":[19,93,173,312]},\"n\":[-11.0,-64.0,-131.0,-243.0]}",
+  "mix_json": "{\"s\":{\"journal\":[0.7263,1.3596,1.9013,1.9013],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,1.15,1.6833,2.4666],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.2315,0.5599,0.7105,0.7105],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,0.2716,0.3724,0.5204],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[4,7,10,10],\"astar\":[0,0,0,0],\"other\":[0,5,7,10],\"none\":[20,94,174,313]},\"n\":[-11.0,-64.0,-131.0,-243.0]}",
   "shown": true,
   "origin": "Japan",
   "origin_source": "name (estimate)",
@@ -36951,7 +36953,7 @@
   "origin_country_source": "name (estimate)",
   "pct": {
    "recent": {
-    "all": 12,
+    "all": 13,
     "journal": null,
     "astar": null,
     "other": 6
@@ -37801,10 +37803,10 @@
     23
    ],
    "none": [
-    1,
-    8,
-    16,
-    36
+    2,
+    9,
+    17,
+    37
    ]
   },
   "mix_wscore": {
@@ -37834,7 +37836,7 @@
    ]
   },
   "wscore": 1.0552,
-  "mix_json": "{\"s\":{\"journal\":[0.0,0.0,0.1667,0.1667],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.3111,0.7778,0.9778,4.1068],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.0,0.0613,0.0613],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0588,0.15,0.1878,0.9938],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,0,1,1],\"astar\":[0,0,0,0],\"other\":[2,5,6,23],\"none\":[1,8,16,36]},\"n\":[-1.0,-8.0,-15.0,-25.0]}",
+  "mix_json": "{\"s\":{\"journal\":[0.0,0.0,0.1667,0.1667],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.3111,0.7778,0.9778,4.1068],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.0,0.0613,0.0613],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0588,0.15,0.1878,0.9938],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,0,1,1],\"astar\":[0,0,0,0],\"other\":[2,5,6,23],\"none\":[2,9,17,37]},\"n\":[-2.0,-9.0,-16.0,-26.0]}",
   "shown": true,
   "origin": "Japan",
   "origin_source": "name (estimate)",
@@ -37858,10 +37860,10 @@
   "pct_n": 359,
   "country_group": "JP",
   "penalty": [
-   -1.0,
-   -8.0,
-   -15.0,
-   -25.0
+   -2.0,
+   -9.0,
+   -16.0,
+   -26.0
   ]
  },
  {
@@ -41116,6 +41118,260 @@
  },
  {
   "honorary": false,
+  "slug": "ehsan-javanmardi",
+  "name": "Ehsan Javanmardi",
+  "name_ja": "",
+  "lab": "tsukada-lab",
+  "lab_inferred": "",
+  "institution": "utokyo",
+  "institution_name": "The University of Tokyo",
+  "institution_short": "UTokyo",
+  "institution_url": "",
+  "flag": "",
+  "institution_name_ja": "東京大学",
+  "institution_short_ja": "東大",
+  "role": "Specially Appointed Lecturer",
+  "rank": "Assistant Professor",
+  "iclr": {
+   "profile": "~Ehsan_Javanmardi1",
+   "submitted": 1,
+   "accepted": 0,
+   "not_accepted": [
+    {
+     "year": 2027,
+     "title": "Capability Cards for Compiling Feature Interfaces between Heterogeneous, Independently Trained Collaborative Perception Systems",
+     "status": "withdrawn",
+     "conf": "ICLR",
+     "venue_slug": "conf-iclr",
+     "authors": [
+      {
+       "name": "Hao Si",
+       "slug": ""
+      },
+      {
+       "name": "Hanlin Wu",
+       "slug": ""
+      },
+      {
+       "name": "Ehsan Javanmardi",
+       "slug": "ehsan-javanmardi"
+      },
+      {
+       "name": "Manabu Tsukada",
+       "slug": "manabu-tsukada"
+      }
+     ],
+     "url": "https://openreview.net/forum?id=5Zny95OauM"
+    }
+   ]
+  },
+  "posts": [
+   {
+    "institution": "The University of Tokyo",
+    "institution_ja": "東京大学",
+    "key": "utokyo",
+    "from": "2024",
+    "to": "",
+    "role": "Specially Appointed Lecturer",
+    "counted": true,
+    "source": "lab page https://tlab.hongo.wide.ad.jp/members/ (2026-12-18)"
+   }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/176/2431.html"
+  ],
+  "orcid": "",
+  "homepage": "",
+  "to_confirm": "",
+  "openreview": "~Ehsan_Javanmardi1",
+  "years": {
+   "2023": 1,
+   "2024": 4,
+   "2025": 2,
+   "2026": 9,
+   "2027": 2
+  },
+  "coauthors": [
+   {
+    "slug": "manabu-tsukada",
+    "name": "Manabu Tsukada",
+    "papers": 18
+   },
+   {
+    "slug": "hiroshi-esaki",
+    "name": "Hiroshi Esaki",
+    "papers": 4
+   },
+   {
+    "slug": "jin-nakazato",
+    "name": "Jin Nakazato",
+    "papers": 4
+   },
+   {
+    "slug": "bo-qian",
+    "name": "Bo Qian",
+    "papers": 3
+   },
+   {
+    "slug": "pengfei-lin",
+    "name": "Pengfei Lin",
+    "papers": 3
+   },
+   {
+    "slug": "vishal-chauhan",
+    "name": "Vishal Chauhan",
+    "papers": 2
+   },
+   {
+    "slug": "naren-bao",
+    "name": "Naren Bao",
+    "papers": 2
+   },
+   {
+    "slug": "yuze-jiang",
+    "name": "Yuze Jiang",
+    "papers": 2
+   },
+   {
+    "slug": "alex-orsholits",
+    "name": "Alex Orsholits",
+    "papers": 1
+   },
+   {
+    "slug": "kazuki-maruta",
+    "name": "Kazuki Maruta",
+    "papers": 1
+   },
+   {
+    "slug": "hideya-ochiai",
+    "name": "Hideya Ochiai",
+    "papers": 1
+   },
+   {
+    "slug": "ryo-iwaki",
+    "name": "Ryo Iwaki",
+    "papers": 1
+   }
+  ],
+  "papers": 18,
+  "score": 3.5679,
+  "journal": 3,
+  "conference": 15,
+  "recent_papers": 11,
+  "recent_score": 2.0429,
+  "five_papers": 18,
+  "five_score": 3.5679,
+  "mix_score": {
+   "journal": [
+    0.1667,
+    0.6667,
+    0.6667,
+    0.6667
+   ],
+   "astar": [
+    0.8429,
+    1.1762,
+    1.1762,
+    1.1762
+   ],
+   "other": [
+    1.0333,
+    1.725,
+    1.725,
+    1.725
+   ],
+   "none": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "mix_papers": {
+   "journal": [
+    1,
+    3,
+    3,
+    3
+   ],
+   "astar": [
+    6,
+    7,
+    7,
+    7
+   ],
+   "other": [
+    4,
+    8,
+    8,
+    8
+   ],
+   "none": [
+    4,
+    44,
+    60,
+    61
+   ]
+  },
+  "mix_wscore": {
+   "journal": [
+    0.0563,
+    0.266,
+    0.266,
+    0.266
+   ],
+   "astar": [
+    0.6302,
+    0.8518,
+    0.8518,
+    0.8518
+   ],
+   "other": [
+    0.1953,
+    0.3766,
+    0.3766,
+    0.3766
+   ],
+   "none": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "wscore": 1.4944,
+  "mix_json": "{\"s\":{\"journal\":[0.1667,0.6667,0.6667,0.6667],\"astar\":[0.8429,1.1762,1.1762,1.1762],\"other\":[1.0333,1.725,1.725,1.725],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0563,0.266,0.266,0.266],\"astar\":[0.6302,0.8518,0.8518,0.8518],\"other\":[0.1953,0.3766,0.3766,0.3766],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[1,3,3,3],\"astar\":[6,7,7,7],\"other\":[4,8,8,8],\"none\":[4,44,60,61]},\"n\":[-1.0,-19.0,-21.0,-21.0]}",
+  "shown": true,
+  "origin": "Other",
+  "origin_source": "origin.csv",
+  "country": "IR",
+  "origin_flag": "🇮🇷",
+  "origin_country_source": "estimate from the name (2026-12-02)",
+  "pct": {
+   "recent": {
+    "all": 8,
+    "journal": 26,
+    "astar": 1,
+    "other": 9
+   },
+   "total": {
+    "all": 46,
+    "journal": 41,
+    "astar": 5,
+    "other": 55
+   }
+  },
+  "pct_n": 359,
+  "country_group": "OT",
+  "penalty": [
+   -1.0,
+   -19.0,
+   -21.0,
+   -21.0
+  ]
+ },
+ {
+  "honorary": false,
   "slug": "daichi-kominami",
   "name": "Daichi Kominami",
   "name_ja": "小南 大智",
@@ -41891,7 +42147,7 @@
     "other": 41
    },
    "total": {
-    "all": 46,
+    "all": 47,
     "journal": 60,
     "astar": null,
     "other": 41
@@ -41904,259 +42160,6 @@
    -14.0,
    -16.0,
    -22.0
-  ]
- },
- {
-  "honorary": false,
-  "slug": "ehsan-javanmardi",
-  "name": "Ehsan Javanmardi",
-  "name_ja": "",
-  "lab": "tsukada-lab",
-  "lab_inferred": "",
-  "institution": "utokyo",
-  "institution_name": "The University of Tokyo",
-  "institution_short": "UTokyo",
-  "institution_url": "",
-  "flag": "",
-  "institution_name_ja": "東京大学",
-  "institution_short_ja": "東大",
-  "role": "Project Lecturer",
-  "rank": "Assistant Professor",
-  "iclr": {
-   "profile": "~Ehsan_Javanmardi1",
-   "submitted": 1,
-   "accepted": 0,
-   "not_accepted": [
-    {
-     "year": 2027,
-     "title": "Capability Cards for Compiling Feature Interfaces between Heterogeneous, Independently Trained Collaborative Perception Systems",
-     "status": "withdrawn",
-     "conf": "ICLR",
-     "venue_slug": "conf-iclr",
-     "authors": [
-      {
-       "name": "Hao Si",
-       "slug": ""
-      },
-      {
-       "name": "Hanlin Wu",
-       "slug": ""
-      },
-      {
-       "name": "Ehsan Javanmardi",
-       "slug": "ehsan-javanmardi"
-      },
-      {
-       "name": "Manabu Tsukada",
-       "slug": "manabu-tsukada"
-      }
-     ],
-     "url": "https://openreview.net/forum?id=5Zny95OauM"
-    }
-   ]
-  },
-  "posts": [
-   {
-    "institution": "The University of Tokyo",
-    "institution_ja": "東京大学",
-    "key": "utokyo",
-    "from": "2024",
-    "to": "",
-    "role": "Project Lecturer",
-    "counted": true,
-    "source": "dblp signature affiliation University of Tokyo (UT) (2026); title from the lab page (2026-12-01)"
-   }
-  ],
-  "dblp": [
-   "https://dblp.org/pid/176/2431.html"
-  ],
-  "orcid": "",
-  "homepage": "",
-  "to_confirm": "current post and role from dblp 2024-2026 affiliations only",
-  "openreview": "~Ehsan_Javanmardi1",
-  "years": {
-   "2023": 1,
-   "2024": 4,
-   "2025": 2,
-   "2026": 9
-  },
-  "coauthors": [
-   {
-    "slug": "manabu-tsukada",
-    "name": "Manabu Tsukada",
-    "papers": 16
-   },
-   {
-    "slug": "hiroshi-esaki",
-    "name": "Hiroshi Esaki",
-    "papers": 4
-   },
-   {
-    "slug": "jin-nakazato",
-    "name": "Jin Nakazato",
-    "papers": 4
-   },
-   {
-    "slug": "pengfei-lin",
-    "name": "Pengfei Lin",
-    "papers": 3
-   },
-   {
-    "slug": "vishal-chauhan",
-    "name": "Vishal Chauhan",
-    "papers": 2
-   },
-   {
-    "slug": "bo-qian",
-    "name": "Bo Qian",
-    "papers": 2
-   },
-   {
-    "slug": "naren-bao",
-    "name": "Naren Bao",
-    "papers": 2
-   },
-   {
-    "slug": "yuze-jiang",
-    "name": "Yuze Jiang",
-    "papers": 2
-   },
-   {
-    "slug": "alex-orsholits",
-    "name": "Alex Orsholits",
-    "papers": 1
-   },
-   {
-    "slug": "kazuki-maruta",
-    "name": "Kazuki Maruta",
-    "papers": 1
-   },
-   {
-    "slug": "hideya-ochiai",
-    "name": "Hideya Ochiai",
-    "papers": 1
-   },
-   {
-    "slug": "ryo-iwaki",
-    "name": "Ryo Iwaki",
-    "papers": 1
-   }
-  ],
-  "papers": 16,
-  "score": 3.3012,
-  "journal": 3,
-  "conference": 13,
-  "recent_papers": 9,
-  "recent_score": 1.7762,
-  "five_papers": 16,
-  "five_score": 3.3012,
-  "mix_score": {
-   "journal": [
-    0.1667,
-    0.6667,
-    0.6667,
-    0.6667
-   ],
-   "astar": [
-    0.5762,
-    0.9095,
-    0.9095,
-    0.9095
-   ],
-   "other": [
-    1.0333,
-    1.725,
-    1.725,
-    1.725
-   ],
-   "none": [
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ]
-  },
-  "mix_papers": {
-   "journal": [
-    1,
-    3,
-    3,
-    3
-   ],
-   "astar": [
-    4,
-    5,
-    5,
-    5
-   ],
-   "other": [
-    4,
-    8,
-    8,
-    8
-   ],
-   "none": [
-    2,
-    37,
-    53,
-    54
-   ]
-  },
-  "mix_wscore": {
-   "journal": [
-    0.0563,
-    0.266,
-    0.266,
-    0.266
-   ],
-   "astar": [
-    0.4084,
-    0.6301,
-    0.6301,
-    0.6301
-   ],
-   "other": [
-    0.1953,
-    0.3766,
-    0.3766,
-    0.3766
-   ],
-   "none": [
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ]
-  },
-  "wscore": 1.2727,
-  "mix_json": "{\"s\":{\"journal\":[0.1667,0.6667,0.6667,0.6667],\"astar\":[0.5762,0.9095,0.9095,0.9095],\"other\":[1.0333,1.725,1.725,1.725],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0563,0.266,0.266,0.266],\"astar\":[0.4084,0.6301,0.6301,0.6301],\"other\":[0.1953,0.3766,0.3766,0.3766],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[1,3,3,3],\"astar\":[4,5,5,5],\"other\":[4,8,8,8],\"none\":[2,37,53,54]},\"n\":[-1.0,-16.0,-18.0,-18.0]}",
-  "shown": true,
-  "origin": "Other",
-  "origin_source": "origin.csv",
-  "country": "IR",
-  "origin_flag": "🇮🇷",
-  "origin_country_source": "estimate from the name (2026-12-02)",
-  "pct": {
-   "recent": {
-    "all": 10,
-    "journal": 26,
-    "astar": 2,
-    "other": 9
-   },
-   "total": {
-    "all": 47,
-    "journal": 41,
-    "astar": 6,
-    "other": 55
-   }
-  },
-  "pct_n": 359,
-  "country_group": "OT",
-  "penalty": [
-   -1.0,
-   -16.0,
-   -18.0,
-   -18.0
   ]
  },
  {
@@ -43942,7 +43945,7 @@
    "total": {
     "all": 49,
     "journal": null,
-    "astar": 6,
+    "astar": 7,
     "other": 51
    }
   },
@@ -45079,6 +45082,203 @@
  },
  {
   "honorary": false,
+  "slug": "thanh-le",
+  "name": "Thanh Le",
+  "name_ja": "",
+  "lab": "nict-wsl",
+  "lab_inferred": "",
+  "institution": "nict",
+  "institution_name": "National Institute of Information and Communications Technology",
+  "institution_short": "NICT",
+  "institution_url": "",
+  "flag": "",
+  "institution_name_ja": "情報通信研究機構",
+  "institution_short_ja": "NICT",
+  "role": "Fixed Term Researcher",
+  "rank": "Researcher",
+  "iclr": {
+   "profile": "~Thanh_Le2",
+   "submitted": 0,
+   "accepted": 0,
+   "not_accepted": []
+  },
+  "posts": [
+   {
+    "institution": "National Institute of Information and Communications Technology",
+    "institution_ja": "情報通信研究機構",
+    "key": "nict",
+    "from": "2025",
+    "to": "",
+    "role": "Fixed Term Researcher",
+    "counted": true,
+    "source": "ORCID 0000-0003-4460-2225 (2025 on); thanhle.xyz (05/2025); ORCID role (National Institute of Information and Communications Technology, 2025)"
+   },
+   {
+    "institution": "National Institute of Informatics",
+    "institution_ja": "国立情報学研究所",
+    "key": "nii",
+    "from": "2021",
+    "to": "2025",
+    "role": "Intern, then doctoral student (SOKENDAI); counted at the maintainer's request",
+    "counted": true,
+    "source": "thanhle.xyz dissertation (SOKENDAI/NII, Mar. 2025); internship at NII before the PhD (the maintainer, 2026-12-01); start year from the first NII papers (ICC and IM 2021)"
+   }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/230/9643.html"
+  ],
+  "orcid": "0000-0003-4460-2225",
+  "homepage": "https://thanhle.xyz",
+  "to_confirm": "",
+  "openreview": "~Thanh_Le2",
+  "years": {
+   "2021": 2,
+   "2022": 1,
+   "2024": 1,
+   "2026": 4,
+   "2027": 2
+  },
+  "coauthors": [
+   {
+    "slug": "yusheng-ji",
+    "name": "Yusheng Ji",
+    "papers": 5
+   },
+   {
+    "slug": "john-c-s-lui",
+    "name": "John C. S. Lui",
+    "papers": 3
+   },
+   {
+    "slug": "van-an-le",
+    "name": "Van An Le",
+    "papers": 2
+   },
+   {
+    "slug": "takeshi-matsumura",
+    "name": "Takeshi Matsumura",
+    "papers": 1
+   }
+  ],
+  "papers": 10,
+  "score": 2.6999,
+  "journal": 1,
+  "conference": 9,
+  "recent_papers": 6,
+  "recent_score": 1.6666,
+  "five_papers": 8,
+  "five_score": 2.3332,
+  "mix_score": {
+   "journal": [
+    0.0,
+    0.3333,
+    0.3333,
+    0.3333
+   ],
+   "astar": [
+    1.4166,
+    1.4166,
+    1.4166,
+    1.4166
+   ],
+   "other": [
+    0.25,
+    0.5833,
+    0.95,
+    0.95
+   ],
+   "none": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "mix_papers": {
+   "journal": [
+    0,
+    1,
+    1,
+    1
+   ],
+   "astar": [
+    5,
+    5,
+    5,
+    5
+   ],
+   "other": [
+    1,
+    2,
+    4,
+    4
+   ],
+   "none": [
+    3,
+    4,
+    8,
+    8
+   ]
+  },
+  "mix_wscore": {
+   "journal": [
+    0.0,
+    0.127,
+    0.127,
+    0.127
+   ],
+   "astar": [
+    1.1071,
+    1.1071,
+    1.1071,
+    1.1071
+   ],
+   "other": [
+    0.0473,
+    0.1102,
+    0.2111,
+    0.2111
+   ],
+   "none": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "wscore": 1.4452,
+  "mix_json": "{\"s\":{\"journal\":[0.0,0.3333,0.3333,0.3333],\"astar\":[1.4166,1.4166,1.4166,1.4166],\"other\":[0.25,0.5833,0.95,0.95],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.127,0.127,0.127],\"astar\":[1.1071,1.1071,1.1071,1.1071],\"other\":[0.0473,0.1102,0.2111,0.2111],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,1,1,1],\"astar\":[5,5,5,5],\"other\":[1,2,4,4],\"none\":[3,4,8,8]},\"n\":[-2.0,-2.0,-6.0,-6.0]}",
+  "shown": true,
+  "origin": "Vietnam",
+  "origin_source": "name (estimate)",
+  "country": "VN",
+  "origin_flag": "🇻🇳",
+  "origin_country_source": "name (estimate)",
+  "pct": {
+   "recent": {
+    "all": 10,
+    "journal": null,
+    "astar": 1,
+    "other": 31
+   },
+   "total": {
+    "all": 51,
+    "journal": 57,
+    "astar": 3,
+    "other": 66
+   }
+  },
+  "pct_n": 359,
+  "country_group": "VN",
+  "penalty": [
+   -2.0,
+   -2.0,
+   -6.0,
+   -6.0
+  ]
+ },
+ {
+  "honorary": false,
   "slug": "takahiro-hirayama",
   "name": "Takahiro Hirayama",
   "name_ja": "平山 隆浩",
@@ -45427,13 +45627,13 @@
   "origin_country_source": "name (estimate)",
   "pct": {
    "recent": {
-    "all": 11,
+    "all": 12,
     "journal": 6,
     "astar": null,
     "other": 35
    },
    "total": {
-    "all": 51,
+    "all": 52,
     "journal": 17,
     "astar": null,
     "other": 85
@@ -46014,7 +46214,7 @@
     "other": 31
    },
    "total": {
-    "all": 52,
+    "all": 53,
     "journal": 56,
     "astar": null,
     "other": 49
@@ -46740,7 +46940,7 @@
     "other": 31
    },
    "total": {
-    "all": 53,
+    "all": 54,
     "journal": 70,
     "astar": null,
     "other": 46
@@ -47362,7 +47562,7 @@
     "other": null
    },
    "total": {
-    "all": 54,
+    "all": 55,
     "journal": 50,
     "astar": null,
     "other": 52
@@ -48157,7 +48357,7 @@
     "other": null
    },
    "total": {
-    "all": 55,
+    "all": 56,
     "journal": 32,
     "astar": null,
     "other": 62
@@ -48935,7 +49135,7 @@
     "other": null
    },
    "total": {
-    "all": 56,
+    "all": 57,
     "journal": null,
     "astar": 9,
     "other": 56
@@ -49501,7 +49701,7 @@
     "other": null
    },
    "total": {
-    "all": 57,
+    "all": 58,
     "journal": 27,
     "astar": null,
     "other": 72
@@ -49740,202 +49940,6 @@
    -7.0,
    -16.0,
    -20.0
-  ]
- },
- {
-  "honorary": false,
-  "slug": "thanh-le",
-  "name": "Thanh Le",
-  "name_ja": "",
-  "lab": "nict-wsl",
-  "lab_inferred": "",
-  "institution": "nict",
-  "institution_name": "National Institute of Information and Communications Technology",
-  "institution_short": "NICT",
-  "institution_url": "",
-  "flag": "",
-  "institution_name_ja": "情報通信研究機構",
-  "institution_short_ja": "NICT",
-  "role": "Fixed Term Researcher",
-  "rank": "Researcher",
-  "iclr": {
-   "profile": "~Thanh_Le2",
-   "submitted": 0,
-   "accepted": 0,
-   "not_accepted": []
-  },
-  "posts": [
-   {
-    "institution": "National Institute of Information and Communications Technology",
-    "institution_ja": "情報通信研究機構",
-    "key": "nict",
-    "from": "2025",
-    "to": "",
-    "role": "Fixed Term Researcher",
-    "counted": true,
-    "source": "ORCID 0000-0003-4460-2225 (2025 on); thanhle.xyz (05/2025); ORCID role (National Institute of Information and Communications Technology, 2025)"
-   },
-   {
-    "institution": "National Institute of Informatics",
-    "institution_ja": "国立情報学研究所",
-    "key": "nii",
-    "from": "2021",
-    "to": "2025",
-    "role": "Intern, then doctoral student (SOKENDAI); counted at the maintainer's request",
-    "counted": true,
-    "source": "thanhle.xyz dissertation (SOKENDAI/NII, Mar. 2025); internship at NII before the PhD (the maintainer, 2026-12-01); start year from the first NII papers (ICC and IM 2021)"
-   }
-  ],
-  "dblp": [
-   "https://dblp.org/pid/230/9643.html"
-  ],
-  "orcid": "0000-0003-4460-2225",
-  "homepage": "https://thanhle.xyz",
-  "to_confirm": "",
-  "openreview": "~Thanh_Le2",
-  "years": {
-   "2021": 2,
-   "2022": 1,
-   "2024": 1,
-   "2026": 4
-  },
-  "coauthors": [
-   {
-    "slug": "yusheng-ji",
-    "name": "Yusheng Ji",
-    "papers": 5
-   },
-   {
-    "slug": "john-c-s-lui",
-    "name": "John C. S. Lui",
-    "papers": 3
-   },
-   {
-    "slug": "van-an-le",
-    "name": "Van An Le",
-    "papers": 2
-   },
-   {
-    "slug": "takeshi-matsumura",
-    "name": "Takeshi Matsumura",
-    "papers": 1
-   }
-  ],
-  "papers": 8,
-  "score": 2.1166,
-  "journal": 1,
-  "conference": 7,
-  "recent_papers": 4,
-  "recent_score": 1.0833,
-  "five_papers": 6,
-  "five_score": 1.7499,
-  "mix_score": {
-   "journal": [
-    0.0,
-    0.3333,
-    0.3333,
-    0.3333
-   ],
-   "astar": [
-    0.8333,
-    0.8333,
-    0.8333,
-    0.8333
-   ],
-   "other": [
-    0.25,
-    0.5833,
-    0.95,
-    0.95
-   ],
-   "none": [
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ]
-  },
-  "mix_papers": {
-   "journal": [
-    0,
-    1,
-    1,
-    1
-   ],
-   "astar": [
-    3,
-    3,
-    3,
-    3
-   ],
-   "other": [
-    1,
-    2,
-    4,
-    4
-   ],
-   "none": [
-    1,
-    2,
-    6,
-    6
-   ]
-  },
-  "mix_wscore": {
-   "journal": [
-    0.0,
-    0.127,
-    0.127,
-    0.127
-   ],
-   "astar": [
-    0.5664,
-    0.5664,
-    0.5664,
-    0.5664
-   ],
-   "other": [
-    0.0473,
-    0.1102,
-    0.2111,
-    0.2111
-   ],
-   "none": [
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ]
-  },
-  "wscore": 0.9044,
-  "mix_json": "{\"s\":{\"journal\":[0.0,0.3333,0.3333,0.3333],\"astar\":[0.8333,0.8333,0.8333,0.8333],\"other\":[0.25,0.5833,0.95,0.95],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.127,0.127,0.127],\"astar\":[0.5664,0.5664,0.5664,0.5664],\"other\":[0.0473,0.1102,0.2111,0.2111],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,1,1,1],\"astar\":[3,3,3,3],\"other\":[1,2,4,4],\"none\":[1,2,6,6]},\"n\":[-1.0,-1.0,-5.0,-5.0]}",
-  "shown": true,
-  "origin": "Vietnam",
-  "origin_source": "name (estimate)",
-  "country": "VN",
-  "origin_flag": "🇻🇳",
-  "origin_country_source": "name (estimate)",
-  "pct": {
-   "recent": {
-    "all": 15,
-    "journal": null,
-    "astar": 1,
-    "other": 31
-   },
-   "total": {
-    "all": 58,
-    "journal": 57,
-    "astar": 7,
-    "other": 66
-   }
-  },
-  "pct_n": 359,
-  "country_group": "VN",
-  "penalty": [
-   -1.0,
-   -1.0,
-   -5.0,
-   -5.0
   ]
  },
  {
@@ -54004,7 +54008,7 @@
   "flag": "",
   "institution_name_ja": "東京大学",
   "institution_short_ja": "東大",
-  "role": "unknown (to confirm)",
+  "role": "JSPS Research Fellow",
   "rank": "Researcher",
   "iclr": {
    "profile": "~PENGFEI_LIN1"
@@ -54016,9 +54020,9 @@
     "key": "utokyo",
     "from": "2024",
     "to": "",
-    "role": "unknown (to confirm)",
+    "role": "JSPS Research Fellow",
     "counted": true,
-    "source": "dblp signature affiliation University of Tokyo (UT) (2026)"
+    "source": "lab page https://tlab.hongo.wide.ad.jp/members/ (2026-12-18); PhD 2021.04-2024.03"
    }
   ],
   "dblp": [
@@ -54026,7 +54030,7 @@
   ],
   "orcid": "0000-0002-8609-9341",
   "homepage": "",
-  "to_confirm": "current post and role from dblp 2024-2026 affiliations only; publishing since 2020: check this is a staff post, not doctoral study",
+  "to_confirm": "",
   "openreview": "~PENGFEI_LIN1",
   "years": {
    "2022": 1,
@@ -61762,10 +61766,10 @@
     3
    ],
    "none": [
-    1,
-    3,
-    6,
-    6
+    2,
+    4,
+    7,
+    7
    ]
   },
   "mix_wscore": {
@@ -61795,7 +61799,7 @@
    ]
   },
   "wscore": 0.1701,
-  "mix_json": "{\"s\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.5,0.9,0.9,0.9],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0945,0.1701,0.1701,0.1701],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,0,0,0],\"astar\":[0,0,0,0],\"other\":[1,3,3,3],\"none\":[1,3,6,6]},\"n\":[-1.0,-3.0,-6.0,-6.0]}",
+  "mix_json": "{\"s\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.5,0.9,0.9,0.9],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0945,0.1701,0.1701,0.1701],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,0,0,0],\"astar\":[0,0,0,0],\"other\":[1,3,3,3],\"none\":[2,4,7,7]},\"n\":[-2.0,-4.0,-7.0,-7.0]}",
   "shown": true,
   "origin": "Other",
   "origin_source": "origin.csv",
@@ -61819,10 +61823,10 @@
   "pct_n": 359,
   "country_group": "TH",
   "penalty": [
-   -1.0,
-   -3.0,
-   -6.0,
-   -6.0
+   -2.0,
+   -4.0,
+   -7.0,
+   -7.0
   ]
  },
  {
@@ -61839,8 +61843,8 @@
   "flag": "",
   "institution_name_ja": "東京大学",
   "institution_short_ja": "東大",
-  "role": "Project Researcher",
-  "rank": "Researcher",
+  "role": "Project Assistant Professor",
+  "rank": "Assistant Professor",
   "iclr": {
    "profile": "~Alex_Orsholits1"
   },
@@ -61851,9 +61855,9 @@
     "key": "utokyo",
     "from": "2024",
     "to": "",
-    "role": "Project Researcher",
+    "role": "Project Assistant Professor",
     "counted": true,
-    "source": "lab page https://www.hongo.wide.ad.jp/en/members/ (2026-12-01)"
+    "source": "lab page https://tlab.hongo.wide.ad.jp/members/ (2026-12-18)"
    }
   ],
   "dblp": [
@@ -61861,7 +61865,7 @@
   ],
   "orcid": "",
   "homepage": "",
-  "to_confirm": "added from the lab page; dblp match by name with a Japanese affiliation since 2022",
+  "to_confirm": "",
   "openreview": "~Alex_Orsholits1",
   "years": {
    "2025": 2,
@@ -61938,10 +61942,10 @@
     3
    ],
    "none": [
-    2,
-    11,
-    11,
-    11
+    4,
+    13,
+    13,
+    13
    ]
   },
   "mix_wscore": {
@@ -61971,7 +61975,7 @@
    ]
   },
   "wscore": 0.2125,
-  "mix_json": "{\"s\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.2,0.8667,0.8667,0.8667],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0682,0.2125,0.2125,0.2125],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,0,0,0],\"astar\":[0,0,0,0],\"other\":[1,3,3,3],\"none\":[2,11,11,11]},\"n\":[-1.0,-7.0,-7.0,-7.0]}",
+  "mix_json": "{\"s\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.2,0.8667,0.8667,0.8667],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0682,0.2125,0.2125,0.2125],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,0,0,0],\"astar\":[0,0,0,0],\"other\":[1,3,3,3],\"none\":[4,13,13,13]},\"n\":[-2.0,-8.0,-8.0,-8.0]}",
   "shown": true,
   "origin": "Other",
   "origin_source": "name (estimate)",
@@ -61995,10 +61999,10 @@
   "pct_n": 359,
   "country_group": "XX",
   "penalty": [
-   -1.0,
-   -7.0,
-   -7.0,
-   -7.0
+   -2.0,
+   -8.0,
+   -8.0,
+   -8.0
   ]
  },
  {
@@ -63472,8 +63476,8 @@
   "flag": "",
   "institution_name_ja": "東京大学",
   "institution_short_ja": "東大",
-  "role": "unknown (to confirm)",
-  "rank": "Researcher",
+  "role": "Specially Appointed Assistant Professor",
+  "rank": "Assistant Professor",
   "iclr": {
    "profile": "~Vishal_Chauhan3"
   },
@@ -63482,11 +63486,11 @@
     "institution": "The University of Tokyo",
     "institution_ja": "東京大学",
     "key": "utokyo",
-    "from": "2024",
+    "from": "2026",
     "to": "",
-    "role": "unknown (to confirm)",
+    "role": "Specially Appointed Assistant Professor",
     "counted": true,
-    "source": "dblp signature affiliation University of Tokyo (UT) (2026)"
+    "source": "lab page https://tlab.hongo.wide.ad.jp/members/ (2026-12-18); doctoral student 2023.10-2026.09"
    }
   ],
   "dblp": [
@@ -63494,7 +63498,7 @@
   ],
   "orcid": "",
   "homepage": "",
-  "to_confirm": "current post and role from dblp 2024-2026 affiliations only",
+  "to_confirm": "",
   "openreview": "~Vishal_chauhan1",
   "years": {
    "2018": 1,
@@ -63567,9 +63571,9 @@
    ],
    "none": [
     1,
-    9,
-    9,
-    9
+    10,
+    10,
+    10
    ]
   },
   "mix_wscore": {
@@ -63599,7 +63603,7 @@
    ]
   },
   "wscore": 0.2678,
-  "mix_json": "{\"s\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.1833,0.1833,0.1833,0.1833],\"other\":[0.0,0.0,0.5,0.5],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.1833,0.1833,0.1833,0.1833],\"other\":[0.0,0.0,0.0845,0.0845],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,0,0,0],\"astar\":[2,2,2,2],\"other\":[0,0,1,1],\"none\":[1,9,9,9]},\"n\":[-1.0,-4.0,-4.0,-4.0]}",
+  "mix_json": "{\"s\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.1833,0.1833,0.1833,0.1833],\"other\":[0.0,0.0,0.5,0.5],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.1833,0.1833,0.1833,0.1833],\"other\":[0.0,0.0,0.0845,0.0845],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,0,0,0],\"astar\":[2,2,2,2],\"other\":[0,0,1,1],\"none\":[1,10,10,10]},\"n\":[-1.0,-5.0,-5.0,-5.0]}",
   "shown": true,
   "origin": "Other",
   "origin_source": "origin.csv",
@@ -63624,9 +63628,9 @@
   "country_group": "OT",
   "penalty": [
    -1.0,
-   -4.0,
-   -4.0,
-   -4.0
+   -5.0,
+   -5.0,
+   -5.0
   ]
  },
  {
@@ -65050,7 +65054,7 @@
   "flag": "",
   "institution_name_ja": "東京大学",
   "institution_short_ja": "東大",
-  "role": "unknown (to confirm)",
+  "role": "Project Researcher",
   "rank": "Researcher",
   "iclr": {
    "profile": ""
@@ -65062,9 +65066,9 @@
     "key": "utokyo",
     "from": "2024",
     "to": "",
-    "role": "unknown (to confirm)",
+    "role": "Project Researcher",
     "counted": true,
-    "source": "dblp signature affiliation University of Tokyo (UT) (2026)"
+    "source": "lab page https://tlab.hongo.wide.ad.jp/members/ (2026-12-18)"
    }
   ],
   "dblp": [
@@ -65072,7 +65076,7 @@
   ],
   "orcid": "0000-0002-1236-1343",
   "homepage": "",
-  "to_confirm": "current post and role from dblp 2024-2026 affiliations only",
+  "to_confirm": "",
   "openreview": "",
   "years": {
    "2023": 1,
@@ -65154,10 +65158,10 @@
     2
    ],
    "none": [
-    0,
-    6,
-    7,
-    9
+    2,
+    8,
+    9,
+    11
    ]
   },
   "mix_wscore": {
@@ -65187,7 +65191,7 @@
    ]
   },
   "wscore": 0.1312,
-  "mix_json": "{\"s\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.3333,0.5333,0.5333,0.5333],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.063,0.1312,0.1312,0.1312],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,0,0,0],\"astar\":[0,0,0,0],\"other\":[1,2,2,2],\"none\":[0,6,7,9]},\"n\":[0.0,-2.0,-3.0,-3.0]}",
+  "mix_json": "{\"s\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.3333,0.5333,0.5333,0.5333],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.063,0.1312,0.1312,0.1312],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,0,0,0],\"astar\":[0,0,0,0],\"other\":[1,2,2,2],\"none\":[2,8,9,11]},\"n\":[-1.0,-3.0,-4.0,-4.0]}",
   "shown": true,
   "origin": "China",
   "origin_source": "name (estimate)",
@@ -65211,10 +65215,10 @@
   "pct_n": 359,
   "country_group": "CN",
   "penalty": [
-   0.0,
-   -2.0,
+   -1.0,
    -3.0,
-   -3.0
+   -4.0,
+   -4.0
   ]
  },
  {
@@ -69236,7 +69240,7 @@
   "flag": "",
   "institution_name_ja": "東京大学",
   "institution_short_ja": "東大",
-  "role": "Assistant Professor (KAKEN: 特任助教)",
+  "role": "Project Assistant Professor",
   "rank": "Assistant Professor",
   "iclr": {
    "profile": "~Naren_Bao1"
@@ -69248,9 +69252,9 @@
     "key": "utokyo",
     "from": "2024",
     "to": "",
-    "role": "Assistant Professor (KAKEN: 特任助教)",
+    "role": "Project Assistant Professor",
     "counted": true,
-    "source": "dblp signature affiliation University of Tokyo (UT) (2026); KAKEN researcher 10979024: 東京大学, 大学院情報理工学系研究科, 特任助教"
+    "source": "lab page https://tlab.hongo.wide.ad.jp/members/ (2026-12-18)"
    }
   ],
   "dblp": [
@@ -69258,7 +69262,7 @@
   ],
   "orcid": "0000-0001-9602-8830",
   "homepage": "",
-  "to_confirm": "current post and role from dblp 2024-2026 affiliations only; publishing since 2019: check this is a staff post, not doctoral study",
+  "to_confirm": "",
   "openreview": "~Naren_Bao1",
   "years": {
    "2024": 1,
@@ -73678,7 +73682,9 @@
   "institution_short_ja": "NICT",
   "role": "Researcher",
   "rank": "Researcher",
-  "iclr": {},
+  "iclr": {
+   "profile": ""
+  },
   "posts": [
    {
     "institution": "National Institute of Information and Communications Technology",

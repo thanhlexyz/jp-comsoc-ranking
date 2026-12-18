@@ -1,5 +1,43 @@
 [
  {
+  "key": "accepted/conf/iclr/2027/zonogpt-towards-an-abstract-domain-for-verifying-large-gpt-models",
+  "title": "ZonoGPT: Towards An Abstract Domain for Verifying Large GPT Models",
+  "year": 2027,
+  "kind": "conference",
+  "venue": "ICLR",
+  "venue_slug": "conf-iclr",
+  "rank": "A*",
+  "group": "astar",
+  "w": 0.927,
+  "tier": 4,
+  "doi": "",
+  "url": "https://thanhle.xyz/",
+  "authors": [
+   {
+    "name": "Hai Duong",
+    "slug": ""
+   },
+   {
+    "name": "Thanh Le",
+    "slug": "thanh-le"
+   },
+   {
+    "name": "ThanhVu Nguyen",
+    "slug": ""
+   }
+  ],
+  "n": 3,
+  "credit": 0.3333,
+  "listed": [
+   "thanh-le"
+  ],
+  "honor_only": false,
+  "insts": [
+   "nict"
+  ],
+  "date": "2027-07-01"
+ },
+ {
   "key": "homepage/kazuki-maruta/2027/vision-empowered-radio-propagation-graph-representation-learning-predicting-surface-reflection-coefficients-from-street-level-imagery",
   "title": "Vision-Empowered Radio Propagation Graph Representation Learning: Predicting Surface Reflection Coefficients from Street-Level Imagery",
   "year": 2027,
@@ -46,6 +84,48 @@
   "honor_only": false,
   "insts": [
    "tus"
+  ],
+  "date": "2027-07-01"
+ },
+ {
+  "key": "accepted/conf/iclr/2027/towards-verifying-neural-networks-against-multi-parameter-bit-flip-perturbations",
+  "title": "Towards Verifying Neural Networks Against Multi-Parameter Bit-Flip Perturbations",
+  "year": 2027,
+  "kind": "conference",
+  "venue": "ICLR",
+  "venue_slug": "conf-iclr",
+  "rank": "A*",
+  "group": "astar",
+  "w": 0.927,
+  "tier": 4,
+  "doi": "",
+  "url": "https://thanhle.xyz/",
+  "authors": [
+   {
+    "name": "Hai Duong",
+    "slug": ""
+   },
+   {
+    "name": "Thanh Le",
+    "slug": "thanh-le"
+   },
+   {
+    "name": "Nguyen Ho",
+    "slug": ""
+   },
+   {
+    "name": "ThanhVu Nguyen",
+    "slug": ""
+   }
+  ],
+  "n": 4,
+  "credit": 0.25,
+  "listed": [
+   "thanh-le"
+  ],
+  "honor_only": false,
+  "insts": [
+   "nict"
   ],
   "date": "2027-07-01"
  },
@@ -126,6 +206,58 @@
   "date": "2027-07-01"
  },
  {
+  "key": "homepage/manabu-tsukada/2027/groundingv2x-grounded-pre-training-for-model-task-and-alignment-agnostic-collaborative-perception",
+  "title": "GroundingV2X: Grounded Pre-Training for Model-, Task-, and Alignment-Agnostic Collaborative Perception",
+  "year": 2027,
+  "kind": "conference",
+  "venue": "ICLR",
+  "venue_slug": "conf-iclr",
+  "rank": "A*",
+  "group": "astar",
+  "w": 0.927,
+  "tier": 4,
+  "doi": "",
+  "url": "https://tlab.hongo.wide.ad.jp/publications/",
+  "authors": [
+   {
+    "name": "Hanlin Wu",
+    "slug": ""
+   },
+   {
+    "name": "Hao Si",
+    "slug": ""
+   },
+   {
+    "name": "Donghui Li",
+    "slug": ""
+   },
+   {
+    "name": "Ehsan Javanmardi",
+    "slug": "ehsan-javanmardi"
+   },
+   {
+    "name": "Bo Qian",
+    "slug": "bo-qian"
+   },
+   {
+    "name": "Manabu Tsukada",
+    "slug": "manabu-tsukada"
+   }
+  ],
+  "n": 6,
+  "credit": 0.1667,
+  "listed": [
+   "bo-qian",
+   "manabu-tsukada",
+   "ehsan-javanmardi"
+  ],
+  "honor_only": false,
+  "insts": [
+   "utokyo"
+  ],
+  "date": "2027-07-01"
+ },
+ {
   "key": "homepage/ryo-yamamoto/2027/gateway-assisted-tcp-rate-control-for-dense-iot-networks",
   "title": "Gateway-assisted TCP Rate Control for Dense IoT Networks",
   "year": 2027,
@@ -176,6 +308,64 @@
   "date": "2027-07-01"
  },
  {
+  "key": "homepage/manabu-tsukada/2027/deciding-under-conflicting-information-exploring-pedestrian-decision-process-across-multiple-sources",
+  "title": "Deciding under Conflicting Information: Exploring Pedestrian Decision Process across Multiple Sources",
+  "year": 2027,
+  "kind": "conference",
+  "venue": "CHI",
+  "venue_slug": "conf-chi",
+  "rank": "A*",
+  "group": "astar",
+  "w": 1.0,
+  "tier": 4,
+  "doi": "",
+  "url": "https://tlab.hongo.wide.ad.jp/publications/",
+  "authors": [
+   {
+    "name": "Xinyue Gui",
+    "slug": ""
+   },
+   {
+    "name": "Yuan Li",
+    "slug": ""
+   },
+   {
+    "name": "Ding Xia",
+    "slug": ""
+   },
+   {
+    "name": "Stela Hanbyeol Seo",
+    "slug": ""
+   },
+   {
+    "name": "Chia-Ming Chang",
+    "slug": ""
+   },
+   {
+    "name": "Mark Colley",
+    "slug": ""
+   },
+   {
+    "name": "Manabu Tsukada",
+    "slug": "manabu-tsukada"
+   },
+   {
+    "name": "Takeo Igarashi",
+    "slug": ""
+   }
+  ],
+  "n": 8,
+  "credit": 0.125,
+  "listed": [
+   "manabu-tsukada"
+  ],
+  "honor_only": false,
+  "insts": [
+   "utokyo"
+  ],
+  "date": "2027-07-01"
+ },
+ {
   "key": "homepage/ryo-yamamoto/2027/decept-iot-a-resource-aware-consensus-and-adaptive-deception-architecture-for-zero-trust-iot",
   "title": "DECEPT-IoT: A Resource-Aware Consensus and Adaptive Deception Architecture for Zero-Trust IoT",
   "year": 2027,
@@ -214,6 +404,73 @@
   "honor_only": false,
   "insts": [
    "uec"
+  ],
+  "date": "2027-07-01"
+ },
+ {
+  "key": "homepage/manabu-tsukada/2027/beyond-input-novelty-head-divergence-for-failure-monitoring-and-agreement-training-in-fastslow-driving",
+  "title": "Beyond Input Novelty: Head Divergence for Failure Monitoring and Agreement Training in Fast–Slow Driving",
+  "year": 2027,
+  "kind": "conference",
+  "venue": "AAAI",
+  "venue_slug": "conf-aaai",
+  "rank": "A*",
+  "group": "astar",
+  "w": 0.672,
+  "tier": 4,
+  "doi": "",
+  "url": "https://tlab.hongo.wide.ad.jp/publications/",
+  "authors": [
+   {
+    "name": "Yun Li",
+    "slug": ""
+   },
+   {
+    "name": "Simon Thompson",
+    "slug": ""
+   },
+   {
+    "name": "Ehsan Javanmardi",
+    "slug": "ehsan-javanmardi"
+   },
+   {
+    "name": "Qunli Zhang",
+    "slug": ""
+   },
+   {
+    "name": "Zifan Zeng",
+    "slug": ""
+   },
+   {
+    "name": "Shiming Liu",
+    "slug": ""
+   },
+   {
+    "name": "Peng Wang",
+    "slug": ""
+   },
+   {
+    "name": "Jiachen Gong",
+    "slug": ""
+   },
+   {
+    "name": "Zixuan Guo",
+    "slug": ""
+   },
+   {
+    "name": "Manabu Tsukada",
+    "slug": "manabu-tsukada"
+   }
+  ],
+  "n": 10,
+  "credit": 0.1,
+  "listed": [
+   "manabu-tsukada",
+   "ehsan-javanmardi"
+  ],
+  "honor_only": false,
+  "insts": [
+   "utokyo"
   ],
   "date": "2027-07-01"
  },
@@ -92520,6 +92777,56 @@
   "honor_only": true,
   "insts": [
    ""
+  ],
+  "date": "2025-07-01"
+ },
+ {
+  "key": "homepage/manabu-tsukada/2025/towards-robust-secure-blockchain-based-communications-in-its",
+  "title": "Towards Robust & Secure Blockchain-based Communications in ITS",
+  "year": 2025,
+  "kind": "journal",
+  "venue": "IEEE Transactions on Vehicular Technology",
+  "venue_slug": "journals-tvt",
+  "rank": "Q1",
+  "group": "journal",
+  "w": 0.338,
+  "tier": 2,
+  "doi": "",
+  "url": "https://tlab.hongo.wide.ad.jp/publications/",
+  "authors": [
+   {
+    "name": "Atsuki Yoshimura",
+    "slug": ""
+   },
+   {
+    "name": "Yan Chen",
+    "slug": ""
+   },
+   {
+    "name": "Jin Nakazato",
+    "slug": ""
+   },
+   {
+    "name": "Tarik Taleb",
+    "slug": ""
+   },
+   {
+    "name": "Manabu Tsukada",
+    "slug": "manabu-tsukada"
+   },
+   {
+    "name": "Hiroshi Esaki",
+    "slug": ""
+   }
+  ],
+  "n": 6,
+  "credit": 0.1667,
+  "listed": [
+   "manabu-tsukada"
+  ],
+  "honor_only": false,
+  "insts": [
+   "utokyo"
   ],
   "date": "2025-07-01"
  },

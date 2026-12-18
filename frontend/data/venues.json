@@ -5409,6 +5409,11 @@
     "papers": 10
    },
    {
+    "slug": "manabu-tsukada",
+    "name": "Manabu Tsukada",
+    "papers": 7
+   },
+   {
     "slug": "zhi-liu",
     "name": "Zhi Liu",
     "papers": 7
@@ -5416,11 +5421,6 @@
    {
     "slug": "anh-t-pham",
     "name": "Anh T. Pham",
-    "papers": 6
-   },
-   {
-    "slug": "manabu-tsukada",
-    "name": "Manabu Tsukada",
     "papers": 6
    },
    {
@@ -5944,20 +5944,20 @@
     "papers": 1
    }
   ],
-  "papers": 320,
-  "score": 109.9695,
-  "journal": 320,
+  "papers": 321,
+  "score": 110.1362,
+  "journal": 321,
   "conference": 0,
   "recent_papers": 55,
   "recent_score": 14.3206,
-  "five_papers": 180,
-  "five_score": 52.404,
+  "five_papers": 181,
+  "five_score": 52.5707,
   "mix_score": {
    "journal": [
     14.3206,
-    52.404,
-    83.6219,
-    109.9695
+    52.5707,
+    83.7886,
+    110.1362
    ],
    "astar": [
     0.0,
@@ -5975,9 +5975,9 @@
   "mix_papers": {
    "journal": [
     55,
-    180,
-    256,
-    320
+    181,
+    257,
+    321
    ],
    "astar": [
     0,
@@ -5995,9 +5995,9 @@
   "mix_wscore": {
    "journal": [
     4.8404,
-    17.7126,
-    28.2642,
-    37.1697
+    17.7689,
+    28.3205,
+    37.226
    ],
    "astar": [
     0.0,
@@ -6012,8 +6012,8 @@
     0.0
    ]
   },
-  "wscore": 37.1697,
-  "mix_json": "{\"s\":{\"journal\":[14.3206,52.404,83.6219,109.9695],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[4.8404,17.7126,28.2642,37.1697],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[55,180,256,320],\"astar\":[0,0,0,0],\"other\":[0,0,0,0]}}"
+  "wscore": 37.226,
+  "mix_json": "{\"s\":{\"journal\":[14.3206,52.5707,83.7886,110.1362],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[4.8404,17.7689,28.3205,37.226],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[55,181,257,321],\"astar\":[0,0,0,0],\"other\":[0,0,0,0]}}"
  },
  {
   "slug": "conf-wcnc",
@@ -16785,6 +16785,144 @@
   "mix_json": "{\"s\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,0.4762,3.9428,3.9428]},\"w\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,0.13,1.0764,1.0764]},\"p\":{\"journal\":[0,0,0,0],\"astar\":[0,0,0,0],\"other\":[0,2,10,10]}}"
  },
  {
+  "slug": "conf-aaai",
+  "stream": "conf/aaai",
+  "name": "AAAI",
+  "title": "AAAI Conference on Artificial Intelligence (AAAI)",
+  "kind": "conference",
+  "rank": "A*",
+  "group": "astar",
+  "core_rank": "A*",
+  "csrankings": "aaai",
+  "sjr_quartile": "",
+  "weight": 0.672,
+  "tier": 4,
+  "weight_rate": 0.21,
+  "weight_basis": "citation impact: 7.5% of papers in their field's top 1%; field Artificial Intelligence draws 12.5 citations per paper from other fields (OpenAlex, 2019-2023)",
+  "people": [
+   {
+    "slug": "heming-sun",
+    "name": "Heming Sun",
+    "papers": 2
+   },
+   {
+    "slug": "manabu-tsukada",
+    "name": "Manabu Tsukada",
+    "papers": 1
+   },
+   {
+    "slug": "ehsan-javanmardi",
+    "name": "Ehsan Javanmardi",
+    "papers": 1
+   },
+   {
+    "slug": "hiroshi-masui",
+    "name": "Hiroshi Masui",
+    "papers": 1
+   },
+   {
+    "slug": "tomoaki-ohtsuki",
+    "name": "Tomoaki Ohtsuki",
+    "papers": 1
+   },
+   {
+    "slug": "kenji-suzuki",
+    "name": "Kenji Suzuki",
+    "papers": 1
+   },
+   {
+    "slug": "mianxiong-dong",
+    "name": "Mianxiong Dong",
+    "papers": 1
+   },
+   {
+    "slug": "kaoru-ota",
+    "name": "Kaoru Ota",
+    "papers": 1
+   },
+   {
+    "slug": "hideya-ochiai",
+    "name": "Hideya Ochiai",
+    "papers": 1
+   },
+   {
+    "slug": "jiro-katto",
+    "name": "Jiro Katto",
+    "papers": 1
+   }
+  ],
+  "papers": 8,
+  "score": 1.8506,
+  "journal": 0,
+  "conference": 8,
+  "recent_papers": 4,
+  "recent_score": 0.654,
+  "five_papers": 8,
+  "five_score": 1.8506,
+  "mix_score": {
+   "journal": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "astar": [
+    0.654,
+    1.8506,
+    1.8506,
+    1.8506
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "mix_papers": {
+   "journal": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "astar": [
+    4,
+    8,
+    8,
+    8
+   ],
+   "other": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "mix_wscore": {
+   "journal": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "astar": [
+    0.4395,
+    1.2436,
+    1.2436,
+    1.2436
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "wscore": 1.2436,
+  "mix_json": "{\"s\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.654,1.8506,1.8506,1.8506],\"other\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.4395,1.2436,1.2436,1.2436],\"other\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,0,0,0],\"astar\":[4,8,8,8],\"other\":[0,0,0,0]}}"
+ },
+ {
   "slug": "conf-cvpr",
   "stream": "conf/cvpr",
   "name": "CVPR",
@@ -16901,134 +17039,6 @@
   },
   "wscore": 2.7743,
   "mix_json": "{\"s\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.25,1.7832,2.7832,3.2832],\"other\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.2112,1.5068,2.3518,2.7743],\"other\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,0,0,0],\"astar\":[1,4,6,8],\"other\":[0,0,0,0]}}"
- },
- {
-  "slug": "conf-aaai",
-  "stream": "conf/aaai",
-  "name": "AAAI",
-  "title": "AAAI Conference on Artificial Intelligence (AAAI)",
-  "kind": "conference",
-  "rank": "A*",
-  "group": "astar",
-  "core_rank": "A*",
-  "csrankings": "aaai",
-  "sjr_quartile": "",
-  "weight": 0.672,
-  "tier": 4,
-  "weight_rate": 0.21,
-  "weight_basis": "citation impact: 7.5% of papers in their field's top 1%; field Artificial Intelligence draws 12.5 citations per paper from other fields (OpenAlex, 2019-2023)",
-  "people": [
-   {
-    "slug": "heming-sun",
-    "name": "Heming Sun",
-    "papers": 2
-   },
-   {
-    "slug": "hiroshi-masui",
-    "name": "Hiroshi Masui",
-    "papers": 1
-   },
-   {
-    "slug": "tomoaki-ohtsuki",
-    "name": "Tomoaki Ohtsuki",
-    "papers": 1
-   },
-   {
-    "slug": "kenji-suzuki",
-    "name": "Kenji Suzuki",
-    "papers": 1
-   },
-   {
-    "slug": "mianxiong-dong",
-    "name": "Mianxiong Dong",
-    "papers": 1
-   },
-   {
-    "slug": "kaoru-ota",
-    "name": "Kaoru Ota",
-    "papers": 1
-   },
-   {
-    "slug": "hideya-ochiai",
-    "name": "Hideya Ochiai",
-    "papers": 1
-   },
-   {
-    "slug": "jiro-katto",
-    "name": "Jiro Katto",
-    "papers": 1
-   }
-  ],
-  "papers": 7,
-  "score": 1.6506,
-  "journal": 0,
-  "conference": 7,
-  "recent_papers": 3,
-  "recent_score": 0.454,
-  "five_papers": 7,
-  "five_score": 1.6506,
-  "mix_score": {
-   "journal": [
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "astar": [
-    0.454,
-    1.6506,
-    1.6506,
-    1.6506
-   ],
-   "other": [
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ]
-  },
-  "mix_papers": {
-   "journal": [
-    0,
-    0,
-    0,
-    0
-   ],
-   "astar": [
-    3,
-    7,
-    7,
-    7
-   ],
-   "other": [
-    0,
-    0,
-    0,
-    0
-   ]
-  },
-  "mix_wscore": {
-   "journal": [
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "astar": [
-    0.3051,
-    1.1092,
-    1.1092,
-    1.1092
-   ],
-   "other": [
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ]
-  },
-  "wscore": 1.1092,
-  "mix_json": "{\"s\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.454,1.6506,1.6506,1.6506],\"other\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.3051,1.1092,1.1092,1.1092],\"other\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,0,0,0],\"astar\":[3,7,7,7],\"other\":[0,0,0,0]}}"
  },
  {
   "slug": "conf-pam",
@@ -17496,6 +17506,124 @@
   },
   "wscore": 0.762,
   "mix_json": "{\"s\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.2,0.6,0.9611,1.4111],\"other\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.108,0.324,0.519,0.762],\"other\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,0,0,0],\"astar\":[1,2,4,6],\"other\":[0,0,0,0]}}"
+ },
+ {
+  "slug": "conf-chi",
+  "stream": "conf/chi",
+  "name": "CHI",
+  "title": "ACM Conference on Human Factors in Computing Systems (CHI)",
+  "kind": "conference",
+  "rank": "A*",
+  "group": "astar",
+  "core_rank": "A*",
+  "csrankings": "chiconf",
+  "sjr_quartile": "",
+  "weight": 1.0,
+  "tier": 4,
+  "weight_rate": 0.264,
+  "weight_basis": "citation impact: 21.2% of papers in their field's top 1%; field Human-Computer Interaction draws 9.8 citations per paper from other fields (OpenAlex, 2019-2023)",
+  "people": [
+   {
+    "slug": "manabu-tsukada",
+    "name": "Manabu Tsukada",
+    "papers": 3
+   },
+   {
+    "slug": "ehsan-javanmardi",
+    "name": "Ehsan Javanmardi",
+    "papers": 2
+   },
+   {
+    "slug": "vishal-chauhan",
+    "name": "Vishal Chauhan",
+    "papers": 2
+   },
+   {
+    "slug": "jiang-liu",
+    "name": "Jiang Liu",
+    "papers": 1
+   },
+   {
+    "slug": "kaoru-sezaki",
+    "name": "Kaoru Sezaki",
+    "papers": 1
+   },
+   {
+    "slug": "yuuki-nishiyama",
+    "name": "Yuuki Nishiyama",
+    "papers": 1
+   }
+  ],
+  "papers": 5,
+  "score": 1.1036,
+  "journal": 0,
+  "conference": 5,
+  "recent_papers": 4,
+  "recent_score": 0.8178,
+  "five_papers": 5,
+  "five_score": 1.1036,
+  "mix_score": {
+   "journal": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "astar": [
+    0.8178,
+    1.1036,
+    1.1036,
+    1.1036
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "mix_papers": {
+   "journal": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "astar": [
+    4,
+    5,
+    5,
+    5
+   ],
+   "other": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "mix_wscore": {
+   "journal": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "astar": [
+    0.8178,
+    1.1036,
+    1.1036,
+    1.1036
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "wscore": 1.1036,
+  "mix_json": "{\"s\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.8178,1.1036,1.1036,1.1036],\"other\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.8178,1.1036,1.1036,1.1036],\"other\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,0,0,0],\"astar\":[4,5,5,5],\"other\":[0,0,0,0]}}"
  },
  {
   "slug": "conf-nca",
@@ -18033,124 +18161,6 @@
   "mix_json": "{\"s\":{\"journal\":[0.0,0.5834,0.6834,0.6834],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.2859,0.3349,0.3349],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,3,4,4],\"astar\":[0,0,0,0],\"other\":[0,0,0,0]}}"
  },
  {
-  "slug": "conf-chi",
-  "stream": "conf/chi",
-  "name": "CHI",
-  "title": "ACM Conference on Human Factors in Computing Systems (CHI)",
-  "kind": "conference",
-  "rank": "A*",
-  "group": "astar",
-  "core_rank": "A*",
-  "csrankings": "chiconf",
-  "sjr_quartile": "",
-  "weight": 1.0,
-  "tier": 4,
-  "weight_rate": 0.264,
-  "weight_basis": "citation impact: 21.2% of papers in their field's top 1%; field Human-Computer Interaction draws 9.8 citations per paper from other fields (OpenAlex, 2019-2023)",
-  "people": [
-   {
-    "slug": "manabu-tsukada",
-    "name": "Manabu Tsukada",
-    "papers": 2
-   },
-   {
-    "slug": "ehsan-javanmardi",
-    "name": "Ehsan Javanmardi",
-    "papers": 2
-   },
-   {
-    "slug": "vishal-chauhan",
-    "name": "Vishal Chauhan",
-    "papers": 2
-   },
-   {
-    "slug": "jiang-liu",
-    "name": "Jiang Liu",
-    "papers": 1
-   },
-   {
-    "slug": "kaoru-sezaki",
-    "name": "Kaoru Sezaki",
-    "papers": 1
-   },
-   {
-    "slug": "yuuki-nishiyama",
-    "name": "Yuuki Nishiyama",
-    "papers": 1
-   }
-  ],
-  "papers": 4,
-  "score": 0.9786,
-  "journal": 0,
-  "conference": 4,
-  "recent_papers": 3,
-  "recent_score": 0.6928,
-  "five_papers": 4,
-  "five_score": 0.9786,
-  "mix_score": {
-   "journal": [
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "astar": [
-    0.6928,
-    0.9786,
-    0.9786,
-    0.9786
-   ],
-   "other": [
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ]
-  },
-  "mix_papers": {
-   "journal": [
-    0,
-    0,
-    0,
-    0
-   ],
-   "astar": [
-    3,
-    4,
-    4,
-    4
-   ],
-   "other": [
-    0,
-    0,
-    0,
-    0
-   ]
-  },
-  "mix_wscore": {
-   "journal": [
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "astar": [
-    0.6928,
-    0.9786,
-    0.9786,
-    0.9786
-   ],
-   "other": [
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ]
-  },
-  "wscore": 0.9786,
-  "mix_json": "{\"s\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.6928,0.9786,0.9786,0.9786],\"other\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.6928,0.9786,0.9786,0.9786],\"other\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,0,0,0],\"astar\":[3,4,4,4],\"other\":[0,0,0,0]}}"
- },
- {
   "slug": "journals-ccr",
   "stream": "journals/ccr",
   "name": "Computer Communication Review (ACM SIGCOMM)",
@@ -18478,6 +18488,639 @@
   },
   "wscore": 1.5324,
   "mix_json": "{\"s\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.0,0.0,0.4287,2.5287],\"other\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.0,0.0,0.2598,1.5324],\"other\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,0,0,0],\"astar\":[0,0,1,4],\"other\":[0,0,0,0]}}"
+ },
+ {
+  "slug": "conf-iclr",
+  "stream": "conf/iclr",
+  "name": "ICLR",
+  "title": "International Conference on Learning Representations (ICLR)",
+  "kind": "conference",
+  "rank": "A*",
+  "group": "astar",
+  "core_rank": "A*",
+  "csrankings": "iclr",
+  "sjr_quartile": "",
+  "weight": 0.927,
+  "tier": 4,
+  "weight_rate": 0.333,
+  "weight_basis": "citation impact: 14.2% of papers in their field's top 1%; field Artificial Intelligence draws 12.5 citations per paper from other fields (OpenAlex, 2019-2023)",
+  "people": [
+   {
+    "slug": "thanh-le",
+    "name": "Thanh Le",
+    "papers": 2
+   },
+   {
+    "slug": "bo-qian",
+    "name": "Bo Qian",
+    "papers": 1
+   },
+   {
+    "slug": "manabu-tsukada",
+    "name": "Manabu Tsukada",
+    "papers": 1
+   },
+   {
+    "slug": "ehsan-javanmardi",
+    "name": "Ehsan Javanmardi",
+    "papers": 1
+   },
+   {
+    "slug": "xun-shao",
+    "name": "Xun Shao",
+    "papers": 1
+   }
+  ],
+  "papers": 4,
+  "score": 1.1603,
+  "journal": 0,
+  "conference": 4,
+  "recent_papers": 3,
+  "recent_score": 1.0834,
+  "five_papers": 4,
+  "five_score": 1.1603,
+  "mix_score": {
+   "journal": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "astar": [
+    1.0834,
+    1.1603,
+    1.1603,
+    1.1603
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "mix_papers": {
+   "journal": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "astar": [
+    3,
+    4,
+    4,
+    4
+   ],
+   "other": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "mix_wscore": {
+   "journal": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "astar": [
+    1.0043,
+    1.0756,
+    1.0756,
+    1.0756
+   ],
+   "other": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "wscore": 1.0756,
+  "mix_json": "{\"s\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[1.0834,1.1603,1.1603,1.1603],\"other\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[1.0043,1.0756,1.0756,1.0756],\"other\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,0,0,0],\"astar\":[3,4,4,4],\"other\":[0,0,0,0]}}",
+  "rejected": [
+   {
+    "year": 2027,
+    "title": "Capability Cards for Compiling Feature Interfaces between Heterogeneous, Independently Trained Collaborative Perception Systems",
+    "status": "withdrawn",
+    "conf": "ICLR",
+    "venue_slug": "conf-iclr",
+    "authors": [
+     {
+      "name": "Hao Si",
+      "slug": ""
+     },
+     {
+      "name": "Hanlin Wu",
+      "slug": ""
+     },
+     {
+      "name": "Ehsan Javanmardi",
+      "slug": "ehsan-javanmardi"
+     },
+     {
+      "name": "Manabu Tsukada",
+      "slug": "manabu-tsukada"
+     }
+    ],
+    "url": "https://openreview.net/forum?id=5Zny95OauM"
+   },
+   {
+    "year": 2027,
+    "title": "EvoSpace: Co-Evolving the Harness and Edit Space for Memory-Grounded Question Answering",
+    "status": "withdrawn",
+    "conf": "ICLR",
+    "venue_slug": "conf-iclr",
+    "authors": [
+     {
+      "name": "Gaofeng Zhu",
+      "slug": ""
+     },
+     {
+      "name": "Linyao Chen",
+      "slug": ""
+     },
+     {
+      "name": "Guangtao Zeng",
+      "slug": ""
+     },
+     {
+      "name": "Huirong Zhou",
+      "slug": ""
+     },
+     {
+      "name": "Noboru Koshizuka",
+      "slug": ""
+     },
+     {
+      "name": "Xuan Song",
+      "slug": ""
+     },
+     {
+      "name": "Ryosuke Shibasaki",
+      "slug": ""
+     },
+     {
+      "name": "Jinyu Chen",
+      "slug": ""
+     },
+     {
+      "name": "Hill Hiroki Kobayashi",
+      "slug": "hill-hiroki-kobayashi"
+     },
+     {
+      "name": "Qicheng Lao",
+      "slug": ""
+     }
+    ],
+    "url": "https://openreview.net/forum?id=MQoRwlss2y"
+   },
+   {
+    "year": 2027,
+    "title": "What Motion Compensation Removes from Accumulated Radar and When It Still Helps",
+    "status": "withdrawn",
+    "conf": "ICLR",
+    "venue_slug": "conf-iclr",
+    "authors": [
+     {
+      "name": "Zhangcheng Hou",
+      "slug": ""
+     },
+     {
+      "name": "Tomoaki Ohtsuki",
+      "slug": "tomoaki-ohtsuki"
+     }
+    ],
+    "url": "https://openreview.net/forum?id=oQSPsAkC77"
+   },
+   {
+    "year": 2026,
+    "title": "DFCA: Decentralized Federated Clustering Algorithm",
+    "status": "withdrawn",
+    "conf": "ICLR",
+    "venue_slug": "conf-iclr",
+    "authors": [
+     {
+      "name": "Jonas Kirch",
+      "slug": ""
+     },
+     {
+      "name": "Sebastian Becker",
+      "slug": ""
+     },
+     {
+      "name": "Tiago Koketsu Rodrigues",
+      "slug": "tiago-koketsu-rodrigues"
+     },
+     {
+      "name": "Stefan Harmeling",
+      "slug": ""
+     }
+    ],
+    "url": "https://openreview.net/forum?id=orwQupGIl0"
+   },
+   {
+    "year": 2026,
+    "title": "Diffusion-Inspired Reconfiguration of Transformers for Uncertainty Quantification",
+    "status": "rejected",
+    "conf": "ICLR",
+    "venue_slug": "conf-iclr",
+    "authors": [
+     {
+      "name": "Manh Cuong Dao",
+      "slug": ""
+     },
+     {
+      "name": "Quang Hung Pham",
+      "slug": ""
+     },
+     {
+      "name": "Phi Le Nguyen",
+      "slug": ""
+     },
+     {
+      "name": "Truong Thao Nguyen",
+      "slug": "truong-thao-nguyen"
+     },
+     {
+      "name": "Bryan Kian Hsiang Low",
+      "slug": ""
+     },
+     {
+      "name": "Trong Nghia Hoang",
+      "slug": ""
+     }
+    ],
+    "url": "https://openreview.net/forum?id=cjoO4CNC41"
+   },
+   {
+    "year": 2026,
+    "title": "FM-EAC: Feature Model-based Enhanced Actor-Critic for Multi-Task Control in Dynamic Environments",
+    "status": "withdrawn",
+    "conf": "ICLR",
+    "venue_slug": "conf-iclr",
+    "authors": [
+     {
+      "name": "Quanxi Zhou",
+      "slug": ""
+     },
+     {
+      "name": "Wencan Mao",
+      "slug": "wencan-mao"
+     },
+     {
+      "name": "Manabu Tsukada",
+      "slug": "manabu-tsukada"
+     },
+     {
+      "name": "John C.S. Lui",
+      "slug": ""
+     },
+     {
+      "name": "Yusheng Ji",
+      "slug": "yusheng-ji"
+     }
+    ],
+    "url": "https://openreview.net/forum?id=vqVzEIYY6v"
+   },
+   {
+    "year": 2026,
+    "title": "Fed MobiLLM: Efficient Federated LLM Fine-Tuning over Heterogeneous Mobile Devices via Server Assisted Side-Tuning",
+    "status": "withdrawn",
+    "conf": "ICLR",
+    "venue_slug": "conf-iclr",
+    "authors": [
+     {
+      "name": "Xingke Yang",
+      "slug": ""
+     },
+     {
+      "name": "Liang Li",
+      "slug": ""
+     },
+     {
+      "name": "Sicong Li",
+      "slug": ""
+     },
+     {
+      "name": "Liwei Guan",
+      "slug": ""
+     },
+     {
+      "name": "Hao Wang",
+      "slug": ""
+     },
+     {
+      "name": "Xiaoqi Qin",
+      "slug": ""
+     },
+     {
+      "name": "Jiang Liu",
+      "slug": "jiang-liu"
+     },
+     {
+      "name": "Xin Fu",
+      "slug": ""
+     },
+     {
+      "name": "Miao Pan",
+      "slug": ""
+     }
+    ],
+    "url": "https://openreview.net/forum?id=5teUb96ZsF"
+   },
+   {
+    "year": 2026,
+    "title": "MoVie: Multimodal Video Compression with Text Guidance",
+    "status": "rejected",
+    "conf": "ICLR",
+    "venue_slug": "conf-iclr",
+    "authors": [
+     {
+      "name": "Jiaqi Hu",
+      "slug": ""
+     },
+     {
+      "name": "Haoji Hu",
+      "slug": ""
+     },
+     {
+      "name": "Heming Sun",
+      "slug": "heming-sun"
+     },
+     {
+      "name": "Lianrui Mu",
+      "slug": ""
+     }
+    ],
+    "url": "https://openreview.net/forum?id=NnCe27xT8O"
+   },
+   {
+    "year": 2026,
+    "title": "Pseudo-GT Driven Region-Constrained Black-Box Attack on Semantic Models for Autonomous Driving",
+    "status": "withdrawn",
+    "conf": "ICLR",
+    "venue_slug": "conf-iclr",
+    "authors": [
+     {
+      "name": "Shengyao Wang",
+      "slug": ""
+     },
+     {
+      "name": "Chenhao Wu",
+      "slug": ""
+     },
+     {
+      "name": "Junpei Xue",
+      "slug": ""
+     },
+     {
+      "name": "Lingfeng Yao",
+      "slug": ""
+     },
+     {
+      "name": "Chenpei Huang",
+      "slug": ""
+     },
+     {
+      "name": "Miao Pan",
+      "slug": ""
+     },
+     {
+      "name": "Jiang Liu",
+      "slug": "jiang-liu"
+     }
+    ],
+    "url": "https://openreview.net/forum?id=BTmc8Llsuz"
+   },
+   {
+    "year": 2026,
+    "title": "SpeeCheck: Self-Contained Speech Integrity Verification via Embedded Acoustic Fingerprints",
+    "status": "rejected",
+    "conf": "ICLR",
+    "venue_slug": "conf-iclr",
+    "authors": [
+     {
+      "name": "Lingfeng Yao",
+      "slug": ""
+     },
+     {
+      "name": "Chenpei Huang",
+      "slug": ""
+     },
+     {
+      "name": "Shengyao Wang",
+      "slug": ""
+     },
+     {
+      "name": "Junpei Xue",
+      "slug": ""
+     },
+     {
+      "name": "Hanqing Guo",
+      "slug": ""
+     },
+     {
+      "name": "Jiang Liu",
+      "slug": "jiang-liu"
+     },
+     {
+      "name": "Xun Chen",
+      "slug": ""
+     },
+     {
+      "name": "Miao Pan",
+      "slug": ""
+     }
+    ],
+    "url": "https://openreview.net/forum?id=XKAcf5UbwD"
+   },
+   {
+    "year": 2026,
+    "title": "UFL: Uncertainty-Driven Federated Learning",
+    "status": "withdrawn",
+    "conf": "ICLR",
+    "venue_slug": "conf-iclr",
+    "authors": [
+     {
+      "name": "Jinhua Chen",
+      "slug": ""
+     },
+     {
+      "name": "Yuning Qiu",
+      "slug": ""
+     },
+     {
+      "name": "Keping Yu",
+      "slug": "keping-yu"
+     },
+     {
+      "name": "Qibin Zhao",
+      "slug": ""
+     }
+    ],
+    "url": "https://openreview.net/forum?id=PSGBG2rBbg"
+   },
+   {
+    "year": 2025,
+    "title": "Causal Graph Learning via Distributional Invariance of Cause-Effect Relationship",
+    "status": "rejected",
+    "conf": "ICLR",
+    "venue_slug": "conf-iclr",
+    "authors": [
+     {
+      "name": "Nang Hung Nguyen",
+      "slug": ""
+     },
+     {
+      "name": "Trong Nghia Hoang",
+      "slug": ""
+     },
+     {
+      "name": "Truong Thao Nguyen",
+      "slug": "truong-thao-nguyen"
+     },
+     {
+      "name": "Phi Le Nguyen",
+      "slug": ""
+     },
+     {
+      "name": "Masashi Sugiyama",
+      "slug": ""
+     }
+    ],
+    "url": "https://openreview.net/forum?id=Lxst78Rrwj"
+   },
+   {
+    "year": 2025,
+    "title": "FROM LOW TO HIGH-VALUE DESIGNS: OFFLINE OPTIMIZATION VIA GENERALIZED DIFFUSION",
+    "status": "rejected",
+    "conf": "ICLR",
+    "venue_slug": "conf-iclr",
+    "authors": [
+     {
+      "name": "Manh Cuong Dao",
+      "slug": ""
+     },
+     {
+      "name": "The Hung Tran",
+      "slug": ""
+     },
+     {
+      "name": "Phi Le Nguyen",
+      "slug": ""
+     },
+     {
+      "name": "Truong Thao Nguyen",
+      "slug": "truong-thao-nguyen"
+     },
+     {
+      "name": "Trong Nghia Hoang",
+      "slug": ""
+     }
+    ],
+    "url": "https://openreview.net/forum?id=K9Elg2JrvY"
+   },
+   {
+    "year": 2025,
+    "title": "Mirror Descent Actor Critic via Bounded Advantage Learning",
+    "status": "rejected",
+    "conf": "ICLR",
+    "venue_slug": "conf-iclr",
+    "authors": [
+     {
+      "name": "Ryo Iwaki",
+      "slug": "ryo-iwaki"
+     }
+    ],
+    "url": "https://openreview.net/forum?id=wXIncJRlK0"
+   },
+   {
+    "year": 2024,
+    "title": "Associative Transformer is a Sparse Representation Learner",
+    "status": "rejected",
+    "conf": "ICLR",
+    "venue_slug": "conf-iclr",
+    "authors": [
+     {
+      "name": "Yuwei Sun",
+      "slug": ""
+     },
+     {
+      "name": "Hideya Ochiai",
+      "slug": "hideya-ochiai"
+     },
+     {
+      "name": "Zhirong Wu",
+      "slug": ""
+     },
+     {
+      "name": "Stephen Lin",
+      "slug": ""
+     },
+     {
+      "name": "Ryota Kanai",
+      "slug": ""
+     }
+    ],
+    "url": "https://openreview.net/forum?id=qKhpp9YAkO"
+   },
+   {
+    "year": 2024,
+    "title": "Measuring Local and Shuffled Privacy of Gradient Randomized Response",
+    "status": "withdrawn",
+    "conf": "ICLR",
+    "venue_slug": "conf-iclr",
+    "authors": [
+     {
+      "name": "Marin Matsumoto",
+      "slug": ""
+     },
+     {
+      "name": "Tsubasa Takahashi",
+      "slug": ""
+     },
+     {
+      "name": "Seng Pei Liew",
+      "slug": ""
+     },
+     {
+      "name": "Masato Oguchi",
+      "slug": "masato-oguchi"
+     }
+    ],
+    "url": "https://openreview.net/forum?id=Oe4XdjTP4y"
+   },
+   {
+    "year": 2024,
+    "title": "SENSITIVITY-INFORMED REGULARIZATION FOR OFFLINE BLACK-BOX OPTIMIZATION",
+    "status": "withdrawn",
+    "conf": "ICLR",
+    "venue_slug": "conf-iclr",
+    "authors": [
+     {
+      "name": "Manh Cuong Dao",
+      "slug": ""
+     },
+     {
+      "name": "Phi Le Nguyen",
+      "slug": ""
+     },
+     {
+      "name": "Truong Thao Nguyen",
+      "slug": "truong-thao-nguyen"
+     },
+     {
+      "name": "Trong Nghia Hoang",
+      "slug": ""
+     }
+    ],
+    "url": "https://openreview.net/forum?id=XCVuT5Stl5"
+   }
+  ]
  },
  {
   "slug": "conf-mobicom",
@@ -22134,619 +22777,6 @@
   },
   "wscore": 0.4433,
   "mix_json": "{\"s\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.0,0.6666,0.6666,0.6666],\"other\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.0,0.4433,0.4433,0.4433],\"other\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,0,0,0],\"astar\":[0,1,1,1],\"other\":[0,0,0,0]}}"
- },
- {
-  "slug": "conf-iclr",
-  "stream": "conf/iclr",
-  "name": "ICLR",
-  "title": "International Conference on Learning Representations (ICLR)",
-  "kind": "conference",
-  "rank": "A*",
-  "group": "astar",
-  "core_rank": "A*",
-  "csrankings": "iclr",
-  "sjr_quartile": "",
-  "weight": 0.927,
-  "tier": 4,
-  "weight_rate": 0.333,
-  "weight_basis": "citation impact: 14.2% of papers in their field's top 1%; field Artificial Intelligence draws 12.5 citations per paper from other fields (OpenAlex, 2019-2023)",
-  "people": [
-   {
-    "slug": "xun-shao",
-    "name": "Xun Shao",
-    "papers": 1
-   }
-  ],
-  "papers": 1,
-  "score": 0.0769,
-  "journal": 0,
-  "conference": 1,
-  "recent_papers": 0,
-  "recent_score": 0.0,
-  "five_papers": 1,
-  "five_score": 0.0769,
-  "mix_score": {
-   "journal": [
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "astar": [
-    0.0,
-    0.0769,
-    0.0769,
-    0.0769
-   ],
-   "other": [
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ]
-  },
-  "mix_papers": {
-   "journal": [
-    0,
-    0,
-    0,
-    0
-   ],
-   "astar": [
-    0,
-    1,
-    1,
-    1
-   ],
-   "other": [
-    0,
-    0,
-    0,
-    0
-   ]
-  },
-  "mix_wscore": {
-   "journal": [
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "astar": [
-    0.0,
-    0.0713,
-    0.0713,
-    0.0713
-   ],
-   "other": [
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ]
-  },
-  "wscore": 0.0713,
-  "mix_json": "{\"s\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.0,0.0769,0.0769,0.0769],\"other\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.0,0.0713,0.0713,0.0713],\"other\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,0,0,0],\"astar\":[0,1,1,1],\"other\":[0,0,0,0]}}",
-  "rejected": [
-   {
-    "year": 2027,
-    "title": "Capability Cards for Compiling Feature Interfaces between Heterogeneous, Independently Trained Collaborative Perception Systems",
-    "status": "withdrawn",
-    "conf": "ICLR",
-    "venue_slug": "conf-iclr",
-    "authors": [
-     {
-      "name": "Hao Si",
-      "slug": ""
-     },
-     {
-      "name": "Hanlin Wu",
-      "slug": ""
-     },
-     {
-      "name": "Ehsan Javanmardi",
-      "slug": "ehsan-javanmardi"
-     },
-     {
-      "name": "Manabu Tsukada",
-      "slug": "manabu-tsukada"
-     }
-    ],
-    "url": "https://openreview.net/forum?id=5Zny95OauM"
-   },
-   {
-    "year": 2027,
-    "title": "EvoSpace: Co-Evolving the Harness and Edit Space for Memory-Grounded Question Answering",
-    "status": "withdrawn",
-    "conf": "ICLR",
-    "venue_slug": "conf-iclr",
-    "authors": [
-     {
-      "name": "Gaofeng Zhu",
-      "slug": ""
-     },
-     {
-      "name": "Linyao Chen",
-      "slug": ""
-     },
-     {
-      "name": "Guangtao Zeng",
-      "slug": ""
-     },
-     {
-      "name": "Huirong Zhou",
-      "slug": ""
-     },
-     {
-      "name": "Noboru Koshizuka",
-      "slug": ""
-     },
-     {
-      "name": "Xuan Song",
-      "slug": ""
-     },
-     {
-      "name": "Ryosuke Shibasaki",
-      "slug": ""
-     },
-     {
-      "name": "Jinyu Chen",
-      "slug": ""
-     },
-     {
-      "name": "Hill Hiroki Kobayashi",
-      "slug": "hill-hiroki-kobayashi"
-     },
-     {
-      "name": "Qicheng Lao",
-      "slug": ""
-     }
-    ],
-    "url": "https://openreview.net/forum?id=MQoRwlss2y"
-   },
-   {
-    "year": 2027,
-    "title": "What Motion Compensation Removes from Accumulated Radar and When It Still Helps",
-    "status": "withdrawn",
-    "conf": "ICLR",
-    "venue_slug": "conf-iclr",
-    "authors": [
-     {
-      "name": "Zhangcheng Hou",
-      "slug": ""
-     },
-     {
-      "name": "Tomoaki Ohtsuki",
-      "slug": "tomoaki-ohtsuki"
-     }
-    ],
-    "url": "https://openreview.net/forum?id=oQSPsAkC77"
-   },
-   {
-    "year": 2026,
-    "title": "DFCA: Decentralized Federated Clustering Algorithm",
-    "status": "withdrawn",
-    "conf": "ICLR",
-    "venue_slug": "conf-iclr",
-    "authors": [
-     {
-      "name": "Jonas Kirch",
-      "slug": ""
-     },
-     {
-      "name": "Sebastian Becker",
-      "slug": ""
-     },
-     {
-      "name": "Tiago Koketsu Rodrigues",
-      "slug": "tiago-koketsu-rodrigues"
-     },
-     {
-      "name": "Stefan Harmeling",
-      "slug": ""
-     }
-    ],
-    "url": "https://openreview.net/forum?id=orwQupGIl0"
-   },
-   {
-    "year": 2026,
-    "title": "Diffusion-Inspired Reconfiguration of Transformers for Uncertainty Quantification",
-    "status": "rejected",
-    "conf": "ICLR",
-    "venue_slug": "conf-iclr",
-    "authors": [
-     {
-      "name": "Manh Cuong Dao",
-      "slug": ""
-     },
-     {
-      "name": "Quang Hung Pham",
-      "slug": ""
-     },
-     {
-      "name": "Phi Le Nguyen",
-      "slug": ""
-     },
-     {
-      "name": "Truong Thao Nguyen",
-      "slug": "truong-thao-nguyen"
-     },
-     {
-      "name": "Bryan Kian Hsiang Low",
-      "slug": ""
-     },
-     {
-      "name": "Trong Nghia Hoang",
-      "slug": ""
-     }
-    ],
-    "url": "https://openreview.net/forum?id=cjoO4CNC41"
-   },
-   {
-    "year": 2026,
-    "title": "FM-EAC: Feature Model-based Enhanced Actor-Critic for Multi-Task Control in Dynamic Environments",
-    "status": "withdrawn",
-    "conf": "ICLR",
-    "venue_slug": "conf-iclr",
-    "authors": [
-     {
-      "name": "Quanxi Zhou",
-      "slug": ""
-     },
-     {
-      "name": "Wencan Mao",
-      "slug": "wencan-mao"
-     },
-     {
-      "name": "Manabu Tsukada",
-      "slug": "manabu-tsukada"
-     },
-     {
-      "name": "John C.S. Lui",
-      "slug": ""
-     },
-     {
-      "name": "Yusheng Ji",
-      "slug": "yusheng-ji"
-     }
-    ],
-    "url": "https://openreview.net/forum?id=vqVzEIYY6v"
-   },
-   {
-    "year": 2026,
-    "title": "Fed MobiLLM: Efficient Federated LLM Fine-Tuning over Heterogeneous Mobile Devices via Server Assisted Side-Tuning",
-    "status": "withdrawn",
-    "conf": "ICLR",
-    "venue_slug": "conf-iclr",
-    "authors": [
-     {
-      "name": "Xingke Yang",
-      "slug": ""
-     },
-     {
-      "name": "Liang Li",
-      "slug": ""
-     },
-     {
-      "name": "Sicong Li",
-      "slug": ""
-     },
-     {
-      "name": "Liwei Guan",
-      "slug": ""
-     },
-     {
-      "name": "Hao Wang",
-      "slug": ""
-     },
-     {
-      "name": "Xiaoqi Qin",
-      "slug": ""
-     },
-     {
-      "name": "Jiang Liu",
-      "slug": "jiang-liu"
-     },
-     {
-      "name": "Xin Fu",
-      "slug": ""
-     },
-     {
-      "name": "Miao Pan",
-      "slug": ""
-     }
-    ],
-    "url": "https://openreview.net/forum?id=5teUb96ZsF"
-   },
-   {
-    "year": 2026,
-    "title": "MoVie: Multimodal Video Compression with Text Guidance",
-    "status": "rejected",
-    "conf": "ICLR",
-    "venue_slug": "conf-iclr",
-    "authors": [
-     {
-      "name": "Jiaqi Hu",
-      "slug": ""
-     },
-     {
-      "name": "Haoji Hu",
-      "slug": ""
-     },
-     {
-      "name": "Heming Sun",
-      "slug": "heming-sun"
-     },
-     {
-      "name": "Lianrui Mu",
-      "slug": ""
-     }
-    ],
-    "url": "https://openreview.net/forum?id=NnCe27xT8O"
-   },
-   {
-    "year": 2026,
-    "title": "Pseudo-GT Driven Region-Constrained Black-Box Attack on Semantic Models for Autonomous Driving",
-    "status": "withdrawn",
-    "conf": "ICLR",
-    "venue_slug": "conf-iclr",
-    "authors": [
-     {
-      "name": "Shengyao Wang",
-      "slug": ""
-     },
-     {
-      "name": "Chenhao Wu",
-      "slug": ""
-     },
-     {
-      "name": "Junpei Xue",
-      "slug": ""
-     },
-     {
-      "name": "Lingfeng Yao",
-      "slug": ""
-     },
-     {
-      "name": "Chenpei Huang",
-      "slug": ""
-     },
-     {
-      "name": "Miao Pan",
-      "slug": ""
-     },
-     {
-      "name": "Jiang Liu",
-      "slug": "jiang-liu"
-     }
-    ],
-    "url": "https://openreview.net/forum?id=BTmc8Llsuz"
-   },
-   {
-    "year": 2026,
-    "title": "SpeeCheck: Self-Contained Speech Integrity Verification via Embedded Acoustic Fingerprints",
-    "status": "rejected",
-    "conf": "ICLR",
-    "venue_slug": "conf-iclr",
-    "authors": [
-     {
-      "name": "Lingfeng Yao",
-      "slug": ""
-     },
-     {
-      "name": "Chenpei Huang",
-      "slug": ""
-     },
-     {
-      "name": "Shengyao Wang",
-      "slug": ""
-     },
-     {
-      "name": "Junpei Xue",
-      "slug": ""
-     },
-     {
-      "name": "Hanqing Guo",
-      "slug": ""
-     },
-     {
-      "name": "Jiang Liu",
-      "slug": "jiang-liu"
-     },
-     {
-      "name": "Xun Chen",
-      "slug": ""
-     },
-     {
-      "name": "Miao Pan",
-      "slug": ""
-     }
-    ],
-    "url": "https://openreview.net/forum?id=XKAcf5UbwD"
-   },
-   {
-    "year": 2026,
-    "title": "UFL: Uncertainty-Driven Federated Learning",
-    "status": "withdrawn",
-    "conf": "ICLR",
-    "venue_slug": "conf-iclr",
-    "authors": [
-     {
-      "name": "Jinhua Chen",
-      "slug": ""
-     },
-     {
-      "name": "Yuning Qiu",
-      "slug": ""
-     },
-     {
-      "name": "Keping Yu",
-      "slug": "keping-yu"
-     },
-     {
-      "name": "Qibin Zhao",
-      "slug": ""
-     }
-    ],
-    "url": "https://openreview.net/forum?id=PSGBG2rBbg"
-   },
-   {
-    "year": 2025,
-    "title": "Causal Graph Learning via Distributional Invariance of Cause-Effect Relationship",
-    "status": "rejected",
-    "conf": "ICLR",
-    "venue_slug": "conf-iclr",
-    "authors": [
-     {
-      "name": "Nang Hung Nguyen",
-      "slug": ""
-     },
-     {
-      "name": "Trong Nghia Hoang",
-      "slug": ""
-     },
-     {
-      "name": "Truong Thao Nguyen",
-      "slug": "truong-thao-nguyen"
-     },
-     {
-      "name": "Phi Le Nguyen",
-      "slug": ""
-     },
-     {
-      "name": "Masashi Sugiyama",
-      "slug": ""
-     }
-    ],
-    "url": "https://openreview.net/forum?id=Lxst78Rrwj"
-   },
-   {
-    "year": 2025,
-    "title": "FROM LOW TO HIGH-VALUE DESIGNS: OFFLINE OPTIMIZATION VIA GENERALIZED DIFFUSION",
-    "status": "rejected",
-    "conf": "ICLR",
-    "venue_slug": "conf-iclr",
-    "authors": [
-     {
-      "name": "Manh Cuong Dao",
-      "slug": ""
-     },
-     {
-      "name": "The Hung Tran",
-      "slug": ""
-     },
-     {
-      "name": "Phi Le Nguyen",
-      "slug": ""
-     },
-     {
-      "name": "Truong Thao Nguyen",
-      "slug": "truong-thao-nguyen"
-     },
-     {
-      "name": "Trong Nghia Hoang",
-      "slug": ""
-     }
-    ],
-    "url": "https://openreview.net/forum?id=K9Elg2JrvY"
-   },
-   {
-    "year": 2025,
-    "title": "Mirror Descent Actor Critic via Bounded Advantage Learning",
-    "status": "rejected",
-    "conf": "ICLR",
-    "venue_slug": "conf-iclr",
-    "authors": [
-     {
-      "name": "Ryo Iwaki",
-      "slug": "ryo-iwaki"
-     }
-    ],
-    "url": "https://openreview.net/forum?id=wXIncJRlK0"
-   },
-   {
-    "year": 2024,
-    "title": "Associative Transformer is a Sparse Representation Learner",
-    "status": "rejected",
-    "conf": "ICLR",
-    "venue_slug": "conf-iclr",
-    "authors": [
-     {
-      "name": "Yuwei Sun",
-      "slug": ""
-     },
-     {
-      "name": "Hideya Ochiai",
-      "slug": "hideya-ochiai"
-     },
-     {
-      "name": "Zhirong Wu",
-      "slug": ""
-     },
-     {
-      "name": "Stephen Lin",
-      "slug": ""
-     },
-     {
-      "name": "Ryota Kanai",
-      "slug": ""
-     }
-    ],
-    "url": "https://openreview.net/forum?id=qKhpp9YAkO"
-   },
-   {
-    "year": 2024,
-    "title": "Measuring Local and Shuffled Privacy of Gradient Randomized Response",
-    "status": "withdrawn",
-    "conf": "ICLR",
-    "venue_slug": "conf-iclr",
-    "authors": [
-     {
-      "name": "Marin Matsumoto",
-      "slug": ""
-     },
-     {
-      "name": "Tsubasa Takahashi",
-      "slug": ""
-     },
-     {
-      "name": "Seng Pei Liew",
-      "slug": ""
-     },
-     {
-      "name": "Masato Oguchi",
-      "slug": "masato-oguchi"
-     }
-    ],
-    "url": "https://openreview.net/forum?id=Oe4XdjTP4y"
-   },
-   {
-    "year": 2024,
-    "title": "SENSITIVITY-INFORMED REGULARIZATION FOR OFFLINE BLACK-BOX OPTIMIZATION",
-    "status": "withdrawn",
-    "conf": "ICLR",
-    "venue_slug": "conf-iclr",
-    "authors": [
-     {
-      "name": "Manh Cuong Dao",
-      "slug": ""
-     },
-     {
-      "name": "Phi Le Nguyen",
-      "slug": ""
-     },
-     {
-      "name": "Truong Thao Nguyen",
-      "slug": "truong-thao-nguyen"
-     },
-     {
-      "name": "Trong Nghia Hoang",
-      "slug": ""
-     }
-    ],
-    "url": "https://openreview.net/forum?id=XCVuT5Stl5"
-   }
-  ]
  },
  {
   "slug": "conf-icse",

@@ -148,9 +148,9 @@ def accepted_papers():
     out = []
     for r in read_csv("accepted.csv"):
         names = [a.strip() for a in r["authors"].split(";") if a.strip()]
-        out.append({"key": f"accepted/{r['stream']}/{r['year']}/{slugify(r['title'])}", "type": "Inproceedings",
+        out.append({"key": f"accepted/{r['stream']}/{r['year']}/{slugify(r['title'])}", "type": "Article" if r["stream"].startswith("journals/") else "Inproceedings",
                     "title": r["title"], "year": int(r["year"]), "venue": r["venue"], "streams": [r["stream"]],
-                    "toc": "", "doi": "", "pages": r["pages"], "n": len(names), "source": r["source_url"],
+                    "toc": "", "doi": r["source_url"].split("doi.org/")[1].lower() if "doi.org/" in r["source_url"] else "", "pages": r["pages"], "n": len(names), "source": r["source_url"],
                     "authors": [{"name": a, "pid": by_name.get(norm(a), "")} for a in names]})
     people = roster()
     owner = {r["slug"]: (pids(r["dblp_pids"]) or ["slug:" + r["slug"]])[0] for r in people}
