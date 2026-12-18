@@ -1682,6 +1682,265 @@
   ]
  },
  {
+  "honorary": false,
+  "slug": "fumiyuki-adachi",
+  "name": "Fumiyuki Adachi",
+  "name_ja": "安達 文幸",
+  "lab": "wireless-signal-processing-research-group",
+  "lab_inferred": "",
+  "institution": "tohoku",
+  "institution_name": "Tohoku University",
+  "institution_short": "Tohoku U",
+  "institution_url": "",
+  "flag": "",
+  "institution_name_ja": "東北大学",
+  "institution_short_ja": "東北大",
+  "role": "Professor/Professor Emeritus/Research Fellow",
+  "rank": "Emeritus Professor",
+  "iclr": {
+   "profile": ""
+  },
+  "posts": [
+   {
+    "institution": "Tohoku University",
+    "institution_ja": "東北大学",
+    "key": "tohoku",
+    "from": "2024",
+    "to": "",
+    "role": "Professor/Professor Emeritus/Research Fellow",
+    "counted": true,
+    "source": "dblp signature affiliation Tohoku University (2026); ORCID role (Tohoku University, 2000)"
+   }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/18/4890.html"
+  ],
+  "orcid": "0000-0002-5416-0718",
+  "homepage": "",
+  "to_confirm": "current post and role from dblp 2024-2026 affiliations only",
+  "openreview": "",
+  "years": {
+   "1986": 1,
+   "1988": 1,
+   "1989": 2,
+   "1994": 2,
+   "1996": 1,
+   "1997": 1,
+   "1998": 1,
+   "1999": 1,
+   "2000": 4,
+   "2001": 2,
+   "2002": 5,
+   "2003": 2,
+   "2004": 8,
+   "2005": 13,
+   "2006": 20,
+   "2007": 14,
+   "2008": 16,
+   "2009": 17,
+   "2010": 17,
+   "2011": 12,
+   "2012": 18,
+   "2013": 19,
+   "2014": 16,
+   "2015": 11,
+   "2016": 8,
+   "2017": 7,
+   "2018": 8,
+   "2019": 5,
+   "2020": 13,
+   "2021": 14,
+   "2022": 16,
+   "2023": 14,
+   "2024": 14,
+   "2025": 12,
+   "2026": 18
+  },
+  "coauthors": [
+   {
+    "slug": "guan-gui",
+    "name": "Guan Gui",
+    "papers": 78
+   },
+   {
+    "slug": "tomoaki-ohtsuki",
+    "name": "Tomoaki Ohtsuki",
+    "papers": 16
+   },
+   {
+    "slug": "xia-sijie",
+    "name": "Xia Sijie",
+    "papers": 5
+   },
+   {
+    "slug": "kenichi-higuchi",
+    "name": "Kenichi Higuchi",
+    "papers": 5
+   },
+   {
+    "slug": "dusit-niyato",
+    "name": "Dusit Niyato",
+    "papers": 4
+   },
+   {
+    "slug": "suguru-kameda",
+    "name": "Suguru Kameda",
+    "papers": 2
+   },
+   {
+    "slug": "zhengran-he",
+    "name": "Zhengran He",
+    "papers": 2
+   },
+   {
+    "slug": "mehdi-bennis",
+    "name": "Mehdi Bennis",
+    "papers": 2
+   },
+   {
+    "slug": "shiwen-mao",
+    "name": "Shiwen Mao",
+    "papers": 1
+   },
+   {
+    "slug": "yoshimi-fujii",
+    "name": "Yoshimi Fujii",
+    "papers": 1
+   },
+   {
+    "slug": "koji-ishibashi",
+    "name": "Koji Ishibashi",
+    "papers": 1
+   },
+   {
+    "slug": "hai-lin",
+    "name": "Hai Lin",
+    "papers": 1
+   },
+   {
+    "slug": "masugi-inoue",
+    "name": "Masugi Inoue",
+    "papers": 1
+   }
+  ],
+  "papers": 333,
+  "score": 97.4839,
+  "journal": 109,
+  "conference": 224,
+  "recent_papers": 18,
+  "recent_score": 2.3573,
+  "five_papers": 74,
+  "five_score": 12.0298,
+  "mix_score": {
+   "journal": [
+    2.3573,
+    8.4628,
+    11.3092,
+    22.0841
+   ],
+   "astar": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "other": [
+    0.0,
+    3.567,
+    11.8427,
+    75.3998
+   ],
+   "none": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "mix_papers": {
+   "journal": [
+    18,
+    57,
+    74,
+    109
+   ],
+   "astar": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "other": [
+    0,
+    17,
+    47,
+    224
+   ],
+   "none": [
+    7,
+    26,
+    85,
+    525
+   ]
+  },
+  "mix_wscore": {
+   "journal": [
+    0.9365,
+    3.487,
+    4.5851,
+    9.3301
+   ],
+   "astar": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "other": [
+    0.0,
+    0.7245,
+    2.4027,
+    15.5288
+   ],
+   "none": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "wscore": 24.8589,
+  "mix_json": "{\"s\":{\"journal\":[2.3573,8.4628,11.3092,22.0841],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,3.567,11.8427,75.3998],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.9365,3.487,4.5851,9.3301],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,0.7245,2.4027,15.5288],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[18,57,74,109],\"astar\":[0,0,0,0],\"other\":[0,17,47,224],\"none\":[7,26,85,525]},\"n\":[-3.0,-20.0,-58.0,-374.0]}",
+  "shown": true,
+  "origin": "Japan",
+  "origin_source": "name (estimate)",
+  "country": "JP",
+  "origin_flag": "🇯🇵",
+  "origin_country_source": "name (estimate)",
+  "pct": {
+   "recent": {
+    "all": 7,
+    "journal": 4,
+    "astar": null,
+    "other": null
+   },
+   "total": {
+    "all": 1,
+    "journal": 2,
+    "astar": null,
+    "other": 1
+   }
+  },
+  "pct_n": 359,
+  "country_group": "JP",
+  "penalty": [
+   -3.0,
+   -20.0,
+   -58.0,
+   -374.0
+  ]
+ },
+ {
   "honorary": true,
   "slug": "song-guo",
   "name": "Song Guo",
@@ -2446,263 +2705,6 @@
   ]
  },
  {
-  "honorary": false,
-  "slug": "fumiyuki-adachi",
-  "name": "Fumiyuki Adachi",
-  "name_ja": "安達 文幸",
-  "lab": "wireless-signal-processing-research-group",
-  "lab_inferred": "",
-  "institution": "tohoku",
-  "institution_name": "Tohoku University",
-  "institution_short": "Tohoku U",
-  "institution_url": "",
-  "flag": "",
-  "institution_name_ja": "東北大学",
-  "institution_short_ja": "東北大",
-  "role": "Professor/Professor Emeritus/Research Fellow",
-  "rank": "Emeritus Professor",
-  "iclr": {
-   "profile": ""
-  },
-  "posts": [
-   {
-    "institution": "Tohoku University",
-    "institution_ja": "東北大学",
-    "key": "tohoku",
-    "from": "2024",
-    "to": "",
-    "role": "Professor/Professor Emeritus/Research Fellow",
-    "counted": true,
-    "source": "dblp signature affiliation Tohoku University (2026); ORCID role (Tohoku University, 2000)"
-   }
-  ],
-  "dblp": [
-   "https://dblp.org/pid/18/4890.html"
-  ],
-  "orcid": "0000-0002-5416-0718",
-  "homepage": "",
-  "to_confirm": "current post and role from dblp 2024-2026 affiliations only",
-  "openreview": "",
-  "years": {
-   "1986": 1,
-   "1988": 1,
-   "1989": 2,
-   "1994": 2,
-   "1996": 1,
-   "1997": 1,
-   "1998": 1,
-   "1999": 1,
-   "2000": 4,
-   "2001": 2,
-   "2002": 5,
-   "2004": 3,
-   "2006": 14,
-   "2007": 14,
-   "2008": 16,
-   "2009": 17,
-   "2010": 17,
-   "2011": 12,
-   "2012": 18,
-   "2013": 19,
-   "2014": 16,
-   "2015": 11,
-   "2016": 8,
-   "2017": 7,
-   "2018": 8,
-   "2019": 5,
-   "2020": 13,
-   "2021": 14,
-   "2022": 16,
-   "2023": 14,
-   "2024": 14,
-   "2025": 12,
-   "2026": 18
-  },
-  "coauthors": [
-   {
-    "slug": "guan-gui",
-    "name": "Guan Gui",
-    "papers": 78
-   },
-   {
-    "slug": "tomoaki-ohtsuki",
-    "name": "Tomoaki Ohtsuki",
-    "papers": 16
-   },
-   {
-    "slug": "xia-sijie",
-    "name": "Xia Sijie",
-    "papers": 5
-   },
-   {
-    "slug": "kenichi-higuchi",
-    "name": "Kenichi Higuchi",
-    "papers": 5
-   },
-   {
-    "slug": "dusit-niyato",
-    "name": "Dusit Niyato",
-    "papers": 4
-   },
-   {
-    "slug": "suguru-kameda",
-    "name": "Suguru Kameda",
-    "papers": 2
-   },
-   {
-    "slug": "zhengran-he",
-    "name": "Zhengran He",
-    "papers": 2
-   },
-   {
-    "slug": "mehdi-bennis",
-    "name": "Mehdi Bennis",
-    "papers": 2
-   },
-   {
-    "slug": "shiwen-mao",
-    "name": "Shiwen Mao",
-    "papers": 1
-   },
-   {
-    "slug": "yoshimi-fujii",
-    "name": "Yoshimi Fujii",
-    "papers": 1
-   },
-   {
-    "slug": "koji-ishibashi",
-    "name": "Koji Ishibashi",
-    "papers": 1
-   },
-   {
-    "slug": "hai-lin",
-    "name": "Hai Lin",
-    "papers": 1
-   },
-   {
-    "slug": "masugi-inoue",
-    "name": "Masugi Inoue",
-    "papers": 1
-   }
-  ],
-  "papers": 307,
-  "score": 86.1509,
-  "journal": 109,
-  "conference": 198,
-  "recent_papers": 18,
-  "recent_score": 2.3573,
-  "five_papers": 74,
-  "five_score": 12.0298,
-  "mix_score": {
-   "journal": [
-    2.3573,
-    8.4628,
-    11.3092,
-    22.0841
-   ],
-   "astar": [
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "other": [
-    0.0,
-    3.567,
-    11.8427,
-    64.0668
-   ],
-   "none": [
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ]
-  },
-  "mix_papers": {
-   "journal": [
-    18,
-    57,
-    74,
-    109
-   ],
-   "astar": [
-    0,
-    0,
-    0,
-    0
-   ],
-   "other": [
-    0,
-    17,
-    47,
-    198
-   ],
-   "none": [
-    7,
-    26,
-    71,
-    358
-   ]
-  },
-  "mix_wscore": {
-   "journal": [
-    0.9365,
-    3.487,
-    4.5851,
-    9.3301
-   ],
-   "astar": [
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "other": [
-    0.0,
-    0.7245,
-    2.4027,
-    13.3869
-   ],
-   "none": [
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ]
-  },
-  "wscore": 22.717,
-  "mix_json": "{\"s\":{\"journal\":[2.3573,8.4628,11.3092,22.0841],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,3.567,11.8427,64.0668],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.9365,3.487,4.5851,9.3301],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,0.7245,2.4027,13.3869],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[18,57,74,109],\"astar\":[0,0,0,0],\"other\":[0,17,47,198],\"none\":[7,26,71,358]},\"n\":[-3.0,-20.0,-52.0,-308.0]}",
-  "shown": true,
-  "origin": "Japan",
-  "origin_source": "name (estimate)",
-  "country": "JP",
-  "origin_flag": "🇯🇵",
-  "origin_country_source": "name (estimate)",
-  "pct": {
-   "recent": {
-    "all": 7,
-    "journal": 4,
-    "astar": null,
-    "other": null
-   },
-   "total": {
-    "all": 1,
-    "journal": 2,
-    "astar": null,
-    "other": 1
-   }
-  },
-  "pct_n": 359,
-  "country_group": "JP",
-  "penalty": [
-   -3.0,
-   -20.0,
-   -52.0,
-   -308.0
-  ]
- },
- {
   "honorary": true,
   "slug": "shiwen-mao",
   "name": "Shiwen Mao",
@@ -3002,9 +3004,9 @@
    "2021": 14,
    "2022": 21,
    "2023": 32,
-   "2024": 27,
+   "2024": 28,
    "2025": 30,
-   "2026": 32
+   "2026": 33
   },
   "coauthors": [
    {
@@ -3058,14 +3060,14 @@
     "papers": 1
    }
   ],
-  "papers": 316,
-  "score": 81.1912,
+  "papers": 318,
+  "score": 81.6912,
   "journal": 106,
-  "conference": 210,
-  "recent_papers": 32,
-  "recent_score": 6.6924,
-  "five_papers": 142,
-  "five_score": 30.6819,
+  "conference": 212,
+  "recent_papers": 33,
+  "recent_score": 6.9424,
+  "five_papers": 144,
+  "five_score": 31.1819,
   "mix_score": {
    "journal": [
     4.3982,
@@ -3074,16 +3076,16 @@
     26.5927
    ],
    "astar": [
-    1.5442,
-    12.3328,
-    19.0947,
-    28.529
+    1.7942,
+    12.5828,
+    19.3447,
+    28.779
    ],
    "other": [
     0.75,
-    3.8417,
-    7.611,
-    26.0695
+    4.0917,
+    7.861,
+    26.3195
    ],
    "none": [
     0.0,
@@ -3100,22 +3102,22 @@
     106
    ],
    "astar": [
-    9,
-    61,
-    89,
-    120
+    10,
+    62,
+    90,
+    121
    ],
    "other": [
     2,
-    16,
-    32,
-    90
+    17,
+    33,
+    91
    ],
    "none": [
-    7,
-    50,
-    96,
-    242
+    11,
+    54,
+    102,
+    252
    ]
   },
   "mix_wscore": {
@@ -3126,16 +3128,16 @@
     9.2318
    ],
    "astar": [
-    1.0458,
-    8.8474,
-    12.8213,
-    16.8061
+    1.235,
+    9.0367,
+    13.0106,
+    16.9953
    ],
    "other": [
     0.1728,
-    0.9612,
-    1.9955,
-    5.9329
+    0.9934,
+    2.0277,
+    5.9652
    ],
    "none": [
     0.0,
@@ -3144,8 +3146,8 @@
     0.0
    ]
   },
-  "wscore": 31.9708,
-  "mix_json": "{\"s\":{\"journal\":[4.3982,14.5074,18.8348,26.5927],\"astar\":[1.5442,12.3328,19.0947,28.529],\"other\":[0.75,3.8417,7.611,26.0695],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[1.4762,5.11,6.6879,9.2318],\"astar\":[1.0458,8.8474,12.8213,16.8061],\"other\":[0.1728,0.9612,1.9955,5.9329],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[21,65,80,106],\"astar\":[9,61,89,120],\"other\":[2,16,32,90],\"none\":[7,50,96,242]},\"n\":[0.0,-4.0,-17.0,-63.0]}",
+  "wscore": 32.1923,
+  "mix_json": "{\"s\":{\"journal\":[4.3982,14.5074,18.8348,26.5927],\"astar\":[1.7942,12.5828,19.3447,28.779],\"other\":[0.75,4.0917,7.861,26.3195],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[1.4762,5.11,6.6879,9.2318],\"astar\":[1.235,9.0367,13.0106,16.9953],\"other\":[0.1728,0.9934,2.0277,5.9652],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[21,65,80,106],\"astar\":[10,62,90,121],\"other\":[2,17,33,91],\"none\":[11,54,102,252]},\"n\":[0.0,-4.0,-18.0,-64.0]}",
   "shown": true,
   "origin": "Other",
   "origin_source": "name (estimate)",
@@ -3158,8 +3160,8 @@
   "penalty": [
    0.0,
    -4.0,
-   -17.0,
-   -63.0
+   -18.0,
+   -64.0
   ]
  },
  {
@@ -4609,6 +4611,480 @@
   ]
  },
  {
+  "honorary": false,
+  "slug": "yusheng-ji",
+  "name": "Yusheng Ji",
+  "name_ja": "計 宇生",
+  "lab": "ji-lab",
+  "lab_inferred": "",
+  "institution": "nii",
+  "institution_name": "National Institute of Informatics",
+  "institution_short": "NII",
+  "institution_url": "",
+  "flag": "",
+  "institution_name_ja": "国立情報学研究所",
+  "institution_short_ja": "NII",
+  "role": "Emeritus Professor",
+  "rank": "Emeritus Professor",
+  "iclr": {
+   "profile": "~Yusheng_Ji1",
+   "submitted": 1,
+   "accepted": 0,
+   "not_accepted": [
+    {
+     "year": 2026,
+     "title": "FM-EAC: Feature Model-based Enhanced Actor-Critic for Multi-Task Control in Dynamic Environments",
+     "status": "withdrawn",
+     "conf": "ICLR",
+     "venue_slug": "conf-iclr",
+     "authors": [
+      {
+       "name": "Quanxi Zhou",
+       "slug": ""
+      },
+      {
+       "name": "Wencan Mao",
+       "slug": "wencan-mao"
+      },
+      {
+       "name": "Manabu Tsukada",
+       "slug": "manabu-tsukada"
+      },
+      {
+       "name": "John C.S. Lui",
+       "slug": ""
+      },
+      {
+       "name": "Yusheng Ji",
+       "slug": "yusheng-ji"
+      }
+     ],
+     "url": "https://openreview.net/forum?id=vqVzEIYY6v"
+    }
+   ]
+  },
+  "posts": [
+   {
+    "institution": "National Institute of Informatics",
+    "institution_ja": "国立情報学研究所",
+    "key": "nii",
+    "from": "2010",
+    "to": "",
+    "role": "Emeritus Professor",
+    "counted": true,
+    "source": "dblp signature affiliations (NII on the papers 2003-2026); retired, now Emeritus Professor (the maintainer, 2026-12-01)"
+   }
+  ],
+  "dblp": [
+   "https://dblp.org/pid/53/4376.html"
+  ],
+  "orcid": "",
+  "homepage": "",
+  "to_confirm": "",
+  "openreview": "~Yusheng_Ji1",
+  "years": {
+   "2006": 2,
+   "2007": 3,
+   "2008": 8,
+   "2009": 10,
+   "2010": 11,
+   "2011": 7,
+   "2012": 14,
+   "2013": 7,
+   "2014": 24,
+   "2015": 16,
+   "2016": 11,
+   "2017": 17,
+   "2018": 20,
+   "2019": 12,
+   "2020": 11,
+   "2021": 13,
+   "2022": 8,
+   "2023": 12,
+   "2024": 13,
+   "2025": 18,
+   "2026": 19
+  },
+  "coauthors": [
+   {
+    "slug": "celimuge-wu",
+    "name": "Celimuge Wu",
+    "papers": 36
+   },
+   {
+    "slug": "zhi-liu",
+    "name": "Zhi Liu",
+    "papers": 33
+   },
+   {
+    "slug": "jie-li-sjtu",
+    "name": "Jie Li",
+    "papers": 31
+   },
+   {
+    "slug": "hao-zhou",
+    "name": "Hao Zhou",
+    "papers": 31
+   },
+   {
+    "slug": "xiaoyan-wang",
+    "name": "Xiaoyan Wang",
+    "papers": 25
+   },
+   {
+    "slug": "yi-han-chiang",
+    "name": "Yi-Han Chiang",
+    "papers": 21
+   },
+   {
+    "slug": "xianfu-chen",
+    "name": "Xianfu Chen",
+    "papers": 15
+   },
+   {
+    "slug": "hai-lin",
+    "name": "Hai Lin",
+    "papers": 12
+   },
+   {
+    "slug": "satoshi-ohzahata",
+    "name": "Satoshi Ohzahata",
+    "papers": 10
+   },
+   {
+    "slug": "john-c-s-lui",
+    "name": "John C. S. Lui",
+    "papers": 8
+   },
+   {
+    "slug": "van-an-le",
+    "name": "Van An Le",
+    "papers": 8
+   },
+   {
+    "slug": "wencan-mao",
+    "name": "Wencan Mao",
+    "papers": 7
+   },
+   {
+    "slug": "yangfei-lin",
+    "name": "Yangfei Lin",
+    "papers": 7
+   },
+   {
+    "slug": "mehdi-bennis",
+    "name": "Mehdi Bennis",
+    "papers": 7
+   },
+   {
+    "slug": "tsutomu-yoshinaga",
+    "name": "Tsutomu Yoshinaga",
+    "papers": 7
+   },
+   {
+    "slug": "kensuke-fukuda",
+    "name": "Kensuke Fukuda",
+    "papers": 6
+   },
+   {
+    "slug": "mianxiong-dong",
+    "name": "Mianxiong Dong",
+    "papers": 6
+   },
+   {
+    "slug": "yongbing-zhang",
+    "name": "Yongbing Zhang",
+    "papers": 6
+   },
+   {
+    "slug": "kien-nguyen",
+    "name": "Kien Nguyen",
+    "papers": 6
+   },
+   {
+    "slug": "michihiro-koibuchi",
+    "name": "Michihiro Koibuchi",
+    "papers": 6
+   },
+   {
+    "slug": "thanh-le",
+    "name": "Thanh Le",
+    "papers": 5
+   },
+   {
+    "slug": "shigeo-urushidani",
+    "name": "Shigeo Urushidani",
+    "papers": 5
+   },
+   {
+    "slug": "caijuan-chen",
+    "name": "Caijuan Chen",
+    "papers": 4
+   },
+   {
+    "slug": "bo-qian",
+    "name": "Bo Qian",
+    "papers": 4
+   },
+   {
+    "slug": "xun-shao",
+    "name": "Xun Shao",
+    "papers": 4
+   },
+   {
+    "slug": "masahiro-umehira",
+    "name": "Masahiro Umehira",
+    "papers": 4
+   },
+   {
+    "slug": "manabu-tsukada",
+    "name": "Manabu Tsukada",
+    "papers": 3
+   },
+   {
+    "slug": "norio-shiratori",
+    "name": "Norio Shiratori",
+    "papers": 3
+   },
+   {
+    "slug": "jia-liu",
+    "name": "Jia Liu",
+    "papers": 3
+   },
+   {
+    "slug": "tutomu-murase",
+    "name": "Tutomu Murase",
+    "papers": 3
+   },
+   {
+    "slug": "rui-yin",
+    "name": "Rui Yin",
+    "papers": 3
+   },
+   {
+    "slug": "shiwen-mao",
+    "name": "Shiwen Mao",
+    "papers": 3
+   },
+   {
+    "slug": "hiroshi-masui",
+    "name": "Hiroshi Masui",
+    "papers": 3
+   },
+   {
+    "slug": "xuemin-shen",
+    "name": "Xuemin (Sherman) Shen",
+    "papers": 3
+   },
+   {
+    "slug": "kohei-shiomoto",
+    "name": "Kohei Shiomoto",
+    "papers": 3
+   },
+   {
+    "slug": "megumi-kaneko",
+    "name": "Megumi Kaneko",
+    "papers": 2
+   },
+   {
+    "slug": "go-hasegawa",
+    "name": "Go Hasegawa",
+    "papers": 2
+   },
+   {
+    "slug": "mohsen-guizani",
+    "name": "Mohsen Guizani",
+    "papers": 2
+   },
+   {
+    "slug": "tomoaki-ohtsuki",
+    "name": "Tomoaki Ohtsuki",
+    "papers": 1
+   },
+   {
+    "slug": "tarik-taleb",
+    "name": "Tarik Taleb",
+    "papers": 1
+   },
+   {
+    "slug": "jin-nakazato",
+    "name": "Jin Nakazato",
+    "papers": 1
+   },
+   {
+    "slug": "takeshi-matsumura",
+    "name": "Takeshi Matsumura",
+    "papers": 1
+   },
+   {
+    "slug": "takeshi-hirai",
+    "name": "Takeshi Hirai",
+    "papers": 1
+   },
+   {
+    "slug": "kaoru-ota",
+    "name": "Kaoru Ota",
+    "papers": 1
+   },
+   {
+    "slug": "truong-thao-nguyen",
+    "name": "Truong Thao Nguyen",
+    "papers": 1
+   },
+   {
+    "slug": "zhaoyang-du",
+    "name": "Zhaoyang Du",
+    "papers": 1
+   },
+   {
+    "slug": "noriaki-kamiyama",
+    "name": "Noriaki Kamiyama",
+    "papers": 1
+   },
+   {
+    "slug": "susumu-ishihara",
+    "name": "Susumu Ishihara",
+    "papers": 1
+   },
+   {
+    "slug": "bo-gu",
+    "name": "Bo Gu",
+    "papers": 1
+   },
+   {
+    "slug": "takashi-kurimoto",
+    "name": "Takashi Kurimoto",
+    "papers": 1
+   },
+   {
+    "slug": "zhu-han",
+    "name": "Zhu Han",
+    "papers": 1
+   },
+   {
+    "slug": "ryota-kawashima",
+    "name": "Ryota Kawashima",
+    "papers": 1
+   }
+  ],
+  "papers": 256,
+  "score": 60.3837,
+  "journal": 69,
+  "conference": 187,
+  "recent_papers": 19,
+  "recent_score": 3.5205,
+  "five_papers": 70,
+  "five_score": 13.2819,
+  "mix_score": {
+   "journal": [
+    1.9788,
+    6.2352,
+    11.3033,
+    13.2775
+   ],
+   "astar": [
+    0.4584,
+    1.0001,
+    1.0001,
+    1.2501
+   ],
+   "other": [
+    1.0833,
+    6.0466,
+    16.3391,
+    45.8561
+   ],
+   "none": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "mix_papers": {
+   "journal": [
+    12,
+    36,
+    60,
+    69
+   ],
+   "astar": [
+    3,
+    7,
+    7,
+    8
+   ],
+   "other": [
+    4,
+    27,
+    76,
+    179
+   ],
+   "none": [
+    15,
+    53,
+    132,
+    333
+   ]
+  },
+  "mix_wscore": {
+   "journal": [
+    0.7631,
+    2.5543,
+    4.9116,
+    5.6811
+   ],
+   "astar": [
+    0.2655,
+    0.6479,
+    0.6479,
+    0.8201
+   ],
+   "other": [
+    0.2471,
+    1.3993,
+    3.7829,
+    10.737
+   ],
+   "none": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "wscore": 17.2383,
+  "mix_json": "{\"s\":{\"journal\":[1.9788,6.2352,11.3033,13.2775],\"astar\":[0.4584,1.0001,1.0001,1.2501],\"other\":[1.0833,6.0466,16.3391,45.8561],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.7631,2.5543,4.9116,5.6811],\"astar\":[0.2655,0.6479,0.6479,0.8201],\"other\":[0.2471,1.3993,3.7829,10.737],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[12,36,60,69],\"astar\":[3,7,7,8],\"other\":[4,27,76,179],\"none\":[15,53,132,333]},\"n\":[0.0,-16.0,-57.0,-168.0]}",
+  "shown": true,
+  "origin": "China",
+  "origin_source": "name (estimate)",
+  "country": "CN",
+  "origin_flag": "🇨🇳",
+  "origin_country_source": "name (estimate)",
+  "pct": {
+   "recent": {
+    "all": 5,
+    "journal": 4,
+    "astar": 3,
+    "other": 8
+   },
+   "total": {
+    "all": 2,
+    "journal": 4,
+    "astar": 4,
+    "other": 2
+   }
+  },
+  "pct_n": 359,
+  "country_group": "CN",
+  "penalty": [
+   0.0,
+   -16.0,
+   -57.0,
+   -168.0
+  ]
+ },
+ {
   "honorary": true,
   "slug": "shahid-mumtaz",
   "name": "Shahid Mumtaz",
@@ -4989,7 +5465,7 @@
     26,
     122,
     303,
-    366
+    367
    ]
   },
   "mix_wscore": {
@@ -5019,7 +5495,7 @@
    ]
   },
   "wscore": 22.0012,
-  "mix_json": "{\"s\":{\"journal\":[10.293,28.841,38.4782,38.4782],\"astar\":[0.0,0.1429,0.1429,0.1429],\"other\":[0.45,9.1227,15.9125,19.7957],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[4.5625,13.1518,17.2599,17.2599],\"astar\":[0.0,0.096,0.096,0.096],\"other\":[0.1323,2.1045,3.7532,4.6453],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[63,179,229,229],\"astar\":[0,1,1,1],\"other\":[2,53,87,101],\"none\":[26,122,303,366]},\"n\":[-11.0,-57.0,-206.0,-259.0]}",
+  "mix_json": "{\"s\":{\"journal\":[10.293,28.841,38.4782,38.4782],\"astar\":[0.0,0.1429,0.1429,0.1429],\"other\":[0.45,9.1227,15.9125,19.7957],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[4.5625,13.1518,17.2599,17.2599],\"astar\":[0.0,0.096,0.096,0.096],\"other\":[0.1323,2.1045,3.7532,4.6453],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[63,179,229,229],\"astar\":[0,1,1,1],\"other\":[2,53,87,101],\"none\":[26,122,303,367]},\"n\":[-11.0,-57.0,-206.0,-260.0]}",
   "shown": true,
   "origin": "China",
   "origin_source": "name (estimate)",
@@ -5033,476 +5509,7 @@
    -11.0,
    -57.0,
    -206.0,
-   -259.0
-  ]
- },
- {
-  "honorary": false,
-  "slug": "yusheng-ji",
-  "name": "Yusheng Ji",
-  "name_ja": "計 宇生",
-  "lab": "ji-lab",
-  "lab_inferred": "",
-  "institution": "nii",
-  "institution_name": "National Institute of Informatics",
-  "institution_short": "NII",
-  "institution_url": "",
-  "flag": "",
-  "institution_name_ja": "国立情報学研究所",
-  "institution_short_ja": "NII",
-  "role": "Emeritus Professor",
-  "rank": "Emeritus Professor",
-  "iclr": {
-   "profile": "~Yusheng_Ji1",
-   "submitted": 1,
-   "accepted": 0,
-   "not_accepted": [
-    {
-     "year": 2026,
-     "title": "FM-EAC: Feature Model-based Enhanced Actor-Critic for Multi-Task Control in Dynamic Environments",
-     "status": "withdrawn",
-     "conf": "ICLR",
-     "venue_slug": "conf-iclr",
-     "authors": [
-      {
-       "name": "Quanxi Zhou",
-       "slug": ""
-      },
-      {
-       "name": "Wencan Mao",
-       "slug": "wencan-mao"
-      },
-      {
-       "name": "Manabu Tsukada",
-       "slug": "manabu-tsukada"
-      },
-      {
-       "name": "John C.S. Lui",
-       "slug": ""
-      },
-      {
-       "name": "Yusheng Ji",
-       "slug": "yusheng-ji"
-      }
-     ],
-     "url": "https://openreview.net/forum?id=vqVzEIYY6v"
-    }
-   ]
-  },
-  "posts": [
-   {
-    "institution": "National Institute of Informatics",
-    "institution_ja": "国立情報学研究所",
-    "key": "nii",
-    "from": "2010",
-    "to": "",
-    "role": "Emeritus Professor",
-    "counted": true,
-    "source": "dblp signature affiliations (NII on the papers 2003-2026); retired, now Emeritus Professor (the maintainer, 2026-12-01)"
-   }
-  ],
-  "dblp": [
-   "https://dblp.org/pid/53/4376.html"
-  ],
-  "orcid": "",
-  "homepage": "",
-  "to_confirm": "",
-  "openreview": "~Yusheng_Ji1",
-  "years": {
-   "2006": 2,
-   "2007": 3,
-   "2008": 6,
-   "2009": 9,
-   "2010": 9,
-   "2011": 7,
-   "2012": 14,
-   "2013": 7,
-   "2014": 24,
-   "2015": 15,
-   "2016": 11,
-   "2017": 17,
-   "2018": 20,
-   "2019": 12,
-   "2020": 11,
-   "2021": 13,
-   "2022": 8,
-   "2023": 12,
-   "2024": 13,
-   "2025": 17,
-   "2026": 17
-  },
-  "coauthors": [
-   {
-    "slug": "celimuge-wu",
-    "name": "Celimuge Wu",
-    "papers": 36
-   },
-   {
-    "slug": "zhi-liu",
-    "name": "Zhi Liu",
-    "papers": 33
-   },
-   {
-    "slug": "jie-li-sjtu",
-    "name": "Jie Li",
-    "papers": 31
-   },
-   {
-    "slug": "hao-zhou",
-    "name": "Hao Zhou",
-    "papers": 31
-   },
-   {
-    "slug": "xiaoyan-wang",
-    "name": "Xiaoyan Wang",
-    "papers": 25
-   },
-   {
-    "slug": "yi-han-chiang",
-    "name": "Yi-Han Chiang",
-    "papers": 21
-   },
-   {
-    "slug": "xianfu-chen",
-    "name": "Xianfu Chen",
-    "papers": 15
-   },
-   {
-    "slug": "hai-lin",
-    "name": "Hai Lin",
-    "papers": 12
-   },
-   {
-    "slug": "satoshi-ohzahata",
-    "name": "Satoshi Ohzahata",
-    "papers": 10
-   },
-   {
-    "slug": "john-c-s-lui",
-    "name": "John C. S. Lui",
-    "papers": 8
-   },
-   {
-    "slug": "van-an-le",
-    "name": "Van An Le",
-    "papers": 8
-   },
-   {
-    "slug": "wencan-mao",
-    "name": "Wencan Mao",
-    "papers": 7
-   },
-   {
-    "slug": "yangfei-lin",
-    "name": "Yangfei Lin",
-    "papers": 7
-   },
-   {
-    "slug": "mehdi-bennis",
-    "name": "Mehdi Bennis",
-    "papers": 7
-   },
-   {
-    "slug": "tsutomu-yoshinaga",
-    "name": "Tsutomu Yoshinaga",
-    "papers": 7
-   },
-   {
-    "slug": "kensuke-fukuda",
-    "name": "Kensuke Fukuda",
-    "papers": 6
-   },
-   {
-    "slug": "yongbing-zhang",
-    "name": "Yongbing Zhang",
-    "papers": 6
-   },
-   {
-    "slug": "kien-nguyen",
-    "name": "Kien Nguyen",
-    "papers": 6
-   },
-   {
-    "slug": "michihiro-koibuchi",
-    "name": "Michihiro Koibuchi",
-    "papers": 6
-   },
-   {
-    "slug": "thanh-le",
-    "name": "Thanh Le",
-    "papers": 5
-   },
-   {
-    "slug": "mianxiong-dong",
-    "name": "Mianxiong Dong",
-    "papers": 5
-   },
-   {
-    "slug": "shigeo-urushidani",
-    "name": "Shigeo Urushidani",
-    "papers": 5
-   },
-   {
-    "slug": "caijuan-chen",
-    "name": "Caijuan Chen",
-    "papers": 4
-   },
-   {
-    "slug": "xun-shao",
-    "name": "Xun Shao",
-    "papers": 4
-   },
-   {
-    "slug": "masahiro-umehira",
-    "name": "Masahiro Umehira",
-    "papers": 4
-   },
-   {
-    "slug": "manabu-tsukada",
-    "name": "Manabu Tsukada",
-    "papers": 3
-   },
-   {
-    "slug": "bo-qian",
-    "name": "Bo Qian",
-    "papers": 3
-   },
-   {
-    "slug": "norio-shiratori",
-    "name": "Norio Shiratori",
-    "papers": 3
-   },
-   {
-    "slug": "jia-liu",
-    "name": "Jia Liu",
-    "papers": 3
-   },
-   {
-    "slug": "tutomu-murase",
-    "name": "Tutomu Murase",
-    "papers": 3
-   },
-   {
-    "slug": "rui-yin",
-    "name": "Rui Yin",
-    "papers": 3
-   },
-   {
-    "slug": "shiwen-mao",
-    "name": "Shiwen Mao",
-    "papers": 3
-   },
-   {
-    "slug": "hiroshi-masui",
-    "name": "Hiroshi Masui",
-    "papers": 3
-   },
-   {
-    "slug": "xuemin-shen",
-    "name": "Xuemin (Sherman) Shen",
-    "papers": 3
-   },
-   {
-    "slug": "kohei-shiomoto",
-    "name": "Kohei Shiomoto",
-    "papers": 3
-   },
-   {
-    "slug": "megumi-kaneko",
-    "name": "Megumi Kaneko",
-    "papers": 2
-   },
-   {
-    "slug": "go-hasegawa",
-    "name": "Go Hasegawa",
-    "papers": 2
-   },
-   {
-    "slug": "mohsen-guizani",
-    "name": "Mohsen Guizani",
-    "papers": 2
-   },
-   {
-    "slug": "tomoaki-ohtsuki",
-    "name": "Tomoaki Ohtsuki",
-    "papers": 1
-   },
-   {
-    "slug": "tarik-taleb",
-    "name": "Tarik Taleb",
-    "papers": 1
-   },
-   {
-    "slug": "jin-nakazato",
-    "name": "Jin Nakazato",
-    "papers": 1
-   },
-   {
-    "slug": "takeshi-matsumura",
-    "name": "Takeshi Matsumura",
-    "papers": 1
-   },
-   {
-    "slug": "takeshi-hirai",
-    "name": "Takeshi Hirai",
-    "papers": 1
-   },
-   {
-    "slug": "truong-thao-nguyen",
-    "name": "Truong Thao Nguyen",
-    "papers": 1
-   },
-   {
-    "slug": "zhaoyang-du",
-    "name": "Zhaoyang Du",
-    "papers": 1
-   },
-   {
-    "slug": "noriaki-kamiyama",
-    "name": "Noriaki Kamiyama",
-    "papers": 1
-   },
-   {
-    "slug": "susumu-ishihara",
-    "name": "Susumu Ishihara",
-    "papers": 1
-   },
-   {
-    "slug": "bo-gu",
-    "name": "Bo Gu",
-    "papers": 1
-   },
-   {
-    "slug": "takashi-kurimoto",
-    "name": "Takashi Kurimoto",
-    "papers": 1
-   },
-   {
-    "slug": "zhu-han",
-    "name": "Zhu Han",
-    "papers": 1
-   },
-   {
-    "slug": "ryota-kawashima",
-    "name": "Ryota Kawashima",
-    "papers": 1
-   }
-  ],
-  "papers": 247,
-  "score": 57.8741,
-  "journal": 66,
-  "conference": 181,
-  "recent_papers": 17,
-  "recent_score": 3.2109,
-  "five_papers": 67,
-  "five_score": 12.8056,
-  "mix_score": {
-   "journal": [
-    1.6692,
-    5.7589,
-    10.827,
-    12.8012
-   ],
-   "astar": [
-    0.4584,
-    1.0001,
-    1.0001,
-    1.2501
-   ],
-   "other": [
-    1.0833,
-    6.0466,
-    16.3391,
-    43.8228
-   ],
-   "none": [
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ]
-  },
-  "mix_papers": {
-   "journal": [
-    10,
-    33,
-    57,
-    66
-   ],
-   "astar": [
-    3,
-    7,
-    7,
-    8
-   ],
-   "other": [
-    4,
-    27,
-    76,
-    173
-   ],
-   "none": [
-    7,
-    39,
-    116,
-    278
-   ]
-  },
-  "mix_wscore": {
-   "journal": [
-    0.6451,
-    2.391,
-    4.7483,
-    5.5178
-   ],
-   "astar": [
-    0.2655,
-    0.6479,
-    0.6479,
-    0.8201
-   ],
-   "other": [
-    0.2471,
-    1.3993,
-    3.7829,
-    10.3502
-   ],
-   "none": [
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ]
-  },
-  "wscore": 16.6881,
-  "mix_json": "{\"s\":{\"journal\":[1.6692,5.7589,10.827,12.8012],\"astar\":[0.4584,1.0001,1.0001,1.2501],\"other\":[1.0833,6.0466,16.3391,43.8228],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.6451,2.391,4.7483,5.5178],\"astar\":[0.2655,0.6479,0.6479,0.8201],\"other\":[0.2471,1.3993,3.7829,10.3502],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[10,33,57,66],\"astar\":[3,7,7,8],\"other\":[4,27,76,173],\"none\":[7,39,116,278]},\"n\":[0.0,-13.0,-55.0,-158.0]}",
-  "shown": true,
-  "origin": "China",
-  "origin_source": "name (estimate)",
-  "country": "CN",
-  "origin_flag": "🇨🇳",
-  "origin_country_source": "name (estimate)",
-  "pct": {
-   "recent": {
-    "all": 5,
-    "journal": 6,
-    "astar": 3,
-    "other": 8
-   },
-   "total": {
-    "all": 2,
-    "journal": 4,
-    "astar": 4,
-    "other": 2
-   }
-  },
-  "pct_n": 359,
-  "country_group": "CN",
-  "penalty": [
-   0.0,
-   -13.0,
-   -55.0,
-   -158.0
+   -260.0
   ]
  },
  {
@@ -6072,6 +6079,11 @@
     "papers": 8
    },
    {
+    "slug": "yusheng-ji",
+    "name": "Yusheng Ji",
+    "papers": 6
+   },
+   {
     "slug": "xuemin-shen",
     "name": "Xuemin (Sherman) Shen",
     "papers": 6
@@ -6084,11 +6096,6 @@
    {
     "slug": "xun-shao",
     "name": "Xun Shao",
-    "papers": 5
-   },
-   {
-    "slug": "yusheng-ji",
-    "name": "Yusheng Ji",
     "papers": 5
    },
    {
@@ -6535,7 +6542,7 @@
    ]
   },
   "wscore": 12.2586,
-  "mix_json": "{\"s\":{\"journal\":[0.3333,1.6665,4.176,11.7186],\"astar\":[0.0,0.0,0.0,2.9499],\"other\":[0.6667,3.3916,7.8666,28.7622],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0567,0.418,0.8363,3.3366],\"astar\":[0.0,0.0,0.0,2.0325],\"other\":[0.1131,0.7759,1.9265,6.8895],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[1,5,13,38],\"astar\":[0,0,0,10],\"other\":[3,14,31,104],\"none\":[9,45,107,594]},\"n\":[-6.0,-32.0,-75.0,-387.0]}",
+  "mix_json": "{\"s\":{\"journal\":[0.3333,1.6665,4.176,11.7186],\"astar\":[0.0,0.0,0.0,2.9499],\"other\":[0.6667,3.3916,7.8666,28.7622],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0567,0.418,0.8363,3.3366],\"astar\":[0.0,0.0,0.0,2.0325],\"other\":[0.1131,0.7759,1.9265,6.8895],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[1,5,13,38],\"astar\":[0,0,0,10],\"other\":[3,14,31,104],\"none\":[9,45,107,594]},\"n\":[-6.0,-32.0,-75.0,-386.0]}",
   "shown": true,
   "origin": "Japan",
   "origin_source": "name (estimate)",
@@ -6562,7 +6569,7 @@
    -6.0,
    -32.0,
    -75.0,
-   -387.0
+   -386.0
   ]
  },
  {
@@ -6701,8 +6708,8 @@
    "none": [
     8,
     29,
-    63,
-    231
+    62,
+    220
    ]
   },
   "mix_wscore": {
@@ -6732,7 +6739,7 @@
    ]
   },
   "wscore": 8.5956,
-  "mix_json": "{\"s\":{\"journal\":[0.3333,0.6666,0.6666,2.5428],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[1.4833,6.4999,12.3328,36.6931],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.138,0.276,0.276,1.2933],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.2803,1.3597,2.4621,7.3023],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[1,2,2,10],\"astar\":[0,0,0,0],\"other\":[5,26,43,125],\"none\":[8,29,63,231]},\"n\":[-7.0,-27.0,-57.0,-165.0]}",
+  "mix_json": "{\"s\":{\"journal\":[0.3333,0.6666,0.6666,2.5428],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[1.4833,6.4999,12.3328,36.6931],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.138,0.276,0.276,1.2933],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.2803,1.3597,2.4621,7.3023],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[1,2,2,10],\"astar\":[0,0,0,0],\"other\":[5,26,43,125],\"none\":[8,29,62,220]},\"n\":[-7.0,-27.0,-56.0,-154.0]}",
   "shown": true,
   "origin": "Japan",
   "origin_source": "name (estimate)",
@@ -6758,8 +6765,8 @@
   "penalty": [
    -7.0,
    -27.0,
-   -57.0,
-   -165.0
+   -56.0,
+   -154.0
   ]
  },
  {
@@ -7562,10 +7569,10 @@
     84
    ],
    "none": [
-    12,
-    46,
-    86,
-    216
+    13,
+    48,
+    89,
+    227
    ]
   },
   "mix_wscore": {
@@ -7595,7 +7602,7 @@
    ]
   },
   "wscore": 9.065,
-  "mix_json": "{\"s\":{\"journal\":[0.5,0.5,1.0,1.2],\"astar\":[0.0,0.0,0.0,0.3333],\"other\":[5.3334,12.0499,17.8999,32.8688],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.1705,0.1705,0.23,0.2782],\"astar\":[0.0,0.0,0.0,0.3326],\"other\":[1.6445,3.4818,4.7386,8.4542],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[1,1,2,3],\"astar\":[0,0,0,1],\"other\":[11,28,46,84],\"none\":[12,46,86,216]},\"n\":[-2.0,-25.0,-51.0,-116.0]}",
+  "mix_json": "{\"s\":{\"journal\":[0.5,0.5,1.0,1.2],\"astar\":[0.0,0.0,0.0,0.3333],\"other\":[5.3334,12.0499,17.8999,32.8688],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.1705,0.1705,0.23,0.2782],\"astar\":[0.0,0.0,0.0,0.3326],\"other\":[1.6445,3.4818,4.7386,8.4542],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[1,1,2,3],\"astar\":[0,0,0,1],\"other\":[11,28,46,84],\"none\":[13,48,89,227]},\"n\":[-3.0,-26.0,-53.0,-120.0]}",
   "shown": true,
   "origin": "Japan",
   "origin_source": "name (estimate)",
@@ -7619,10 +7626,10 @@
   "pct_n": 359,
   "country_group": "JP",
   "penalty": [
-   -2.0,
-   -25.0,
-   -51.0,
-   -116.0
+   -3.0,
+   -26.0,
+   -53.0,
+   -120.0
   ]
  },
  {
@@ -7877,8 +7884,8 @@
    "none": [
     23,
     94,
-    192,
-    233
+    191,
+    232
    ]
   },
   "mix_wscore": {
@@ -7908,7 +7915,7 @@
    ]
   },
   "wscore": 11.8531,
-  "mix_json": "{\"s\":{\"journal\":[5.6935,16.0366,18.1225,18.8558],\"astar\":[0.1111,0.4444,0.4444,0.4444],\"other\":[0.9442,7.0724,9.9559,15.0223],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[2.4269,6.8923,7.7779,8.0392],\"astar\":[0.0915,0.2279,0.2279,0.2279],\"other\":[0.2437,1.6541,2.3715,3.586],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[37,97,108,111],\"astar\":[1,2,2,2],\"other\":[6,43,57,75],\"none\":[23,94,192,233]},\"n\":[-4.0,-33.0,-94.0,-124.0]}",
+  "mix_json": "{\"s\":{\"journal\":[5.6935,16.0366,18.1225,18.8558],\"astar\":[0.1111,0.4444,0.4444,0.4444],\"other\":[0.9442,7.0724,9.9559,15.0223],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[2.4269,6.8923,7.7779,8.0392],\"astar\":[0.0915,0.2279,0.2279,0.2279],\"other\":[0.2437,1.6541,2.3715,3.586],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[37,97,108,111],\"astar\":[1,2,2,2],\"other\":[6,43,57,75],\"none\":[23,94,191,232]},\"n\":[-4.0,-33.0,-93.0,-123.0]}",
   "shown": true,
   "origin": "China",
   "origin_source": "name (estimate)",
@@ -7934,8 +7941,8 @@
   "penalty": [
    -4.0,
    -33.0,
-   -94.0,
-   -124.0
+   -93.0,
+   -123.0
   ]
  },
  {
@@ -8028,6 +8035,11 @@
    {
     "slug": "qianqian-pan",
     "name": "Qianqian Pan",
+    "papers": 1
+   },
+   {
+    "slug": "yusheng-ji",
+    "name": "Yusheng Ji",
     "papers": 1
    },
    {
@@ -9350,10 +9362,10 @@
     56
    ],
    "none": [
-    22,
-    93,
-    123,
-    154
+    24,
+    98,
+    128,
+    156
    ]
   },
   "mix_wscore": {
@@ -9383,7 +9395,7 @@
    ]
   },
   "wscore": 9.4592,
-  "mix_json": "{\"s\":{\"journal\":[2.7039,10.6326,12.8088,13.2088],\"astar\":[0.4838,1.3506,1.5506,1.5506],\"other\":[0.3667,7.0403,9.5738,12.8904],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.923,4.0156,4.8247,5.0221],\"astar\":[0.3258,0.9364,1.0742,1.0742],\"other\":[0.0989,1.938,2.6831,3.363],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[15,61,71,73],\"astar\":[3,8,9,9],\"other\":[2,36,46,56],\"none\":[22,93,123,154]},\"n\":[-1.0,-14.0,-20.0,-31.0]}",
+  "mix_json": "{\"s\":{\"journal\":[2.7039,10.6326,12.8088,13.2088],\"astar\":[0.4838,1.3506,1.5506,1.5506],\"other\":[0.3667,7.0403,9.5738,12.8904],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.923,4.0156,4.8247,5.0221],\"astar\":[0.3258,0.9364,1.0742,1.0742],\"other\":[0.0989,1.938,2.6831,3.363],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[15,61,71,73],\"astar\":[3,8,9,9],\"other\":[2,36,46,56],\"none\":[24,98,128,156]},\"n\":[-3.0,-16.0,-22.0,-33.0]}",
   "shown": true,
   "origin": "China",
   "origin_source": "name (estimate)",
@@ -9407,10 +9419,10 @@
   "pct_n": 359,
   "country_group": "CN",
   "penalty": [
-   -1.0,
-   -14.0,
-   -20.0,
-   -31.0
+   -3.0,
+   -16.0,
+   -22.0,
+   -33.0
   ]
  },
  {
@@ -10034,7 +10046,7 @@
     16,
     38,
     68,
-    121
+    119
    ]
   },
   "mix_wscore": {
@@ -10064,7 +10076,7 @@
    ]
   },
   "wscore": 8.2173,
-  "mix_json": "{\"s\":{\"journal\":[1.6999,5.5499,6.9761,9.6426],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[1.5833,5.8357,8.9648,15.9977],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.67,2.2228,2.859,4.0054],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.3372,1.4429,2.3962,4.2119],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[5,18,23,31],\"astar\":[0,0,0,0],\"other\":[5,21,31,52],\"none\":[16,38,68,121]},\"n\":[-1.0,-15.0,-37.0,-63.0]}",
+  "mix_json": "{\"s\":{\"journal\":[1.6999,5.5499,6.9761,9.6426],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[1.5833,5.8357,8.9648,15.9977],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.67,2.2228,2.859,4.0054],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.3372,1.4429,2.3962,4.2119],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[5,18,23,31],\"astar\":[0,0,0,0],\"other\":[5,21,31,52],\"none\":[16,38,68,119]},\"n\":[-1.0,-15.0,-37.0,-61.0]}",
   "shown": true,
   "origin": "Japan",
   "origin_source": "name (estimate)",
@@ -10091,7 +10103,7 @@
    -1.0,
    -15.0,
    -37.0,
-   -63.0
+   -61.0
   ]
  },
  {
@@ -10792,7 +10804,7 @@
   "pct": {
    "recent": {
     "all": 6,
-    "journal": 4,
+    "journal": 5,
     "astar": null,
     "other": 8
    },
@@ -11059,10 +11071,10 @@
     77
    ],
    "none": [
-    20,
-    77,
-    182,
-    199
+    21,
+    80,
+    184,
+    201
    ]
   },
   "mix_wscore": {
@@ -11092,7 +11104,7 @@
    ]
   },
   "wscore": 5.8022,
-  "mix_json": "{\"s\":{\"journal\":[0.9167,2.9667,4.1667,4.3334],\"astar\":[0.0,0.0,0.25,0.25],\"other\":[3.9762,11.2313,15.4588,17.6589],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.3409,0.9789,1.5716,1.5914],\"astar\":[0.0,0.0,0.1722,0.1722],\"other\":[0.9529,2.5857,3.5377,4.0386],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[4,10,13,14],\"astar\":[0,0,1,1],\"other\":[18,51,67,77],\"none\":[20,77,182,199]},\"n\":[-14.0,-61.0,-136.0,-150.0]}",
+  "mix_json": "{\"s\":{\"journal\":[0.9167,2.9667,4.1667,4.3334],\"astar\":[0.0,0.0,0.25,0.25],\"other\":[3.9762,11.2313,15.4588,17.6589],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.3409,0.9789,1.5716,1.5914],\"astar\":[0.0,0.0,0.1722,0.1722],\"other\":[0.9529,2.5857,3.5377,4.0386],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[4,10,13,14],\"astar\":[0,0,1,1],\"other\":[18,51,67,77],\"none\":[21,80,184,201]},\"n\":[-15.0,-63.0,-137.0,-151.0]}",
   "shown": true,
   "origin": "Japan",
   "origin_source": "name (estimate)",
@@ -11116,10 +11128,10 @@
   "pct_n": 359,
   "country_group": "JP",
   "penalty": [
-   -14.0,
-   -61.0,
-   -136.0,
-   -150.0
+   -15.0,
+   -63.0,
+   -137.0,
+   -151.0
   ]
  },
  {
@@ -14977,10 +14989,10 @@
     30
    ],
    "none": [
-    2,
-    28,
+    3,
+    29,
     52,
-    127
+    126
    ]
   },
   "mix_wscore": {
@@ -15010,7 +15022,7 @@
    ]
   },
   "wscore": 4.0089,
-  "mix_json": "{\"s\":{\"journal\":[0.0,0.3333,0.3333,1.5833],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,1.5333,2.0666,13.0831],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.194,0.194,0.6952],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,0.2965,0.3973,3.3136],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,1,1,4],\"astar\":[0,0,0,0],\"other\":[0,3,5,30],\"none\":[2,28,52,127]},\"n\":[-2.0,-16.0,-29.0,-74.0]}",
+  "mix_json": "{\"s\":{\"journal\":[0.0,0.3333,0.3333,1.5833],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,1.5333,2.0666,13.0831],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.194,0.194,0.6952],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,0.2965,0.3973,3.3136],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,1,1,4],\"astar\":[0,0,0,0],\"other\":[0,3,5,30],\"none\":[3,29,52,126]},\"n\":[-2.0,-16.0,-28.0,-72.0]}",
   "shown": true,
   "origin": "Japan",
   "origin_source": "name (estimate)",
@@ -15036,8 +15048,8 @@
   "penalty": [
    -2.0,
    -16.0,
-   -29.0,
-   -74.0
+   -28.0,
+   -72.0
   ]
  },
  {
@@ -15436,10 +15448,10 @@
     48
    ],
    "none": [
-    6,
-    49,
-    74,
-    161
+    3,
+    46,
+    71,
+    158
    ]
   },
   "mix_wscore": {
@@ -15469,7 +15481,7 @@
    ]
   },
   "wscore": 3.4425,
-  "mix_json": "{\"s\":{\"journal\":[0.0,0.25,1.15,1.15],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.5429,0.5429,1.6429,13.2617],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.0845,0.3083,0.3083],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.1348,0.1348,0.4204,3.1343],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,1,5,5],\"astar\":[0,0,0,0],\"other\":[3,3,8,48],\"none\":[6,49,74,161]},\"n\":[-1.0,-29.0,-42.0,-83.0]}",
+  "mix_json": "{\"s\":{\"journal\":[0.0,0.25,1.15,1.15],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.5429,0.5429,1.6429,13.2617],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.0845,0.3083,0.3083],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.1348,0.1348,0.4204,3.1343],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,1,5,5],\"astar\":[0,0,0,0],\"other\":[3,3,8,48],\"none\":[3,46,71,158]},\"n\":[-1.0,-29.0,-42.0,-83.0]}",
   "shown": true,
   "origin": "Japan",
   "origin_source": "name (estimate)",
@@ -15854,7 +15866,7 @@
     2,
     20,
     52,
-    100
+    99
    ]
   },
   "mix_wscore": {
@@ -15884,7 +15896,7 @@
    ]
   },
   "wscore": 3.8917,
-  "mix_json": "{\"s\":{\"journal\":[0.3334,2.0667,2.5667,3.9],\"astar\":[0.1667,0.1667,0.3667,0.3667],\"other\":[0.5,3.5833,4.9582,9.5107],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.1429,0.8292,1.0074,1.5251],\"astar\":[0.0954,0.0954,0.2158,0.2158],\"other\":[0.0945,0.7939,1.1095,2.1509],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[2,9,11,13],\"astar\":[1,1,2,2],\"other\":[1,8,13,32],\"none\":[2,20,52,100]},\"n\":[-1.0,-10.0,-26.0,-48.0]}",
+  "mix_json": "{\"s\":{\"journal\":[0.3334,2.0667,2.5667,3.9],\"astar\":[0.1667,0.1667,0.3667,0.3667],\"other\":[0.5,3.5833,4.9582,9.5107],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.1429,0.8292,1.0074,1.5251],\"astar\":[0.0954,0.0954,0.2158,0.2158],\"other\":[0.0945,0.7939,1.1095,2.1509],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[2,9,11,13],\"astar\":[1,1,2,2],\"other\":[1,8,13,32],\"none\":[2,20,52,99]},\"n\":[-1.0,-10.0,-26.0,-47.0]}",
   "shown": true,
   "origin": "China",
   "origin_source": "origin.csv",
@@ -15911,7 +15923,7 @@
    -1.0,
    -10.0,
    -26.0,
-   -48.0
+   -47.0
   ]
  },
  {
@@ -16256,7 +16268,7 @@
     1,
     48,
     120,
-    211
+    210
    ]
   },
   "mix_wscore": {
@@ -16286,7 +16298,7 @@
    ]
   },
   "wscore": 4.8248,
-  "mix_json": "{\"s\":{\"journal\":[0.0,0.25,0.25,0.3333],\"astar\":[0.0,0.8095,1.3095,1.3095],\"other\":[1.0,4.6943,7.0609,12.0023],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.1455,0.1455,0.1942],\"astar\":[0.0,0.6593,1.0818,1.0818],\"other\":[0.189,1.1655,1.9405,3.5488],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,1,1,2],\"astar\":[0,3,5,5],\"other\":[2,15,25,41],\"none\":[1,48,120,211]},\"n\":[-1.0,-41.0,-104.0,-172.0]}",
+  "mix_json": "{\"s\":{\"journal\":[0.0,0.25,0.25,0.3333],\"astar\":[0.0,0.8095,1.3095,1.3095],\"other\":[1.0,4.6943,7.0609,12.0023],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.1455,0.1455,0.1942],\"astar\":[0.0,0.6593,1.0818,1.0818],\"other\":[0.189,1.1655,1.9405,3.5488],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,1,1,2],\"astar\":[0,3,5,5],\"other\":[2,15,25,41],\"none\":[1,48,120,210]},\"n\":[-1.0,-41.0,-104.0,-171.0]}",
   "shown": true,
   "origin": "Japan",
   "origin_source": "name (estimate)",
@@ -16313,7 +16325,7 @@
    -1.0,
    -41.0,
    -104.0,
-   -172.0
+   -171.0
   ]
  },
  {
@@ -17388,10 +17400,10 @@
     45
    ],
    "none": [
-    10,
-    49,
-    110,
-    128
+    11,
+    50,
+    107,
+    119
    ]
   },
   "mix_wscore": {
@@ -17421,7 +17433,7 @@
    ]
   },
   "wscore": 3.4486,
-  "mix_json": "{\"s\":{\"journal\":[0.0,1.15,2.3596,2.8596],\"astar\":[0.0,0.1667,0.1667,0.4167],\"other\":[0.0,2.5292,6.1831,9.4093],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.4579,0.8305,1.0163],\"astar\":[0.0,0.1149,0.1149,0.2871],\"other\":[0.0,0.6225,1.4583,2.1452],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,7,13,15],\"astar\":[0,1,1,2],\"other\":[0,14,33,45],\"none\":[10,49,110,128]},\"n\":[-5.0,-25.0,-64.0,-68.0]}",
+  "mix_json": "{\"s\":{\"journal\":[0.0,1.15,2.3596,2.8596],\"astar\":[0.0,0.1667,0.1667,0.4167],\"other\":[0.0,2.5292,6.1831,9.4093],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.4579,0.8305,1.0163],\"astar\":[0.0,0.1149,0.1149,0.2871],\"other\":[0.0,0.6225,1.4583,2.1452],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,7,13,15],\"astar\":[0,1,1,2],\"other\":[0,14,33,45],\"none\":[11,50,107,119]},\"n\":[-5.0,-25.0,-61.0,-65.0]}",
   "shown": true,
   "origin": "China",
   "origin_source": "name (estimate)",
@@ -17447,8 +17459,8 @@
   "penalty": [
    -5.0,
    -25.0,
-   -64.0,
-   -68.0
+   -61.0,
+   -65.0
   ]
  },
  {
@@ -17805,9 +17817,9 @@
    ],
    "none": [
     2,
-    24,
-    72,
-    127
+    23,
+    60,
+    108
    ]
   },
   "mix_wscore": {
@@ -17837,7 +17849,7 @@
    ]
   },
   "wscore": 2.4211,
-  "mix_json": "{\"s\":{\"journal\":[0.0,0.6666,0.9999,0.9999],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.4,2.3165,6.5913,10.384],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.1946,0.2513,0.2513],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.059,0.4118,1.1916,2.1698],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,2,3,3],\"astar\":[0,0,0,0],\"other\":[2,8,23,35],\"none\":[2,24,72,127]},\"n\":[0.0,-7.0,-28.0,-49.0]}",
+  "mix_json": "{\"s\":{\"journal\":[0.0,0.6666,0.9999,0.9999],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.4,2.3165,6.5913,10.384],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.1946,0.2513,0.2513],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.059,0.4118,1.1916,2.1698],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,2,3,3],\"astar\":[0,0,0,0],\"other\":[2,8,23,35],\"none\":[2,23,60,108]},\"n\":[0.0,-7.0,-28.0,-48.0]}",
   "shown": true,
   "origin": "Other",
   "origin_source": "origin.csv",
@@ -17864,7 +17876,7 @@
    0.0,
    -7.0,
    -28.0,
-   -49.0
+   -48.0
   ]
  },
  {
@@ -18826,7 +18838,7 @@
     2,
     16,
     23,
-    166
+    165
    ]
   },
   "mix_wscore": {
@@ -18856,7 +18868,7 @@
    ]
   },
   "wscore": 2.6698,
-  "mix_json": "{\"s\":{\"journal\":[0.5,1.0,1.6333,1.6333],\"astar\":[0.3333,0.3333,0.3333,0.5833],\"other\":[0.5,2.45,3.2,8.4831],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.085,0.283,0.4139,0.4139],\"astar\":[0.3326,0.3326,0.3326,0.5049],\"other\":[0.189,0.4963,0.6578,1.7511],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[1,3,6,6],\"astar\":[1,1,1,2],\"other\":[1,6,9,26],\"none\":[2,16,23,166]},\"n\":[-2.0,-13.0,-20.0,-102.0]}",
+  "mix_json": "{\"s\":{\"journal\":[0.5,1.0,1.6333,1.6333],\"astar\":[0.3333,0.3333,0.3333,0.5833],\"other\":[0.5,2.45,3.2,8.4831],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.085,0.283,0.4139,0.4139],\"astar\":[0.3326,0.3326,0.3326,0.5049],\"other\":[0.189,0.4963,0.6578,1.7511],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[1,3,6,6],\"astar\":[1,1,1,2],\"other\":[1,6,9,26],\"none\":[2,16,23,165]},\"n\":[-2.0,-13.0,-20.0,-101.0]}",
   "shown": true,
   "origin": "Japan",
   "origin_source": "name (estimate)",
@@ -18883,7 +18895,7 @@
    -2.0,
    -13.0,
    -20.0,
-   -102.0
+   -101.0
   ]
  },
  {
@@ -20639,7 +20651,7 @@
     0,
     10,
     24,
-    54
+    53
    ]
   },
   "mix_wscore": {
@@ -20669,7 +20681,7 @@
    ]
   },
   "wscore": 2.4298,
-  "mix_json": "{\"s\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.0,0.0,0.0,0.5],\"other\":[0.5,1.8333,3.8166,9.0999],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.0,0.0,0.0,0.138],\"other\":[0.0945,0.4822,0.8709,2.2918],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,0,0,0],\"astar\":[0,0,0,1],\"other\":[1,4,10,24],\"none\":[0,10,24,54]},\"n\":[0.0,-7.0,-14.0,-33.0]}",
+  "mix_json": "{\"s\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.0,0.0,0.0,0.5],\"other\":[0.5,1.8333,3.8166,9.0999],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.0,0.0,0.0,0.138],\"other\":[0.0945,0.4822,0.8709,2.2918],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,0,0,0],\"astar\":[0,0,0,1],\"other\":[1,4,10,24],\"none\":[0,10,24,53]},\"n\":[0.0,-7.0,-14.0,-32.0]}",
   "shown": true,
   "origin": "Japan",
   "origin_source": "name (estimate)",
@@ -20696,7 +20708,7 @@
    0.0,
    -7.0,
    -14.0,
-   -33.0
+   -32.0
   ]
  },
  {
@@ -22970,9 +22982,9 @@
    ],
    "none": [
     35,
-    124,
-    127,
-    129
+    123,
+    126,
+    128
    ]
   },
   "mix_wscore": {
@@ -23002,7 +23014,7 @@
    ]
   },
   "wscore": 2.2888,
-  "mix_json": "{\"s\":{\"journal\":[0.843,1.5931,1.5931,1.5931],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[3.0624,6.8399,7.2399,7.2399],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.3268,0.6215,0.6215,0.6215],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.6675,1.5881,1.6673,1.6673],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[5,9,9,9],\"astar\":[0,0,0,0],\"other\":[16,35,37,37],\"none\":[35,124,127,129]},\"n\":[-22.0,-61.0,-64.0,-66.0]}",
+  "mix_json": "{\"s\":{\"journal\":[0.843,1.5931,1.5931,1.5931],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[3.0624,6.8399,7.2399,7.2399],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.3268,0.6215,0.6215,0.6215],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.6675,1.5881,1.6673,1.6673],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[5,9,9,9],\"astar\":[0,0,0,0],\"other\":[16,35,37,37],\"none\":[35,123,126,128]},\"n\":[-22.0,-61.0,-64.0,-66.0]}",
   "shown": true,
   "origin": "Japan",
   "origin_source": "name (estimate)",
@@ -25816,10 +25828,10 @@
     12
    ],
    "none": [
-    5,
-    20,
-    27,
-    41
+    6,
+    21,
+    28,
+    42
    ]
   },
   "mix_wscore": {
@@ -25849,7 +25861,7 @@
    ]
   },
   "wscore": 2.8274,
-  "mix_json": "{\"s\":{\"journal\":[0.0,2.7167,3.6917,4.475],\"astar\":[0.0,0.0,0.5833,0.5833],\"other\":[0.0,0.5358,1.4524,2.8857],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.8926,1.2319,1.5692],\"astar\":[0.0,0.0,0.3646,0.3646],\"other\":[0.0,0.1328,0.4433,0.8936],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,12,17,20],\"astar\":[0,0,2,2],\"other\":[0,3,6,12],\"none\":[5,20,27,41]},\"n\":[-3.0,-5.0,-7.0,-15.0]}",
+  "mix_json": "{\"s\":{\"journal\":[0.0,2.7167,3.6917,4.475],\"astar\":[0.0,0.0,0.5833,0.5833],\"other\":[0.0,0.5358,1.4524,2.8857],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.8926,1.2319,1.5692],\"astar\":[0.0,0.0,0.3646,0.3646],\"other\":[0.0,0.1328,0.4433,0.8936],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,12,17,20],\"astar\":[0,0,2,2],\"other\":[0,3,6,12],\"none\":[6,21,28,42]},\"n\":[-3.0,-5.0,-7.0,-15.0]}",
   "shown": true,
   "origin": "Japan",
   "origin_source": "name (estimate)",
@@ -26277,9 +26289,9 @@
    ],
    "none": [
     7,
-    32,
-    43,
-    82
+    33,
+    44,
+    83
    ]
   },
   "mix_wscore": {
@@ -26309,7 +26321,7 @@
    ]
   },
   "wscore": 1.8756,
-  "mix_json": "{\"s\":{\"journal\":[0.0,0.25,0.375,0.625],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.75,2.9832,4.3927,7.2825],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.1035,0.1457,0.247],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.1417,0.7328,1.0571,1.6286],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,1,2,3],\"astar\":[0,0,0,0],\"other\":[2,9,15,29],\"none\":[7,32,43,82]},\"n\":[-6.0,-23.0,-33.0,-65.0]}",
+  "mix_json": "{\"s\":{\"journal\":[0.0,0.25,0.375,0.625],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.75,2.9832,4.3927,7.2825],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.1035,0.1457,0.247],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.1417,0.7328,1.0571,1.6286],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,1,2,3],\"astar\":[0,0,0,0],\"other\":[2,9,15,29],\"none\":[7,33,44,83]},\"n\":[-6.0,-24.0,-34.0,-66.0]}",
   "shown": true,
   "origin": "Vietnam",
   "origin_source": "name (estimate)",
@@ -26334,9 +26346,9 @@
   "country_group": "VN",
   "penalty": [
    -6.0,
-   -23.0,
-   -33.0,
-   -65.0
+   -24.0,
+   -34.0,
+   -66.0
   ]
  },
  {
@@ -26508,10 +26520,10 @@
     23
    ],
    "none": [
-    6,
-    31,
-    44,
-    160
+    9,
+    54,
+    76,
+    202
    ]
   },
   "mix_wscore": {
@@ -26541,7 +26553,7 @@
    ]
   },
   "wscore": 2.2738,
-  "mix_json": "{\"s\":{\"journal\":[0.0,0.6666,0.7916,1.2416],\"astar\":[0.0,0.0,0.0,0.25],\"other\":[0.5417,3.2081,3.3192,6.319],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.388,0.423,0.5996],\"astar\":[0.0,0.0,0.0,0.1722],\"other\":[0.145,0.7299,0.7529,1.5019],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,2,3,5],\"astar\":[0,0,0,1],\"other\":[4,12,13,23],\"none\":[6,31,44,160]},\"n\":[-4.0,-25.0,-35.0,-85.0]}",
+  "mix_json": "{\"s\":{\"journal\":[0.0,0.6666,0.7916,1.2416],\"astar\":[0.0,0.0,0.0,0.25],\"other\":[0.5417,3.2081,3.3192,6.319],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.388,0.423,0.5996],\"astar\":[0.0,0.0,0.0,0.1722],\"other\":[0.145,0.7299,0.7529,1.5019],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,2,3,5],\"astar\":[0,0,0,1],\"other\":[4,12,13,23],\"none\":[9,54,76,202]},\"n\":[-7.0,-30.0,-42.0,-92.0]}",
   "shown": true,
   "origin": "Japan",
   "origin_source": "name (estimate)",
@@ -26565,10 +26577,10 @@
   "pct_n": 359,
   "country_group": "JP",
   "penalty": [
-   -4.0,
-   -25.0,
-   -35.0,
-   -85.0
+   -7.0,
+   -30.0,
+   -42.0,
+   -92.0
   ]
  },
  {
@@ -28462,10 +28474,10 @@
     20
    ],
    "none": [
-    2,
-    14,
-    21,
-    21
+    3,
+    15,
+    22,
+    22
    ]
   },
   "mix_wscore": {
@@ -28495,7 +28507,7 @@
    ]
   },
   "wscore": 1.8103,
-  "mix_json": "{\"s\":{\"journal\":[0.0,0.6666,0.6666,0.6666],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.75,5.1997,6.3997,6.3997],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.388,0.388,0.388],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.1654,1.1955,1.4223,1.4223],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,2,2,2],\"astar\":[0,0,0,0],\"other\":[4,17,20,20],\"none\":[2,14,21,21]},\"n\":[-2.0,-10.0,-16.0,-16.0]}",
+  "mix_json": "{\"s\":{\"journal\":[0.0,0.6666,0.6666,0.6666],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.75,5.1997,6.3997,6.3997],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.388,0.388,0.388],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.1654,1.1955,1.4223,1.4223],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,2,2,2],\"astar\":[0,0,0,0],\"other\":[4,17,20,20],\"none\":[3,15,22,22]},\"n\":[-2.0,-10.0,-16.0,-16.0]}",
   "shown": true,
   "origin": "Japan",
   "origin_source": "name (estimate)",
@@ -28690,10 +28702,10 @@
     14
    ],
    "none": [
-    7,
-    56,
-    97,
-    104
+    8,
+    49,
+    75,
+    82
    ]
   },
   "mix_wscore": {
@@ -28723,7 +28735,7 @@
    ]
   },
   "wscore": 2.3546,
-  "mix_json": "{\"s\":{\"journal\":[0.0,1.9335,3.1418,3.1418],\"astar\":[0.125,0.125,0.125,0.125],\"other\":[0.25,1.9917,3.5444,3.7944],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.9823,1.4467,1.4467],\"astar\":[0.103,0.103,0.103,0.103],\"other\":[0.0945,0.4577,0.7626,0.8049],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,10,14,14],\"astar\":[1,1,1,1],\"other\":[1,6,13,14],\"none\":[7,56,97,104]},\"n\":[0.0,-20.0,-34.0,-39.0]}",
+  "mix_json": "{\"s\":{\"journal\":[0.0,1.9335,3.1418,3.1418],\"astar\":[0.125,0.125,0.125,0.125],\"other\":[0.25,1.9917,3.5444,3.7944],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.9823,1.4467,1.4467],\"astar\":[0.103,0.103,0.103,0.103],\"other\":[0.0945,0.4577,0.7626,0.8049],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,10,14,14],\"astar\":[1,1,1,1],\"other\":[1,6,13,14],\"none\":[8,49,75,82]},\"n\":[-1.0,-21.0,-34.0,-39.0]}",
   "shown": true,
   "origin": "China",
   "origin_source": "name (estimate)",
@@ -28747,8 +28759,8 @@
   "pct_n": 359,
   "country_group": "CN",
   "penalty": [
-   0.0,
-   -20.0,
+   -1.0,
+   -21.0,
    -34.0,
    -39.0
   ]
@@ -29311,10 +29323,10 @@
     19
    ],
    "none": [
-    3,
-    31,
-    50,
-    97
+    8,
+    37,
+    63,
+    110
    ]
   },
   "mix_wscore": {
@@ -29344,7 +29356,7 @@
    ]
   },
   "wscore": 1.9308,
-  "mix_json": "{\"s\":{\"journal\":[0.0,0.3333,0.4583,1.6249],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.4167,0.8667,1.5667,5.2665],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.194,0.2362,0.7034],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0788,0.2018,0.3341,1.2274],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,1,2,5],\"astar\":[0,0,0,0],\"other\":[2,4,7,19],\"none\":[3,31,50,97]},\"n\":[-2.0,-27.0,-44.0,-80.0]}",
+  "mix_json": "{\"s\":{\"journal\":[0.0,0.3333,0.4583,1.6249],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.4167,0.8667,1.5667,5.2665],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.194,0.2362,0.7034],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0788,0.2018,0.3341,1.2274],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,1,2,5],\"astar\":[0,0,0,0],\"other\":[2,4,7,19],\"none\":[8,37,63,110]},\"n\":[-6.0,-32.0,-50.0,-86.0]}",
   "shown": true,
   "origin": "Japan",
   "origin_source": "name (estimate)",
@@ -29368,10 +29380,10 @@
   "pct_n": 359,
   "country_group": "JP",
   "penalty": [
-   -2.0,
-   -27.0,
-   -44.0,
-   -80.0
+   -6.0,
+   -32.0,
+   -50.0,
+   -86.0
   ]
  },
  {
@@ -29512,8 +29524,8 @@
    "none": [
     2,
     12,
-    39,
-    54
+    37,
+    50
    ]
   },
   "mix_wscore": {
@@ -29543,7 +29555,7 @@
    ]
   },
   "wscore": 2.1019,
-  "mix_json": "{\"s\":{\"journal\":[0.8333,1.0333,2.4833,2.4833],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,1.8666,3.9748,4.3081],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.378,0.4944,1.022,1.022],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,0.4859,1.017,1.08],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[2,3,7,7],\"astar\":[0,0,0,0],\"other\":[0,6,14,15],\"none\":[2,12,39,54]},\"n\":[-1.0,-9.0,-22.0,-30.0]}",
+  "mix_json": "{\"s\":{\"journal\":[0.8333,1.0333,2.4833,2.4833],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,1.8666,3.9748,4.3081],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.378,0.4944,1.022,1.022],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,0.4859,1.017,1.08],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[2,3,7,7],\"astar\":[0,0,0,0],\"other\":[0,6,14,15],\"none\":[2,12,37,50]},\"n\":[-1.0,-9.0,-20.0,-26.0]}",
   "shown": true,
   "origin": "Japan",
   "origin_source": "name (estimate)",
@@ -29569,8 +29581,8 @@
   "penalty": [
    -1.0,
    -9.0,
-   -22.0,
-   -30.0
+   -20.0,
+   -26.0
   ]
  },
  {
@@ -30094,10 +30106,10 @@
     20
    ],
    "none": [
-    27,
-    62,
-    85,
-    122
+    34,
+    72,
+    94,
+    130
    ]
   },
   "mix_wscore": {
@@ -30127,7 +30139,7 @@
    ]
   },
   "wscore": 2.0331,
-  "mix_json": "{\"s\":{\"journal\":[0.45,0.7596,0.7596,1.0096],\"astar\":[0.0,0.0,0.0,0.4242],\"other\":[1.0833,2.7334,3.0667,5.0909],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.1714,0.2694,0.2694,0.3647],\"astar\":[0.0,0.0,0.0,0.2821],\"other\":[0.3694,0.8217,0.9354,1.3863],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[2,4,4,5],\"astar\":[0,0,0,2],\"other\":[3,10,11,20],\"none\":[27,62,85,122]},\"n\":[-8.0,-22.0,-35.0,-59.0]}",
+  "mix_json": "{\"s\":{\"journal\":[0.45,0.7596,0.7596,1.0096],\"astar\":[0.0,0.0,0.0,0.4242],\"other\":[1.0833,2.7334,3.0667,5.0909],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.1714,0.2694,0.2694,0.3647],\"astar\":[0.0,0.0,0.0,0.2821],\"other\":[0.3694,0.8217,0.9354,1.3863],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[2,4,4,5],\"astar\":[0,0,0,2],\"other\":[3,10,11,20],\"none\":[34,72,94,130]},\"n\":[-15.0,-32.0,-46.0,-70.0]}",
   "shown": true,
   "origin": "Japan",
   "origin_source": "name (estimate)",
@@ -30151,10 +30163,10 @@
   "pct_n": 359,
   "country_group": "JP",
   "penalty": [
-   -8.0,
-   -22.0,
-   -35.0,
-   -59.0
+   -15.0,
+   -32.0,
+   -46.0,
+   -70.0
   ]
  },
  {
@@ -30996,7 +31008,7 @@
   "pct": {
    "recent": {
     "all": 9,
-    "journal": 5,
+    "journal": 6,
     "astar": null,
     "other": 37
    },
@@ -31749,8 +31761,8 @@
    "none": [
     5,
     21,
-    39,
-    39
+    38,
+    38
    ]
   },
   "mix_wscore": {
@@ -31780,7 +31792,7 @@
    ]
   },
   "wscore": 1.9586,
-  "mix_json": "{\"s\":{\"journal\":[1.9999,3.1999,3.3999,3.3999],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[1.0333,1.7762,2.4524,2.4524],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.84,1.2851,1.3713,1.3713],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.2887,0.4595,0.5873,0.5873],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[5,8,9,9],\"astar\":[0,0,0,0],\"other\":[4,8,11,11],\"none\":[5,21,39,39]},\"n\":[-4.0,-18.0,-32.0,-32.0]}",
+  "mix_json": "{\"s\":{\"journal\":[1.9999,3.1999,3.3999,3.3999],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[1.0333,1.7762,2.4524,2.4524],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.84,1.2851,1.3713,1.3713],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.2887,0.4595,0.5873,0.5873],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[5,8,9,9],\"astar\":[0,0,0,0],\"other\":[4,8,11,11],\"none\":[5,21,38,38]},\"n\":[-4.0,-18.0,-31.0,-31.0]}",
   "shown": true,
   "origin": "Japan",
   "origin_source": "name (estimate)",
@@ -31806,8 +31818,8 @@
   "penalty": [
    -4.0,
    -18.0,
-   -32.0,
-   -32.0
+   -31.0,
+   -31.0
   ]
  },
  {
@@ -32468,6 +32480,11 @@
     "papers": 11
    },
    {
+    "slug": "yusheng-ji",
+    "name": "Yusheng Ji",
+    "papers": 4
+   },
+   {
     "slug": "manabu-tsukada",
     "name": "Manabu Tsukada",
     "papers": 3
@@ -32475,11 +32492,6 @@
    {
     "slug": "ehsan-javanmardi",
     "name": "Ehsan Javanmardi",
-    "papers": 3
-   },
-   {
-    "slug": "yusheng-ji",
-    "name": "Yusheng Ji",
     "papers": 3
    },
    {
@@ -32799,8 +32811,8 @@
    "none": [
     7,
     60,
-    94,
-    129
+    93,
+    128
    ]
   },
   "mix_wscore": {
@@ -32830,7 +32842,7 @@
    ]
   },
   "wscore": 1.7922,
-  "mix_json": "{\"s\":{\"journal\":[0.1667,0.1667,0.5,0.5],\"astar\":[0.0,0.7,1.0333,1.0333],\"other\":[0.0,2.2416,3.9415,3.9415],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0563,0.0563,0.1943,0.1943],\"astar\":[0.0,0.505,0.572,0.572],\"other\":[0.0,0.5087,1.0259,1.0259],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[1,1,2,2],\"astar\":[0,2,3,3],\"other\":[0,7,13,13],\"none\":[7,60,94,129]},\"n\":[-6.0,-31.0,-48.0,-61.0]}",
+  "mix_json": "{\"s\":{\"journal\":[0.1667,0.1667,0.5,0.5],\"astar\":[0.0,0.7,1.0333,1.0333],\"other\":[0.0,2.2416,3.9415,3.9415],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0563,0.0563,0.1943,0.1943],\"astar\":[0.0,0.505,0.572,0.572],\"other\":[0.0,0.5087,1.0259,1.0259],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[1,1,2,2],\"astar\":[0,2,3,3],\"other\":[0,7,13,13],\"none\":[7,60,93,128]},\"n\":[-6.0,-31.0,-47.0,-60.0]}",
   "shown": true,
   "origin": "Japan",
   "origin_source": "name (estimate)",
@@ -32856,8 +32868,8 @@
   "penalty": [
    -6.0,
    -31.0,
-   -48.0,
-   -61.0
+   -47.0,
+   -60.0
   ]
  },
  {
@@ -32990,8 +33002,8 @@
    "none": [
     2,
     12,
-    26,
-    30
+    28,
+    36
    ]
   },
   "mix_wscore": {
@@ -33021,7 +33033,7 @@
    ]
   },
   "wscore": 1.6531,
-  "mix_json": "{\"s\":{\"journal\":[1.0,1.6333,2.4666,2.4666],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.3333,1.9762,2.9858,2.9858],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.3385,0.5474,0.9748,0.9748],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.063,0.4078,0.6783,0.6783],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[2,5,7,7],\"astar\":[0,0,0,0],\"other\":[1,9,14,14],\"none\":[2,12,26,30]},\"n\":[-2.0,-6.0,-16.0,-17.0]}",
+  "mix_json": "{\"s\":{\"journal\":[1.0,1.6333,2.4666,2.4666],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.3333,1.9762,2.9858,2.9858],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.3385,0.5474,0.9748,0.9748],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.063,0.4078,0.6783,0.6783],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[2,5,7,7],\"astar\":[0,0,0,0],\"other\":[1,9,14,14],\"none\":[2,12,28,36]},\"n\":[-2.0,-6.0,-16.0,-21.0]}",
   "shown": true,
   "origin": "Japan",
   "origin_source": "name (estimate)",
@@ -33048,7 +33060,7 @@
    -2.0,
    -6.0,
    -16.0,
-   -17.0
+   -21.0
   ]
  },
  {
@@ -36134,8 +36146,8 @@
    "none": [
     21,
     69,
-    111,
-    193
+    110,
+    191
    ]
   },
   "mix_wscore": {
@@ -36165,7 +36177,7 @@
    ]
   },
   "wscore": 1.0574,
-  "mix_json": "{\"s\":{\"journal\":[0.0,0.4,0.6,0.6],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.1667,1.0333,1.2833,3.9832],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.1352,0.2162,0.2162],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.063,0.2364,0.2836,0.8412],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,2,3,3],\"astar\":[0,0,0,0],\"other\":[1,4,5,14],\"none\":[21,69,111,193]},\"n\":[-11.0,-33.0,-54.0,-113.0]}",
+  "mix_json": "{\"s\":{\"journal\":[0.0,0.4,0.6,0.6],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.1667,1.0333,1.2833,3.9832],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.1352,0.2162,0.2162],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.063,0.2364,0.2836,0.8412],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,2,3,3],\"astar\":[0,0,0,0],\"other\":[1,4,5,14],\"none\":[21,69,110,191]},\"n\":[-11.0,-33.0,-53.0,-111.0]}",
   "shown": true,
   "origin": "Other",
   "origin_source": "name (estimate); Korea grouped with Other",
@@ -36191,8 +36203,8 @@
   "penalty": [
    -11.0,
    -33.0,
-   -54.0,
-   -113.0
+   -53.0,
+   -111.0
   ]
  },
  {
@@ -38302,8 +38314,8 @@
    "none": [
     15,
     45,
-    69,
-    86
+    68,
+    84
    ]
   },
   "mix_wscore": {
@@ -38333,7 +38345,7 @@
    ]
   },
   "wscore": 1.2305,
-  "mix_json": "{\"s\":{\"journal\":[0.0,0.1667,0.1667,0.1667],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.5833,2.6166,2.9499,4.0665],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.0635,0.0635,0.0635],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.1989,0.8476,0.9613,1.167],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,1,1,1],\"astar\":[0,0,0,0],\"other\":[2,10,11,15],\"none\":[15,45,69,86]},\"n\":[-14.0,-31.0,-46.0,-54.0]}",
+  "mix_json": "{\"s\":{\"journal\":[0.0,0.1667,0.1667,0.1667],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.5833,2.6166,2.9499,4.0665],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.0635,0.0635,0.0635],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.1989,0.8476,0.9613,1.167],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,1,1,1],\"astar\":[0,0,0,0],\"other\":[2,10,11,15],\"none\":[15,45,68,84]},\"n\":[-14.0,-31.0,-45.0,-52.0]}",
   "shown": true,
   "origin": "Japan",
   "origin_source": "name (estimate)",
@@ -38359,8 +38371,8 @@
   "penalty": [
    -14.0,
    -31.0,
-   -46.0,
-   -54.0
+   -45.0,
+   -52.0
   ]
  },
  {
@@ -48097,8 +48109,8 @@
    "none": [
     1,
     5,
-    16,
-    27
+    17,
+    28
    ]
   },
   "mix_wscore": {
@@ -48128,7 +48140,7 @@
    ]
   },
   "wscore": 0.6878,
-  "mix_json": "{\"s\":{\"journal\":[0.5954,0.7204,0.8454,0.8454],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,0.2,0.9501,1.4501],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.3159,0.3619,0.4137,0.4137],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,0.0378,0.1796,0.2741],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[4,5,6,6],\"astar\":[0,0,0,0],\"other\":[0,1,5,7],\"none\":[1,5,16,27]},\"n\":[-1.0,-4.0,-15.0,-24.0]}",
+  "mix_json": "{\"s\":{\"journal\":[0.5954,0.7204,0.8454,0.8454],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,0.2,0.9501,1.4501],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.3159,0.3619,0.4137,0.4137],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,0.0378,0.1796,0.2741],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[4,5,6,6],\"astar\":[0,0,0,0],\"other\":[0,1,5,7],\"none\":[1,5,17,28]},\"n\":[-1.0,-4.0,-16.0,-25.0]}",
   "shown": true,
   "origin": "China",
   "origin_source": "name (estimate)",
@@ -48154,8 +48166,8 @@
   "penalty": [
    -1.0,
    -4.0,
-   -15.0,
-   -24.0
+   -16.0,
+   -25.0
   ]
  },
  {
@@ -60479,10 +60491,10 @@
     5
    ],
    "none": [
-    3,
-    11,
-    14,
-    15
+    4,
+    12,
+    15,
+    16
    ]
   },
   "mix_wscore": {
@@ -60512,7 +60524,7 @@
    ]
   },
   "wscore": 0.2818,
-  "mix_json": "{\"s\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.3334,0.9501,0.9501,0.9501],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.1095,0.2818,0.2818,0.2818],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,0,0,0],\"astar\":[0,0,0,0],\"other\":[2,5,5,5],\"none\":[3,11,14,15]},\"n\":[-1.0,-9.0,-12.0,-12.0]}",
+  "mix_json": "{\"s\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.3334,0.9501,0.9501,0.9501],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.1095,0.2818,0.2818,0.2818],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,0,0,0],\"astar\":[0,0,0,0],\"other\":[2,5,5,5],\"none\":[4,12,15,16]},\"n\":[-1.0,-9.0,-12.0,-12.0]}",
   "shown": true,
   "origin": "Japan",
   "origin_source": "name (estimate)",

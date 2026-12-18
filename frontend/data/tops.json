@@ -7,8 +7,8 @@
    "institution": "cuhk",
    "institution_short": "CUHK",
    "institution_short_ja": "香港中文大",
-   "score": 28.529,
-   "papers": 120
+   "score": 28.779,
+   "papers": 121
   },
   {
    "slug": "song-guo",
@@ -163,8 +163,18 @@
    "institution": "osaka",
    "institution_short": "Osaka U",
    "institution_short_ja": "阪大",
-   "score": -387.0,
+   "score": -386.0,
    "papers": 594
+  },
+  {
+   "slug": "fumiyuki-adachi",
+   "name": "Fumiyuki Adachi",
+   "name_ja": "安達 文幸",
+   "institution": "tohoku",
+   "institution_short": "Tohoku U",
+   "institution_short_ja": "東北大",
+   "score": -374.0,
+   "papers": 525
   },
   {
    "slug": "atsushi-kanno",
@@ -185,16 +195,6 @@
    "institution_short_ja": "NICT",
    "score": -353.0,
    "papers": 401
-  },
-  {
-   "slug": "fumiyuki-adachi",
-   "name": "Fumiyuki Adachi",
-   "name_ja": "安達 文幸",
-   "institution": "tohoku",
-   "institution_short": "Tohoku U",
-   "institution_short_ja": "東北大",
-   "score": -308.0,
-   "papers": 358
   },
   {
    "slug": "tetsuya-kawanishi",

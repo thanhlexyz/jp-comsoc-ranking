@@ -7,7 +7,7 @@ import urllib.parse
 import urllib.robotparser
 
 from common import CSV_DIR, fetch, norm, read_csv
-from fetch_homepages import QUOTED, entries, text_of
+from fetch_homepages import QUOTED, entries, structured, text_of
 
 LINK = re.compile(r"<a\s[^>]*href=[\"']([^\"'#]+)[\"'][^>]*>(.*?)</a>", re.I | re.S)
 PUB = re.compile(r"publication|papers|業績|論文|achievement|bibliograph", re.I)
@@ -34,13 +34,50 @@ def get(url):
 
 
 def score(page, surname):
-    return sum(1 for e in entries(text_of(page)) if QUOTED.search(e) and surname in norm(e).split())
+    return sum(1 for e in structured(page) or [e for e in entries(text_of(page)) if QUOTED.search(e)] if surname in norm(e).split())
+
+
+def links(url, page, most):
+    out, host, seen = [(url, page)], urllib.parse.urlsplit(url).netloc, {url}
+    for href, label in LINK.findall(page):
+        link = urllib.parse.urljoin(url, html.unescape(href)).split("#")[0]
+        if urllib.parse.urlsplit(link).netloc == host and link not in seen and PUB.search(f"{href} {re.sub(r'<[^>]+>', '', label)}") and not NOT_OWN.search(link):
+            seen.add(link)
+            out.append((link, None))
+        if len(out) > most:
+            break
+    return out
+
+
+def labs(a):
+    roster = [r for r in read_csv("roster.csv") if r["approved"] == "yes" and r.get("honorary") != "yes"]
+    lists = read_csv("homepage_lists.csv")
+    have = {(r["slug"], r["url"]) for r in lists}
+    for lab in read_csv("labs.csv"):
+        members = [r for r in roster if r["lab"] == lab["key"]]
+        page = get(lab["url"]) if lab["url"] and members else ""
+        if not page:
+            continue
+        found = []
+        for link, body in links(lab["url"], page, 6):
+            body = body if body is not None else get(link)
+            for r in members:
+                n = score(body or "", norm(r["name"]).split()[-1])
+                if n >= a.min and (r["slug"], link) not in have:
+                    have.add((r["slug"], link))
+                    lists.append({"slug": r["slug"], "url": link, "render": "", "found_via": f"lab page {lab['url']} ({n} entries)"})
+                    found.append(f"{r['slug']} {n}")
+        print(f"{lab['key']}: {', '.join(found) or '-'}", flush=True)
+    return lists
 
 
 def main():
     ap = argparse.ArgumentParser(description="From each page in pages.csv, find the person's publication list (the page or a same-site link named publications/業績/論文), score it by entries with a quoted title and the person's surname, and add pages with 5+ such entries to homepage_lists.csv.")
     ap.add_argument("--min", type=int, default=5)
+    ap.add_argument("--labs", action="store_true", help="read each labs.csv url and its same-site publication links instead, and add each page to every member it lists 5+ times (a person may have a lab page and their own)")
     a = ap.parse_args()
+    if a.labs:
+        return save(labs(a))
     roster = {r["slug"]: r for r in read_csv("roster.csv")}
     lists = read_csv("homepage_lists.csv")
     have = {r["slug"] for r in lists}
@@ -53,17 +90,7 @@ def main():
         page = get(url)
         if not page:
             continue
-        cands = [(url, page)]
-        host = urllib.parse.urlsplit(url).netloc
-        seen = {url}
-        for href, label in LINK.findall(page):
-            link = urllib.parse.urljoin(url, html.unescape(href))
-            if urllib.parse.urlsplit(link).netloc == host and link not in seen and PUB.search(f"{href} {re.sub(r'<[^>]+>', '', label)}") and not NOT_OWN.search(link):
-                seen.add(link)
-                cands.append((link, None))
-            if len(cands) > 4:
-                break
-        for link, body in cands:
+        for link, body in links(url, page, 4):
             n = score(body if body is not None else get(link), surname)
             if n > best.get(slug, ("", 0, ""))[1]:
                 best[slug] = (link, n, p["found_via"])
@@ -72,12 +99,16 @@ def main():
         report.append(f"{slug}: {n} entries at {link} ({via})")
         if n >= a.min:
             rows.append({"slug": slug, "url": link, "render": "", "found_via": via})
+    save(rows)
+    print("\n".join(report))
+    print(f"{sum(1 for r in rows if r['slug'] not in have)} publication pages added")
+
+
+def save(rows):
     with (CSV_DIR / "homepage_lists.csv").open("w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=["slug", "url", "render", "found_via"], lineterminator="\r\n")
         w.writeheader()
         w.writerows({"found_via": "the maintainer", **r} if not r.get("found_via") else r for r in rows)
-    print("\n".join(report))
-    print(f"{sum(1 for r in rows if r['slug'] not in have)} publication pages added")
 
 
 if __name__ == "__main__":

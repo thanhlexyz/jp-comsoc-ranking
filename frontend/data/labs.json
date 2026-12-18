@@ -277,10 +277,10 @@
   "members": [
    "fumiyuki-adachi"
   ],
-  "papers": 307,
-  "score": 86.1509,
+  "papers": 333,
+  "score": 97.4839,
   "journal": 109,
-  "conference": 198,
+  "conference": 224,
   "recent_papers": 18,
   "recent_score": 2.3573,
   "five_papers": 74,
@@ -302,7 +302,7 @@
     0.0,
     3.567,
     11.8427,
-    64.0668
+    75.3998
    ],
    "none": [
     0.0,
@@ -328,13 +328,13 @@
     0,
     17,
     47,
-    198
+    224
    ],
    "none": [
     7,
     26,
-    71,
-    358
+    85,
+    525
    ]
   },
   "mix_wscore": {
@@ -354,7 +354,7 @@
     0.0,
     0.7245,
     2.4027,
-    13.3869
+    15.5288
    ],
    "none": [
     0.0,
@@ -363,14 +363,14 @@
     0.0
    ]
   },
-  "wscore": 22.717,
-  "mix_json": "{\"s\":{\"journal\":[2.3573,8.4628,11.3092,22.0841],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,3.567,11.8427,64.0668],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.9365,3.487,4.5851,9.3301],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,0.7245,2.4027,13.3869],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[18,57,74,109],\"astar\":[0,0,0,0],\"other\":[0,17,47,198],\"none\":[7,26,71,358]},\"n\":[-3.0,-20.0,-52.0,-308.0]}",
+  "wscore": 24.8589,
+  "mix_json": "{\"s\":{\"journal\":[2.3573,8.4628,11.3092,22.0841],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,3.567,11.8427,75.3998],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.9365,3.487,4.5851,9.3301],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,0.7245,2.4027,15.5288],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[18,57,74,109],\"astar\":[0,0,0,0],\"other\":[0,17,47,224],\"none\":[7,26,85,525]},\"n\":[-3.0,-20.0,-58.0,-374.0]}",
   "charts": {},
   "penalty": [
    -3.0,
    -20.0,
-   -52.0,
-   -308.0
+   -58.0,
+   -374.0
   ],
   "alumni": [],
   "collaborators": [
@@ -739,7 +739,7 @@
    ]
   },
   "wscore": 17.2751,
-  "mix_json": "{\"s\":{\"journal\":[0.6666,2.7831,6.8355,16.6376],\"astar\":[0.25,0.75,0.75,3.6999],\"other\":[1.8335,8.3679,15.793,43.4114],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.1133,0.6815,1.3539,4.272],\"astar\":[0.1722,0.5167,0.5167,2.5492],\"other\":[0.3022,1.8362,3.8321,10.4539],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[1,7,16,42],\"astar\":[1,3,3,13],\"other\":[4,22,42,121],\"none\":[17,75,170,669]},\"n\":[-8.0,-46.0,-109.0,-429.0]}",
+  "mix_json": "{\"s\":{\"journal\":[0.6666,2.7831,6.8355,16.6376],\"astar\":[0.25,0.75,0.75,3.6999],\"other\":[1.8335,8.3679,15.793,43.4114],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.1133,0.6815,1.3539,4.272],\"astar\":[0.1722,0.5167,0.5167,2.5492],\"other\":[0.3022,1.8362,3.8321,10.4539],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[1,7,16,42],\"astar\":[1,3,3,13],\"other\":[4,22,42,121],\"none\":[17,75,170,669]},\"n\":[-8.0,-46.0,-109.0,-428.0]}",
   "charts": {
    "years": "<svg class=\"chart\" viewBox=\"0 0 640 238\" role=\"img\" aria-label=\"Advanced Network Architecture Research Laboratory: counted papers per year\"><g class=\"key\" data-series=\"hue2 cat\" tabindex=\"0\"><rect class=\"key-hit\" x=\"31\" y=\"3\" width=\"107.2\" height=\"18\"/><rect class=\"hue2 cat\" x=\"34\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"52\" y=\"16\">A* conference</text></g><g class=\"key\" data-series=\"hue1 cat\" tabindex=\"0\"><rect class=\"key-hit\" x=\"144.2\" y=\"3\" width=\"88.0\" height=\"18\"/><rect class=\"hue1 cat\" x=\"147.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"165.2\" y=\"16\">Q1 journal</text></g><g class=\"key\" data-series=\"hue3 cat\" tabindex=\"0\"><rect class=\"key-hit\" x=\"238.2\" y=\"3\" width=\"113.6\" height=\"18\"/><rect class=\"hue3 cat\" x=\"241.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"259.2\" y=\"16\">A/B conference</text></g><line class=\"axis\" x1=\"34\" y1=\"214.0\" x2=\"630\" y2=\"214.0\"/><text x=\"28\" y=\"218.0\" text-anchor=\"end\">0</text><line class=\"grid\" x1=\"34\" y1=\"154.0\" x2=\"630\" y2=\"154.0\"/><text x=\"28\" y=\"158.0\" text-anchor=\"end\">5</text><line class=\"grid\" x1=\"34\" y1=\"94.0\" x2=\"630\" y2=\"94.0\"/><text x=\"28\" y=\"98.0\" text-anchor=\"end\">10</text><line class=\"grid\" x1=\"34\" y1=\"34.0\" x2=\"630\" y2=\"34.0\"/><text x=\"28\" y=\"38.0\" text-anchor=\"end\">15</text><rect class=\"hue1 cat seg\" x=\"36.9\" y=\"202.0\" width=\"9.5\" height=\"12.0\"><title>1988, Q1 journal: 1 papers</title></rect><text class=\"value\" x=\"41.6\" y=\"197.0\" text-anchor=\"middle\">1</text><rect class=\"hue2 cat seg\" x=\"52.2\" y=\"202.0\" width=\"9.5\" height=\"12.0\"><title>1989, A* conference: 1 papers</title></rect><text class=\"value\" x=\"56.9\" y=\"197.0\" text-anchor=\"middle\">1</text><rect class=\"hue2 cat seg\" x=\"67.5\" y=\"190.0\" width=\"9.5\" height=\"24.0\"><title>1990, A* conference: 2 papers</title></rect><rect class=\"hue1 cat seg\" x=\"67.5\" y=\"166.0\" width=\"9.5\" height=\"24.0\"><title>1990, Q1 journal: 2 papers</title></rect><text class=\"value\" x=\"72.2\" y=\"161.0\" text-anchor=\"middle\">4</text><text x=\"72.2\" y=\"231\" text-anchor=\"middle\">1990</text><rect class=\"hue1 cat seg\" x=\"82.7\" y=\"202.0\" width=\"9.5\" height=\"12.0\"><title>1991, Q1 journal: 1 papers</title></rect><text class=\"value\" x=\"87.5\" y=\"197.0\" text-anchor=\"middle\">1</text><rect class=\"hue2 cat seg\" x=\"98.0\" y=\"202.0\" width=\"9.5\" height=\"12.0\"><title>1992, A* conference: 1 papers</title></rect><rect class=\"hue1 cat seg\" x=\"98.0\" y=\"190.0\" width=\"9.5\" height=\"12.0\"><title>1992, Q1 journal: 1 papers</title></rect><text class=\"value\" x=\"102.8\" y=\"185.0\" text-anchor=\"middle\">2</text><rect class=\"hue2 cat seg\" x=\"113.3\" y=\"202.0\" width=\"9.5\" height=\"12.0\"><title>1993, A* conference: 1 papers</title></rect><text class=\"value\" x=\"118.1\" y=\"197.0\" text-anchor=\"middle\">1</text><rect class=\"hue2 cat seg\" x=\"143.9\" y=\"202.0\" width=\"9.5\" height=\"12.0\"><title>1995, A* conference: 1 papers</title></rect><rect class=\"hue1 cat seg\" x=\"143.9\" y=\"178.0\" width=\"9.5\" height=\"24.0\"><title>1995, Q1 journal: 2 papers</title></rect><text class=\"value\" x=\"148.6\" y=\"173.0\" text-anchor=\"middle\">3</text><text x=\"148.6\" y=\"231\" text-anchor=\"middle\">1995</text><rect class=\"hue2 cat seg\" x=\"159.2\" y=\"202.0\" width=\"9.5\" height=\"12.0\"><title>1996, A* conference: 1 papers</title></rect><text class=\"value\" x=\"163.9\" y=\"197.0\" text-anchor=\"middle\">1</text><rect class=\"hue2 cat seg\" x=\"174.4\" y=\"202.0\" width=\"9.5\" height=\"12.0\"><title>1997, A* conference: 1 papers</title></rect><rect class=\"hue1 cat seg\" x=\"174.4\" y=\"190.0\" width=\"9.5\" height=\"12.0\"><title>1997, Q1 journal: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"174.4\" y=\"154.0\" width=\"9.5\" height=\"36.0\"><title>1997, A/B conference: 3 papers</title></rect><text class=\"value\" x=\"179.2\" y=\"149.0\" text-anchor=\"middle\">5</text><rect class=\"hue1 cat seg\" x=\"189.7\" y=\"202.0\" width=\"9.5\" height=\"12.0\"><title>1998, Q1 journal: 1 papers</title></rect><text class=\"value\" x=\"194.5\" y=\"197.0\" text-anchor=\"middle\">1</text><rect class=\"hue2 cat seg\" x=\"220.3\" y=\"202.0\" width=\"9.5\" height=\"12.0\"><title>2000, A* conference: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"220.3\" y=\"190.0\" width=\"9.5\" height=\"12.0\"><title>2000, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"225.0\" y=\"185.0\" text-anchor=\"middle\">2</text><text x=\"225.0\" y=\"231\" text-anchor=\"middle\">2000</text><rect class=\"hue3 cat seg\" x=\"235.6\" y=\"118.0\" width=\"9.5\" height=\"96.0\"><title>2001, A/B conference: 8 papers</title></rect><text class=\"value\" x=\"240.3\" y=\"113.0\" text-anchor=\"middle\">8</text><rect class=\"hue2 cat seg\" x=\"250.9\" y=\"202.0\" width=\"9.5\" height=\"12.0\"><title>2002, A* conference: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"250.9\" y=\"106.0\" width=\"9.5\" height=\"96.0\"><title>2002, A/B conference: 8 papers</title></rect><text class=\"value\" x=\"255.6\" y=\"101.0\" text-anchor=\"middle\">9</text><rect class=\"hue3 cat seg\" x=\"266.1\" y=\"202.0\" width=\"9.5\" height=\"12.0\"><title>2003, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"270.9\" y=\"197.0\" text-anchor=\"middle\">1</text><rect class=\"hue3 cat seg\" x=\"281.4\" y=\"166.0\" width=\"9.5\" height=\"48.0\"><title>2004, A/B conference: 4 papers</title></rect><text class=\"value\" x=\"286.2\" y=\"161.0\" text-anchor=\"middle\">4</text><rect class=\"hue3 cat seg\" x=\"296.7\" y=\"130.0\" width=\"9.5\" height=\"84.0\"><title>2005, A/B conference: 7 papers</title></rect><text class=\"value\" x=\"301.4\" y=\"125.0\" text-anchor=\"middle\">7</text><text x=\"301.4\" y=\"231\" text-anchor=\"middle\">2005</text><rect class=\"hue1 cat seg\" x=\"312.0\" y=\"190.0\" width=\"9.5\" height=\"24.0\"><title>2006, Q1 journal: 2 papers</title></rect><rect class=\"hue3 cat seg\" x=\"312.0\" y=\"178.0\" width=\"9.5\" height=\"12.0\"><title>2006, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"316.7\" y=\"173.0\" text-anchor=\"middle\">3</text><rect class=\"hue3 cat seg\" x=\"327.3\" y=\"142.0\" width=\"9.5\" height=\"72.0\"><title>2007, A/B conference: 6 papers</title></rect><text class=\"value\" x=\"332.0\" y=\"137.0\" text-anchor=\"middle\">6</text><rect class=\"hue3 cat seg\" x=\"342.5\" y=\"202.0\" width=\"9.5\" height=\"12.0\"><title>2008, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"347.3\" y=\"197.0\" text-anchor=\"middle\">1</text><rect class=\"hue3 cat seg\" x=\"357.8\" y=\"190.0\" width=\"9.5\" height=\"24.0\"><title>2009, A/B conference: 2 papers</title></rect><text class=\"value\" x=\"362.6\" y=\"185.0\" text-anchor=\"middle\">2</text><rect class=\"hue1 cat seg\" x=\"373.1\" y=\"190.0\" width=\"9.5\" height=\"24.0\"><title>2010, Q1 journal: 2 papers</title></rect><rect class=\"hue3 cat seg\" x=\"373.1\" y=\"154.0\" width=\"9.5\" height=\"36.0\"><title>2010, A/B conference: 3 papers</title></rect><text class=\"value\" x=\"377.8\" y=\"149.0\" text-anchor=\"middle\">5</text><text x=\"377.8\" y=\"231\" text-anchor=\"middle\">2010</text><rect class=\"hue3 cat seg\" x=\"388.4\" y=\"166.0\" width=\"9.5\" height=\"48.0\"><title>2011, A/B conference: 4 papers</title></rect><text class=\"value\" x=\"393.1\" y=\"161.0\" text-anchor=\"middle\">4</text><rect class=\"hue1 cat seg\" x=\"403.7\" y=\"202.0\" width=\"9.5\" height=\"12.0\"><title>2012, Q1 journal: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"403.7\" y=\"166.0\" width=\"9.5\" height=\"36.0\"><title>2012, A/B conference: 3 papers</title></rect><text class=\"value\" x=\"408.4\" y=\"161.0\" text-anchor=\"middle\">4</text><rect class=\"hue1 cat seg\" x=\"419.0\" y=\"190.0\" width=\"9.5\" height=\"24.0\"><title>2013, Q1 journal: 2 papers</title></rect><rect class=\"hue3 cat seg\" x=\"419.0\" y=\"142.0\" width=\"9.5\" height=\"48.0\"><title>2013, A/B conference: 4 papers</title></rect><text class=\"value\" x=\"423.7\" y=\"137.0\" text-anchor=\"middle\">6</text><rect class=\"hue1 cat seg\" x=\"434.2\" y=\"178.0\" width=\"9.5\" height=\"36.0\"><title>2014, Q1 journal: 3 papers</title></rect><rect class=\"hue3 cat seg\" x=\"434.2\" y=\"70.0\" width=\"9.5\" height=\"108.0\"><title>2014, A/B conference: 9 papers</title></rect><text class=\"value\" x=\"439.0\" y=\"65.0\" text-anchor=\"middle\">12</text><rect class=\"hue1 cat seg\" x=\"449.5\" y=\"178.0\" width=\"9.5\" height=\"36.0\"><title>2015, Q1 journal: 3 papers</title></rect><rect class=\"hue3 cat seg\" x=\"449.5\" y=\"118.0\" width=\"9.5\" height=\"60.0\"><title>2015, A/B conference: 5 papers</title></rect><text class=\"value\" x=\"454.3\" y=\"113.0\" text-anchor=\"middle\">8</text><text x=\"454.3\" y=\"231\" text-anchor=\"middle\">2015</text><rect class=\"hue1 cat seg\" x=\"464.8\" y=\"166.0\" width=\"9.5\" height=\"48.0\"><title>2016, Q1 journal: 4 papers</title></rect><rect class=\"hue3 cat seg\" x=\"464.8\" y=\"58.0\" width=\"9.5\" height=\"108.0\"><title>2016, A/B conference: 9 papers</title></rect><text class=\"value\" x=\"469.5\" y=\"53.0\" text-anchor=\"middle\">13</text><rect class=\"hue1 cat seg\" x=\"480.1\" y=\"202.0\" width=\"9.5\" height=\"12.0\"><title>2017, Q1 journal: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"480.1\" y=\"118.0\" width=\"9.5\" height=\"84.0\"><title>2017, A/B conference: 7 papers</title></rect><text class=\"value\" x=\"484.8\" y=\"113.0\" text-anchor=\"middle\">8</text><rect class=\"hue1 cat seg\" x=\"495.4\" y=\"166.0\" width=\"9.5\" height=\"48.0\"><title>2018, Q1 journal: 4 papers</title></rect><rect class=\"hue3 cat seg\" x=\"495.4\" y=\"82.0\" width=\"9.5\" height=\"84.0\"><title>2018, A/B conference: 7 papers</title></rect><text class=\"value\" x=\"500.1\" y=\"77.0\" text-anchor=\"middle\">11</text><rect class=\"hue1 cat seg\" x=\"510.6\" y=\"178.0\" width=\"9.5\" height=\"36.0\"><title>2019, Q1 journal: 3 papers</title></rect><text class=\"value\" x=\"515.4\" y=\"173.0\" text-anchor=\"middle\">3</text><rect class=\"hue3 cat seg\" x=\"525.9\" y=\"190.0\" width=\"9.5\" height=\"24.0\"><title>2020, A/B conference: 2 papers</title></rect><text class=\"value\" x=\"530.7\" y=\"185.0\" text-anchor=\"middle\">2</text><text x=\"530.7\" y=\"231\" text-anchor=\"middle\">2020</text><rect class=\"hue1 cat seg\" x=\"541.2\" y=\"202.0\" width=\"9.5\" height=\"12.0\"><title>2021, Q1 journal: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"541.2\" y=\"154.0\" width=\"9.5\" height=\"48.0\"><title>2021, A/B conference: 4 papers</title></rect><text class=\"value\" x=\"545.9\" y=\"149.0\" text-anchor=\"middle\">5</text><rect class=\"hue3 cat seg\" x=\"556.5\" y=\"130.0\" width=\"9.5\" height=\"84.0\"><title>2022, A/B conference: 7 papers</title></rect><text class=\"value\" x=\"561.2\" y=\"125.0\" text-anchor=\"middle\">7</text><rect class=\"hue2 cat seg\" x=\"571.8\" y=\"202.0\" width=\"9.5\" height=\"12.0\"><title>2023, A* conference: 1 papers</title></rect><rect class=\"hue1 cat seg\" x=\"571.8\" y=\"190.0\" width=\"9.5\" height=\"12.0\"><title>2023, Q1 journal: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"571.8\" y=\"154.0\" width=\"9.5\" height=\"36.0\"><title>2023, A/B conference: 3 papers</title></rect><text class=\"value\" x=\"576.5\" y=\"149.0\" text-anchor=\"middle\">5</text><rect class=\"hue1 cat seg\" x=\"587.1\" y=\"190.0\" width=\"9.5\" height=\"24.0\"><title>2024, Q1 journal: 2 papers</title></rect><rect class=\"hue3 cat seg\" x=\"587.1\" y=\"118.0\" width=\"9.5\" height=\"72.0\"><title>2024, A/B conference: 6 papers</title></rect><text class=\"value\" x=\"591.8\" y=\"113.0\" text-anchor=\"middle\">8</text><rect class=\"hue2 cat seg\" x=\"602.3\" y=\"202.0\" width=\"9.5\" height=\"12.0\"><title>2025, A* conference: 1 papers</title></rect><rect class=\"hue1 cat seg\" x=\"602.3\" y=\"166.0\" width=\"9.5\" height=\"36.0\"><title>2025, Q1 journal: 3 papers</title></rect><rect class=\"hue3 cat seg\" x=\"602.3\" y=\"142.0\" width=\"9.5\" height=\"24.0\"><title>2025, A/B conference: 2 papers</title></rect><text class=\"value\" x=\"607.1\" y=\"137.0\" text-anchor=\"middle\">6</text><text x=\"607.1\" y=\"231\" text-anchor=\"middle\">2025</text><rect class=\"hue2 cat seg\" x=\"617.6\" y=\"202.0\" width=\"9.5\" height=\"12.0\"><title>2026, A* conference: 1 papers</title></rect><rect class=\"hue1 cat seg\" x=\"617.6\" y=\"190.0\" width=\"9.5\" height=\"12.0\"><title>2026, Q1 journal: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"617.6\" y=\"142.0\" width=\"9.5\" height=\"48.0\"><title>2026, A/B conference: 4 papers</title></rect><text class=\"value\" x=\"622.4\" y=\"137.0\" text-anchor=\"middle\">6</text></svg>",
    "members": "<svg class=\"chart pie\" viewBox=\"0 0 640 400\" role=\"img\" aria-label=\"Advanced Network Architecture Research Laboratory: score by member\"><a class=\"pie-item hue1\" href=\"/researchers/masayuki-murata/\" aria-label=\"Masayuki Murata: 43.4 score (68%)\"><path class=\"slice\" d=\"M320,200 L320.0,88.0 A112,112 0 1 1 218.3,246.9 Z\"><title>Masayuki Murata: 43.4 score (68%)</title></path><polyline class=\"leader\" points=\"416.0,261.5 452.0,270.1 462.0,270.1\"/><rect class=\"pie-hit\" x=\"466.0\" y=\"262.6\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"start\"><tspan x=\"466.0\" y=\"274.1\">Masayuki Murata <tspan class=\"value\">43.4 (68%)</tspan></tspan></text></a><a class=\"pie-item hue2\" href=\"/researchers/shin-ichi-arakawa/\" aria-label=\"Shin&#x27;ichi Arakawa: 7.6 score (12%)\"><path class=\"slice\" d=\"M320,200 L218.3,246.9 A112,112 0 0 1 213.6,165.0 Z\"><title>Shin&#x27;ichi Arakawa: 7.6 score (12%)</title></path><polyline class=\"leader\" points=\"206.2,206.5 188.0,207.4 178.0,207.4\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"199.9\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"211.4\">Shin&#x27;ichi Arakawa <tspan class=\"value\">7.6 (12%)</tspan></tspan></text></a><a class=\"pie-item hue3\" href=\"/researchers/yuki-koizumi/\" aria-label=\"Yuki Koizumi: 6.6 score (10%)\"><path class=\"slice\" d=\"M320,200 L213.6,165.0 A112,112 0 0 1 256.6,107.7 Z\"><title>Yuki Koizumi: 6.6 score (10%)</title></path><polyline class=\"leader\" points=\"228.8,131.6 188.0,122.0 178.0,122.0\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"114.5\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"126.0\">Yuki Koizumi <tspan class=\"value\">6.6 (10%)</tspan></tspan></text></a><a class=\"pie-item hue4\" href=\"/researchers/daichi-kominami/\" aria-label=\"Daichi Kominami: 3.5 score (5%)\"><path class=\"slice\" d=\"M320,200 L256.6,107.7 A112,112 0 0 1 291.3,91.7 Z\"><title>Daichi Kominami: 3.5 score (5%)</title></path><polyline class=\"leader\" points=\"272.4,96.4 188.0,100.0 178.0,100.0\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"92.5\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"104.0\">Daichi Kominami <tspan class=\"value\">3.5 (5%)</tspan></tspan></text></a><a class=\"pie-item hue5\" href=\"/researchers/tatsuya-otoshi/\" aria-label=\"Tatsuya Otoshi: 2.5 score (4%)\"><path class=\"slice\" d=\"M320,200 L291.3,91.7 A112,112 0 0 1 318.1,88.0 Z\"><title>Tatsuya Otoshi: 2.5 score (4%)</title></path><polyline class=\"leader\" points=\"304.3,87.1 188.0,85.0 178.0,85.0\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"77.5\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"89.0\">Tatsuya Otoshi <tspan class=\"value\">2.5 (4%)</tspan></tspan></text></a><a class=\"pie-item hue6\" href=\"/researchers/masaaki-yamauchi/\" aria-label=\"Masaaki Yamauchi: 0.2 score (0%)\"><path class=\"slice\" d=\"M320,200 L318.1,88.0 A112,112 0 0 1 320.0,88.0 Z\"><title>Masaaki Yamauchi: 0.2 score (0%)</title></path><polyline class=\"leader\" points=\"319.0,86.0 188.0,70.0 178.0,70.0\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"62.5\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"74.0\">Masaaki Yamauchi <tspan class=\"value\">0.2 (0%)</tspan></tspan></text></a></svg>"
@@ -748,7 +748,7 @@
    -8.0,
    -46.0,
    -109.0,
-   -429.0
+   -428.0
   ],
   "alumni": [],
   "collaborators": [
@@ -963,20 +963,20 @@
   "members": [
    "yusheng-ji"
   ],
-  "papers": 247,
-  "score": 57.8741,
-  "journal": 66,
-  "conference": 181,
-  "recent_papers": 17,
-  "recent_score": 3.2109,
-  "five_papers": 67,
-  "five_score": 12.8056,
+  "papers": 256,
+  "score": 60.3837,
+  "journal": 69,
+  "conference": 187,
+  "recent_papers": 19,
+  "recent_score": 3.5205,
+  "five_papers": 70,
+  "five_score": 13.2819,
   "mix_score": {
    "journal": [
-    1.6692,
-    5.7589,
-    10.827,
-    12.8012
+    1.9788,
+    6.2352,
+    11.3033,
+    13.2775
    ],
    "astar": [
     0.4584,
@@ -988,7 +988,7 @@
     1.0833,
     6.0466,
     16.3391,
-    43.8228
+    45.8561
    ],
    "none": [
     0.0,
@@ -999,10 +999,10 @@
   },
   "mix_papers": {
    "journal": [
-    10,
-    33,
-    57,
-    66
+    12,
+    36,
+    60,
+    69
    ],
    "astar": [
     3,
@@ -1014,21 +1014,21 @@
     4,
     27,
     76,
-    173
+    179
    ],
    "none": [
-    7,
-    39,
-    116,
-    278
+    15,
+    53,
+    132,
+    333
    ]
   },
   "mix_wscore": {
    "journal": [
-    0.6451,
-    2.391,
-    4.7483,
-    5.5178
+    0.7631,
+    2.5543,
+    4.9116,
+    5.6811
    ],
    "astar": [
     0.2655,
@@ -1040,7 +1040,7 @@
     0.2471,
     1.3993,
     3.7829,
-    10.3502
+    10.737
    ],
    "none": [
     0.0,
@@ -1049,14 +1049,14 @@
     0.0
    ]
   },
-  "wscore": 16.6881,
-  "mix_json": "{\"s\":{\"journal\":[1.6692,5.7589,10.827,12.8012],\"astar\":[0.4584,1.0001,1.0001,1.2501],\"other\":[1.0833,6.0466,16.3391,43.8228],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.6451,2.391,4.7483,5.5178],\"astar\":[0.2655,0.6479,0.6479,0.8201],\"other\":[0.2471,1.3993,3.7829,10.3502],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[10,33,57,66],\"astar\":[3,7,7,8],\"other\":[4,27,76,173],\"none\":[7,39,116,278]},\"n\":[0.0,-13.0,-55.0,-158.0]}",
+  "wscore": 17.2383,
+  "mix_json": "{\"s\":{\"journal\":[1.9788,6.2352,11.3033,13.2775],\"astar\":[0.4584,1.0001,1.0001,1.2501],\"other\":[1.0833,6.0466,16.3391,45.8561],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.7631,2.5543,4.9116,5.6811],\"astar\":[0.2655,0.6479,0.6479,0.8201],\"other\":[0.2471,1.3993,3.7829,10.737],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[12,36,60,69],\"astar\":[3,7,7,8],\"other\":[4,27,76,179],\"none\":[15,53,132,333]},\"n\":[0.0,-16.0,-57.0,-168.0]}",
   "charts": {},
   "penalty": [
    0.0,
-   -13.0,
-   -55.0,
-   -158.0
+   -16.0,
+   -57.0,
+   -168.0
   ],
   "alumni": [
    "bo-qian",
@@ -1170,9 +1170,9 @@
    ],
    "none": [
     6,
-    49,
-    118,
-    258
+    48,
+    106,
+    239
    ]
   },
   "mix_wscore": {
@@ -1202,7 +1202,7 @@
    ]
   },
   "wscore": 11.9942,
-  "mix_json": "{\"s\":{\"journal\":[0.0,1.9998,4.333,4.783],\"astar\":[1.0,1.0,1.6666,1.6666],\"other\":[3.1999,13.7711,27.2789,41.2087],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.5839,1.3031,1.4493],\"astar\":[0.689,0.689,1.1483,1.1483],\"other\":[0.616,2.9102,5.8995,9.3966],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,2,8,10],\"astar\":[1,1,2,2],\"other\":[5,18,46,86],\"none\":[6,49,118,258]},\"n\":[-4.0,-28.0,-60.0,-124.0]}",
+  "mix_json": "{\"s\":{\"journal\":[0.0,1.9998,4.333,4.783],\"astar\":[1.0,1.0,1.6666,1.6666],\"other\":[3.1999,13.7711,27.2789,41.2087],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.5839,1.3031,1.4493],\"astar\":[0.689,0.689,1.1483,1.1483],\"other\":[0.616,2.9102,5.8995,9.3966],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,2,8,10],\"astar\":[1,1,2,2],\"other\":[5,18,46,86],\"none\":[6,48,106,239]},\"n\":[-4.0,-28.0,-60.0,-123.0]}",
   "charts": {
    "years": "<svg class=\"chart\" viewBox=\"0 0 640 238\" role=\"img\" aria-label=\"Network Architecture Laboratory: counted papers per year\"><g class=\"key\" data-series=\"hue2 cat\" tabindex=\"0\"><rect class=\"key-hit\" x=\"31\" y=\"3\" width=\"107.2\" height=\"18\"/><rect class=\"hue2 cat\" x=\"34\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"52\" y=\"16\">A* conference</text></g><g class=\"key\" data-series=\"hue1 cat\" tabindex=\"0\"><rect class=\"key-hit\" x=\"144.2\" y=\"3\" width=\"88.0\" height=\"18\"/><rect class=\"hue1 cat\" x=\"147.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"165.2\" y=\"16\">Q1 journal</text></g><g class=\"key\" data-series=\"hue3 cat\" tabindex=\"0\"><rect class=\"key-hit\" x=\"238.2\" y=\"3\" width=\"113.6\" height=\"18\"/><rect class=\"hue3 cat\" x=\"241.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"259.2\" y=\"16\">A/B conference</text></g><line class=\"axis\" x1=\"34\" y1=\"214.0\" x2=\"630\" y2=\"214.0\"/><text x=\"28\" y=\"218.0\" text-anchor=\"end\">0</text><line class=\"grid\" x1=\"34\" y1=\"178.0\" x2=\"630\" y2=\"178.0\"/><text x=\"28\" y=\"182.0\" text-anchor=\"end\">2</text><line class=\"grid\" x1=\"34\" y1=\"142.0\" x2=\"630\" y2=\"142.0\"/><text x=\"28\" y=\"146.0\" text-anchor=\"end\">4</text><line class=\"grid\" x1=\"34\" y1=\"106.0\" x2=\"630\" y2=\"106.0\"/><text x=\"28\" y=\"110.0\" text-anchor=\"end\">6</text><line class=\"grid\" x1=\"34\" y1=\"70.0\" x2=\"630\" y2=\"70.0\"/><text x=\"28\" y=\"74.0\" text-anchor=\"end\">8</text><line class=\"grid\" x1=\"34\" y1=\"34.0\" x2=\"630\" y2=\"34.0\"/><text x=\"28\" y=\"38.0\" text-anchor=\"end\">10</text><rect class=\"hue3 cat seg\" x=\"37.4\" y=\"196.0\" width=\"11.2\" height=\"18.0\"><title>1994, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"43.0\" y=\"191.0\" text-anchor=\"middle\">1</text><text x=\"61.1\" y=\"231\" text-anchor=\"middle\">1995</text><rect class=\"hue3 cat seg\" x=\"73.6\" y=\"178.0\" width=\"11.2\" height=\"36.0\"><title>1996, A/B conference: 2 papers</title></rect><text class=\"value\" x=\"79.2\" y=\"173.0\" text-anchor=\"middle\">2</text><rect class=\"hue3 cat seg\" x=\"109.7\" y=\"196.0\" width=\"11.2\" height=\"18.0\"><title>1998, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"115.3\" y=\"191.0\" text-anchor=\"middle\">1</text><text x=\"151.4\" y=\"231\" text-anchor=\"middle\">2000</text><rect class=\"hue3 cat seg\" x=\"181.9\" y=\"160.0\" width=\"11.2\" height=\"54.0\"><title>2002, A/B conference: 3 papers</title></rect><text class=\"value\" x=\"187.5\" y=\"155.0\" text-anchor=\"middle\">3</text><rect class=\"hue3 cat seg\" x=\"200.0\" y=\"160.0\" width=\"11.2\" height=\"54.0\"><title>2003, A/B conference: 3 papers</title></rect><text class=\"value\" x=\"205.6\" y=\"155.0\" text-anchor=\"middle\">3</text><rect class=\"hue3 cat seg\" x=\"218.0\" y=\"142.0\" width=\"11.2\" height=\"72.0\"><title>2004, A/B conference: 4 papers</title></rect><text class=\"value\" x=\"223.6\" y=\"137.0\" text-anchor=\"middle\">4</text><rect class=\"hue3 cat seg\" x=\"236.1\" y=\"196.0\" width=\"11.2\" height=\"18.0\"><title>2005, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"241.7\" y=\"191.0\" text-anchor=\"middle\">1</text><text x=\"241.7\" y=\"231\" text-anchor=\"middle\">2005</text><rect class=\"hue3 cat seg\" x=\"254.2\" y=\"160.0\" width=\"11.2\" height=\"54.0\"><title>2006, A/B conference: 3 papers</title></rect><text class=\"value\" x=\"259.8\" y=\"155.0\" text-anchor=\"middle\">3</text><rect class=\"hue3 cat seg\" x=\"290.3\" y=\"196.0\" width=\"11.2\" height=\"18.0\"><title>2008, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"295.9\" y=\"191.0\" text-anchor=\"middle\">1</text><rect class=\"hue3 cat seg\" x=\"308.3\" y=\"142.0\" width=\"11.2\" height=\"72.0\"><title>2009, A/B conference: 4 papers</title></rect><text class=\"value\" x=\"313.9\" y=\"137.0\" text-anchor=\"middle\">4</text><rect class=\"hue3 cat seg\" x=\"326.4\" y=\"124.0\" width=\"11.2\" height=\"90.0\"><title>2010, A/B conference: 5 papers</title></rect><text class=\"value\" x=\"332.0\" y=\"119.0\" text-anchor=\"middle\">5</text><text x=\"332.0\" y=\"231\" text-anchor=\"middle\">2010</text><rect class=\"hue3 cat seg\" x=\"344.5\" y=\"178.0\" width=\"11.2\" height=\"36.0\"><title>2011, A/B conference: 2 papers</title></rect><text class=\"value\" x=\"350.1\" y=\"173.0\" text-anchor=\"middle\">2</text><rect class=\"hue1 cat seg\" x=\"362.5\" y=\"196.0\" width=\"11.2\" height=\"18.0\"><title>2012, Q1 journal: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"362.5\" y=\"160.0\" width=\"11.2\" height=\"36.0\"><title>2012, A/B conference: 2 papers</title></rect><text class=\"value\" x=\"368.1\" y=\"155.0\" text-anchor=\"middle\">3</text><rect class=\"hue3 cat seg\" x=\"380.6\" y=\"196.0\" width=\"11.2\" height=\"18.0\"><title>2013, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"386.2\" y=\"191.0\" text-anchor=\"middle\">1</text><rect class=\"hue1 cat seg\" x=\"398.6\" y=\"196.0\" width=\"11.2\" height=\"18.0\"><title>2014, Q1 journal: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"398.6\" y=\"124.0\" width=\"11.2\" height=\"72.0\"><title>2014, A/B conference: 4 papers</title></rect><text class=\"value\" x=\"404.2\" y=\"119.0\" text-anchor=\"middle\">5</text><rect class=\"hue3 cat seg\" x=\"416.7\" y=\"196.0\" width=\"11.2\" height=\"18.0\"><title>2015, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"422.3\" y=\"191.0\" text-anchor=\"middle\">1</text><text x=\"422.3\" y=\"231\" text-anchor=\"middle\">2015</text><rect class=\"hue3 cat seg\" x=\"434.8\" y=\"178.0\" width=\"11.2\" height=\"36.0\"><title>2016, A/B conference: 2 papers</title></rect><text class=\"value\" x=\"440.4\" y=\"173.0\" text-anchor=\"middle\">2</text><rect class=\"hue2 cat seg\" x=\"452.8\" y=\"196.0\" width=\"11.2\" height=\"18.0\"><title>2017, A* conference: 1 papers</title></rect><rect class=\"hue1 cat seg\" x=\"452.8\" y=\"160.0\" width=\"11.2\" height=\"36.0\"><title>2017, Q1 journal: 2 papers</title></rect><rect class=\"hue3 cat seg\" x=\"452.8\" y=\"52.0\" width=\"11.2\" height=\"108.0\"><title>2017, A/B conference: 6 papers</title></rect><text class=\"value\" x=\"458.4\" y=\"47.0\" text-anchor=\"middle\">9</text><rect class=\"hue1 cat seg\" x=\"470.9\" y=\"196.0\" width=\"11.2\" height=\"18.0\"><title>2018, Q1 journal: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"470.9\" y=\"88.0\" width=\"11.2\" height=\"108.0\"><title>2018, A/B conference: 6 papers</title></rect><text class=\"value\" x=\"476.5\" y=\"83.0\" text-anchor=\"middle\">7</text><rect class=\"hue1 cat seg\" x=\"488.9\" y=\"196.0\" width=\"11.2\" height=\"18.0\"><title>2019, Q1 journal: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"488.9\" y=\"124.0\" width=\"11.2\" height=\"72.0\"><title>2019, A/B conference: 4 papers</title></rect><text class=\"value\" x=\"494.5\" y=\"119.0\" text-anchor=\"middle\">5</text><rect class=\"hue1 cat seg\" x=\"507.0\" y=\"178.0\" width=\"11.2\" height=\"36.0\"><title>2020, Q1 journal: 2 papers</title></rect><rect class=\"hue3 cat seg\" x=\"507.0\" y=\"52.0\" width=\"11.2\" height=\"126.0\"><title>2020, A/B conference: 7 papers</title></rect><text class=\"value\" x=\"512.6\" y=\"47.0\" text-anchor=\"middle\">9</text><text x=\"512.6\" y=\"231\" text-anchor=\"middle\">2020</text><rect class=\"hue3 cat seg\" x=\"525.1\" y=\"124.0\" width=\"11.2\" height=\"90.0\"><title>2021, A/B conference: 5 papers</title></rect><text class=\"value\" x=\"530.7\" y=\"119.0\" text-anchor=\"middle\">5</text><rect class=\"hue3 cat seg\" x=\"543.1\" y=\"178.0\" width=\"11.2\" height=\"36.0\"><title>2022, A/B conference: 2 papers</title></rect><text class=\"value\" x=\"548.7\" y=\"173.0\" text-anchor=\"middle\">2</text><rect class=\"hue3 cat seg\" x=\"561.2\" y=\"142.0\" width=\"11.2\" height=\"72.0\"><title>2023, A/B conference: 4 papers</title></rect><text class=\"value\" x=\"566.8\" y=\"137.0\" text-anchor=\"middle\">4</text><rect class=\"hue1 cat seg\" x=\"579.2\" y=\"196.0\" width=\"11.2\" height=\"18.0\"><title>2024, Q1 journal: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"579.2\" y=\"142.0\" width=\"11.2\" height=\"54.0\"><title>2024, A/B conference: 3 papers</title></rect><text class=\"value\" x=\"584.8\" y=\"137.0\" text-anchor=\"middle\">4</text><rect class=\"hue1 cat seg\" x=\"597.3\" y=\"196.0\" width=\"11.2\" height=\"18.0\"><title>2025, Q1 journal: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"597.3\" y=\"124.0\" width=\"11.2\" height=\"72.0\"><title>2025, A/B conference: 4 papers</title></rect><text class=\"value\" x=\"602.9\" y=\"119.0\" text-anchor=\"middle\">5</text><text x=\"602.9\" y=\"231\" text-anchor=\"middle\">2025</text><rect class=\"hue2 cat seg\" x=\"615.4\" y=\"196.0\" width=\"11.2\" height=\"18.0\"><title>2026, A* conference: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"615.4\" y=\"106.0\" width=\"11.2\" height=\"90.0\"><title>2026, A/B conference: 5 papers</title></rect><text class=\"value\" x=\"621.0\" y=\"101.0\" text-anchor=\"middle\">6</text></svg>",
    "members": "<svg class=\"chart pie\" viewBox=\"0 0 640 400\" role=\"img\" aria-label=\"Network Architecture Laboratory: score by member\"><a class=\"pie-item hue1\" href=\"/researchers/hitoshi-asaeda/\" aria-label=\"Hitoshi Asaeda: 16 score (34%)\"><path class=\"slice\" d=\"M320,200 L320.0,88.0 A112,112 0 0 1 416.3,257.2 Z\"><title>Hitoshi Asaeda: 16 score (34%)</title></path><polyline class=\"leader\" points=\"419.1,143.6 452.0,135.7 462.0,135.7\"/><rect class=\"pie-hit\" x=\"466.0\" y=\"128.2\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"start\"><tspan x=\"466.0\" y=\"139.7\">Hitoshi Asaeda <tspan class=\"value\">16 (34%)</tspan></tspan></text></a><a class=\"pie-item hue2\" href=\"/researchers/ved-p-kafle/\" aria-label=\"Ved P. Kafle: 11.4 score (24%)\"><path class=\"slice\" d=\"M320,200 L416.3,257.2 A112,112 0 0 1 269.7,300.1 Z\"><title>Ved P. Kafle: 11.4 score (24%)</title></path><polyline class=\"leader\" points=\"352.0,309.4 452.0,324.8 462.0,324.8\"/><rect class=\"pie-hit\" x=\"466.0\" y=\"317.3\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"start\"><tspan x=\"466.0\" y=\"328.8\">Ved P. Kafle <tspan class=\"value\">11.4 (24%)</tspan></tspan></text></a><a class=\"pie-item hue3\" href=\"/researchers/masugi-inoue/\" aria-label=\"Masugi Inoue: 6.1 score (13%)\"><path class=\"slice\" d=\"M320,200 L269.7,300.1 A112,112 0 0 1 213.1,233.6 Z\"><title>Masugi Inoue: 6.1 score (13%)</title></path><polyline class=\"leader\" points=\"233.1,273.8 188.0,284.2 178.0,284.2\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"276.7\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"288.2\">Masugi Inoue <tspan class=\"value\">6.1 (13%)</tspan></tspan></text></a><a class=\"pie-item hue4\" href=\"/researchers/kazuhisa-matsuzono/\" aria-label=\"Kazuhisa Matsuzono: 5.1 score (11%)\"><path class=\"slice\" d=\"M320,200 L213.1,233.6 A112,112 0 0 1 215.5,159.8 Z\"><title>Kazuhisa Matsuzono: 5.1 score (11%)</title></path><polyline class=\"leader\" points=\"206.1,196.4 188.0,195.9 178.0,195.9\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"188.4\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"199.9\">Kazuhisa Matsuzono <tspan class=\"value\">5.1 (11%)</tspan></tspan></text></a><a class=\"pie-item hue5\" href=\"/researchers/pedro-martinez-julia/\" aria-label=\"Pedro Martinez-Julia: 4.9 score (10%)\"><path class=\"slice\" d=\"M320,200 L215.5,159.8 A112,112 0 0 1 261.1,104.7 Z\"><title>Pedro Martinez-Julia: 4.9 score (10%)</title></path><polyline class=\"leader\" points=\"232.2,127.3 188.0,117.1 178.0,117.1\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"109.6\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"121.1\">Pedro Martinez-Julia <tspan class=\"value\">4.9 (10%)</tspan></tspan></text></a><a class=\"pie-item hue6\" href=\"/researchers/htet-htet-hlaing/\" aria-label=\"Htet Htet Hlaing: 2.5 score (5%)\"><path class=\"slice\" d=\"M320,200 L261.1,104.7 A112,112 0 0 1 295.1,90.8 Z\"><title>Htet Htet Hlaing: 2.5 score (5%)</title></path><polyline class=\"leader\" points=\"276.8,94.5 188.0,100.0 178.0,100.0\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"92.5\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"104.0\">Htet Htet Hlaing <tspan class=\"value\">2.5 (5%)</tspan></tspan></text></a><a class=\"pie-item hue7\" href=\"/researchers/yusaku-hayamizu/\" aria-label=\"Yusaku Hayamizu: 1.6 score (3%)\"><path class=\"slice\" d=\"M320,200 L295.1,90.8 A112,112 0 0 1 317.9,88.0 Z\"><title>Yusaku Hayamizu: 1.6 score (3%)</title></path><polyline class=\"leader\" points=\"306.2,86.8 188.0,85.0 178.0,85.0\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"77.5\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"89.0\">Yusaku Hayamizu <tspan class=\"value\">1.6 (3%)</tspan></tspan></text></a><a class=\"pie-item hue8\" href=\"/researchers/atsushi-ooka/\" aria-label=\"Atsushi Ooka: 0.1 score (0%)\"><path class=\"slice\" d=\"M320,200 L317.9,88.0 A112,112 0 0 1 320.0,88.0 Z\"><title>Atsushi Ooka: 0.1 score (0%)</title></path><polyline class=\"leader\" points=\"318.9,86.0 188.0,70.0 178.0,70.0\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"62.5\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"74.0\">Atsushi Ooka <tspan class=\"value\">0.1 (0%)</tspan></tspan></text></a></svg>"
@@ -1211,7 +1211,7 @@
    -4.0,
    -28.0,
    -60.0,
-   -124.0
+   -123.0
   ],
   "alumni": [],
   "collaborators": [
@@ -1301,10 +1301,10 @@
     98
    ],
    "none": [
-    14,
-    85,
-    142,
-    280
+    15,
+    87,
+    145,
+    291
    ]
   },
   "mix_wscore": {
@@ -1334,16 +1334,16 @@
    ]
   },
   "wscore": 12.935,
-  "mix_json": "{\"s\":{\"journal\":[2.0833,4.1762,5.343,5.543],\"astar\":[0.0,0.0,0.0,0.3333],\"other\":[6.1668,18.0095,24.4762,40.5284],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.8272,1.8766,2.2027,2.2509],\"astar\":[0.0,0.0,0.0,0.3326],\"other\":[1.9245,5.0297,6.384,10.3515],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[5,15,20,21],\"astar\":[0,0,0,1],\"other\":[11,38,57,98],\"none\":[14,85,142,280]},\"n\":[-3.0,-38.0,-76.0,-143.0]}",
+  "mix_json": "{\"s\":{\"journal\":[2.0833,4.1762,5.343,5.543],\"astar\":[0.0,0.0,0.0,0.3333],\"other\":[6.1668,18.0095,24.4762,40.5284],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.8272,1.8766,2.2027,2.2509],\"astar\":[0.0,0.0,0.0,0.3326],\"other\":[1.9245,5.0297,6.384,10.3515],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[5,15,20,21],\"astar\":[0,0,0,1],\"other\":[11,38,57,98],\"none\":[15,87,145,291]},\"n\":[-4.0,-39.0,-78.0,-147.0]}",
   "charts": {
    "years": "<svg class=\"chart\" viewBox=\"0 0 640 238\" role=\"img\" aria-label=\"Nakao Lab: counted papers per year\"><g class=\"key\" data-series=\"hue2 cat\" tabindex=\"0\"><rect class=\"key-hit\" x=\"31\" y=\"3\" width=\"107.2\" height=\"18\"/><rect class=\"hue2 cat\" x=\"34\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"52\" y=\"16\">A* conference</text></g><g class=\"key\" data-series=\"hue1 cat\" tabindex=\"0\"><rect class=\"key-hit\" x=\"144.2\" y=\"3\" width=\"88.0\" height=\"18\"/><rect class=\"hue1 cat\" x=\"147.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"165.2\" y=\"16\">Q1 journal</text></g><g class=\"key\" data-series=\"hue3 cat\" tabindex=\"0\"><rect class=\"key-hit\" x=\"238.2\" y=\"3\" width=\"113.6\" height=\"18\"/><rect class=\"hue3 cat\" x=\"241.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"259.2\" y=\"16\">A/B conference</text></g><line class=\"axis\" x1=\"34\" y1=\"214.0\" x2=\"630\" y2=\"214.0\"/><text x=\"28\" y=\"218.0\" text-anchor=\"end\">0</text><line class=\"grid\" x1=\"34\" y1=\"169.0\" x2=\"630\" y2=\"169.0\"/><text x=\"28\" y=\"173.0\" text-anchor=\"end\">5</text><line class=\"grid\" x1=\"34\" y1=\"124.0\" x2=\"630\" y2=\"124.0\"/><text x=\"28\" y=\"128.0\" text-anchor=\"end\">10</text><line class=\"grid\" x1=\"34\" y1=\"79.0\" x2=\"630\" y2=\"79.0\"/><text x=\"28\" y=\"83.0\" text-anchor=\"end\">15</text><line class=\"grid\" x1=\"34\" y1=\"34.0\" x2=\"630\" y2=\"34.0\"/><text x=\"28\" y=\"38.0\" text-anchor=\"end\">20</text><rect class=\"hue2 cat seg\" x=\"38.7\" y=\"205.0\" width=\"15.4\" height=\"9.0\"><title>2003, A* conference: 1 papers</title></rect><text class=\"value\" x=\"46.4\" y=\"200.0\" text-anchor=\"middle\">1</text><text x=\"96.1\" y=\"231\" text-anchor=\"middle\">2005</text><rect class=\"hue3 cat seg\" x=\"162.9\" y=\"160.0\" width=\"15.4\" height=\"54.0\"><title>2008, A/B conference: 6 papers</title></rect><text class=\"value\" x=\"170.6\" y=\"155.0\" text-anchor=\"middle\">6</text><rect class=\"hue3 cat seg\" x=\"187.7\" y=\"196.0\" width=\"15.4\" height=\"18.0\"><title>2009, A/B conference: 2 papers</title></rect><text class=\"value\" x=\"195.4\" y=\"191.0\" text-anchor=\"middle\">2</text><rect class=\"hue3 cat seg\" x=\"212.6\" y=\"151.0\" width=\"15.4\" height=\"63.0\"><title>2010, A/B conference: 7 papers</title></rect><text class=\"value\" x=\"220.2\" y=\"146.0\" text-anchor=\"middle\">7</text><text x=\"220.2\" y=\"231\" text-anchor=\"middle\">2010</text><rect class=\"hue3 cat seg\" x=\"237.4\" y=\"142.0\" width=\"15.4\" height=\"72.0\"><title>2011, A/B conference: 8 papers</title></rect><text class=\"value\" x=\"245.1\" y=\"137.0\" text-anchor=\"middle\">8</text><rect class=\"hue3 cat seg\" x=\"262.2\" y=\"151.0\" width=\"15.4\" height=\"63.0\"><title>2012, A/B conference: 7 papers</title></rect><text class=\"value\" x=\"269.9\" y=\"146.0\" text-anchor=\"middle\">7</text><rect class=\"hue1 cat seg\" x=\"287.1\" y=\"205.0\" width=\"15.4\" height=\"9.0\"><title>2013, Q1 journal: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"287.1\" y=\"169.0\" width=\"15.4\" height=\"36.0\"><title>2013, A/B conference: 4 papers</title></rect><text class=\"value\" x=\"294.8\" y=\"164.0\" text-anchor=\"middle\">5</text><rect class=\"hue3 cat seg\" x=\"311.9\" y=\"178.0\" width=\"15.4\" height=\"36.0\"><title>2014, A/B conference: 4 papers</title></rect><text class=\"value\" x=\"319.6\" y=\"173.0\" text-anchor=\"middle\">4</text><rect class=\"hue3 cat seg\" x=\"336.7\" y=\"187.0\" width=\"15.4\" height=\"27.0\"><title>2015, A/B conference: 3 papers</title></rect><text class=\"value\" x=\"344.4\" y=\"182.0\" text-anchor=\"middle\">3</text><text x=\"344.4\" y=\"231\" text-anchor=\"middle\">2015</text><rect class=\"hue1 cat seg\" x=\"386.4\" y=\"187.0\" width=\"15.4\" height=\"27.0\"><title>2017, Q1 journal: 3 papers</title></rect><rect class=\"hue3 cat seg\" x=\"386.4\" y=\"169.0\" width=\"15.4\" height=\"18.0\"><title>2017, A/B conference: 2 papers</title></rect><text class=\"value\" x=\"394.1\" y=\"164.0\" text-anchor=\"middle\">5</text><rect class=\"hue1 cat seg\" x=\"411.2\" y=\"205.0\" width=\"15.4\" height=\"9.0\"><title>2018, Q1 journal: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"411.2\" y=\"196.0\" width=\"15.4\" height=\"9.0\"><title>2018, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"418.9\" y=\"191.0\" text-anchor=\"middle\">2</text><rect class=\"hue1 cat seg\" x=\"436.1\" y=\"205.0\" width=\"15.4\" height=\"9.0\"><title>2019, Q1 journal: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"436.1\" y=\"187.0\" width=\"15.4\" height=\"18.0\"><title>2019, A/B conference: 2 papers</title></rect><text class=\"value\" x=\"443.8\" y=\"182.0\" text-anchor=\"middle\">3</text><rect class=\"hue3 cat seg\" x=\"460.9\" y=\"160.0\" width=\"15.4\" height=\"54.0\"><title>2020, A/B conference: 6 papers</title></rect><text class=\"value\" x=\"468.6\" y=\"155.0\" text-anchor=\"middle\">6</text><text x=\"468.6\" y=\"231\" text-anchor=\"middle\">2020</text><rect class=\"hue3 cat seg\" x=\"485.7\" y=\"142.0\" width=\"15.4\" height=\"72.0\"><title>2021, A/B conference: 8 papers</title></rect><text class=\"value\" x=\"493.4\" y=\"137.0\" text-anchor=\"middle\">8</text><rect class=\"hue1 cat seg\" x=\"510.6\" y=\"205.0\" width=\"15.4\" height=\"9.0\"><title>2022, Q1 journal: 1 papers</title></rect><text class=\"value\" x=\"518.2\" y=\"200.0\" text-anchor=\"middle\">1</text><rect class=\"hue1 cat seg\" x=\"535.4\" y=\"196.0\" width=\"15.4\" height=\"18.0\"><title>2023, Q1 journal: 2 papers</title></rect><rect class=\"hue3 cat seg\" x=\"535.4\" y=\"124.0\" width=\"15.4\" height=\"72.0\"><title>2023, A/B conference: 8 papers</title></rect><text class=\"value\" x=\"543.1\" y=\"119.0\" text-anchor=\"middle\">10</text><rect class=\"hue1 cat seg\" x=\"560.2\" y=\"160.0\" width=\"15.4\" height=\"54.0\"><title>2024, Q1 journal: 6 papers</title></rect><rect class=\"hue3 cat seg\" x=\"560.2\" y=\"88.0\" width=\"15.4\" height=\"72.0\"><title>2024, A/B conference: 8 papers</title></rect><text class=\"value\" x=\"567.9\" y=\"83.0\" text-anchor=\"middle\">14</text><rect class=\"hue1 cat seg\" x=\"585.1\" y=\"205.0\" width=\"15.4\" height=\"9.0\"><title>2025, Q1 journal: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"585.1\" y=\"106.0\" width=\"15.4\" height=\"99.0\"><title>2025, A/B conference: 11 papers</title></rect><text class=\"value\" x=\"592.8\" y=\"101.0\" text-anchor=\"middle\">12</text><text x=\"592.8\" y=\"231\" text-anchor=\"middle\">2025</text><rect class=\"hue1 cat seg\" x=\"609.9\" y=\"169.0\" width=\"15.4\" height=\"45.0\"><title>2026, Q1 journal: 5 papers</title></rect><rect class=\"hue3 cat seg\" x=\"609.9\" y=\"70.0\" width=\"15.4\" height=\"99.0\"><title>2026, A/B conference: 11 papers</title></rect><text class=\"value\" x=\"617.6\" y=\"65.0\" text-anchor=\"middle\">16</text></svg>",
    "members": "<svg class=\"chart pie\" viewBox=\"0 0 640 400\" role=\"img\" aria-label=\"Nakao Lab: score by member\"><a class=\"pie-item hue1\" href=\"/researchers/akihiro-nakao/\" aria-label=\"Akihiro Nakao: 34.4 score (74%)\"><path class=\"slice\" d=\"M320,200 L320.0,88.0 A112,112 0 1 1 208.2,206.2 Z\"><title>Akihiro Nakao: 34.4 score (74%)</title></path><polyline class=\"leader\" points=\"402.8,278.4 452.0,289.4 462.0,289.4\"/><rect class=\"pie-hit\" x=\"466.0\" y=\"281.9\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"start\"><tspan x=\"466.0\" y=\"293.4\">Akihiro Nakao <tspan class=\"value\">34.4 (74%)</tspan></tspan></text></a><a class=\"pie-item hue2\" href=\"/researchers/qianqian-pan/\" aria-label=\"Qianqian Pan: 7.2 score (15%)\"><path class=\"slice\" d=\"M320,200 L208.2,206.2 A112,112 0 0 1 252.0,111.0 Z\"><title>Qianqian Pan: 7.2 score (15%)</title></path><polyline class=\"leader\" points=\"216.5,152.3 188.0,145.6 178.0,145.6\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"138.1\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"149.6\">Qianqian Pan <tspan class=\"value\">7.2 (15%)</tspan></tspan></text></a><a class=\"pie-item hue3\" href=\"/researchers/aerman-turxun/\" aria-label=\"Aerman Turxun: 1.9 score (4%)\"><path class=\"slice\" d=\"M320,200 L252.0,111.0 A112,112 0 0 1 277.6,96.3 Z\"><title>Aerman Turxun: 1.9 score (4%)</title></path><polyline class=\"leader\" points=\"263.3,101.1 188.0,100.3 178.0,100.3\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"92.8\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"104.3\">Aerman Turxun <tspan class=\"value\">1.9 (4%)</tspan></tspan></text></a><a class=\"pie-item hue4\" href=\"/researchers/wei-shun-liao/\" aria-label=\"Wei-Shun Liao: 1.9 score (4%)\"><path class=\"slice\" d=\"M320,200 L277.6,96.3 A112,112 0 0 1 305.6,88.9 Z\"><title>Wei-Shun Liao: 1.9 score (4%)</title></path><polyline class=\"leader\" points=\"290.8,89.8 188.0,85.3 178.0,85.3\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"77.8\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"89.3\">Wei-Shun Liao <tspan class=\"value\">1.9 (4%)</tspan></tspan></text></a><a class=\"pie-item hue5\" href=\"/researchers/shota-ono/\" aria-label=\"Shota Ono: 0.9 score (2%)\"><path class=\"slice\" d=\"M320,200 L305.6,88.9 A112,112 0 0 1 320.0,88.0 Z\"><title>Shota Ono: 0.9 score (2%)</title></path><polyline class=\"leader\" points=\"312.7,86.2 188.0,70.3 178.0,70.3\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"62.8\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"74.3\">Shota Ono <tspan class=\"value\">0.9 (2%)</tspan></tspan></text></a></svg>"
   },
   "penalty": [
-   -3.0,
-   -38.0,
-   -76.0,
-   -143.0
+   -4.0,
+   -39.0,
+   -78.0,
+   -147.0
   ],
   "alumni": [
    "daishi-kondo"
@@ -1438,8 +1438,8 @@
    "none": [
     25,
     104,
-    204,
-    245
+    203,
+    244
    ]
   },
   "mix_wscore": {
@@ -1469,7 +1469,7 @@
    ]
   },
   "wscore": 13.0373,
-  "mix_json": "{\"s\":{\"journal\":[6.5722,17.2249,19.3108,20.0441],\"astar\":[0.1111,0.6269,0.6269,0.6269],\"other\":[1.5967,9.668,12.7182,17.7846],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[2.7686,7.4143,8.2999,8.5612],\"astar\":[0.0915,0.3496,0.3496,0.3496],\"other\":[0.3686,2.1715,2.9121,4.1266],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[37,98,109,112],\"astar\":[1,4,4,4],\"other\":[6,45,60,78],\"none\":[25,104,204,245]},\"n\":[-5.0,-36.0,-99.0,-129.0]}",
+  "mix_json": "{\"s\":{\"journal\":[6.5722,17.2249,19.3108,20.0441],\"astar\":[0.1111,0.6269,0.6269,0.6269],\"other\":[1.5967,9.668,12.7182,17.7846],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[2.7686,7.4143,8.2999,8.5612],\"astar\":[0.0915,0.3496,0.3496,0.3496],\"other\":[0.3686,2.1715,2.9121,4.1266],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[37,98,109,112],\"astar\":[1,4,4,4],\"other\":[6,45,60,78],\"none\":[25,104,203,244]},\"n\":[-5.0,-36.0,-98.0,-128.0]}",
   "charts": {
    "years": "<svg class=\"chart\" viewBox=\"0 0 640 238\" role=\"img\" aria-label=\"Celimuge Wu Lab: counted papers per year\"><g class=\"key\" data-series=\"hue2 cat\" tabindex=\"0\"><rect class=\"key-hit\" x=\"31\" y=\"3\" width=\"107.2\" height=\"18\"/><rect class=\"hue2 cat\" x=\"34\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"52\" y=\"16\">A* conference</text></g><g class=\"key\" data-series=\"hue1 cat\" tabindex=\"0\"><rect class=\"key-hit\" x=\"144.2\" y=\"3\" width=\"88.0\" height=\"18\"/><rect class=\"hue1 cat\" x=\"147.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"165.2\" y=\"16\">Q1 journal</text></g><g class=\"key\" data-series=\"hue3 cat\" tabindex=\"0\"><rect class=\"key-hit\" x=\"238.2\" y=\"3\" width=\"113.6\" height=\"18\"/><rect class=\"hue3 cat\" x=\"241.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"259.2\" y=\"16\">A/B conference</text></g><line class=\"axis\" x1=\"34\" y1=\"214.0\" x2=\"630\" y2=\"214.0\"/><text x=\"28\" y=\"218.0\" text-anchor=\"end\">0</text><line class=\"grid\" x1=\"34\" y1=\"178.0\" x2=\"630\" y2=\"178.0\"/><text x=\"28\" y=\"182.0\" text-anchor=\"end\">10</text><line class=\"grid\" x1=\"34\" y1=\"142.0\" x2=\"630\" y2=\"142.0\"/><text x=\"28\" y=\"146.0\" text-anchor=\"end\">20</text><line class=\"grid\" x1=\"34\" y1=\"106.0\" x2=\"630\" y2=\"106.0\"/><text x=\"28\" y=\"110.0\" text-anchor=\"end\">30</text><line class=\"grid\" x1=\"34\" y1=\"70.0\" x2=\"630\" y2=\"70.0\"/><text x=\"28\" y=\"74.0\" text-anchor=\"end\">40</text><line class=\"grid\" x1=\"34\" y1=\"34.0\" x2=\"630\" y2=\"34.0\"/><text x=\"28\" y=\"38.0\" text-anchor=\"end\">50</text><rect class=\"hue3 cat seg\" x=\"41.1\" y=\"210.4\" width=\"23.1\" height=\"3.6\"><title>2011, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"52.6\" y=\"205.4\" text-anchor=\"middle\">1</text><text x=\"52.6\" y=\"231\" text-anchor=\"middle\">2011</text><rect class=\"hue3 cat seg\" x=\"78.3\" y=\"206.8\" width=\"23.1\" height=\"7.2\"><title>2012, A/B conference: 2 papers</title></rect><text class=\"value\" x=\"89.9\" y=\"201.8\" text-anchor=\"middle\">2</text><text x=\"89.9\" y=\"231\" text-anchor=\"middle\">2012</text><rect class=\"hue1 cat seg\" x=\"115.6\" y=\"210.4\" width=\"23.1\" height=\"3.6\"><title>2013, Q1 journal: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"115.6\" y=\"196.0\" width=\"23.1\" height=\"14.4\"><title>2013, A/B conference: 4 papers</title></rect><text class=\"value\" x=\"127.1\" y=\"191.0\" text-anchor=\"middle\">5</text><text x=\"127.1\" y=\"231\" text-anchor=\"middle\">2013</text><rect class=\"hue3 cat seg\" x=\"152.8\" y=\"196.0\" width=\"23.1\" height=\"18.0\"><title>2014, A/B conference: 5 papers</title></rect><text class=\"value\" x=\"164.4\" y=\"191.0\" text-anchor=\"middle\">5</text><text x=\"164.4\" y=\"231\" text-anchor=\"middle\">2014</text><rect class=\"hue1 cat seg\" x=\"190.1\" y=\"206.8\" width=\"23.1\" height=\"7.2\"><title>2015, Q1 journal: 2 papers</title></rect><rect class=\"hue3 cat seg\" x=\"190.1\" y=\"192.4\" width=\"23.1\" height=\"14.4\"><title>2015, A/B conference: 4 papers</title></rect><text class=\"value\" x=\"201.6\" y=\"187.4\" text-anchor=\"middle\">6</text><text x=\"201.6\" y=\"231\" text-anchor=\"middle\">2015</text><rect class=\"hue3 cat seg\" x=\"227.3\" y=\"206.8\" width=\"23.1\" height=\"7.2\"><title>2016, A/B conference: 2 papers</title></rect><text class=\"value\" x=\"238.9\" y=\"201.8\" text-anchor=\"middle\">2</text><text x=\"238.9\" y=\"231\" text-anchor=\"middle\">2016</text><rect class=\"hue1 cat seg\" x=\"264.6\" y=\"206.8\" width=\"23.1\" height=\"7.2\"><title>2017, Q1 journal: 2 papers</title></rect><rect class=\"hue3 cat seg\" x=\"264.6\" y=\"199.6\" width=\"23.1\" height=\"7.2\"><title>2017, A/B conference: 2 papers</title></rect><text class=\"value\" x=\"276.1\" y=\"194.6\" text-anchor=\"middle\">4</text><text x=\"276.1\" y=\"231\" text-anchor=\"middle\">2017</text><rect class=\"hue1 cat seg\" x=\"301.8\" y=\"210.4\" width=\"23.1\" height=\"3.6\"><title>2018, Q1 journal: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"301.8\" y=\"203.2\" width=\"23.1\" height=\"7.2\"><title>2018, A/B conference: 2 papers</title></rect><text class=\"value\" x=\"313.4\" y=\"198.2\" text-anchor=\"middle\">3</text><text x=\"313.4\" y=\"231\" text-anchor=\"middle\">2018</text><rect class=\"hue1 cat seg\" x=\"339.1\" y=\"199.6\" width=\"23.1\" height=\"14.4\"><title>2019, Q1 journal: 4 papers</title></rect><rect class=\"hue3 cat seg\" x=\"339.1\" y=\"185.2\" width=\"23.1\" height=\"14.4\"><title>2019, A/B conference: 4 papers</title></rect><text class=\"value\" x=\"350.6\" y=\"180.2\" text-anchor=\"middle\">8</text><text x=\"350.6\" y=\"231\" text-anchor=\"middle\">2019</text><rect class=\"hue1 cat seg\" x=\"376.3\" y=\"206.8\" width=\"23.1\" height=\"7.2\"><title>2020, Q1 journal: 2 papers</title></rect><rect class=\"hue3 cat seg\" x=\"376.3\" y=\"196.0\" width=\"23.1\" height=\"10.8\"><title>2020, A/B conference: 3 papers</title></rect><text class=\"value\" x=\"387.9\" y=\"191.0\" text-anchor=\"middle\">5</text><text x=\"387.9\" y=\"231\" text-anchor=\"middle\">2020</text><rect class=\"hue1 cat seg\" x=\"413.6\" y=\"206.8\" width=\"23.1\" height=\"7.2\"><title>2021, Q1 journal: 2 papers</title></rect><rect class=\"hue3 cat seg\" x=\"413.6\" y=\"192.4\" width=\"23.1\" height=\"14.4\"><title>2021, A/B conference: 4 papers</title></rect><text class=\"value\" x=\"425.1\" y=\"187.4\" text-anchor=\"middle\">6</text><text x=\"425.1\" y=\"231\" text-anchor=\"middle\">2021</text><rect class=\"hue2 cat seg\" x=\"450.8\" y=\"210.4\" width=\"23.1\" height=\"3.6\"><title>2022, A* conference: 1 papers</title></rect><rect class=\"hue1 cat seg\" x=\"450.8\" y=\"199.6\" width=\"23.1\" height=\"10.8\"><title>2022, Q1 journal: 3 papers</title></rect><rect class=\"hue3 cat seg\" x=\"450.8\" y=\"185.2\" width=\"23.1\" height=\"14.4\"><title>2022, A/B conference: 4 papers</title></rect><text class=\"value\" x=\"462.4\" y=\"180.2\" text-anchor=\"middle\">8</text><text x=\"462.4\" y=\"231\" text-anchor=\"middle\">2022</text><rect class=\"hue2 cat seg\" x=\"488.1\" y=\"210.4\" width=\"23.1\" height=\"3.6\"><title>2023, A* conference: 1 papers</title></rect><rect class=\"hue1 cat seg\" x=\"488.1\" y=\"167.2\" width=\"23.1\" height=\"43.2\"><title>2023, Q1 journal: 12 papers</title></rect><rect class=\"hue3 cat seg\" x=\"488.1\" y=\"120.4\" width=\"23.1\" height=\"46.8\"><title>2023, A/B conference: 13 papers</title></rect><text class=\"value\" x=\"499.6\" y=\"115.4\" text-anchor=\"middle\">26</text><text x=\"499.6\" y=\"231\" text-anchor=\"middle\">2023</text><rect class=\"hue1 cat seg\" x=\"525.3\" y=\"138.4\" width=\"23.1\" height=\"75.6\"><title>2024, Q1 journal: 21 papers</title></rect><rect class=\"hue3 cat seg\" x=\"525.3\" y=\"88.0\" width=\"23.1\" height=\"50.4\"><title>2024, A/B conference: 14 papers</title></rect><text class=\"value\" x=\"536.9\" y=\"83.0\" text-anchor=\"middle\">35</text><text x=\"536.9\" y=\"231\" text-anchor=\"middle\">2024</text><rect class=\"hue2 cat seg\" x=\"562.6\" y=\"210.4\" width=\"23.1\" height=\"3.6\"><title>2025, A* conference: 1 papers</title></rect><rect class=\"hue1 cat seg\" x=\"562.6\" y=\"120.4\" width=\"23.1\" height=\"90.0\"><title>2025, Q1 journal: 25 papers</title></rect><rect class=\"hue3 cat seg\" x=\"562.6\" y=\"91.6\" width=\"23.1\" height=\"28.8\"><title>2025, A/B conference: 8 papers</title></rect><text class=\"value\" x=\"574.1\" y=\"86.6\" text-anchor=\"middle\">34</text><text x=\"574.1\" y=\"231\" text-anchor=\"middle\">2025</text><rect class=\"hue2 cat seg\" x=\"599.8\" y=\"210.4\" width=\"23.1\" height=\"3.6\"><title>2026, A* conference: 1 papers</title></rect><rect class=\"hue1 cat seg\" x=\"599.8\" y=\"77.2\" width=\"23.1\" height=\"133.2\"><title>2026, Q1 journal: 37 papers</title></rect><rect class=\"hue3 cat seg\" x=\"599.8\" y=\"55.6\" width=\"23.1\" height=\"21.6\"><title>2026, A/B conference: 6 papers</title></rect><text class=\"value\" x=\"611.4\" y=\"50.6\" text-anchor=\"middle\">44</text><text x=\"611.4\" y=\"231\" text-anchor=\"middle\">2026</text></svg>",
    "members": "<svg class=\"chart pie\" viewBox=\"0 0 640 400\" role=\"img\" aria-label=\"Celimuge Wu Lab: score by member\"><a class=\"pie-item hue1\" href=\"/researchers/celimuge-wu/\" aria-label=\"Celimuge Wu: 34.3 score (89%)\"><path class=\"slice\" d=\"M320,200 L320.0,88.0 A112,112 0 1 1 249.9,112.7 Z\"><title>Celimuge Wu: 34.3 score (89%)</title></path><polyline class=\"leader\" points=\"357.8,307.5 452.0,322.6 462.0,322.6\"/><rect class=\"pie-hit\" x=\"466.0\" y=\"315.1\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"start\"><tspan x=\"466.0\" y=\"326.6\">Celimuge Wu <tspan class=\"value\">34.3 (89%)</tspan></tspan></text></a><a class=\"pie-item hue2\" href=\"/researchers/yangfei-lin/\" aria-label=\"Yangfei Lin: 2.5 score (6%)\"><path class=\"slice\" d=\"M320,200 L249.9,112.7 A112,112 0 0 1 289.5,92.2 Z\"><title>Yangfei Lin: 2.5 score (6%)</title></path><polyline class=\"leader\" points=\"267.7,98.7 188.0,86.2 178.0,86.2\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"78.7\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"90.2\">Yangfei Lin <tspan class=\"value\">2.5 (6%)</tspan></tspan></text></a><a class=\"pie-item hue3\" href=\"/researchers/zhaoyang-du/\" aria-label=\"Zhaoyang Du: 1.7 score (4%)\"><path class=\"slice\" d=\"M320,200 L289.5,92.2 A112,112 0 0 1 320.0,88.0 Z\"><title>Zhaoyang Du: 1.7 score (4%)</title></path><polyline class=\"leader\" points=\"304.3,87.1 188.0,71.2 178.0,71.2\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"63.7\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"75.2\">Zhaoyang Du <tspan class=\"value\">1.7 (4%)</tspan></tspan></text></a></svg>"
@@ -1477,8 +1477,8 @@
   "penalty": [
    -5.0,
    -36.0,
-   -99.0,
-   -129.0
+   -98.0,
+   -128.0
   ],
   "alumni": [],
   "collaborators": [
@@ -1837,10 +1837,10 @@
     56
    ],
    "none": [
-    22,
-    93,
-    123,
-    154
+    24,
+    98,
+    128,
+    156
    ]
   },
   "mix_wscore": {
@@ -1870,13 +1870,13 @@
    ]
   },
   "wscore": 9.4592,
-  "mix_json": "{\"s\":{\"journal\":[2.7039,10.6326,12.8088,13.2088],\"astar\":[0.4838,1.3506,1.5506,1.5506],\"other\":[0.3667,7.0403,9.5738,12.8904],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.923,4.0156,4.8247,5.0221],\"astar\":[0.3258,0.9364,1.0742,1.0742],\"other\":[0.0989,1.938,2.6831,3.363],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[15,61,71,73],\"astar\":[3,8,9,9],\"other\":[2,36,46,56],\"none\":[22,93,123,154]},\"n\":[-1.0,-14.0,-20.0,-31.0]}",
+  "mix_json": "{\"s\":{\"journal\":[2.7039,10.6326,12.8088,13.2088],\"astar\":[0.4838,1.3506,1.5506,1.5506],\"other\":[0.3667,7.0403,9.5738,12.8904],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.923,4.0156,4.8247,5.0221],\"astar\":[0.3258,0.9364,1.0742,1.0742],\"other\":[0.0989,1.938,2.6831,3.363],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[15,61,71,73],\"astar\":[3,8,9,9],\"other\":[2,36,46,56],\"none\":[24,98,128,156]},\"n\":[-3.0,-16.0,-22.0,-33.0]}",
   "charts": {},
   "penalty": [
-   -1.0,
-   -14.0,
-   -20.0,
-   -31.0
+   -3.0,
+   -16.0,
+   -22.0,
+   -33.0
   ],
   "alumni": [],
   "collaborators": [
@@ -2707,10 +2707,10 @@
     77
    ],
    "none": [
-    20,
-    77,
-    182,
-    199
+    21,
+    80,
+    184,
+    201
    ]
   },
   "mix_wscore": {
@@ -2740,13 +2740,13 @@
    ]
   },
   "wscore": 5.8022,
-  "mix_json": "{\"s\":{\"journal\":[0.9167,2.9667,4.1667,4.3334],\"astar\":[0.0,0.0,0.25,0.25],\"other\":[3.9762,11.2313,15.4588,17.6589],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.3409,0.9789,1.5716,1.5914],\"astar\":[0.0,0.0,0.1722,0.1722],\"other\":[0.9529,2.5857,3.5377,4.0386],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[4,10,13,14],\"astar\":[0,0,1,1],\"other\":[18,51,67,77],\"none\":[20,77,182,199]},\"n\":[-14.0,-61.0,-136.0,-150.0]}",
+  "mix_json": "{\"s\":{\"journal\":[0.9167,2.9667,4.1667,4.3334],\"astar\":[0.0,0.0,0.25,0.25],\"other\":[3.9762,11.2313,15.4588,17.6589],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.3409,0.9789,1.5716,1.5914],\"astar\":[0.0,0.0,0.1722,0.1722],\"other\":[0.9529,2.5857,3.5377,4.0386],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[4,10,13,14],\"astar\":[0,0,1,1],\"other\":[18,51,67,77],\"none\":[21,80,184,201]},\"n\":[-15.0,-63.0,-137.0,-151.0]}",
   "charts": {},
   "penalty": [
-   -14.0,
-   -61.0,
-   -136.0,
-   -150.0
+   -15.0,
+   -63.0,
+   -137.0,
+   -151.0
   ],
   "alumni": [],
   "collaborators": [
@@ -3101,7 +3101,7 @@
     3,
     61,
     139,
-    233
+    232
    ]
   },
   "mix_wscore": {
@@ -3131,7 +3131,7 @@
    ]
   },
   "wscore": 7.1391,
-  "mix_json": "{\"s\":{\"journal\":[0.0,0.8333,1.0333,1.1999],\"astar\":[0.0,0.8095,1.3095,1.3095],\"other\":[1.0,6.7776,12.3108,17.9605],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.429,0.5454,0.6428],\"astar\":[0.0,0.6593,1.0818,1.0818],\"other\":[0.189,1.8123,3.5898,5.4145],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,2,3,4],\"astar\":[0,3,5,5],\"other\":[2,18,29,45],\"none\":[3,61,139,233]},\"n\":[-3.0,-52.0,-121.0,-192.0]}",
+  "mix_json": "{\"s\":{\"journal\":[0.0,0.8333,1.0333,1.1999],\"astar\":[0.0,0.8095,1.3095,1.3095],\"other\":[1.0,6.7776,12.3108,17.9605],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.429,0.5454,0.6428],\"astar\":[0.0,0.6593,1.0818,1.0818],\"other\":[0.189,1.8123,3.5898,5.4145],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,2,3,4],\"astar\":[0,3,5,5],\"other\":[2,18,29,45],\"none\":[3,61,139,232]},\"n\":[-3.0,-52.0,-121.0,-191.0]}",
   "charts": {
    "years": "<svg class=\"chart\" viewBox=\"0 0 640 238\" role=\"img\" aria-label=\"Katto Laboratory: counted papers per year\"><g class=\"key\" data-series=\"hue2 cat\" tabindex=\"0\"><rect class=\"key-hit\" x=\"31\" y=\"3\" width=\"107.2\" height=\"18\"/><rect class=\"hue2 cat\" x=\"34\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"52\" y=\"16\">A* conference</text></g><g class=\"key\" data-series=\"hue1 cat\" tabindex=\"0\"><rect class=\"key-hit\" x=\"144.2\" y=\"3\" width=\"88.0\" height=\"18\"/><rect class=\"hue1 cat\" x=\"147.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"165.2\" y=\"16\">Q1 journal</text></g><g class=\"key\" data-series=\"hue3 cat\" tabindex=\"0\"><rect class=\"key-hit\" x=\"238.2\" y=\"3\" width=\"113.6\" height=\"18\"/><rect class=\"hue3 cat\" x=\"241.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"259.2\" y=\"16\">A/B conference</text></g><line class=\"axis\" x1=\"34\" y1=\"214.0\" x2=\"630\" y2=\"214.0\"/><text x=\"28\" y=\"218.0\" text-anchor=\"end\">0</text><line class=\"grid\" x1=\"34\" y1=\"169.0\" x2=\"630\" y2=\"169.0\"/><text x=\"28\" y=\"173.0\" text-anchor=\"end\">2</text><line class=\"grid\" x1=\"34\" y1=\"124.0\" x2=\"630\" y2=\"124.0\"/><text x=\"28\" y=\"128.0\" text-anchor=\"end\">4</text><line class=\"grid\" x1=\"34\" y1=\"79.0\" x2=\"630\" y2=\"79.0\"/><text x=\"28\" y=\"83.0\" text-anchor=\"end\">6</text><line class=\"grid\" x1=\"34\" y1=\"34.0\" x2=\"630\" y2=\"34.0\"/><text x=\"28\" y=\"38.0\" text-anchor=\"end\">8</text><rect class=\"hue3 cat seg\" x=\"38.9\" y=\"191.5\" width=\"16.1\" height=\"22.5\"><title>2004, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"47.0\" y=\"186.5\" text-anchor=\"middle\">1</text><text x=\"72.9\" y=\"231\" text-anchor=\"middle\">2005</text><rect class=\"hue3 cat seg\" x=\"116.7\" y=\"191.5\" width=\"16.1\" height=\"22.5\"><title>2007, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"124.7\" y=\"186.5\" text-anchor=\"middle\">1</text><rect class=\"hue3 cat seg\" x=\"142.6\" y=\"191.5\" width=\"16.1\" height=\"22.5\"><title>2008, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"150.6\" y=\"186.5\" text-anchor=\"middle\">1</text><rect class=\"hue3 cat seg\" x=\"168.5\" y=\"169.0\" width=\"16.1\" height=\"45.0\"><title>2009, A/B conference: 2 papers</title></rect><text class=\"value\" x=\"176.5\" y=\"164.0\" text-anchor=\"middle\">2</text><rect class=\"hue3 cat seg\" x=\"194.4\" y=\"169.0\" width=\"16.1\" height=\"45.0\"><title>2010, A/B conference: 2 papers</title></rect><text class=\"value\" x=\"202.4\" y=\"164.0\" text-anchor=\"middle\">2</text><text x=\"202.4\" y=\"231\" text-anchor=\"middle\">2010</text><rect class=\"hue3 cat seg\" x=\"272.1\" y=\"124.0\" width=\"16.1\" height=\"90.0\"><title>2013, A/B conference: 4 papers</title></rect><text class=\"value\" x=\"280.2\" y=\"119.0\" text-anchor=\"middle\">4</text><rect class=\"hue3 cat seg\" x=\"298.1\" y=\"191.5\" width=\"16.1\" height=\"22.5\"><title>2014, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"306.1\" y=\"186.5\" text-anchor=\"middle\">1</text><rect class=\"hue3 cat seg\" x=\"324.0\" y=\"146.5\" width=\"16.1\" height=\"67.5\"><title>2015, A/B conference: 3 papers</title></rect><text class=\"value\" x=\"332.0\" y=\"141.5\" text-anchor=\"middle\">3</text><text x=\"332.0\" y=\"231\" text-anchor=\"middle\">2015</text><rect class=\"hue1 cat seg\" x=\"349.9\" y=\"191.5\" width=\"16.1\" height=\"22.5\"><title>2016, Q1 journal: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"349.9\" y=\"169.0\" width=\"16.1\" height=\"22.5\"><title>2016, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"357.9\" y=\"164.0\" text-anchor=\"middle\">2</text><rect class=\"hue3 cat seg\" x=\"375.8\" y=\"191.5\" width=\"16.1\" height=\"22.5\"><title>2017, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"383.8\" y=\"186.5\" text-anchor=\"middle\">1</text><rect class=\"hue3 cat seg\" x=\"401.7\" y=\"124.0\" width=\"16.1\" height=\"90.0\"><title>2018, A/B conference: 4 papers</title></rect><text class=\"value\" x=\"409.7\" y=\"119.0\" text-anchor=\"middle\">4</text><rect class=\"hue2 cat seg\" x=\"427.6\" y=\"191.5\" width=\"16.1\" height=\"22.5\"><title>2019, A* conference: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"427.6\" y=\"169.0\" width=\"16.1\" height=\"22.5\"><title>2019, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"435.7\" y=\"164.0\" text-anchor=\"middle\">2</text><rect class=\"hue2 cat seg\" x=\"453.5\" y=\"191.5\" width=\"16.1\" height=\"22.5\"><title>2020, A* conference: 1 papers</title></rect><rect class=\"hue1 cat seg\" x=\"453.5\" y=\"169.0\" width=\"16.1\" height=\"22.5\"><title>2020, Q1 journal: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"453.5\" y=\"146.5\" width=\"16.1\" height=\"22.5\"><title>2020, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"461.6\" y=\"141.5\" text-anchor=\"middle\">3</text><text x=\"461.6\" y=\"231\" text-anchor=\"middle\">2020</text><rect class=\"hue3 cat seg\" x=\"479.4\" y=\"124.0\" width=\"16.1\" height=\"90.0\"><title>2021, A/B conference: 4 papers</title></rect><text class=\"value\" x=\"487.5\" y=\"119.0\" text-anchor=\"middle\">4</text><rect class=\"hue3 cat seg\" x=\"505.4\" y=\"169.0\" width=\"16.1\" height=\"45.0\"><title>2022, A/B conference: 2 papers</title></rect><text class=\"value\" x=\"513.4\" y=\"164.0\" text-anchor=\"middle\">2</text><rect class=\"hue2 cat seg\" x=\"531.3\" y=\"191.5\" width=\"16.1\" height=\"22.5\"><title>2023, A* conference: 1 papers</title></rect><rect class=\"hue1 cat seg\" x=\"531.3\" y=\"169.0\" width=\"16.1\" height=\"22.5\"><title>2023, Q1 journal: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"531.3\" y=\"34.0\" width=\"16.1\" height=\"135.0\"><title>2023, A/B conference: 6 papers</title></rect><text class=\"value\" x=\"539.3\" y=\"29.0\" text-anchor=\"middle\">8</text><rect class=\"hue2 cat seg\" x=\"557.2\" y=\"191.5\" width=\"16.1\" height=\"22.5\"><title>2024, A* conference: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"557.2\" y=\"101.5\" width=\"16.1\" height=\"90.0\"><title>2024, A/B conference: 4 papers</title></rect><text class=\"value\" x=\"565.2\" y=\"96.5\" text-anchor=\"middle\">5</text><rect class=\"hue2 cat seg\" x=\"583.1\" y=\"191.5\" width=\"16.1\" height=\"22.5\"><title>2025, A* conference: 1 papers</title></rect><rect class=\"hue1 cat seg\" x=\"583.1\" y=\"169.0\" width=\"16.1\" height=\"22.5\"><title>2025, Q1 journal: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"583.1\" y=\"79.0\" width=\"16.1\" height=\"90.0\"><title>2025, A/B conference: 4 papers</title></rect><text class=\"value\" x=\"591.1\" y=\"74.0\" text-anchor=\"middle\">6</text><text x=\"591.1\" y=\"231\" text-anchor=\"middle\">2025</text><rect class=\"hue3 cat seg\" x=\"609.0\" y=\"169.0\" width=\"16.1\" height=\"45.0\"><title>2026, A/B conference: 2 papers</title></rect><text class=\"value\" x=\"617.0\" y=\"164.0\" text-anchor=\"middle\">2</text></svg>",
    "members": "<svg class=\"chart pie\" viewBox=\"0 0 640 400\" role=\"img\" aria-label=\"Katto Laboratory: score by member\"><a class=\"pie-item hue1\" href=\"/researchers/jiro-katto/\" aria-label=\"Jiro Katto: 13.7 score (67%)\"><path class=\"slice\" d=\"M320,200 L320.0,88.0 A112,112 0 1 1 222.9,255.9 Z\"><title>Jiro Katto: 13.7 score (67%)</title></path><polyline class=\"leader\" points=\"418.7,257.1 452.0,265.1 462.0,265.1\"/><rect class=\"pie-hit\" x=\"466.0\" y=\"257.6\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"start\"><tspan x=\"466.0\" y=\"269.1\">Jiro Katto <tspan class=\"value\">13.7 (67%)</tspan></tspan></text></a><a class=\"pie-item hue2\" href=\"/researchers/kenji-kanai/\" aria-label=\"Kenji Kanai: 4.4 score (22%)\"><path class=\"slice\" d=\"M320,200 L222.9,255.9 A112,112 0 0 1 245.3,116.6 Z\"><title>Kenji Kanai: 4.4 score (22%)</title></path><polyline class=\"leader\" points=\"207.4,182.0 188.0,179.4 178.0,179.4\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"171.9\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"183.4\">Kenji Kanai <tspan class=\"value\">4.4 (22%)</tspan></tspan></text></a><a class=\"pie-item hue3\" href=\"/researchers/wei-bo/\" aria-label=\"Wei Bo: 2.4 score (12%)\"><path class=\"slice\" d=\"M320,200 L245.3,116.6 A112,112 0 0 1 320.0,88.0 Z\"><title>Wei Bo: 2.4 score (12%)</title></path><polyline class=\"leader\" points=\"279.3,93.5 188.0,78.6 178.0,78.6\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"71.1\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"82.6\">Wei Bo <tspan class=\"value\">2.4 (12%)</tspan></tspan></text></a></svg>"
@@ -3140,7 +3140,7 @@
    -3.0,
    -52.0,
    -121.0,
-   -192.0
+   -191.0
   ],
   "alumni": [],
   "collaborators": [
@@ -3639,9 +3639,9 @@
    ],
    "none": [
     39,
-    160,
-    198,
-    264
+    159,
+    197,
+    263
    ]
   },
   "mix_wscore": {
@@ -3671,7 +3671,7 @@
    ]
   },
   "wscore": 4.7631,
-  "mix_json": "{\"s\":{\"journal\":[1.043,2.2598,2.6348,2.6348],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[4.6013,8.7955,9.8483,16.0271],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.4432,0.9689,1.0659,1.0659],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[1.0217,2.0528,2.3144,3.6972],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[6,13,15,15],\"astar\":[0,0,0,0],\"other\":[16,37,43,68],\"none\":[39,160,198,264]},\"n\":[-23.0,-92.0,-127.0,-175.0]}",
+  "mix_json": "{\"s\":{\"journal\":[1.043,2.2598,2.6348,2.6348],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[4.6013,8.7955,9.8483,16.0271],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.4432,0.9689,1.0659,1.0659],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[1.0217,2.0528,2.3144,3.6972],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[6,13,15,15],\"astar\":[0,0,0,0],\"other\":[16,37,43,68],\"none\":[39,159,197,263]},\"n\":[-23.0,-92.0,-127.0,-175.0]}",
   "charts": {
    "years": "<svg class=\"chart\" viewBox=\"0 0 640 238\" role=\"img\" aria-label=\"Hasegawa Lab: counted papers per year\"><g class=\"key\" data-series=\"hue2 cat\" tabindex=\"0\"><rect class=\"key-hit\" x=\"31\" y=\"3\" width=\"107.2\" height=\"18\"/><rect class=\"hue2 cat\" x=\"34\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"52\" y=\"16\">A* conference</text></g><g class=\"key\" data-series=\"hue1 cat\" tabindex=\"0\"><rect class=\"key-hit\" x=\"144.2\" y=\"3\" width=\"88.0\" height=\"18\"/><rect class=\"hue1 cat\" x=\"147.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"165.2\" y=\"16\">Q1 journal</text></g><g class=\"key\" data-series=\"hue3 cat\" tabindex=\"0\"><rect class=\"key-hit\" x=\"238.2\" y=\"3\" width=\"113.6\" height=\"18\"/><rect class=\"hue3 cat\" x=\"241.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"259.2\" y=\"16\">A/B conference</text></g><line class=\"axis\" x1=\"34\" y1=\"214.0\" x2=\"630\" y2=\"214.0\"/><text x=\"28\" y=\"218.0\" text-anchor=\"end\">0</text><line class=\"grid\" x1=\"34\" y1=\"178.0\" x2=\"630\" y2=\"178.0\"/><text x=\"28\" y=\"182.0\" text-anchor=\"end\">5</text><line class=\"grid\" x1=\"34\" y1=\"142.0\" x2=\"630\" y2=\"142.0\"/><text x=\"28\" y=\"146.0\" text-anchor=\"end\">10</text><line class=\"grid\" x1=\"34\" y1=\"106.0\" x2=\"630\" y2=\"106.0\"/><text x=\"28\" y=\"110.0\" text-anchor=\"end\">15</text><line class=\"grid\" x1=\"34\" y1=\"70.0\" x2=\"630\" y2=\"70.0\"/><text x=\"28\" y=\"74.0\" text-anchor=\"end\">20</text><line class=\"grid\" x1=\"34\" y1=\"34.0\" x2=\"630\" y2=\"34.0\"/><text x=\"28\" y=\"38.0\" text-anchor=\"end\">25</text><rect class=\"hue3 cat seg\" x=\"38.5\" y=\"199.6\" width=\"14.8\" height=\"14.4\"><title>2002, A/B conference: 2 papers</title></rect><text class=\"value\" x=\"45.9\" y=\"194.6\" text-anchor=\"middle\">2</text><rect class=\"hue3 cat seg\" x=\"62.4\" y=\"206.8\" width=\"14.8\" height=\"7.2\"><title>2003, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"69.8\" y=\"201.8\" text-anchor=\"middle\">1</text><rect class=\"hue3 cat seg\" x=\"86.2\" y=\"192.4\" width=\"14.8\" height=\"21.6\"><title>2004, A/B conference: 3 papers</title></rect><text class=\"value\" x=\"93.6\" y=\"187.4\" text-anchor=\"middle\">3</text><rect class=\"hue3 cat seg\" x=\"110.0\" y=\"199.6\" width=\"14.8\" height=\"14.4\"><title>2005, A/B conference: 2 papers</title></rect><text class=\"value\" x=\"117.4\" y=\"194.6\" text-anchor=\"middle\">2</text><text x=\"117.4\" y=\"231\" text-anchor=\"middle\">2005</text><rect class=\"hue3 cat seg\" x=\"157.7\" y=\"185.2\" width=\"14.8\" height=\"28.8\"><title>2007, A/B conference: 4 papers</title></rect><text class=\"value\" x=\"165.1\" y=\"180.2\" text-anchor=\"middle\">4</text><rect class=\"hue3 cat seg\" x=\"181.6\" y=\"178.0\" width=\"14.8\" height=\"36.0\"><title>2008, A/B conference: 5 papers</title></rect><text class=\"value\" x=\"189.0\" y=\"173.0\" text-anchor=\"middle\">5</text><rect class=\"hue3 cat seg\" x=\"205.4\" y=\"192.4\" width=\"14.8\" height=\"21.6\"><title>2009, A/B conference: 3 papers</title></rect><text class=\"value\" x=\"212.8\" y=\"187.4\" text-anchor=\"middle\">3</text><text x=\"236.6\" y=\"231\" text-anchor=\"middle\">2010</text><rect class=\"hue3 cat seg\" x=\"253.1\" y=\"199.6\" width=\"14.8\" height=\"14.4\"><title>2011, A/B conference: 2 papers</title></rect><text class=\"value\" x=\"260.5\" y=\"194.6\" text-anchor=\"middle\">2</text><rect class=\"hue3 cat seg\" x=\"276.9\" y=\"199.6\" width=\"14.8\" height=\"14.4\"><title>2012, A/B conference: 2 papers</title></rect><text class=\"value\" x=\"284.3\" y=\"194.6\" text-anchor=\"middle\">2</text><rect class=\"hue3 cat seg\" x=\"348.4\" y=\"206.8\" width=\"14.8\" height=\"7.2\"><title>2015, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"355.8\" y=\"201.8\" text-anchor=\"middle\">1</text><text x=\"355.8\" y=\"231\" text-anchor=\"middle\">2015</text><rect class=\"hue1 cat seg\" x=\"396.1\" y=\"206.8\" width=\"14.8\" height=\"7.2\"><title>2017, Q1 journal: 1 papers</title></rect><text class=\"value\" x=\"403.5\" y=\"201.8\" text-anchor=\"middle\">1</text><rect class=\"hue3 cat seg\" x=\"443.8\" y=\"206.8\" width=\"14.8\" height=\"7.2\"><title>2019, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"451.2\" y=\"201.8\" text-anchor=\"middle\">1</text><rect class=\"hue3 cat seg\" x=\"467.6\" y=\"185.2\" width=\"14.8\" height=\"28.8\"><title>2020, A/B conference: 4 papers</title></rect><text class=\"value\" x=\"475.0\" y=\"180.2\" text-anchor=\"middle\">4</text><text x=\"475.0\" y=\"231\" text-anchor=\"middle\">2020</text><rect class=\"hue1 cat seg\" x=\"491.5\" y=\"206.8\" width=\"14.8\" height=\"7.2\"><title>2021, Q1 journal: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"491.5\" y=\"199.6\" width=\"14.8\" height=\"7.2\"><title>2021, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"498.9\" y=\"194.6\" text-anchor=\"middle\">2</text><rect class=\"hue1 cat seg\" x=\"515.3\" y=\"206.8\" width=\"14.8\" height=\"7.2\"><title>2022, Q1 journal: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"515.3\" y=\"185.2\" width=\"14.8\" height=\"21.6\"><title>2022, A/B conference: 3 papers</title></rect><text class=\"value\" x=\"522.7\" y=\"180.2\" text-anchor=\"middle\">4</text><rect class=\"hue3 cat seg\" x=\"539.2\" y=\"192.4\" width=\"14.8\" height=\"21.6\"><title>2023, A/B conference: 3 papers</title></rect><text class=\"value\" x=\"546.6\" y=\"187.4\" text-anchor=\"middle\">3</text><rect class=\"hue1 cat seg\" x=\"563.0\" y=\"192.4\" width=\"14.8\" height=\"21.6\"><title>2024, Q1 journal: 3 papers</title></rect><rect class=\"hue3 cat seg\" x=\"563.0\" y=\"127.6\" width=\"14.8\" height=\"64.8\"><title>2024, A/B conference: 9 papers</title></rect><text class=\"value\" x=\"570.4\" y=\"122.6\" text-anchor=\"middle\">12</text><rect class=\"hue1 cat seg\" x=\"586.8\" y=\"192.4\" width=\"14.8\" height=\"21.6\"><title>2025, Q1 journal: 3 papers</title></rect><rect class=\"hue3 cat seg\" x=\"586.8\" y=\"149.2\" width=\"14.8\" height=\"43.2\"><title>2025, A/B conference: 6 papers</title></rect><text class=\"value\" x=\"594.2\" y=\"144.2\" text-anchor=\"middle\">9</text><text x=\"594.2\" y=\"231\" text-anchor=\"middle\">2025</text><rect class=\"hue1 cat seg\" x=\"610.7\" y=\"170.8\" width=\"14.8\" height=\"43.2\"><title>2026, Q1 journal: 6 papers</title></rect><rect class=\"hue3 cat seg\" x=\"610.7\" y=\"55.6\" width=\"14.8\" height=\"115.2\"><title>2026, A/B conference: 16 papers</title></rect><text class=\"value\" x=\"618.1\" y=\"50.6\" text-anchor=\"middle\">22</text></svg>",
    "members": "<svg class=\"chart pie\" viewBox=\"0 0 640 400\" role=\"img\" aria-label=\"Hasegawa Lab: score by member\"><a class=\"pie-item hue1\" href=\"/researchers/mikio-hasegawa/\" aria-label=\"Mikio Hasegawa: 9.5 score (51%)\"><path class=\"slice\" d=\"M320,200 L320.0,88.0 A112,112 0 1 1 312.8,311.8 Z\"><title>Mikio Hasegawa: 9.5 score (51%)</title></path><polyline class=\"leader\" points=\"433.9,203.6 452.0,204.2 462.0,204.2\"/><rect class=\"pie-hit\" x=\"466.0\" y=\"196.7\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"start\"><tspan x=\"466.0\" y=\"208.2\">Mikio Hasegawa <tspan class=\"value\">9.5 (51%)</tspan></tspan></text></a><a class=\"pie-item hue2\" href=\"/researchers/jin-nakazato/\" aria-label=\"Jin Nakazato: 8.8 score (47%)\"><path class=\"slice\" d=\"M320,200 L312.8,311.8 A112,112 0 0 1 308.3,88.6 Z\"><title>Jin Nakazato: 8.8 score (47%)</title></path><polyline class=\"leader\" points=\"206.0,202.3 188.0,202.6 178.0,202.6\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"195.1\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"206.6\">Jin Nakazato <tspan class=\"value\">8.8 (47%)</tspan></tspan></text></a><a class=\"pie-item hue3\" href=\"/researchers/jun-hwan-huh/\" aria-label=\"Jun-Hwan Huh: 0.3 score (2%)\"><path class=\"slice\" d=\"M320,200 L308.3,88.6 A112,112 0 0 1 320.0,88.0 Z\"><title>Jun-Hwan Huh: 0.3 score (2%)</title></path><polyline class=\"leader\" points=\"314.1,86.2 188.0,70.2 178.0,70.2\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"62.7\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"74.2\">Jun-Hwan Huh <tspan class=\"value\">0.3 (2%)</tspan></tspan></text></a></svg>"
@@ -4288,10 +4288,10 @@
     32
    ],
    "none": [
-    8,
-    40,
-    60,
-    176
+    12,
+    63,
+    92,
+    218
    ]
   },
   "mix_wscore": {
@@ -4321,16 +4321,16 @@
    ]
   },
   "wscore": 4.084,
-  "mix_json": "{\"s\":{\"journal\":[0.0,1.3332,1.4582,1.9082],\"astar\":[0.0,0.0,0.0,0.25],\"other\":[1.2917,8.4078,9.7189,12.7187],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.7759,0.8109,0.9876],\"astar\":[0.0,0.0,0.0,0.1722],\"other\":[0.3104,1.9255,2.1753,2.9242],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,2,3,5],\"astar\":[0,0,0,1],\"other\":[5,18,22,32],\"none\":[8,40,60,176]},\"n\":[-6.0,-32.0,-48.0,-98.0]}",
+  "mix_json": "{\"s\":{\"journal\":[0.0,1.3332,1.4582,1.9082],\"astar\":[0.0,0.0,0.0,0.25],\"other\":[1.2917,8.4078,9.7189,12.7187],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.7759,0.8109,0.9876],\"astar\":[0.0,0.0,0.0,0.1722],\"other\":[0.3104,1.9255,2.1753,2.9242],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,2,3,5],\"astar\":[0,0,0,1],\"other\":[5,18,22,32],\"none\":[12,63,92,218]},\"n\":[-9.0,-36.0,-54.0,-104.0]}",
   "charts": {
    "years": "<svg class=\"chart\" viewBox=\"0 0 640 238\" role=\"img\" aria-label=\"Wakamiya Lab: counted papers per year\"><g class=\"key\" data-series=\"hue2 cat\" tabindex=\"0\"><rect class=\"key-hit\" x=\"31\" y=\"3\" width=\"107.2\" height=\"18\"/><rect class=\"hue2 cat\" x=\"34\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"52\" y=\"16\">A* conference</text></g><g class=\"key\" data-series=\"hue1 cat\" tabindex=\"0\"><rect class=\"key-hit\" x=\"144.2\" y=\"3\" width=\"88.0\" height=\"18\"/><rect class=\"hue1 cat\" x=\"147.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"165.2\" y=\"16\">Q1 journal</text></g><g class=\"key\" data-series=\"hue3 cat\" tabindex=\"0\"><rect class=\"key-hit\" x=\"238.2\" y=\"3\" width=\"113.6\" height=\"18\"/><rect class=\"hue3 cat\" x=\"241.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"259.2\" y=\"16\">A/B conference</text></g><line class=\"axis\" x1=\"34\" y1=\"214.0\" x2=\"630\" y2=\"214.0\"/><text x=\"28\" y=\"218.0\" text-anchor=\"end\">0</text><line class=\"grid\" x1=\"34\" y1=\"178.0\" x2=\"630\" y2=\"178.0\"/><text x=\"28\" y=\"182.0\" text-anchor=\"end\">1</text><line class=\"grid\" x1=\"34\" y1=\"142.0\" x2=\"630\" y2=\"142.0\"/><text x=\"28\" y=\"146.0\" text-anchor=\"end\">2</text><line class=\"grid\" x1=\"34\" y1=\"106.0\" x2=\"630\" y2=\"106.0\"/><text x=\"28\" y=\"110.0\" text-anchor=\"end\">3</text><line class=\"grid\" x1=\"34\" y1=\"70.0\" x2=\"630\" y2=\"70.0\"/><text x=\"28\" y=\"74.0\" text-anchor=\"end\">4</text><line class=\"grid\" x1=\"34\" y1=\"34.0\" x2=\"630\" y2=\"34.0\"/><text x=\"28\" y=\"38.0\" text-anchor=\"end\">5</text><rect class=\"hue2 cat seg\" x=\"37.5\" y=\"178.0\" width=\"11.5\" height=\"36.0\"><title>1995, A* conference: 1 papers</title></rect><text class=\"value\" x=\"43.3\" y=\"173.0\" text-anchor=\"middle\">1</text><text x=\"43.3\" y=\"231\" text-anchor=\"middle\">1995</text><rect class=\"hue1 cat seg\" x=\"74.8\" y=\"178.0\" width=\"11.5\" height=\"36.0\"><title>1997, Q1 journal: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"74.8\" y=\"142.0\" width=\"11.5\" height=\"36.0\"><title>1997, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"80.6\" y=\"137.0\" text-anchor=\"middle\">2</text><text x=\"136.4\" y=\"231\" text-anchor=\"middle\">2000</text><rect class=\"hue3 cat seg\" x=\"149.3\" y=\"178.0\" width=\"11.5\" height=\"36.0\"><title>2001, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"155.1\" y=\"173.0\" text-anchor=\"middle\">1</text><rect class=\"hue3 cat seg\" x=\"167.9\" y=\"178.0\" width=\"11.5\" height=\"36.0\"><title>2002, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"173.7\" y=\"173.0\" text-anchor=\"middle\">1</text><rect class=\"hue3 cat seg\" x=\"223.8\" y=\"178.0\" width=\"11.5\" height=\"36.0\"><title>2005, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"229.6\" y=\"173.0\" text-anchor=\"middle\">1</text><text x=\"229.6\" y=\"231\" text-anchor=\"middle\">2005</text><rect class=\"hue3 cat seg\" x=\"242.4\" y=\"178.0\" width=\"11.5\" height=\"36.0\"><title>2006, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"248.2\" y=\"173.0\" text-anchor=\"middle\">1</text><rect class=\"hue3 cat seg\" x=\"261.0\" y=\"142.0\" width=\"11.5\" height=\"72.0\"><title>2007, A/B conference: 2 papers</title></rect><text class=\"value\" x=\"266.8\" y=\"137.0\" text-anchor=\"middle\">2</text><rect class=\"hue3 cat seg\" x=\"298.3\" y=\"178.0\" width=\"11.5\" height=\"36.0\"><title>2009, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"304.1\" y=\"173.0\" text-anchor=\"middle\">1</text><rect class=\"hue3 cat seg\" x=\"316.9\" y=\"178.0\" width=\"11.5\" height=\"36.0\"><title>2010, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"322.7\" y=\"173.0\" text-anchor=\"middle\">1</text><text x=\"322.7\" y=\"231\" text-anchor=\"middle\">2010</text><rect class=\"hue3 cat seg\" x=\"410.0\" y=\"178.0\" width=\"11.5\" height=\"36.0\"><title>2015, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"415.8\" y=\"173.0\" text-anchor=\"middle\">1</text><text x=\"415.8\" y=\"231\" text-anchor=\"middle\">2015</text><rect class=\"hue1 cat seg\" x=\"428.7\" y=\"178.0\" width=\"11.5\" height=\"36.0\"><title>2016, Q1 journal: 1 papers</title></rect><text class=\"value\" x=\"434.4\" y=\"173.0\" text-anchor=\"middle\">1</text><rect class=\"hue3 cat seg\" x=\"484.5\" y=\"178.0\" width=\"11.5\" height=\"36.0\"><title>2019, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"490.3\" y=\"173.0\" text-anchor=\"middle\">1</text><rect class=\"hue3 cat seg\" x=\"503.2\" y=\"142.0\" width=\"11.5\" height=\"72.0\"><title>2020, A/B conference: 2 papers</title></rect><text class=\"value\" x=\"508.9\" y=\"137.0\" text-anchor=\"middle\">2</text><text x=\"508.9\" y=\"231\" text-anchor=\"middle\">2020</text><rect class=\"hue1 cat seg\" x=\"521.8\" y=\"178.0\" width=\"11.5\" height=\"36.0\"><title>2021, Q1 journal: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"521.8\" y=\"142.0\" width=\"11.5\" height=\"36.0\"><title>2021, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"527.6\" y=\"137.0\" text-anchor=\"middle\">2</text><rect class=\"hue3 cat seg\" x=\"540.4\" y=\"106.0\" width=\"11.5\" height=\"108.0\"><title>2022, A/B conference: 3 papers</title></rect><text class=\"value\" x=\"546.2\" y=\"101.0\" text-anchor=\"middle\">3</text><rect class=\"hue3 cat seg\" x=\"559.0\" y=\"34.0\" width=\"11.5\" height=\"180.0\"><title>2023, A/B conference: 5 papers</title></rect><text class=\"value\" x=\"564.8\" y=\"29.0\" text-anchor=\"middle\">5</text><rect class=\"hue1 cat seg\" x=\"577.7\" y=\"142.0\" width=\"11.5\" height=\"72.0\"><title>2024, Q1 journal: 2 papers</title></rect><rect class=\"hue3 cat seg\" x=\"577.7\" y=\"70.0\" width=\"11.5\" height=\"72.0\"><title>2024, A/B conference: 2 papers</title></rect><text class=\"value\" x=\"583.4\" y=\"65.0\" text-anchor=\"middle\">4</text><rect class=\"hue3 cat seg\" x=\"596.3\" y=\"106.0\" width=\"11.5\" height=\"108.0\"><title>2025, A/B conference: 3 papers</title></rect><text class=\"value\" x=\"602.1\" y=\"101.0\" text-anchor=\"middle\">3</text><text x=\"602.1\" y=\"231\" text-anchor=\"middle\">2025</text><rect class=\"hue3 cat seg\" x=\"614.9\" y=\"34.0\" width=\"11.5\" height=\"180.0\"><title>2026, A/B conference: 5 papers</title></rect><text class=\"value\" x=\"620.7\" y=\"29.0\" text-anchor=\"middle\">5</text></svg>",
    "members": "<svg class=\"chart pie\" viewBox=\"0 0 640 400\" role=\"img\" aria-label=\"Wakamiya Lab: score by member\"><a class=\"pie-item hue1\" href=\"/researchers/naoki-wakamiya/\" aria-label=\"Naoki Wakamiya: 7.8 score (52%)\"><path class=\"slice\" d=\"M320,200 L320.0,88.0 A112,112 0 1 1 302.6,310.6 Z\"><title>Naoki Wakamiya: 7.8 score (52%)</title></path><polyline class=\"leader\" points=\"433.7,208.9 452.0,210.1 462.0,210.1\"/><rect class=\"pie-hit\" x=\"466.0\" y=\"202.6\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"start\"><tspan x=\"466.0\" y=\"214.1\">Naoki Wakamiya <tspan class=\"value\">7.8 (52%)</tspan></tspan></text></a><a class=\"pie-item hue2\" href=\"/researchers/takeshi-hirai/\" aria-label=\"Takeshi Hirai: 7.1 score (48%)\"><path class=\"slice\" d=\"M320,200 L302.6,310.6 A112,112 0 0 1 320.0,88.0 Z\"><title>Takeshi Hirai: 7.1 score (48%)</title></path><polyline class=\"leader\" points=\"206.3,191.1 188.0,189.9 178.0,189.9\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"182.4\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"193.9\">Takeshi Hirai <tspan class=\"value\">7.1 (48%)</tspan></tspan></text></a></svg>"
   },
   "penalty": [
-   -6.0,
-   -32.0,
-   -48.0,
-   -98.0
+   -9.0,
+   -36.0,
+   -54.0,
+   -104.0
   ],
   "alumni": [],
   "collaborators": [
@@ -4416,8 +4416,8 @@
    "none": [
     3,
     18,
-    43,
-    216
+    45,
+    218
    ]
   },
   "mix_wscore": {
@@ -4447,7 +4447,7 @@
    ]
   },
   "wscore": 5.1752,
-  "mix_json": "{\"s\":{\"journal\":[1.0,1.6333,2.4666,6.7997],\"astar\":[0.0,0.0,0.0,1.0833],\"other\":[0.6666,3.3094,5.069,6.9022],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.3385,0.5474,0.9748,2.9261],\"astar\":[0.0,0.0,0.0,0.6241],\"other\":[0.126,0.6658,1.116,1.6249],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[2,5,7,20],\"astar\":[0,0,0,4],\"other\":[1,11,19,25],\"none\":[3,18,43,216]},\"n\":[-3.0,-9.0,-29.0,-146.0]}",
+  "mix_json": "{\"s\":{\"journal\":[1.0,1.6333,2.4666,6.7997],\"astar\":[0.0,0.0,0.0,1.0833],\"other\":[0.6666,3.3094,5.069,6.9022],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.3385,0.5474,0.9748,2.9261],\"astar\":[0.0,0.0,0.0,0.6241],\"other\":[0.126,0.6658,1.116,1.6249],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[2,5,7,20],\"astar\":[0,0,0,4],\"other\":[1,11,19,25],\"none\":[3,18,45,218]},\"n\":[-3.0,-9.0,-29.0,-146.0]}",
   "charts": {
    "years": "<svg class=\"chart\" viewBox=\"0 0 640 238\" role=\"img\" aria-label=\"Takine Laboratory: counted papers per year\"><g class=\"key\" data-series=\"hue2 cat\" tabindex=\"0\"><rect class=\"key-hit\" x=\"31\" y=\"3\" width=\"107.2\" height=\"18\"/><rect class=\"hue2 cat\" x=\"34\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"52\" y=\"16\">A* conference</text></g><g class=\"key\" data-series=\"hue1 cat\" tabindex=\"0\"><rect class=\"key-hit\" x=\"144.2\" y=\"3\" width=\"88.0\" height=\"18\"/><rect class=\"hue1 cat\" x=\"147.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"165.2\" y=\"16\">Q1 journal</text></g><g class=\"key\" data-series=\"hue3 cat\" tabindex=\"0\"><rect class=\"key-hit\" x=\"238.2\" y=\"3\" width=\"113.6\" height=\"18\"/><rect class=\"hue3 cat\" x=\"241.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"259.2\" y=\"16\">A/B conference</text></g><line class=\"axis\" x1=\"34\" y1=\"214.0\" x2=\"630\" y2=\"214.0\"/><text x=\"28\" y=\"218.0\" text-anchor=\"end\">0</text><line class=\"grid\" x1=\"34\" y1=\"154.0\" x2=\"630\" y2=\"154.0\"/><text x=\"28\" y=\"158.0\" text-anchor=\"end\">2</text><line class=\"grid\" x1=\"34\" y1=\"94.0\" x2=\"630\" y2=\"94.0\"/><text x=\"28\" y=\"98.0\" text-anchor=\"end\">4</text><line class=\"grid\" x1=\"34\" y1=\"34.0\" x2=\"630\" y2=\"34.0\"/><text x=\"28\" y=\"38.0\" text-anchor=\"end\">6</text><rect class=\"hue1 cat seg\" x=\"36.8\" y=\"184.0\" width=\"9.0\" height=\"30.0\"><title>1986, Q1 journal: 1 papers</title></rect><text class=\"value\" x=\"41.3\" y=\"179.0\" text-anchor=\"middle\">1</text><rect class=\"hue1 cat seg\" x=\"65.8\" y=\"154.0\" width=\"9.0\" height=\"60.0\"><title>1988, Q1 journal: 2 papers</title></rect><text class=\"value\" x=\"70.3\" y=\"149.0\" text-anchor=\"middle\">2</text><rect class=\"hue2 cat seg\" x=\"80.4\" y=\"184.0\" width=\"9.0\" height=\"30.0\"><title>1989, A* conference: 1 papers</title></rect><text class=\"value\" x=\"84.9\" y=\"179.0\" text-anchor=\"middle\">1</text><text x=\"99.4\" y=\"231\" text-anchor=\"middle\">1990</text><rect class=\"hue2 cat seg\" x=\"138.5\" y=\"184.0\" width=\"9.0\" height=\"30.0\"><title>1993, A* conference: 1 papers</title></rect><rect class=\"hue1 cat seg\" x=\"138.5\" y=\"124.0\" width=\"9.0\" height=\"60.0\"><title>1993, Q1 journal: 2 papers</title></rect><text class=\"value\" x=\"143.0\" y=\"119.0\" text-anchor=\"middle\">3</text><rect class=\"hue2 cat seg\" x=\"153.1\" y=\"184.0\" width=\"9.0\" height=\"30.0\"><title>1994, A* conference: 1 papers</title></rect><rect class=\"hue1 cat seg\" x=\"153.1\" y=\"154.0\" width=\"9.0\" height=\"30.0\"><title>1994, Q1 journal: 1 papers</title></rect><text class=\"value\" x=\"157.6\" y=\"149.0\" text-anchor=\"middle\">2</text><rect class=\"hue1 cat seg\" x=\"167.6\" y=\"184.0\" width=\"9.0\" height=\"30.0\"><title>1995, Q1 journal: 1 papers</title></rect><text class=\"value\" x=\"172.1\" y=\"179.0\" text-anchor=\"middle\">1</text><text x=\"172.1\" y=\"231\" text-anchor=\"middle\">1995</text><rect class=\"hue2 cat seg\" x=\"182.1\" y=\"184.0\" width=\"9.0\" height=\"30.0\"><title>1996, A* conference: 1 papers</title></rect><text class=\"value\" x=\"186.6\" y=\"179.0\" text-anchor=\"middle\">1</text><rect class=\"hue1 cat seg\" x=\"196.7\" y=\"184.0\" width=\"9.0\" height=\"30.0\"><title>1997, Q1 journal: 1 papers</title></rect><text class=\"value\" x=\"201.2\" y=\"179.0\" text-anchor=\"middle\">1</text><text x=\"244.8\" y=\"231\" text-anchor=\"middle\">2000</text><rect class=\"hue1 cat seg\" x=\"254.8\" y=\"184.0\" width=\"9.0\" height=\"30.0\"><title>2001, Q1 journal: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"254.8\" y=\"154.0\" width=\"9.0\" height=\"30.0\"><title>2001, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"259.3\" y=\"149.0\" text-anchor=\"middle\">2</text><rect class=\"hue3 cat seg\" x=\"283.9\" y=\"184.0\" width=\"9.0\" height=\"30.0\"><title>2003, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"288.4\" y=\"179.0\" text-anchor=\"middle\">1</text><text x=\"317.5\" y=\"231\" text-anchor=\"middle\">2005</text><rect class=\"hue3 cat seg\" x=\"327.5\" y=\"184.0\" width=\"9.0\" height=\"30.0\"><title>2006, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"332.0\" y=\"179.0\" text-anchor=\"middle\">1</text><rect class=\"hue3 cat seg\" x=\"342.0\" y=\"184.0\" width=\"9.0\" height=\"30.0\"><title>2007, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"346.5\" y=\"179.0\" text-anchor=\"middle\">1</text><rect class=\"hue1 cat seg\" x=\"356.6\" y=\"154.0\" width=\"9.0\" height=\"60.0\"><title>2008, Q1 journal: 2 papers</title></rect><text class=\"value\" x=\"361.1\" y=\"149.0\" text-anchor=\"middle\">2</text><rect class=\"hue3 cat seg\" x=\"371.1\" y=\"184.0\" width=\"9.0\" height=\"30.0\"><title>2009, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"375.6\" y=\"179.0\" text-anchor=\"middle\">1</text><rect class=\"hue1 cat seg\" x=\"385.6\" y=\"184.0\" width=\"9.0\" height=\"30.0\"><title>2010, Q1 journal: 1 papers</title></rect><text class=\"value\" x=\"390.1\" y=\"179.0\" text-anchor=\"middle\">1</text><text x=\"390.1\" y=\"231\" text-anchor=\"middle\">2010</text><rect class=\"hue1 cat seg\" x=\"429.2\" y=\"184.0\" width=\"9.0\" height=\"30.0\"><title>2013, Q1 journal: 1 papers</title></rect><text class=\"value\" x=\"433.8\" y=\"179.0\" text-anchor=\"middle\">1</text><rect class=\"hue3 cat seg\" x=\"443.8\" y=\"184.0\" width=\"9.0\" height=\"30.0\"><title>2014, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"448.3\" y=\"179.0\" text-anchor=\"middle\">1</text><text x=\"462.8\" y=\"231\" text-anchor=\"middle\">2015</text><rect class=\"hue3 cat seg\" x=\"487.4\" y=\"184.0\" width=\"9.0\" height=\"30.0\"><title>2017, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"491.9\" y=\"179.0\" text-anchor=\"middle\">1</text><rect class=\"hue3 cat seg\" x=\"501.9\" y=\"184.0\" width=\"9.0\" height=\"30.0\"><title>2018, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"506.4\" y=\"179.0\" text-anchor=\"middle\">1</text><rect class=\"hue3 cat seg\" x=\"516.5\" y=\"184.0\" width=\"9.0\" height=\"30.0\"><title>2019, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"521.0\" y=\"179.0\" text-anchor=\"middle\">1</text><rect class=\"hue3 cat seg\" x=\"531.0\" y=\"184.0\" width=\"9.0\" height=\"30.0\"><title>2020, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"535.5\" y=\"179.0\" text-anchor=\"middle\">1</text><text x=\"535.5\" y=\"231\" text-anchor=\"middle\">2020</text><rect class=\"hue1 cat seg\" x=\"545.5\" y=\"154.0\" width=\"9.0\" height=\"60.0\"><title>2021, Q1 journal: 2 papers</title></rect><rect class=\"hue3 cat seg\" x=\"545.5\" y=\"34.0\" width=\"9.0\" height=\"120.0\"><title>2021, A/B conference: 4 papers</title></rect><text class=\"value\" x=\"550.0\" y=\"29.0\" text-anchor=\"middle\">6</text><rect class=\"hue3 cat seg\" x=\"560.1\" y=\"64.0\" width=\"9.0\" height=\"150.0\"><title>2022, A/B conference: 5 papers</title></rect><text class=\"value\" x=\"564.6\" y=\"59.0\" text-anchor=\"middle\">5</text><rect class=\"hue1 cat seg\" x=\"574.6\" y=\"154.0\" width=\"9.0\" height=\"60.0\"><title>2023, Q1 journal: 2 papers</title></rect><rect class=\"hue3 cat seg\" x=\"574.6\" y=\"94.0\" width=\"9.0\" height=\"60.0\"><title>2023, A/B conference: 2 papers</title></rect><text class=\"value\" x=\"579.1\" y=\"89.0\" text-anchor=\"middle\">4</text><rect class=\"hue3 cat seg\" x=\"589.2\" y=\"154.0\" width=\"9.0\" height=\"60.0\"><title>2024, A/B conference: 2 papers</title></rect><text class=\"value\" x=\"593.7\" y=\"149.0\" text-anchor=\"middle\">2</text><rect class=\"hue1 cat seg\" x=\"603.7\" y=\"184.0\" width=\"9.0\" height=\"30.0\"><title>2025, Q1 journal: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"603.7\" y=\"154.0\" width=\"9.0\" height=\"30.0\"><title>2025, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"608.2\" y=\"149.0\" text-anchor=\"middle\">2</text><text x=\"608.2\" y=\"231\" text-anchor=\"middle\">2025</text><rect class=\"hue1 cat seg\" x=\"618.2\" y=\"154.0\" width=\"9.0\" height=\"60.0\"><title>2026, Q1 journal: 2 papers</title></rect><rect class=\"hue3 cat seg\" x=\"618.2\" y=\"124.0\" width=\"9.0\" height=\"30.0\"><title>2026, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"622.7\" y=\"119.0\" text-anchor=\"middle\">3</text></svg>",
    "members": "<svg class=\"chart pie\" viewBox=\"0 0 640 400\" role=\"img\" aria-label=\"Takine Laboratory: score by member\"><a class=\"pie-item hue1\" href=\"/researchers/tetsuya-takine/\" aria-label=\"Tetsuya Takine: 9.3 score (63%)\"><path class=\"slice\" d=\"M320,200 L320.0,88.0 A112,112 0 1 1 237.8,276.0 Z\"><title>Tetsuya Takine: 9.3 score (63%)</title></path><polyline class=\"leader\" points=\"424.4,245.7 452.0,252.1 462.0,252.1\"/><rect class=\"pie-hit\" x=\"466.0\" y=\"244.6\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"start\"><tspan x=\"466.0\" y=\"256.1\">Tetsuya Takine <tspan class=\"value\">9.3 (63%)</tspan></tspan></text></a><a class=\"pie-item hue2\" href=\"/researchers/yoshiaki-inoue/\" aria-label=\"Yoshiaki Inoue: 5.5 score (37%)\"><path class=\"slice\" d=\"M320,200 L237.8,276.0 A112,112 0 0 1 320.0,88.0 Z\"><title>Yoshiaki Inoue: 5.5 score (37%)</title></path><polyline class=\"leader\" points=\"215.6,154.3 188.0,147.9 178.0,147.9\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"140.4\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"151.9\">Yoshiaki Inoue <tspan class=\"value\">5.5 (37%)</tspan></tspan></text></a></svg>"
@@ -4540,10 +4540,10 @@
     30
    ],
    "none": [
-    2,
-    28,
+    3,
+    29,
     52,
-    127
+    126
    ]
   },
   "mix_wscore": {
@@ -4573,13 +4573,13 @@
    ]
   },
   "wscore": 4.0089,
-  "mix_json": "{\"s\":{\"journal\":[0.0,0.3333,0.3333,1.5833],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,1.5333,2.0666,13.0831],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.194,0.194,0.6952],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,0.2965,0.3973,3.3136],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,1,1,4],\"astar\":[0,0,0,0],\"other\":[0,3,5,30],\"none\":[2,28,52,127]},\"n\":[-2.0,-16.0,-29.0,-74.0]}",
+  "mix_json": "{\"s\":{\"journal\":[0.0,0.3333,0.3333,1.5833],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,1.5333,2.0666,13.0831],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.194,0.194,0.6952],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,0.2965,0.3973,3.3136],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,1,1,4],\"astar\":[0,0,0,0],\"other\":[0,3,5,30],\"none\":[3,29,52,126]},\"n\":[-2.0,-16.0,-28.0,-72.0]}",
   "charts": {},
   "penalty": [
    -2.0,
    -16.0,
-   -29.0,
-   -74.0
+   -28.0,
+   -72.0
   ],
   "alumni": [],
   "collaborators": [
@@ -4786,8 +4786,8 @@
    "none": [
     8,
     80,
-    131,
-    207
+    130,
+    206
    ]
   },
   "mix_wscore": {
@@ -4817,7 +4817,7 @@
    ]
   },
   "wscore": 4.1906,
-  "mix_json": "{\"s\":{\"journal\":[0.3334,0.7001,1.6167,2.3667],\"astar\":[0.0,0.7,1.0333,1.2833],\"other\":[0.9,4.9832,8.4941,10.4203],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.1127,0.2216,0.5401,0.7265],\"astar\":[0.0,0.505,0.572,0.8215],\"other\":[0.2005,1.178,2.1144,2.6426],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[2,4,6,9],\"astar\":[0,2,3,4],\"other\":[4,14,25,33],\"none\":[8,80,131,207]},\"n\":[-6.0,-40.0,-64.0,-92.0]}",
+  "mix_json": "{\"s\":{\"journal\":[0.3334,0.7001,1.6167,2.3667],\"astar\":[0.0,0.7,1.0333,1.2833],\"other\":[0.9,4.9832,8.4941,10.4203],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.1127,0.2216,0.5401,0.7265],\"astar\":[0.0,0.505,0.572,0.8215],\"other\":[0.2005,1.178,2.1144,2.6426],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[2,4,6,9],\"astar\":[0,2,3,4],\"other\":[4,14,25,33],\"none\":[8,80,130,206]},\"n\":[-6.0,-40.0,-63.0,-91.0]}",
   "charts": {
    "years": "<svg class=\"chart\" viewBox=\"0 0 640 238\" role=\"img\" aria-label=\"Esaki &amp; Ochiai Lab: counted papers per year\"><g class=\"key\" data-series=\"hue2 cat\" tabindex=\"0\"><rect class=\"key-hit\" x=\"31\" y=\"3\" width=\"107.2\" height=\"18\"/><rect class=\"hue2 cat\" x=\"34\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"52\" y=\"16\">A* conference</text></g><g class=\"key\" data-series=\"hue1 cat\" tabindex=\"0\"><rect class=\"key-hit\" x=\"144.2\" y=\"3\" width=\"88.0\" height=\"18\"/><rect class=\"hue1 cat\" x=\"147.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"165.2\" y=\"16\">Q1 journal</text></g><g class=\"key\" data-series=\"hue3 cat\" tabindex=\"0\"><rect class=\"key-hit\" x=\"238.2\" y=\"3\" width=\"113.6\" height=\"18\"/><rect class=\"hue3 cat\" x=\"241.2\" y=\"6\" width=\"12\" height=\"12\"/><text x=\"259.2\" y=\"16\">A/B conference</text></g><line class=\"axis\" x1=\"34\" y1=\"214.0\" x2=\"630\" y2=\"214.0\"/><text x=\"28\" y=\"218.0\" text-anchor=\"end\">0</text><line class=\"grid\" x1=\"34\" y1=\"154.0\" x2=\"630\" y2=\"154.0\"/><text x=\"28\" y=\"158.0\" text-anchor=\"end\">2</text><line class=\"grid\" x1=\"34\" y1=\"94.0\" x2=\"630\" y2=\"94.0\"/><text x=\"28\" y=\"98.0\" text-anchor=\"end\">4</text><line class=\"grid\" x1=\"34\" y1=\"34.0\" x2=\"630\" y2=\"34.0\"/><text x=\"28\" y=\"38.0\" text-anchor=\"end\">6</text><rect class=\"hue1 cat seg\" x=\"38.0\" y=\"184.0\" width=\"13.2\" height=\"30.0\"><title>1999, Q1 journal: 1 papers</title></rect><text class=\"value\" x=\"44.6\" y=\"179.0\" text-anchor=\"middle\">1</text><text x=\"65.9\" y=\"231\" text-anchor=\"middle\">2000</text><rect class=\"hue1 cat seg\" x=\"144.5\" y=\"184.0\" width=\"13.2\" height=\"30.0\"><title>2004, Q1 journal: 1 papers</title></rect><text class=\"value\" x=\"151.1\" y=\"179.0\" text-anchor=\"middle\">1</text><text x=\"172.4\" y=\"231\" text-anchor=\"middle\">2005</text><rect class=\"hue2 cat seg\" x=\"187.0\" y=\"184.0\" width=\"13.2\" height=\"30.0\"><title>2006, A* conference: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"187.0\" y=\"154.0\" width=\"13.2\" height=\"30.0\"><title>2006, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"193.6\" y=\"149.0\" text-anchor=\"middle\">2</text><rect class=\"hue3 cat seg\" x=\"229.6\" y=\"154.0\" width=\"13.2\" height=\"60.0\"><title>2008, A/B conference: 2 papers</title></rect><text class=\"value\" x=\"236.2\" y=\"149.0\" text-anchor=\"middle\">2</text><rect class=\"hue3 cat seg\" x=\"250.9\" y=\"154.0\" width=\"13.2\" height=\"60.0\"><title>2009, A/B conference: 2 papers</title></rect><text class=\"value\" x=\"257.5\" y=\"149.0\" text-anchor=\"middle\">2</text><text x=\"278.8\" y=\"231\" text-anchor=\"middle\">2010</text><rect class=\"hue1 cat seg\" x=\"336.0\" y=\"184.0\" width=\"13.2\" height=\"30.0\"><title>2013, Q1 journal: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"336.0\" y=\"124.0\" width=\"13.2\" height=\"60.0\"><title>2013, A/B conference: 2 papers</title></rect><text class=\"value\" x=\"342.6\" y=\"119.0\" text-anchor=\"middle\">3</text><rect class=\"hue3 cat seg\" x=\"357.3\" y=\"184.0\" width=\"13.2\" height=\"30.0\"><title>2014, A/B conference: 1 papers</title></rect><text class=\"value\" x=\"363.9\" y=\"179.0\" text-anchor=\"middle\">1</text><text x=\"385.2\" y=\"231\" text-anchor=\"middle\">2015</text><rect class=\"hue3 cat seg\" x=\"421.2\" y=\"154.0\" width=\"13.2\" height=\"60.0\"><title>2017, A/B conference: 2 papers</title></rect><text class=\"value\" x=\"427.8\" y=\"149.0\" text-anchor=\"middle\">2</text><rect class=\"hue1 cat seg\" x=\"442.5\" y=\"184.0\" width=\"13.2\" height=\"30.0\"><title>2018, Q1 journal: 1 papers</title></rect><text class=\"value\" x=\"449.1\" y=\"179.0\" text-anchor=\"middle\">1</text><rect class=\"hue2 cat seg\" x=\"485.0\" y=\"184.0\" width=\"13.2\" height=\"30.0\"><title>2020, A* conference: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"485.0\" y=\"64.0\" width=\"13.2\" height=\"120.0\"><title>2020, A/B conference: 4 papers</title></rect><text class=\"value\" x=\"491.6\" y=\"59.0\" text-anchor=\"middle\">5</text><text x=\"491.6\" y=\"231\" text-anchor=\"middle\">2020</text><rect class=\"hue1 cat seg\" x=\"506.3\" y=\"184.0\" width=\"13.2\" height=\"30.0\"><title>2021, Q1 journal: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"506.3\" y=\"34.0\" width=\"13.2\" height=\"150.0\"><title>2021, A/B conference: 5 papers</title></rect><text class=\"value\" x=\"512.9\" y=\"29.0\" text-anchor=\"middle\">6</text><rect class=\"hue3 cat seg\" x=\"527.6\" y=\"124.0\" width=\"13.2\" height=\"90.0\"><title>2022, A/B conference: 3 papers</title></rect><text class=\"value\" x=\"534.2\" y=\"119.0\" text-anchor=\"middle\">3</text><rect class=\"hue1 cat seg\" x=\"548.9\" y=\"184.0\" width=\"13.2\" height=\"30.0\"><title>2023, Q1 journal: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"548.9\" y=\"94.0\" width=\"13.2\" height=\"90.0\"><title>2023, A/B conference: 3 papers</title></rect><text class=\"value\" x=\"555.5\" y=\"89.0\" text-anchor=\"middle\">4</text><rect class=\"hue2 cat seg\" x=\"570.2\" y=\"184.0\" width=\"13.2\" height=\"30.0\"><title>2024, A* conference: 1 papers</title></rect><rect class=\"hue1 cat seg\" x=\"570.2\" y=\"154.0\" width=\"13.2\" height=\"30.0\"><title>2024, Q1 journal: 1 papers</title></rect><rect class=\"hue3 cat seg\" x=\"570.2\" y=\"34.0\" width=\"13.2\" height=\"120.0\"><title>2024, A/B conference: 4 papers</title></rect><text class=\"value\" x=\"576.8\" y=\"29.0\" text-anchor=\"middle\">6</text><rect class=\"hue2 cat seg\" x=\"591.5\" y=\"184.0\" width=\"13.2\" height=\"30.0\"><title>2025, A* conference: 1 papers</title></rect><text class=\"value\" x=\"598.1\" y=\"179.0\" text-anchor=\"middle\">1</text><text x=\"598.1\" y=\"231\" text-anchor=\"middle\">2025</text><rect class=\"hue1 cat seg\" x=\"612.8\" y=\"154.0\" width=\"13.2\" height=\"60.0\"><title>2026, Q1 journal: 2 papers</title></rect><rect class=\"hue3 cat seg\" x=\"612.8\" y=\"34.0\" width=\"13.2\" height=\"120.0\"><title>2026, A/B conference: 4 papers</title></rect><text class=\"value\" x=\"619.4\" y=\"29.0\" text-anchor=\"middle\">6</text></svg>",
    "members": "<svg class=\"chart pie\" viewBox=\"0 0 640 400\" role=\"img\" aria-label=\"Esaki &amp; Ochiai Lab: score by member\"><a class=\"pie-item hue1\" href=\"/researchers/hiroshi-esaki/\" aria-label=\"Hiroshi Esaki: 8.6 score (61%)\"><path class=\"slice\" d=\"M320,200 L320.0,88.0 A112,112 0 1 1 247.9,285.7 Z\"><title>Hiroshi Esaki: 8.6 score (61%)</title></path><polyline class=\"leader\" points=\"427.1,239.0 452.0,244.5 462.0,244.5\"/><rect class=\"pie-hit\" x=\"466.0\" y=\"237.0\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"start\"><tspan x=\"466.0\" y=\"248.5\">Hiroshi Esaki <tspan class=\"value\">8.6 (61%)</tspan></tspan></text></a><a class=\"pie-item hue2\" href=\"/researchers/hideya-ochiai/\" aria-label=\"Hideya Ochiai: 5.5 score (39%)\"><path class=\"slice\" d=\"M320,200 L247.9,285.7 A112,112 0 0 1 320.0,88.0 Z\"><title>Hideya Ochiai: 5.5 score (39%)</title></path><polyline class=\"leader\" points=\"212.9,161.0 188.0,155.5 178.0,155.5\"/><rect class=\"pie-hit\" x=\"-26.0\" y=\"148.0\" width=\"200\" height=\"15.0\"/><text class=\"pie-label\" text-anchor=\"end\"><tspan x=\"174.0\" y=\"159.5\">Hideya Ochiai <tspan class=\"value\">5.5 (39%)</tspan></tspan></text></a></svg>"
@@ -4825,8 +4825,8 @@
   "penalty": [
    -6.0,
    -40.0,
-   -64.0,
-   -92.0
+   -63.0,
+   -91.0
   ],
   "alumni": [
    "pengfei-lin",
@@ -4916,7 +4916,7 @@
     2,
     20,
     52,
-    100
+    99
    ]
   },
   "mix_wscore": {
@@ -4946,13 +4946,13 @@
    ]
   },
   "wscore": 3.8917,
-  "mix_json": "{\"s\":{\"journal\":[0.3334,2.0667,2.5667,3.9],\"astar\":[0.1667,0.1667,0.3667,0.3667],\"other\":[0.5,3.5833,4.9582,9.5107],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.1429,0.8292,1.0074,1.5251],\"astar\":[0.0954,0.0954,0.2158,0.2158],\"other\":[0.0945,0.7939,1.1095,2.1509],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[2,9,11,13],\"astar\":[1,1,2,2],\"other\":[1,8,13,32],\"none\":[2,20,52,100]},\"n\":[-1.0,-10.0,-26.0,-48.0]}",
+  "mix_json": "{\"s\":{\"journal\":[0.3334,2.0667,2.5667,3.9],\"astar\":[0.1667,0.1667,0.3667,0.3667],\"other\":[0.5,3.5833,4.9582,9.5107],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.1429,0.8292,1.0074,1.5251],\"astar\":[0.0954,0.0954,0.2158,0.2158],\"other\":[0.0945,0.7939,1.1095,2.1509],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[2,9,11,13],\"astar\":[1,1,2,2],\"other\":[1,8,13,32],\"none\":[2,20,52,99]},\"n\":[-1.0,-10.0,-26.0,-47.0]}",
   "charts": {},
   "penalty": [
    -1.0,
    -10.0,
    -26.0,
-   -48.0
+   -47.0
   ],
   "alumni": [],
   "collaborators": [
@@ -5271,10 +5271,10 @@
     45
    ],
    "none": [
-    10,
-    49,
-    110,
-    128
+    11,
+    50,
+    107,
+    119
    ]
   },
   "mix_wscore": {
@@ -5304,13 +5304,13 @@
    ]
   },
   "wscore": 3.4486,
-  "mix_json": "{\"s\":{\"journal\":[0.0,1.15,2.3596,2.8596],\"astar\":[0.0,0.1667,0.1667,0.4167],\"other\":[0.0,2.5292,6.1831,9.4093],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.4579,0.8305,1.0163],\"astar\":[0.0,0.1149,0.1149,0.2871],\"other\":[0.0,0.6225,1.4583,2.1452],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,7,13,15],\"astar\":[0,1,1,2],\"other\":[0,14,33,45],\"none\":[10,49,110,128]},\"n\":[-5.0,-25.0,-64.0,-68.0]}",
+  "mix_json": "{\"s\":{\"journal\":[0.0,1.15,2.3596,2.8596],\"astar\":[0.0,0.1667,0.1667,0.4167],\"other\":[0.0,2.5292,6.1831,9.4093],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.4579,0.8305,1.0163],\"astar\":[0.0,0.1149,0.1149,0.2871],\"other\":[0.0,0.6225,1.4583,2.1452],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,7,13,15],\"astar\":[0,1,1,2],\"other\":[0,14,33,45],\"none\":[11,50,107,119]},\"n\":[-5.0,-25.0,-61.0,-65.0]}",
   "charts": {},
   "penalty": [
    -5.0,
    -25.0,
-   -64.0,
-   -68.0
+   -61.0,
+   -65.0
   ],
   "alumni": [],
   "collaborators": [
@@ -6142,9 +6142,9 @@
    ],
    "none": [
     7,
-    32,
-    43,
-    82
+    33,
+    44,
+    83
    ]
   },
   "mix_wscore": {
@@ -6174,13 +6174,13 @@
    ]
   },
   "wscore": 1.8756,
-  "mix_json": "{\"s\":{\"journal\":[0.0,0.25,0.375,0.625],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.75,2.9832,4.3927,7.2825],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.1035,0.1457,0.247],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.1417,0.7328,1.0571,1.6286],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,1,2,3],\"astar\":[0,0,0,0],\"other\":[2,9,15,29],\"none\":[7,32,43,82]},\"n\":[-6.0,-23.0,-33.0,-65.0]}",
+  "mix_json": "{\"s\":{\"journal\":[0.0,0.25,0.375,0.625],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.75,2.9832,4.3927,7.2825],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.1035,0.1457,0.247],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.1417,0.7328,1.0571,1.6286],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,1,2,3],\"astar\":[0,0,0,0],\"other\":[2,9,15,29],\"none\":[7,33,44,83]},\"n\":[-6.0,-24.0,-34.0,-66.0]}",
   "charts": {},
   "penalty": [
    -6.0,
-   -23.0,
-   -33.0,
-   -65.0
+   -24.0,
+   -34.0,
+   -66.0
   ],
   "alumni": [],
   "collaborators": [
@@ -6498,10 +6498,10 @@
     19
    ],
    "none": [
-    3,
-    31,
-    50,
-    97
+    8,
+    37,
+    63,
+    110
    ]
   },
   "mix_wscore": {
@@ -6531,13 +6531,13 @@
    ]
   },
   "wscore": 1.9308,
-  "mix_json": "{\"s\":{\"journal\":[0.0,0.3333,0.4583,1.6249],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.4167,0.8667,1.5667,5.2665],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.194,0.2362,0.7034],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0788,0.2018,0.3341,1.2274],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,1,2,5],\"astar\":[0,0,0,0],\"other\":[2,4,7,19],\"none\":[3,31,50,97]},\"n\":[-2.0,-27.0,-44.0,-80.0]}",
+  "mix_json": "{\"s\":{\"journal\":[0.0,0.3333,0.4583,1.6249],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.4167,0.8667,1.5667,5.2665],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.194,0.2362,0.7034],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0788,0.2018,0.3341,1.2274],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,1,2,5],\"astar\":[0,0,0,0],\"other\":[2,4,7,19],\"none\":[8,37,63,110]},\"n\":[-6.0,-32.0,-50.0,-86.0]}",
   "charts": {},
   "penalty": [
-   -2.0,
-   -27.0,
-   -44.0,
-   -80.0
+   -6.0,
+   -32.0,
+   -50.0,
+   -86.0
   ],
   "alumni": [],
   "collaborators": [
@@ -6613,10 +6613,10 @@
     20
    ],
    "none": [
-    27,
-    62,
-    85,
-    122
+    34,
+    72,
+    94,
+    130
    ]
   },
   "mix_wscore": {
@@ -6646,13 +6646,13 @@
    ]
   },
   "wscore": 2.0331,
-  "mix_json": "{\"s\":{\"journal\":[0.45,0.7596,0.7596,1.0096],\"astar\":[0.0,0.0,0.0,0.4242],\"other\":[1.0833,2.7334,3.0667,5.0909],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.1714,0.2694,0.2694,0.3647],\"astar\":[0.0,0.0,0.0,0.2821],\"other\":[0.3694,0.8217,0.9354,1.3863],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[2,4,4,5],\"astar\":[0,0,0,2],\"other\":[3,10,11,20],\"none\":[27,62,85,122]},\"n\":[-8.0,-22.0,-35.0,-59.0]}",
+  "mix_json": "{\"s\":{\"journal\":[0.45,0.7596,0.7596,1.0096],\"astar\":[0.0,0.0,0.0,0.4242],\"other\":[1.0833,2.7334,3.0667,5.0909],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.1714,0.2694,0.2694,0.3647],\"astar\":[0.0,0.0,0.0,0.2821],\"other\":[0.3694,0.8217,0.9354,1.3863],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[2,4,4,5],\"astar\":[0,0,0,2],\"other\":[3,10,11,20],\"none\":[34,72,94,130]},\"n\":[-15.0,-32.0,-46.0,-70.0]}",
   "charts": {},
   "penalty": [
-   -8.0,
-   -22.0,
-   -35.0,
-   -59.0
+   -15.0,
+   -32.0,
+   -46.0,
+   -70.0
   ],
   "alumni": [
    "hiroyuki-koga"
@@ -6973,8 +6973,8 @@
    "none": [
     5,
     21,
-    39,
-    39
+    38,
+    38
    ]
   },
   "mix_wscore": {
@@ -7004,13 +7004,13 @@
    ]
   },
   "wscore": 1.9586,
-  "mix_json": "{\"s\":{\"journal\":[1.9999,3.1999,3.3999,3.3999],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[1.0333,1.7762,2.4524,2.4524],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.84,1.2851,1.3713,1.3713],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.2887,0.4595,0.5873,0.5873],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[5,8,9,9],\"astar\":[0,0,0,0],\"other\":[4,8,11,11],\"none\":[5,21,39,39]},\"n\":[-4.0,-18.0,-32.0,-32.0]}",
+  "mix_json": "{\"s\":{\"journal\":[1.9999,3.1999,3.3999,3.3999],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[1.0333,1.7762,2.4524,2.4524],\"none\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.84,1.2851,1.3713,1.3713],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.2887,0.4595,0.5873,0.5873],\"none\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[5,8,9,9],\"astar\":[0,0,0,0],\"other\":[4,8,11,11],\"none\":[5,21,38,38]},\"n\":[-4.0,-18.0,-31.0,-31.0]}",
   "charts": {},
   "penalty": [
    -4.0,
    -18.0,
-   -32.0,
-   -32.0
+   -31.0,
+   -31.0
   ],
   "alumni": [],
   "collaborators": [

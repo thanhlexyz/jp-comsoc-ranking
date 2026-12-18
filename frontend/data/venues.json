@@ -18,7 +18,7 @@
    {
     "slug": "fumiyuki-adachi",
     "name": "Fumiyuki Adachi",
-    "papers": 132
+    "papers": 158
    },
    {
     "slug": "tomoaki-ohtsuki",
@@ -1016,10 +1016,10 @@
     "papers": 1
    }
   ],
-  "papers": 1272,
-  "score": 520.7337,
+  "papers": 1298,
+  "score": 532.0667,
   "journal": 0,
-  "conference": 1272,
+  "conference": 1298,
   "recent_papers": 96,
   "recent_score": 43.4955,
   "five_papers": 368,
@@ -1041,7 +1041,7 @@
     43.4955,
     163.1236,
     279.3697,
-    520.7337
+    532.0667
    ]
   },
   "mix_papers": {
@@ -1061,7 +1061,7 @@
     96,
     368,
     633,
-    1272
+    1298
    ]
   },
   "mix_wscore": {
@@ -1081,11 +1081,11 @@
     8.2206,
     30.8304,
     52.8009,
-    98.4187
+    100.5606
    ]
   },
-  "wscore": 98.4187,
-  "mix_json": "{\"s\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[43.4955,163.1236,279.3697,520.7337]},\"w\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[8.2206,30.8304,52.8009,98.4187]},\"p\":{\"journal\":[0,0,0,0],\"astar\":[0,0,0,0],\"other\":[96,368,633,1272]}}"
+  "wscore": 100.5606,
+  "mix_json": "{\"s\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[43.4955,163.1236,279.3697,532.0667]},\"w\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[8.2206,30.8304,52.8009,100.5606]},\"p\":{\"journal\":[0,0,0,0],\"astar\":[0,0,0,0],\"other\":[96,368,633,1298]}}"
  },
  {
   "slug": "conf-globecom",
@@ -3983,6 +3983,11 @@
     "papers": 12
    },
    {
+    "slug": "yusheng-ji",
+    "name": "Yusheng Ji",
+    "papers": 12
+   },
+   {
     "slug": "kazuya-tsukamoto",
     "name": "Kazuya Tsukamoto",
     "papers": 11
@@ -3995,11 +4000,6 @@
    {
     "slug": "daiki-nobayashi",
     "name": "Daiki Nobayashi",
-    "papers": 11
-   },
-   {
-    "slug": "yusheng-ji",
-    "name": "Yusheng Ji",
     "papers": 11
    },
    {
@@ -4728,10 +4728,10 @@
     "papers": 1
    }
   ],
-  "papers": 408,
-  "score": 188.7012,
+  "papers": 409,
+  "score": 188.9512,
   "journal": 0,
-  "conference": 408,
+  "conference": 409,
   "recent_papers": 50,
   "recent_score": 25.4998,
   "five_papers": 209,
@@ -4753,7 +4753,7 @@
     25.4998,
     103.7542,
     151.2406,
-    188.7012
+    188.9512
    ]
   },
   "mix_papers": {
@@ -4773,7 +4773,7 @@
     50,
     209,
     312,
-    408
+    409
    ]
   },
   "mix_wscore": {
@@ -4793,11 +4793,11 @@
     8.6954,
     35.3802,
     51.573,
-    64.3471
+    64.4324
    ]
   },
-  "wscore": 64.3471,
-  "mix_json": "{\"s\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[25.4998,103.7542,151.2406,188.7012]},\"w\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[8.6954,35.3802,51.573,64.3471]},\"p\":{\"journal\":[0,0,0,0],\"astar\":[0,0,0,0],\"other\":[50,209,312,408]}}"
+  "wscore": 64.4324,
+  "mix_json": "{\"s\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[25.4998,103.7542,151.2406,188.9512]},\"w\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[8.6954,35.3802,51.573,64.4324]},\"p\":{\"journal\":[0,0,0,0],\"astar\":[0,0,0,0],\"other\":[50,209,312,409]}}"
  },
  {
   "slug": "journals-iotj",
@@ -8705,13 +8705,13 @@
     "papers": 10
    },
    {
-    "slug": "jia-liu",
-    "name": "Jia Liu",
-    "papers": 8
-   },
-   {
     "slug": "yusheng-ji",
     "name": "Yusheng Ji",
+    "papers": 10
+   },
+   {
+    "slug": "jia-liu",
+    "name": "Jia Liu",
     "papers": 8
    },
    {
@@ -8880,20 +8880,20 @@
     "papers": 1
    }
   ],
-  "papers": 98,
-  "score": 23.4732,
-  "journal": 98,
+  "papers": 99,
+  "score": 23.7828,
+  "journal": 99,
   "conference": 0,
-  "recent_papers": 35,
-  "recent_score": 6.2519,
-  "five_papers": 82,
-  "five_score": 18.0064,
+  "recent_papers": 36,
+  "recent_score": 6.5615,
+  "five_papers": 83,
+  "five_score": 18.316,
   "mix_score": {
    "journal": [
-    6.2519,
-    18.0064,
-    20.8232,
-    23.4732
+    6.5615,
+    18.316,
+    21.1328,
+    23.7828
    ],
    "astar": [
     0.0,
@@ -8910,10 +8910,10 @@
   },
   "mix_papers": {
    "journal": [
-    35,
-    82,
-    92,
-    98
+    36,
+    83,
+    93,
+    99
    ],
    "astar": [
     0,
@@ -8930,10 +8930,10 @@
   },
   "mix_wscore": {
    "journal": [
-    2.382,
-    6.8604,
-    7.9336,
-    8.9433
+    2.4999,
+    6.9784,
+    8.0516,
+    9.0612
    ],
    "astar": [
     0.0,
@@ -8948,8 +8948,8 @@
     0.0
    ]
   },
-  "wscore": 8.9433,
-  "mix_json": "{\"s\":{\"journal\":[6.2519,18.0064,20.8232,23.4732],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[2.382,6.8604,7.9336,8.9433],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[35,82,92,98],\"astar\":[0,0,0,0],\"other\":[0,0,0,0]}}"
+  "wscore": 9.0612,
+  "mix_json": "{\"s\":{\"journal\":[6.5615,18.316,21.1328,23.7828],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[2.4999,6.9784,8.0516,9.0612],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[36,83,93,99],\"astar\":[0,0,0,0],\"other\":[0,0,0,0]}}"
  },
  {
   "slug": "journals-tccn",
@@ -10020,13 +10020,13 @@
     "papers": 12
    },
    {
-    "slug": "masayuki-murata",
-    "name": "Masayuki Murata",
-    "papers": 6
-   },
-   {
     "slug": "yusheng-ji",
     "name": "Yusheng Ji",
+    "papers": 7
+   },
+   {
+    "slug": "masayuki-murata",
+    "name": "Masayuki Murata",
     "papers": 6
    },
    {
@@ -10275,10 +10275,10 @@
     "papers": 1
    }
   ],
-  "papers": 68,
-  "score": 31.4785,
+  "papers": 69,
+  "score": 31.6785,
   "journal": 0,
-  "conference": 68,
+  "conference": 69,
   "recent_papers": 6,
   "recent_score": 2.7501,
   "five_papers": 25,
@@ -10300,7 +10300,7 @@
     2.7501,
     11.9094,
     14.4098,
-    31.4785
+    31.6785
    ]
   },
   "mix_papers": {
@@ -10320,7 +10320,7 @@
     6,
     25,
     29,
-    68
+    69
    ]
   },
   "mix_wscore": {
@@ -10340,11 +10340,284 @@
     0.4675,
     2.0246,
     2.4497,
-    5.3513
+    5.3853
    ]
   },
-  "wscore": 5.3513,
-  "mix_json": "{\"s\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[2.7501,11.9094,14.4098,31.4785]},\"w\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.4675,2.0246,2.4497,5.3513]},\"p\":{\"journal\":[0,0,0,0],\"astar\":[0,0,0,0],\"other\":[6,25,29,68]}}"
+  "wscore": 5.3853,
+  "mix_json": "{\"s\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[2.7501,11.9094,14.4098,31.6785]},\"w\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.4675,2.0246,2.4497,5.3853]},\"p\":{\"journal\":[0,0,0,0],\"astar\":[0,0,0,0],\"other\":[6,25,29,69]}}"
+ },
+ {
+  "slug": "conf-iwcmc",
+  "stream": "conf/iwcmc",
+  "name": "IWCMC",
+  "title": "International Conference on Wireless Communications and Mobile Computing (IWCMC)",
+  "kind": "conference",
+  "rank": "B",
+  "group": "other",
+  "core_rank": "B",
+  "csrankings": "",
+  "sjr_quartile": "",
+  "weight": 0.169,
+  "tier": 1,
+  "weight_rate": 0.38,
+  "weight_basis": "citation impact: 1.0% of papers in their field's top 1%; field Electrical and Electronic Engineering draws 5.9 citations per paper from other fields (OpenAlex, 2019-2023)",
+  "people": [
+   {
+    "slug": "yusheng-ji",
+    "name": "Yusheng Ji",
+    "papers": 18
+   },
+   {
+    "slug": "fumiyuki-adachi",
+    "name": "Fumiyuki Adachi",
+    "papers": 7
+   },
+   {
+    "slug": "hiroshi-harada",
+    "name": "Hiroshi Harada",
+    "papers": 7
+   },
+   {
+    "slug": "nei-kato",
+    "name": "Nei Kato",
+    "papers": 6
+   },
+   {
+    "slug": "masayuki-murata",
+    "name": "Masayuki Murata",
+    "papers": 4
+   },
+   {
+    "slug": "celimuge-wu",
+    "name": "Celimuge Wu",
+    "papers": 3
+   },
+   {
+    "slug": "ruidong-li",
+    "name": "Ruidong Li",
+    "papers": 3
+   },
+   {
+    "slug": "yuichi-kawamoto",
+    "name": "Yuichi Kawamoto",
+    "papers": 3
+   },
+   {
+    "slug": "zhi-liu",
+    "name": "Zhi Liu",
+    "papers": 2
+   },
+   {
+    "slug": "xiaoyan-wang",
+    "name": "Xiaoyan Wang",
+    "papers": 2
+   },
+   {
+    "slug": "mianxiong-dong",
+    "name": "Mianxiong Dong",
+    "papers": 2
+   },
+   {
+    "slug": "daichi-kominami",
+    "name": "Daichi Kominami",
+    "papers": 2
+   },
+   {
+    "slug": "kazuhiko-fukawa",
+    "name": "Kazuhiko Fukawa",
+    "papers": 2
+   },
+   {
+    "slug": "kien-nguyen",
+    "name": "Kien Nguyen",
+    "papers": 2
+   },
+   {
+    "slug": "kensuke-fukuda",
+    "name": "Kensuke Fukuda",
+    "papers": 2
+   },
+   {
+    "slug": "hiroki-nishiyama",
+    "name": "Hiroki Nishiyama",
+    "papers": 2
+   },
+   {
+    "slug": "satoshi-ohzahata",
+    "name": "Satoshi Ohzahata",
+    "papers": 2
+   },
+   {
+    "slug": "changwoo-pyo",
+    "name": "Changwoo Pyo",
+    "papers": 2
+   },
+   {
+    "slug": "yangfei-lin",
+    "name": "Yangfei Lin",
+    "papers": 1
+   },
+   {
+    "slug": "zhaoyang-du",
+    "name": "Zhaoyang Du",
+    "papers": 1
+   },
+   {
+    "slug": "qianqian-pan",
+    "name": "Qianqian Pan",
+    "papers": 1
+   },
+   {
+    "slug": "suhua-tang",
+    "name": "Suhua Tang",
+    "papers": 1
+   },
+   {
+    "slug": "kaoru-ota",
+    "name": "Kaoru Ota",
+    "papers": 1
+   },
+   {
+    "slug": "aohan-li",
+    "name": "Aohan Li",
+    "papers": 1
+   },
+   {
+    "slug": "katsuya-suto",
+    "name": "Katsuya Suto",
+    "papers": 1
+   },
+   {
+    "slug": "go-hasegawa",
+    "name": "Go Hasegawa",
+    "papers": 1
+   },
+   {
+    "slug": "koji-kamakura",
+    "name": "Koji Kamakura",
+    "papers": 1
+   },
+   {
+    "slug": "yozo-shoji",
+    "name": "Yozo Shoji",
+    "papers": 1
+   },
+   {
+    "slug": "shigeo-shioda",
+    "name": "Shigeo Shioda",
+    "papers": 1
+   },
+   {
+    "slug": "ryuji-kohno",
+    "name": "Ryuji Kohno",
+    "papers": 1
+   },
+   {
+    "slug": "hiroyuki-tsuji",
+    "name": "Hiroyuki Tsuji",
+    "papers": 1
+   },
+   {
+    "slug": "manabu-tsukada",
+    "name": "Manabu Tsukada",
+    "papers": 1
+   },
+   {
+    "slug": "jiang-liu",
+    "name": "Jiang Liu",
+    "papers": 1
+   },
+   {
+    "slug": "mikio-hasegawa",
+    "name": "Mikio Hasegawa",
+    "papers": 1
+   },
+   {
+    "slug": "yasunori-owada",
+    "name": "Yasunori Owada",
+    "papers": 1
+   },
+   {
+    "slug": "truong-cong-thang",
+    "name": "Truong Cong Thang",
+    "papers": 1
+   },
+   {
+    "slug": "yongbing-zhang",
+    "name": "Yongbing Zhang",
+    "papers": 1
+   }
+  ],
+  "papers": 69,
+  "score": 27.1607,
+  "journal": 0,
+  "conference": 69,
+  "recent_papers": 2,
+  "recent_score": 0.5954,
+  "five_papers": 10,
+  "five_score": 3.7732,
+  "mix_score": {
+   "journal": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "astar": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "other": [
+    0.5954,
+    3.7732,
+    6.2231,
+    27.1607
+   ]
+  },
+  "mix_papers": {
+   "journal": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "astar": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "other": [
+    2,
+    10,
+    17,
+    69
+   ]
+  },
+  "mix_wscore": {
+   "journal": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "astar": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "other": [
+    0.1006,
+    0.6377,
+    1.0517,
+    4.5902
+   ]
+  },
+  "wscore": 4.5902,
+  "mix_json": "{\"s\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.5954,3.7732,6.2231,27.1607]},\"w\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.1006,0.6377,1.0517,4.5902]},\"p\":{\"journal\":[0,0,0,0],\"astar\":[0,0,0,0],\"other\":[2,10,17,69]}}"
  },
  {
   "slug": "conf-infocom",
@@ -10618,279 +10891,6 @@
   },
   "wscore": 16.8621,
   "mix_json": "{\"s\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[3.2123,7.0791,10.1457,24.4733],\"other\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[2.2133,4.8775,6.9904,16.8621],\"other\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[0,0,0,0],\"astar\":[10,23,32,65],\"other\":[0,0,0,0]}}"
- },
- {
-  "slug": "conf-iwcmc",
-  "stream": "conf/iwcmc",
-  "name": "IWCMC",
-  "title": "International Conference on Wireless Communications and Mobile Computing (IWCMC)",
-  "kind": "conference",
-  "rank": "B",
-  "group": "other",
-  "core_rank": "B",
-  "csrankings": "",
-  "sjr_quartile": "",
-  "weight": 0.169,
-  "tier": 1,
-  "weight_rate": 0.38,
-  "weight_basis": "citation impact: 1.0% of papers in their field's top 1%; field Electrical and Electronic Engineering draws 5.9 citations per paper from other fields (OpenAlex, 2019-2023)",
-  "people": [
-   {
-    "slug": "yusheng-ji",
-    "name": "Yusheng Ji",
-    "papers": 14
-   },
-   {
-    "slug": "fumiyuki-adachi",
-    "name": "Fumiyuki Adachi",
-    "papers": 7
-   },
-   {
-    "slug": "hiroshi-harada",
-    "name": "Hiroshi Harada",
-    "papers": 7
-   },
-   {
-    "slug": "nei-kato",
-    "name": "Nei Kato",
-    "papers": 6
-   },
-   {
-    "slug": "masayuki-murata",
-    "name": "Masayuki Murata",
-    "papers": 4
-   },
-   {
-    "slug": "celimuge-wu",
-    "name": "Celimuge Wu",
-    "papers": 3
-   },
-   {
-    "slug": "ruidong-li",
-    "name": "Ruidong Li",
-    "papers": 3
-   },
-   {
-    "slug": "yuichi-kawamoto",
-    "name": "Yuichi Kawamoto",
-    "papers": 3
-   },
-   {
-    "slug": "zhi-liu",
-    "name": "Zhi Liu",
-    "papers": 2
-   },
-   {
-    "slug": "xiaoyan-wang",
-    "name": "Xiaoyan Wang",
-    "papers": 2
-   },
-   {
-    "slug": "mianxiong-dong",
-    "name": "Mianxiong Dong",
-    "papers": 2
-   },
-   {
-    "slug": "daichi-kominami",
-    "name": "Daichi Kominami",
-    "papers": 2
-   },
-   {
-    "slug": "kazuhiko-fukawa",
-    "name": "Kazuhiko Fukawa",
-    "papers": 2
-   },
-   {
-    "slug": "kien-nguyen",
-    "name": "Kien Nguyen",
-    "papers": 2
-   },
-   {
-    "slug": "kensuke-fukuda",
-    "name": "Kensuke Fukuda",
-    "papers": 2
-   },
-   {
-    "slug": "hiroki-nishiyama",
-    "name": "Hiroki Nishiyama",
-    "papers": 2
-   },
-   {
-    "slug": "satoshi-ohzahata",
-    "name": "Satoshi Ohzahata",
-    "papers": 2
-   },
-   {
-    "slug": "changwoo-pyo",
-    "name": "Changwoo Pyo",
-    "papers": 2
-   },
-   {
-    "slug": "yangfei-lin",
-    "name": "Yangfei Lin",
-    "papers": 1
-   },
-   {
-    "slug": "zhaoyang-du",
-    "name": "Zhaoyang Du",
-    "papers": 1
-   },
-   {
-    "slug": "qianqian-pan",
-    "name": "Qianqian Pan",
-    "papers": 1
-   },
-   {
-    "slug": "suhua-tang",
-    "name": "Suhua Tang",
-    "papers": 1
-   },
-   {
-    "slug": "kaoru-ota",
-    "name": "Kaoru Ota",
-    "papers": 1
-   },
-   {
-    "slug": "aohan-li",
-    "name": "Aohan Li",
-    "papers": 1
-   },
-   {
-    "slug": "katsuya-suto",
-    "name": "Katsuya Suto",
-    "papers": 1
-   },
-   {
-    "slug": "go-hasegawa",
-    "name": "Go Hasegawa",
-    "papers": 1
-   },
-   {
-    "slug": "koji-kamakura",
-    "name": "Koji Kamakura",
-    "papers": 1
-   },
-   {
-    "slug": "yozo-shoji",
-    "name": "Yozo Shoji",
-    "papers": 1
-   },
-   {
-    "slug": "shigeo-shioda",
-    "name": "Shigeo Shioda",
-    "papers": 1
-   },
-   {
-    "slug": "ryuji-kohno",
-    "name": "Ryuji Kohno",
-    "papers": 1
-   },
-   {
-    "slug": "hiroyuki-tsuji",
-    "name": "Hiroyuki Tsuji",
-    "papers": 1
-   },
-   {
-    "slug": "manabu-tsukada",
-    "name": "Manabu Tsukada",
-    "papers": 1
-   },
-   {
-    "slug": "jiang-liu",
-    "name": "Jiang Liu",
-    "papers": 1
-   },
-   {
-    "slug": "mikio-hasegawa",
-    "name": "Mikio Hasegawa",
-    "papers": 1
-   },
-   {
-    "slug": "yasunori-owada",
-    "name": "Yasunori Owada",
-    "papers": 1
-   },
-   {
-    "slug": "truong-cong-thang",
-    "name": "Truong Cong Thang",
-    "papers": 1
-   },
-   {
-    "slug": "yongbing-zhang",
-    "name": "Yongbing Zhang",
-    "papers": 1
-   }
-  ],
-  "papers": 65,
-  "score": 25.5774,
-  "journal": 0,
-  "conference": 65,
-  "recent_papers": 2,
-  "recent_score": 0.5954,
-  "five_papers": 10,
-  "five_score": 3.7732,
-  "mix_score": {
-   "journal": [
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "astar": [
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "other": [
-    0.5954,
-    3.7732,
-    6.2231,
-    25.5774
-   ]
-  },
-  "mix_papers": {
-   "journal": [
-    0,
-    0,
-    0,
-    0
-   ],
-   "astar": [
-    0,
-    0,
-    0,
-    0
-   ],
-   "other": [
-    2,
-    10,
-    17,
-    65
-   ]
-  },
-  "mix_wscore": {
-   "journal": [
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "astar": [
-    0.0,
-    0.0,
-    0.0,
-    0.0
-   ],
-   "other": [
-    0.1006,
-    0.6377,
-    1.0517,
-    4.3226
-   ]
-  },
-  "wscore": 4.3226,
-  "mix_json": "{\"s\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.5954,3.7732,6.2231,25.5774]},\"w\":{\"journal\":[0.0,0.0,0.0,0.0],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.1006,0.6377,1.0517,4.3226]},\"p\":{\"journal\":[0,0,0,0],\"astar\":[0,0,0,0],\"other\":[2,10,17,65]}}"
  },
  {
   "slug": "journals-ton",
@@ -15401,6 +15401,11 @@
     "papers": 2
    },
    {
+    "slug": "yusheng-ji",
+    "name": "Yusheng Ji",
+    "papers": 1
+   },
+   {
     "slug": "kaoru-ota",
     "name": "Kaoru Ota",
     "papers": 1
@@ -15442,19 +15447,19 @@
    }
   ],
   "papers": 13,
-  "score": 3.1269,
+  "score": 3.2936,
   "journal": 13,
   "conference": 0,
   "recent_papers": 1,
   "recent_score": 0.1111,
   "five_papers": 12,
-  "five_score": 2.6269,
+  "five_score": 2.7936,
   "mix_score": {
    "journal": [
     0.1111,
-    2.6269,
-    2.6269,
-    3.1269
+    2.7936,
+    2.7936,
+    3.2936
    ],
    "astar": [
     0.0,
@@ -15492,9 +15497,9 @@
   "mix_wscore": {
    "journal": [
     0.0302,
-    0.7145,
-    0.7145,
-    0.8505
+    0.7599,
+    0.7599,
+    0.8959
    ],
    "astar": [
     0.0,
@@ -15509,8 +15514,8 @@
     0.0
    ]
   },
-  "wscore": 0.8505,
-  "mix_json": "{\"s\":{\"journal\":[0.1111,2.6269,2.6269,3.1269],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0302,0.7145,0.7145,0.8505],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[1,12,12,13],\"astar\":[0,0,0,0],\"other\":[0,0,0,0]}}"
+  "wscore": 0.8959,
+  "mix_json": "{\"s\":{\"journal\":[0.1111,2.7936,2.7936,3.2936],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,0.0,0.0,0.0]},\"w\":{\"journal\":[0.0302,0.7599,0.7599,0.8959],\"astar\":[0.0,0.0,0.0,0.0],\"other\":[0.0,0.0,0.0,0.0]},\"p\":{\"journal\":[1,12,12,13],\"astar\":[0,0,0,0],\"other\":[0,0,0,0]}}"
  },
  {
   "slug": "conf-ipps",

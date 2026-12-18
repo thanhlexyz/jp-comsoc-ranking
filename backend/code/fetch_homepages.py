@@ -14,8 +14,8 @@ from fetch_impact import get
 DOI = re.compile(r"10\.\d{4,9}/[^\s\"<>,;]+[^\s\"<>,;.)]")
 QUOTED = re.compile(r"[\"“”‘’'`]{1,2}([^\"“”]{20,260}?)[,.]?[\"“”’']{1,2}")
 SKIP = re.compile(r"workshop|\bWK\b|poster|demo|phd forum|doctoral|invited talk|keynote|tutorial|under review|in review|under submission|in submission|to be submitted|"
-                  r"submitted|under preparation|in preparation|manuscript|preprint|arxiv|panel|seminar|lecture|patent|特許|チュートリアル|\bWO[- ]?\d|"
-                  r"technical report|tech\. ?rep|技術研究報告|研究報告|講演論文集|大会|annual meeting|全国大会|ieice technical", re.I)
+                  r"submitted|under preparation|in preparation|manuscript|preprint|arxiv|panel|seminar|lecture(?!\s+notes)|patent|特許|チュートリアル|\bWO[- ]?\d|"
+                  r"technical report|tech\. ?rep|技術研究報告|研究報告|講演論文集|大会|annual meeting|全国大会|ieice technical|ieice (?:society|general) conference|society conference|general conference", re.I)
 
 
 def rendered(url, name):
@@ -177,6 +177,9 @@ def main():
                     unmatched += 1
                 continue
             src = ((w.get("primary_location") or {}).get("source") or {})
+            if SKIP.search(src.get("display_name") or ""):
+                skipped += 1
+                continue
             if w.get("type") not in ("article", "conference-paper") or src.get("type") == "repository" or re.search(r"repository|arxiv|repositor|irdb|ssrn|preprint", src.get("display_name") or "", re.I):
                 skipped += 1
                 continue

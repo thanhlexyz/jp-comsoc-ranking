@@ -15782,6 +15782,58 @@
   "date": "2026-07-01"
  },
  {
+  "key": "homepage/john-c-s-lui/2026/second-order-bilevel-optimization-with-accelerated-convergence-rates",
+  "title": "Second-Order Bilevel Optimization with Accelerated Convergence Rates",
+  "year": 2026,
+  "kind": "conference",
+  "venue": "ICML",
+  "venue_slug": "conf-icml",
+  "rank": "A*",
+  "group": "astar",
+  "w": 0.757,
+  "tier": 4,
+  "doi": "10.48550/arxiv.2605.06431",
+  "url": "https://www.cse.cuhk.edu.hk/~cslui/resume.html",
+  "authors": [
+   {
+    "name": "Sheng Yang",
+    "slug": ""
+   },
+   {
+    "name": "Chengchang Liu",
+    "slug": ""
+   },
+   {
+    "name": "Lesi Chen",
+    "slug": ""
+   },
+   {
+    "name": "John C. S. Lui",
+    "slug": "john-c-s-lui"
+   }
+  ],
+  "n": 4,
+  "credit": 0.25,
+  "listed": [
+   "john-c-s-lui"
+  ],
+  "honor_only": true,
+  "insts": [
+   ""
+  ],
+  "session": {
+   "flag": "🇰🇷",
+   "city": "Seoul",
+   "session": "Poster Session 4",
+   "room": "HALL A",
+   "poster": "#3710",
+   "day": "Wed 08 Jul",
+   "time": "14:30–16:15",
+   "zone": "KST"
+  },
+  "date": "2026-07-01"
+ },
+ {
   "key": "journals/tmc/YuanTWWWHN26",
   "title": "Sculpting Resource Efficiency: Diffusion Model-Aided Dynamic Multi-Job Scheduling With Topology Awareness in AI Clusters",
   "year": 2026,
@@ -34890,6 +34942,56 @@
   "date": "2026-07-01"
  },
  {
+  "key": "homepage/yusheng-ji/2026/a-multi-objective-topology-optimization-algorithm-with-quantum-behavior-for-heterogeneous-iot",
+  "title": "A Multi-Objective Topology Optimization Algorithm With Quantum Behavior for Heterogeneous IoT",
+  "year": 2026,
+  "kind": "journal",
+  "venue": "IEEE Transactions on Mobile Computing (TMC)",
+  "venue_slug": "journals-tmc",
+  "rank": "Q1",
+  "group": "journal",
+  "w": 0.381,
+  "tier": 2,
+  "doi": "10.1109/tmc.2026.3740460",
+  "url": "https://klab-nii.github.io/publication.html",
+  "authors": [
+   {
+    "name": "Songwei Zhang",
+    "slug": ""
+   },
+   {
+    "name": "Tie Qiu",
+    "slug": ""
+   },
+   {
+    "name": "Ning Chen",
+    "slug": ""
+   },
+   {
+    "name": "Xingwei Wang",
+    "slug": ""
+   },
+   {
+    "name": "Xiaobo Zhou",
+    "slug": ""
+   },
+   {
+    "name": "Yusheng Ji",
+    "slug": "yusheng-ji"
+   }
+  ],
+  "n": 6,
+  "credit": 0.1667,
+  "listed": [
+   "yusheng-ji"
+  ],
+  "honor_only": false,
+  "insts": [
+   "nii"
+  ],
+  "date": "2026-07-01"
+ },
+ {
   "key": "journals/tvt/AbishuSEGAG26",
   "title": "A Multi-Agent DRL-Based Framework for Optimal Resource Allocation and Twin Migration in the Multi-Tier Vehicular Metaverse",
   "year": 2026,
@@ -37347,7 +37449,7 @@
   "date": "2026-05-27"
  },
  {
-  "key": "orcid/bo-qian/2026/caftra-frequency-domain-correlation-aware-feedback-free-mimo-transmission-and-resource-allocation-for-6g-and-beyond",
+  "key": "homepage/yusheng-ji/2026/caftra-frequency-domain-correlation-aware-feedback-free-mimo-transmission-and-resource-allocation-for-6g-and-beyond",
   "title": "CaFTRA: Frequency-Domain Correlation-Aware Feedback-Free MIMO Transmission and Resource Allocation for 6G and Beyond",
   "year": 2026,
   "kind": "journal",
@@ -37358,7 +37460,7 @@
   "w": 0.381,
   "tier": 2,
   "doi": "10.1109/tmc.2026.3696984",
-  "url": "https://orcid.org/0000-0002-6964-220X",
+  "url": "https://klab-nii.github.io/publication.html",
   "authors": [
    {
     "name": "Bo Qian",
@@ -37386,16 +37488,18 @@
    },
    {
     "name": "Yusheng Ji",
-    "slug": ""
+    "slug": "yusheng-ji"
    }
   ],
   "n": 7,
   "credit": 0.1429,
   "listed": [
-   "bo-qian"
+   "bo-qian",
+   "yusheng-ji"
   ],
   "honor_only": false,
   "insts": [
+   "nii",
    "utokyo"
   ],
   "date": "2026-05-26"
@@ -45530,7 +45634,7 @@
   "date": "2026-04-13"
  },
  {
-  "key": "orcid/john-c-s-lui/2026/on-dnn-model-partitioning-and-deployment-for-collaborative-multi-edge-ai-computing",
+  "key": "homepage/john-c-s-lui/2026/on-dnn-model-partitioning-and-deployment-for-collaborative-multi-edge-ai-computing",
   "title": "On DNN Model Partitioning and Deployment for Collaborative Multi-Edge AI Computing",
   "year": 2026,
   "kind": "journal",
@@ -45541,7 +45645,7 @@
   "w": 0.381,
   "tier": 2,
   "doi": "10.1109/tmc.2026.3682802",
-  "url": "https://orcid.org/0000-0001-7466-0384",
+  "url": "https://www.cse.cuhk.edu.hk/~cslui/resume.html",
   "authors": [
    {
     "name": "Weibo Chu",
@@ -63540,7 +63644,7 @@
   "date": "2026-01-01"
  },
  {
-  "key": "orcid/john-c-s-lui/2026/online-learning-framework-for-distributed-selection-problems-modeling-algorithms-and-applications",
+  "key": "homepage/john-c-s-lui/2026/online-learning-framework-for-distributed-selection-problems-modeling-algorithms-and-applications",
   "title": "Online Learning Framework for Distributed Selection Problems: Modeling, Algorithms and Applications",
   "year": 2026,
   "kind": "journal",
@@ -63551,7 +63655,7 @@
   "w": 0.341,
   "tier": 2,
   "doi": "10.1109/tnse.2026.3747772",
-  "url": "https://orcid.org/0000-0001-7466-0384",
+  "url": "https://www.cse.cuhk.edu.hk/~cslui/resume.html",
   "authors": [
    {
     "name": "Zixiao Dong",
@@ -69590,7 +69694,7 @@
   "date": "2026-01-01"
  },
  {
-  "key": "orcid/john-c-s-lui/2026/efficient-quantum-link-selection-and-fidelity-estimation-under-success-rate-constraints",
+  "key": "homepage/john-c-s-lui/2026/efficient-quantum-link-selection-and-fidelity-estimation-under-success-rate-constraints",
   "title": "Efficient Quantum Link Selection and Fidelity Estimation Under Success Rate Constraints",
   "year": 2026,
   "kind": "journal",
@@ -69601,7 +69705,7 @@
   "w": 0.241,
   "tier": 1,
   "doi": "10.1109/ton.2026.3730646",
-  "url": "https://orcid.org/0000-0001-7466-0384",
+  "url": "https://www.cse.cuhk.edu.hk/~cslui/resume.html",
   "authors": [
    {
     "name": "Maoli Liu",
@@ -74480,7 +74584,7 @@
   "date": "2026-01-01"
  },
  {
-  "key": "orcid/john-c-s-lui/2026/achieving-load-balanced-entanglement-distribution-in-quantum-networks",
+  "key": "homepage/john-c-s-lui/2026/achieving-load-balanced-entanglement-distribution-in-quantum-networks",
   "title": "Achieving Load-Balanced Entanglement Distribution in Quantum Networks",
   "year": 2026,
   "kind": "journal",
@@ -74491,7 +74595,7 @@
   "w": 0.431,
   "tier": 2,
   "doi": "10.1109/tcomm.2026.3747923",
-  "url": "https://orcid.org/0000-0001-7466-0384",
+  "url": "https://www.cse.cuhk.edu.hk/~cslui/resume.html",
   "authors": [
    {
     "name": "Zhuoyue Chen",
@@ -108609,18 +108713,20 @@
    },
    {
     "name": "Yusheng Ji",
-    "slug": ""
+    "slug": "yusheng-ji"
    }
   ],
   "n": 6,
   "credit": 0.1667,
   "listed": [
+   "yusheng-ji",
    "mianxiong-dong",
    "kaoru-ota"
   ],
   "honor_only": false,
   "insts": [
    "muroran-institute-of-technology",
+   "nii",
    "tohoku"
   ],
   "date": "2025-06-12"
@@ -170547,6 +170653,48 @@
   "credit": 0.1667,
   "listed": [
    "zhu-han"
+  ],
+  "honor_only": true,
+  "insts": [
+   ""
+  ],
+  "date": "2024-07-01"
+ },
+ {
+  "key": "homepage/john-c-s-lui/2024/damps-a-deadline-aware-multipath-packet-scheduler-for-mobile-applications",
+  "title": "DaMPS: A Deadline-Aware Multipath Packet Scheduler for Mobile Applications",
+  "year": 2024,
+  "kind": "conference",
+  "venue": "MASS",
+  "venue_slug": "conf-mass",
+  "rank": "B",
+  "group": "other",
+  "w": 0.129,
+  "tier": 1,
+  "doi": "10.1109/mass62177.2024.00031",
+  "url": "https://www.cse.cuhk.edu.hk/~cslui/resume.html",
+  "authors": [
+   {
+    "name": "Zhuoyue Chen",
+    "slug": ""
+   },
+   {
+    "name": "Kechao Cai",
+    "slug": ""
+   },
+   {
+    "name": "Jinbei Zhang",
+    "slug": ""
+   },
+   {
+    "name": "John C. S. Lui",
+    "slug": "john-c-s-lui"
+   }
+  ],
+  "n": 4,
+  "credit": 0.25,
+  "listed": [
+   "john-c-s-lui"
   ],
   "honor_only": true,
   "insts": [
@@ -479785,6 +479933,52 @@
   "date": "2015-08-03"
  },
  {
+  "key": "homepage/yusheng-ji/2015/a-packet-size-aware-multi-hop-broadcast-protocol-for-vanets-based-on-adaptive-redundancy",
+  "title": "A Packet Size-aware Multi-hop Broadcast Protocol for VANETs Based on Adaptive Redundancy",
+  "year": 2015,
+  "kind": "conference",
+  "venue": "ICCCN",
+  "venue_slug": "conf-icccn",
+  "rank": "B",
+  "group": "other",
+  "w": 0.17,
+  "tier": 1,
+  "doi": "",
+  "url": "https://klab-nii.github.io/publication.html",
+  "authors": [
+   {
+    "name": "Celimuge Wu",
+    "slug": ""
+   },
+   {
+    "name": "Xianfu Chen",
+    "slug": ""
+   },
+   {
+    "name": "Yusheng Ji",
+    "slug": "yusheng-ji"
+   },
+   {
+    "name": "Satoshi Ohzahata",
+    "slug": ""
+   },
+   {
+    "name": "Toshihiko Kato",
+    "slug": ""
+   }
+  ],
+  "n": 5,
+  "credit": 0.2,
+  "listed": [
+   "yusheng-ji"
+  ],
+  "honor_only": false,
+  "insts": [
+   "nii"
+  ],
+  "date": "2015-08-03"
+ },
+ {
   "key": "journals/twc/WangSSH15",
   "title": "Social Data Offloading in D2D-Enhanced Cellular Networks by Network Formation Games",
   "year": 2015,
@@ -564136,6 +564330,40 @@
   "date": "2010-07-01"
  },
  {
+  "key": "homepage/yusheng-ji/2010/am-mac-an-ene-gy-efficient-adaptive-multi-hop-mac-protocol-for-sensor-networks",
+  "title": "AM-MAC: An Ene\\gy Efficient, Adaptive Multi-hop MAC Protocol for Sensor Networks",
+  "year": 2010,
+  "kind": "conference",
+  "venue": "IWCMC",
+  "venue_slug": "conf-iwcmc",
+  "rank": "B",
+  "group": "other",
+  "w": 0.169,
+  "tier": 1,
+  "doi": "",
+  "url": "https://klab-nii.github.io/publication.html",
+  "authors": [
+   {
+    "name": "Kien Nguyen",
+    "slug": ""
+   },
+   {
+    "name": "Yusheng Ji",
+    "slug": "yusheng-ji"
+   }
+  ],
+  "n": 2,
+  "credit": 0.5,
+  "listed": [
+   "yusheng-ji"
+  ],
+  "honor_only": false,
+  "insts": [
+   "nii"
+  ],
+  "date": "2010-07-01"
+ },
+ {
   "key": "conf/iwcmc/LuoHWQ10",
   "title": "Relay-assisted partial packet recovery with IDMA method in CDMA wireless network",
   "year": 2010,
@@ -570522,6 +570750,48 @@
   "honor_only": false,
   "insts": [
    "waseda"
+  ],
+  "date": "2010-01-09"
+ },
+ {
+  "key": "homepage/yusheng-ji/2010/the-impact-of-ue-velocity-on-the-performance-of-frequency-selective-scheduling-in-ieee-802-16e-mobile-wimax",
+  "title": "The impact of UE velocity on the performance of frequency selective scheduling in IEEE 802.16e Mobile WiMAX",
+  "year": 2010,
+  "kind": "conference",
+  "venue": "IEEE CCNC",
+  "venue_slug": "conf-ccnc",
+  "rank": "B",
+  "group": "other",
+  "w": 0.341,
+  "tier": 2,
+  "doi": "",
+  "url": "https://klab-nii.github.io/publication.html",
+  "authors": [
+   {
+    "name": "Ashley Mills",
+    "slug": ""
+   },
+   {
+    "name": "David Lister",
+    "slug": ""
+   },
+   {
+    "name": "Marina De Vos",
+    "slug": ""
+   },
+   {
+    "name": "Yusheng Ji",
+    "slug": "yusheng-ji"
+   }
+  ],
+  "n": 4,
+  "credit": 0.25,
+  "listed": [
+   "yusheng-ji"
+  ],
+  "honor_only": false,
+  "insts": [
+   "nii"
   ],
   "date": "2010-01-09"
  },
@@ -581622,6 +581892,40 @@
   "honor_only": true,
   "insts": [
    ""
+  ],
+  "date": "2009-07-01"
+ },
+ {
+  "key": "homepage/yusheng-ji/2009/fairness-with-minimum-rate-guarantee-scheduling-in-a-multiuser-ofdma-wireless-network",
+  "title": "Fairness with Minimum Rate Guarantee Scheduling in a Multiuser OFDMA Wireless Network",
+  "year": 2009,
+  "kind": "conference",
+  "venue": "IWCMC",
+  "venue_slug": "conf-iwcmc",
+  "rank": "B",
+  "group": "other",
+  "w": 0.169,
+  "tier": 1,
+  "doi": "",
+  "url": "https://klab-nii.github.io/publication.html",
+  "authors": [
+   {
+    "name": "Nararat Ruangchaijatupon",
+    "slug": ""
+   },
+   {
+    "name": "Yusheng Ji",
+    "slug": "yusheng-ji"
+   }
+  ],
+  "n": 2,
+  "credit": 0.5,
+  "listed": [
+   "yusheng-ji"
+  ],
+  "honor_only": false,
+  "insts": [
+   "nii"
   ],
   "date": "2009-07-01"
  },
@@ -594489,6 +594793,44 @@
   "date": "2008-08-06"
  },
  {
+  "key": "homepage/yusheng-ji/2008/improvement-through-relay-channel-partitioning-and-reuse-in-ofdma-multihop-networks",
+  "title": "Improvement through Relay-Channel Partitioning and Reuse in OFDMA Multihop Networks",
+  "year": 2008,
+  "kind": "conference",
+  "venue": "IWCMC",
+  "venue_slug": "conf-iwcmc",
+  "rank": "B",
+  "group": "other",
+  "w": 0.169,
+  "tier": 1,
+  "doi": "",
+  "url": "https://klab-nii.github.io/publication.html",
+  "authors": [
+   {
+    "name": "Liping Wang",
+    "slug": ""
+   },
+   {
+    "name": "Yusheng Ji",
+    "slug": "yusheng-ji"
+   },
+   {
+    "name": "Fuqiang Liu",
+    "slug": ""
+   }
+  ],
+  "n": 3,
+  "credit": 0.3333,
+  "listed": [
+   "yusheng-ji"
+  ],
+  "honor_only": false,
+  "insts": [
+   "nii"
+  ],
+  "date": "2008-08-06"
+ },
+ {
   "key": "orcid/hiroshi-harada/2008/improvement-of-header-detection-rate-in-60-ghz-single-carrier-wpan-system",
   "title": "Improvement of Header Detection Rate in 60 GHz Single Carrier WPAN System",
   "year": 2008,
@@ -594547,6 +594889,48 @@
   "honor_only": false,
   "insts": [
    "kyoto"
+  ],
+  "date": "2008-08-06"
+ },
+ {
+  "key": "homepage/yusheng-ji/2008/group-handover-scheme-with-channel-borrowing-for-mobile-relay-systems",
+  "title": "Group Handover Scheme with Channel Borrowing for Mobile Relay Systems",
+  "year": 2008,
+  "kind": "conference",
+  "venue": "IWCMC",
+  "venue_slug": "conf-iwcmc",
+  "rank": "B",
+  "group": "other",
+  "w": 0.169,
+  "tier": 1,
+  "doi": "",
+  "url": "https://klab-nii.github.io/publication.html",
+  "authors": [
+   {
+    "name": "Lianhai Shan",
+    "slug": ""
+   },
+   {
+    "name": "Liping Wang",
+    "slug": ""
+   },
+   {
+    "name": "Fuqiang Liu",
+    "slug": ""
+   },
+   {
+    "name": "Yusheng Ji",
+    "slug": "yusheng-ji"
+   }
+  ],
+  "n": 4,
+  "credit": 0.25,
+  "listed": [
+   "yusheng-ji"
+  ],
+  "honor_only": false,
+  "insts": [
+   "nii"
   ],
   "date": "2008-08-06"
  },
@@ -619822,6 +620206,82 @@
   "date": "2006-07-03"
  },
  {
+  "key": "homepage/fumiyuki-adachi/2006/transmit-power-efficiency-of-multi-hop-hybrid-selection-mrc-diversity-for-a-ds-cdma-virtual-cellular-network",
+  "title": "Transmit power efficiency of multi-hop hybrid selection/MRC diversity for a DS-CDMA virtual cellular network",
+  "year": 2006,
+  "kind": "conference",
+  "venue": "VTC",
+  "venue_slug": "conf-vtc",
+  "rank": "B",
+  "group": "other",
+  "w": 0.189,
+  "tier": 1,
+  "doi": "10.1109/vetecf.2005.1558154",
+  "url": "https://adachifumiyuki.jp/publications-en/",
+  "authors": [
+   {
+    "name": "Imane Daou",
+    "slug": ""
+   },
+   {
+    "name": "Eisuke Kudoh",
+    "slug": ""
+   },
+   {
+    "name": "Fumiyuki Adachi",
+    "slug": "fumiyuki-adachi"
+   }
+  ],
+  "n": 3,
+  "credit": 0.3333,
+  "listed": [
+   "fumiyuki-adachi"
+  ],
+  "honor_only": false,
+  "insts": [
+   "tohoku"
+  ],
+  "date": "2006-07-01"
+ },
+ {
+  "key": "homepage/fumiyuki-adachi/2006/space-time-block-coded-transmit-receive-diversity",
+  "title": "Space-time block coded-transmit/receive diversity",
+  "year": 2006,
+  "kind": "conference",
+  "venue": "VTC",
+  "venue_slug": "conf-vtc",
+  "rank": "B",
+  "group": "other",
+  "w": 0.189,
+  "tier": 1,
+  "doi": "10.1109/vetecf.2005.1558463",
+  "url": "https://adachifumiyuki.jp/publications-en/",
+  "authors": [
+   {
+    "name": "Hiromichi Tomeba",
+    "slug": ""
+   },
+   {
+    "name": "K. Takeda",
+    "slug": ""
+   },
+   {
+    "name": "Fumiyuki Adachi",
+    "slug": "fumiyuki-adachi"
+   }
+  ],
+  "n": 3,
+  "credit": 0.3333,
+  "listed": [
+   "fumiyuki-adachi"
+  ],
+  "honor_only": false,
+  "insts": [
+   "tohoku"
+  ],
+  "date": "2006-07-01"
+ },
+ {
   "key": "journals/tvt/CiGCS06",
   "title": "Self-regulating network utilization in mobile ad hoc wireless networks",
   "year": 2006,
@@ -619942,6 +620402,44 @@
   "honor_only": true,
   "insts": [
    ""
+  ],
+  "date": "2006-07-01"
+ },
+ {
+  "key": "homepage/fumiyuki-adachi/2006/pilot-assisted-channel-estimation-for-ofdm-tdm-with-frequency-domain-equalization",
+  "title": "Pilot-assisted channel estimation for OFDM/TDM with frequency-domain equalization",
+  "year": 2006,
+  "kind": "conference",
+  "venue": "VTC",
+  "venue_slug": "conf-vtc",
+  "rank": "B",
+  "group": "other",
+  "w": 0.189,
+  "tier": 1,
+  "doi": "10.1109/vetecf.2005.1557973",
+  "url": "https://adachifumiyuki.jp/publications-en/",
+  "authors": [
+   {
+    "name": "Haris Gacanin",
+    "slug": ""
+   },
+   {
+    "name": "Shinsuke Takaoka",
+    "slug": ""
+   },
+   {
+    "name": "Fumiyuki Adachi",
+    "slug": "fumiyuki-adachi"
+   }
+  ],
+  "n": 3,
+  "credit": 0.3333,
+  "listed": [
+   "fumiyuki-adachi"
+  ],
+  "honor_only": false,
+  "insts": [
+   "tohoku"
   ],
   "date": "2006-07-01"
  },
@@ -620116,6 +620614,116 @@
   "honor_only": true,
   "insts": [
    ""
+  ],
+  "date": "2006-07-01"
+ },
+ {
+  "key": "homepage/fumiyuki-adachi/2006/frequency-interleaved-cdma-uplink-transmission-using-frequency-domain-equalization",
+  "title": "Frequency-interleaved CDMA uplink transmission using frequency-domain equalization",
+  "year": 2006,
+  "kind": "conference",
+  "venue": "VTC",
+  "venue_slug": "conf-vtc",
+  "rank": "B",
+  "group": "other",
+  "w": 0.189,
+  "tier": 1,
+  "doi": "10.1109/vetecf.2005.1558201",
+  "url": "https://adachifumiyuki.jp/publications-en/",
+  "authors": [
+   {
+    "name": "Kazu TAKEDA",
+    "slug": ""
+   },
+   {
+    "name": "Fumiyuki Adachi",
+    "slug": "fumiyuki-adachi"
+   }
+  ],
+  "n": 2,
+  "credit": 0.5,
+  "listed": [
+   "fumiyuki-adachi"
+  ],
+  "honor_only": false,
+  "insts": [
+   "tohoku"
+  ],
+  "date": "2006-07-01"
+ },
+ {
+  "key": "homepage/fumiyuki-adachi/2006/frequency-domain-multi-stage-mai-cancellation-for-ds-cdma-uplink-with-transmit-receive-antenna-diversity",
+  "title": "Frequency-domain multi-stage MAI cancellation for DS-CDMA uplink with transmit/receive antenna diversity",
+  "year": 2006,
+  "kind": "conference",
+  "venue": "VTC",
+  "venue_slug": "conf-vtc",
+  "rank": "B",
+  "group": "other",
+  "w": 0.189,
+  "tier": 1,
+  "doi": "10.1109/vetecf.2005.1557475",
+  "url": "https://adachifumiyuki.jp/publications-en/",
+  "authors": [
+   {
+    "name": "Koichi Ishihara",
+    "slug": ""
+   },
+   {
+    "name": "K. Takeda",
+    "slug": ""
+   },
+   {
+    "name": "Fumiyuki Adachi",
+    "slug": "fumiyuki-adachi"
+   }
+  ],
+  "n": 3,
+  "credit": 0.3333,
+  "listed": [
+   "fumiyuki-adachi"
+  ],
+  "honor_only": false,
+  "insts": [
+   "tohoku"
+  ],
+  "date": "2006-07-01"
+ },
+ {
+  "key": "homepage/fumiyuki-adachi/2006/frequency-domain-iterative-parallel-interference-cancellation-for-multicode-ds-cdma-mimo-multiplexing",
+  "title": "Frequency-domain iterative parallel interference cancellation for multicode DS-CDMA-MIMO multiplexing",
+  "year": 2006,
+  "kind": "conference",
+  "venue": "VTC",
+  "venue_slug": "conf-vtc",
+  "rank": "B",
+  "group": "other",
+  "w": 0.189,
+  "tier": 1,
+  "doi": "10.1109/vetecf.2005.1557474",
+  "url": "https://adachifumiyuki.jp/publications-en/",
+  "authors": [
+   {
+    "name": "A. Nakajima",
+    "slug": ""
+   },
+   {
+    "name": "Deepshikha Garg",
+    "slug": ""
+   },
+   {
+    "name": "Fumiyuki Adachi",
+    "slug": "fumiyuki-adachi"
+   }
+  ],
+  "n": 3,
+  "credit": 0.3333,
+  "listed": [
+   "fumiyuki-adachi"
+  ],
+  "honor_only": false,
+  "insts": [
+   "tohoku"
   ],
   "date": "2006-07-01"
  },
@@ -629287,6 +629895,82 @@
   "date": "2005-07-01"
  },
  {
+  "key": "homepage/fumiyuki-adachi/2005/throughput-of-turbo-coded-hybrid-arq-using-single-carrier-mimo-multiplexing",
+  "title": "Throughput of Turbo Coded Hybrid ARQ Using Single-carrier MIMO Multiplexing",
+  "year": 2005,
+  "kind": "conference",
+  "venue": "VTC",
+  "venue_slug": "conf-vtc",
+  "rank": "B",
+  "group": "other",
+  "w": 0.189,
+  "tier": 1,
+  "doi": "10.1109/vetecs.2005.1543364",
+  "url": "https://adachifumiyuki.jp/publications-en/",
+  "authors": [
+   {
+    "name": "A. Nakajima",
+    "slug": ""
+   },
+   {
+    "name": "Deepshikha Garg",
+    "slug": ""
+   },
+   {
+    "name": "Fumiyuki Adachi",
+    "slug": "fumiyuki-adachi"
+   }
+  ],
+  "n": 3,
+  "credit": 0.3333,
+  "listed": [
+   "fumiyuki-adachi"
+  ],
+  "honor_only": false,
+  "insts": [
+   "tohoku"
+  ],
+  "date": "2005-07-01"
+ },
+ {
+  "key": "homepage/fumiyuki-adachi/2005/throughput-comparison-of-mc-cdma-and-ds-cdma-with-frequency-domain-equalization-and-adaptive-modulation-and-coding",
+  "title": "Throughput Comparison of MC-CDMA and DS-CDMA with Frequency-domain Equalization and Adaptive Modulation and Coding",
+  "year": 2005,
+  "kind": "conference",
+  "venue": "VTC",
+  "venue_slug": "conf-vtc",
+  "rank": "B",
+  "group": "other",
+  "w": 0.189,
+  "tier": 1,
+  "doi": "10.1109/vetecs.2005.1543585",
+  "url": "https://adachifumiyuki.jp/publications-en/",
+  "authors": [
+   {
+    "name": "Deepshikha Garg",
+    "slug": ""
+   },
+   {
+    "name": "A. Nakajima",
+    "slug": ""
+   },
+   {
+    "name": "Fumiyuki Adachi",
+    "slug": "fumiyuki-adachi"
+   }
+  ],
+  "n": 3,
+  "credit": 0.3333,
+  "listed": [
+   "fumiyuki-adachi"
+  ],
+  "honor_only": false,
+  "insts": [
+   "tohoku"
+  ],
+  "date": "2005-07-01"
+ },
+ {
   "key": "conf/icnp/GaoCL05",
   "title": "The Fundamental Role of Hop Distance in IEEE802.11 Multi-Hop Ad Hoc Networks",
   "year": 2005,
@@ -629401,6 +630085,112 @@
   "honor_only": false,
   "insts": [
    "nanzan-university"
+  ],
+  "date": "2005-07-01"
+ },
+ {
+  "key": "homepage/fumiyuki-adachi/2005/pilot-assisted-adaptive-interpolation-channel-estimation-for-ofdm-signal-reception",
+  "title": "Pilot-assisted adaptive interpolation channel estimation for OFDM signal reception",
+  "year": 2005,
+  "kind": "conference",
+  "venue": "VTC",
+  "venue_slug": "conf-vtc",
+  "rank": "B",
+  "group": "other",
+  "w": 0.189,
+  "tier": 1,
+  "doi": "10.1109/vetecs.2004.1390562",
+  "url": "https://adachifumiyuki.jp/publications-en/",
+  "authors": [
+   {
+    "name": "Shinsuke Takaoka",
+    "slug": ""
+   },
+   {
+    "name": "Fumiyuki Adachi",
+    "slug": "fumiyuki-adachi"
+   }
+  ],
+  "n": 2,
+  "credit": 0.5,
+  "listed": [
+   "fumiyuki-adachi"
+  ],
+  "honor_only": false,
+  "insts": [
+   "tohoku"
+  ],
+  "date": "2005-07-01"
+ },
+ {
+  "key": "homepage/fumiyuki-adachi/2005/pilot-assisted-channel-estimation-for-frequency-domain-equalization-of-dsss-signals",
+  "title": "Pilot-assisted Channel Estimation for Frequency-domain Equalization of DSSS Signals",
+  "year": 2005,
+  "kind": "conference",
+  "venue": "VTC",
+  "venue_slug": "conf-vtc",
+  "rank": "B",
+  "group": "other",
+  "w": 0.189,
+  "tier": 1,
+  "doi": "10.1109/vetecs.2005.1543411",
+  "url": "https://adachifumiyuki.jp/publications-en/",
+  "authors": [
+   {
+    "name": "Koichi Ishihara",
+    "slug": ""
+   },
+   {
+    "name": "Kazu TAKEDA",
+    "slug": ""
+   },
+   {
+    "name": "Fumiyuki Adachi",
+    "slug": "fumiyuki-adachi"
+   }
+  ],
+  "n": 3,
+  "credit": 0.3333,
+  "listed": [
+   "fumiyuki-adachi"
+  ],
+  "honor_only": false,
+  "insts": [
+   "tohoku"
+  ],
+  "date": "2005-07-01"
+ },
+ {
+  "key": "homepage/fumiyuki-adachi/2005/pilot-assisted-channel-estimation-based-on-mmse-criterion-for-ds-cdma-with-frequency-domain-equalization",
+  "title": "Pilot-assisted Channel Estimation Based on MMSE Criterion for DS-CDMA with Frequency-domain Equalization",
+  "year": 2005,
+  "kind": "conference",
+  "venue": "VTC",
+  "venue_slug": "conf-vtc",
+  "rank": "B",
+  "group": "other",
+  "w": 0.189,
+  "tier": 1,
+  "doi": "10.1109/vetecs.2005.1543330",
+  "url": "https://adachifumiyuki.jp/publications-en/",
+  "authors": [
+   {
+    "name": "Kazu TAKEDA",
+    "slug": ""
+   },
+   {
+    "name": "Fumiyuki Adachi",
+    "slug": "fumiyuki-adachi"
+   }
+  ],
+  "n": 2,
+  "credit": 0.5,
+  "listed": [
+   "fumiyuki-adachi"
+  ],
+  "honor_only": false,
+  "insts": [
+   "tohoku"
   ],
   "date": "2005-07-01"
  },
@@ -629657,6 +630447,74 @@
   "date": "2005-07-01"
  },
  {
+  "key": "homepage/fumiyuki-adachi/2005/mmse-frequency-domain-equalization-combined-with-space-time-transmit-diversity-and-antenna-receive-diversity-for-ds-cdma",
+  "title": "MMSE frequency-domain equalization combined with space-time transmit diversity and antenna receive diversity for DS-CDMA",
+  "year": 2005,
+  "kind": "conference",
+  "venue": "VTC",
+  "venue_slug": "conf-vtc",
+  "rank": "B",
+  "group": "other",
+  "w": 0.189,
+  "tier": 1,
+  "doi": "10.1109/vetecs.2004.1387996",
+  "url": "https://adachifumiyuki.jp/publications-en/",
+  "authors": [
+   {
+    "name": "Kazu TAKEDA",
+    "slug": ""
+   },
+   {
+    "name": "Fumiyuki Adachi",
+    "slug": "fumiyuki-adachi"
+   }
+  ],
+  "n": 2,
+  "credit": 0.5,
+  "listed": [
+   "fumiyuki-adachi"
+  ],
+  "honor_only": false,
+  "insts": [
+   "tohoku"
+  ],
+  "date": "2005-07-01"
+ },
+ {
+  "key": "homepage/fumiyuki-adachi/2005/inter-chip-interference-cancellation-for-ds-cdma-with-frequency-domain-equalization",
+  "title": "Inter-chip interference cancellation for DS-CDMA with frequency-domain equalization",
+  "year": 2005,
+  "kind": "conference",
+  "venue": "VTC",
+  "venue_slug": "conf-vtc",
+  "rank": "B",
+  "group": "other",
+  "w": 0.189,
+  "tier": 1,
+  "doi": "10.1109/vetecf.2004.1400466",
+  "url": "https://adachifumiyuki.jp/publications-en/",
+  "authors": [
+   {
+    "name": "Kazu TAKEDA",
+    "slug": ""
+   },
+   {
+    "name": "Fumiyuki Adachi",
+    "slug": "fumiyuki-adachi"
+   }
+  ],
+  "n": 2,
+  "credit": 0.5,
+  "listed": [
+   "fumiyuki-adachi"
+  ],
+  "honor_only": false,
+  "insts": [
+   "tohoku"
+  ],
+  "date": "2005-07-01"
+ },
+ {
   "key": "conf/pimrc/InamoriBS05",
   "title": "Influence of sampling jitter on discrete time receiver",
   "year": 2005,
@@ -629725,6 +630583,116 @@
   "honor_only": true,
   "insts": [
    ""
+  ],
+  "date": "2005-07-01"
+ },
+ {
+  "key": "homepage/fumiyuki-adachi/2005/impact-of-frequency-selective-fading-on-distributed-dynamic-channel-assignment-in-a-ds-cdma-multi-hop-virtual-cellular-network",
+  "title": "Impact of frequency-selective fading on distributed dynamic channel assignment in a DS-CDMA multi-hop virtual cellular network",
+  "year": 2005,
+  "kind": "conference",
+  "venue": "VTC",
+  "venue_slug": "conf-vtc",
+  "rank": "B",
+  "group": "other",
+  "w": 0.189,
+  "tier": 1,
+  "doi": "10.1109/vetecf.2004.1404711",
+  "url": "https://adachifumiyuki.jp/publications-en/",
+  "authors": [
+   {
+    "name": "Eisuke Kudoh",
+    "slug": ""
+   },
+   {
+    "name": "Fumiyuki Adachi",
+    "slug": "fumiyuki-adachi"
+   }
+  ],
+  "n": 2,
+  "credit": 0.5,
+  "listed": [
+   "fumiyuki-adachi"
+  ],
+  "honor_only": false,
+  "insts": [
+   "tohoku"
+  ],
+  "date": "2005-07-01"
+ },
+ {
+  "key": "homepage/fumiyuki-adachi/2005/impact-of-imperfect-channel-estimation-on-ofdm-tdm-performance",
+  "title": "Impact of Imperfect Channel Estimation on OFDM/TDM Performance",
+  "year": 2005,
+  "kind": "conference",
+  "venue": "VTC",
+  "venue_slug": "conf-vtc",
+  "rank": "B",
+  "group": "other",
+  "w": 0.189,
+  "tier": 1,
+  "doi": "10.1109/vetecs.2005.1543329",
+  "url": "https://adachifumiyuki.jp/publications-en/",
+  "authors": [
+   {
+    "name": "Shinsuke Takaoka",
+    "slug": ""
+   },
+   {
+    "name": "Haris Gacanin",
+    "slug": ""
+   },
+   {
+    "name": "Fumiyuki Adachi",
+    "slug": "fumiyuki-adachi"
+   }
+  ],
+  "n": 3,
+  "credit": 0.3333,
+  "listed": [
+   "fumiyuki-adachi"
+  ],
+  "honor_only": false,
+  "insts": [
+   "tohoku"
+  ],
+  "date": "2005-07-01"
+ },
+ {
+  "key": "homepage/fumiyuki-adachi/2005/frequency-domain-pre-equalization-transmit-diversity-for-ds-cdma-mobile-radio",
+  "title": "Frequency-domain Pre-equalization Transmit Diversity for DS-CDMA Mobile Radio",
+  "year": 2005,
+  "kind": "conference",
+  "venue": "VTC",
+  "venue_slug": "conf-vtc",
+  "rank": "B",
+  "group": "other",
+  "w": 0.189,
+  "tier": 1,
+  "doi": "10.1109/vetecs.2005.1543404",
+  "url": "https://adachifumiyuki.jp/publications-en/",
+  "authors": [
+   {
+    "name": "Hiromichi Tomeba",
+    "slug": ""
+   },
+   {
+    "name": "Kazu TAKEDA",
+    "slug": ""
+   },
+   {
+    "name": "Fumiyuki Adachi",
+    "slug": "fumiyuki-adachi"
+   }
+  ],
+  "n": 3,
+  "credit": 0.3333,
+  "listed": [
+   "fumiyuki-adachi"
+  ],
+  "honor_only": false,
+  "insts": [
+   "tohoku"
   ],
   "date": "2005-07-01"
  },
@@ -629895,6 +630863,40 @@
   "date": "2005-07-01"
  },
  {
+  "key": "homepage/fumiyuki-adachi/2005/distributed-dynamic-channel-assignment-for-a-multi-hop-virtual-cellular-system",
+  "title": "Distributed dynamic channel assignment for a multi-hop virtual cellular system",
+  "year": 2005,
+  "kind": "conference",
+  "venue": "VTC",
+  "venue_slug": "conf-vtc",
+  "rank": "B",
+  "group": "other",
+  "w": 0.189,
+  "tier": 1,
+  "doi": "10.1109/vetecs.2004.1390682",
+  "url": "https://adachifumiyuki.jp/publications-en/",
+  "authors": [
+   {
+    "name": "Eisuke Kudoh",
+    "slug": ""
+   },
+   {
+    "name": "Fumiyuki Adachi",
+    "slug": "fumiyuki-adachi"
+   }
+  ],
+  "n": 2,
+  "credit": 0.5,
+  "listed": [
+   "fumiyuki-adachi"
+  ],
+  "honor_only": false,
+  "insts": [
+   "tohoku"
+  ],
+  "date": "2005-07-01"
+ },
+ {
   "key": "conf/pimrc/JamalipourMK05",
   "title": "Dimensioning of an enhanced 4G/B3G infrastructure for voice traffic",
   "year": 2005,
@@ -630005,6 +631007,40 @@
   "date": "2005-07-01"
  },
  {
+  "key": "homepage/fumiyuki-adachi/2005/ds-cdma-with-frequency-domain-equalization-for-high-speed-downlink-packet-access",
+  "title": "DS-CDMA with frequency-domain equalization for high speed downlink packet access",
+  "year": 2005,
+  "kind": "conference",
+  "venue": "VTC",
+  "venue_slug": "conf-vtc",
+  "rank": "B",
+  "group": "other",
+  "w": 0.189,
+  "tier": 1,
+  "doi": "10.1109/vetecf.2004.1400096",
+  "url": "https://adachifumiyuki.jp/publications-en/",
+  "authors": [
+   {
+    "name": "Deepshikha Garg",
+    "slug": ""
+   },
+   {
+    "name": "Fumiyuki Adachi",
+    "slug": "fumiyuki-adachi"
+   }
+  ],
+  "n": 2,
+  "credit": 0.5,
+  "listed": [
+   "fumiyuki-adachi"
+  ],
+  "honor_only": false,
+  "insts": [
+   "tohoku"
+  ],
+  "date": "2005-07-01"
+ },
+ {
   "key": "conf/pimrc/InoueHM05",
   "title": "Context information processing for system-unaware communications",
   "year": 2005,
@@ -630043,6 +631079,40 @@
    "nict",
    "tus",
    "utokyo"
+  ],
+  "date": "2005-07-01"
+ },
+ {
+  "key": "homepage/fumiyuki-adachi/2005/combined-effect-of-chip-interleaving-and-frequency-domain-equalization-for-ds-cdma",
+  "title": "Combined effect of chip interleaving and frequency domain equalization for DS-CDMA",
+  "year": 2005,
+  "kind": "conference",
+  "venue": "VTC",
+  "venue_slug": "conf-vtc",
+  "rank": "B",
+  "group": "other",
+  "w": 0.189,
+  "tier": 1,
+  "doi": "10.1109/vetecs.2004.1387990",
+  "url": "https://adachifumiyuki.jp/publications-en/",
+  "authors": [
+   {
+    "name": "Deepshikha Garg",
+    "slug": ""
+   },
+   {
+    "name": "Fumiyuki Adachi",
+    "slug": "fumiyuki-adachi"
+   }
+  ],
+  "n": 2,
+  "credit": 0.5,
+  "listed": [
+   "fumiyuki-adachi"
+  ],
+  "honor_only": false,
+  "insts": [
+   "tohoku"
   ],
   "date": "2005-07-01"
  },
@@ -634988,6 +636058,40 @@
   "date": "2004-07-01"
  },
  {
+  "key": "homepage/fumiyuki-adachi/2004/throughput-of-rcpt-hybrid-arq-for-ds-cdma-with-diversity-reception-and-rake-combining",
+  "title": "Throughput of RCPT hybrid ARQ for DS-CDMA with diversity reception and rake combining",
+  "year": 2004,
+  "kind": "conference",
+  "venue": "VTC",
+  "venue_slug": "conf-vtc",
+  "rank": "B",
+  "group": "other",
+  "w": 0.189,
+  "tier": 1,
+  "doi": "10.1109/vetecs.2003.1208889",
+  "url": "https://adachifumiyuki.jp/publications-en/",
+  "authors": [
+   {
+    "name": "Deepshikha Garg",
+    "slug": ""
+   },
+   {
+    "name": "Fumiyuki Adachi",
+    "slug": "fumiyuki-adachi"
+   }
+  ],
+  "n": 2,
+  "credit": 0.5,
+  "listed": [
+   "fumiyuki-adachi"
+  ],
+  "honor_only": false,
+  "insts": [
+   "tohoku"
+  ],
+  "date": "2004-07-01"
+ },
+ {
   "key": "journals/ccr/FukudaCE04",
   "title": "The impact of residential broadband traffic on Japanese ISP backbones",
   "year": 2004,
@@ -635201,6 +636305,40 @@
   "date": "2004-07-01"
  },
  {
+  "key": "homepage/fumiyuki-adachi/2004/power-and-frequency-efficient-virtual-cellular-network",
+  "title": "Power and frequency efficient virtual cellular network",
+  "year": 2004,
+  "kind": "conference",
+  "venue": "VTC",
+  "venue_slug": "conf-vtc",
+  "rank": "B",
+  "group": "other",
+  "w": 0.189,
+  "tier": 1,
+  "doi": "10.1109/vetecs.2003.1208838",
+  "url": "https://adachifumiyuki.jp/publications-en/",
+  "authors": [
+   {
+    "name": "Eisuke Kudoh",
+    "slug": ""
+   },
+   {
+    "name": "Fumiyuki Adachi",
+    "slug": "fumiyuki-adachi"
+   }
+  ],
+  "n": 2,
+  "credit": 0.5,
+  "listed": [
+   "fumiyuki-adachi"
+  ],
+  "honor_only": false,
+  "insts": [
+   "tohoku"
+  ],
+  "date": "2004-07-01"
+ },
+ {
   "key": "conf/pimrc/LeiHWZ04",
   "title": "Performance study on frequency-domain link adaptation in IEEE 802.11a wireless LAN",
   "year": 2004,
@@ -635391,6 +636529,40 @@
   "honor_only": false,
   "insts": [
    "nagoya"
+  ],
+  "date": "2004-07-01"
+ },
+ {
+  "key": "homepage/fumiyuki-adachi/2004/performance-comparison-of-turbo-coded-ds-cdma-mccdma-and-ofdm-with-frequency-domain-equalization-and-higher-level-modulation",
+  "title": "Performance Comparison of Turbo- Coded DS- CDMA, MCCDMA and OFDM with Frequency- Domain Equalization and Higher- Level Modulation",
+  "year": 2004,
+  "kind": "conference",
+  "venue": "VTC",
+  "venue_slug": "conf-vtc",
+  "rank": "B",
+  "group": "other",
+  "w": 0.189,
+  "tier": 1,
+  "doi": "",
+  "url": "https://adachifumiyuki.jp/publications-en/",
+  "authors": [
+   {
+    "name": "D. Garg",
+    "slug": ""
+   },
+   {
+    "name": "Fumiyuki Adachi",
+    "slug": "fumiyuki-adachi"
+   }
+  ],
+  "n": 2,
+  "credit": 0.5,
+  "listed": [
+   "fumiyuki-adachi"
+  ],
+  "honor_only": false,
+  "insts": [
+   "tohoku"
   ],
   "date": "2004-07-01"
  },
@@ -635703,6 +636875,40 @@
   "honor_only": true,
   "insts": [
    ""
+  ],
+  "date": "2004-07-01"
+ },
+ {
+  "key": "homepage/fumiyuki-adachi/2004/frequency-domain-channel-estimation-using-fft-ifft-for-dscdma-mobile-radio",
+  "title": "Frequency- Domain Channel Estimation Using FFT/ IFFT for DSCDMA Mobile Radio",
+  "year": 2004,
+  "kind": "conference",
+  "venue": "VTC",
+  "venue_slug": "conf-vtc",
+  "rank": "B",
+  "group": "other",
+  "w": 0.189,
+  "tier": 1,
+  "doi": "",
+  "url": "https://adachifumiyuki.jp/publications-en/",
+  "authors": [
+   {
+    "name": "S. Takaoka",
+    "slug": ""
+   },
+   {
+    "name": "Fumiyuki Adachi",
+    "slug": "fumiyuki-adachi"
+   }
+  ],
+  "n": 2,
+  "credit": 0.5,
+  "listed": [
+   "fumiyuki-adachi"
+  ],
+  "honor_only": false,
+  "insts": [
+   "tohoku"
   ],
   "date": "2004-07-01"
  },
@@ -636357,6 +637563,40 @@
   "credit": 0.3333,
   "listed": [
    "go-hasegawa"
+  ],
+  "honor_only": false,
+  "insts": [
+   "tohoku"
+  ],
+  "date": "2004-07-01"
+ },
+ {
+  "key": "homepage/fumiyuki-adachi/2004/adaptive-prediction-iterative-channel-estimation-for-ofdm-signal-reception-in-a-frequency-selective-fading-channel",
+  "title": "Adaptive prediction iterative channel estimation for OFDM signal reception in a frequency selective fading channel",
+  "year": 2004,
+  "kind": "conference",
+  "venue": "VTC",
+  "venue_slug": "conf-vtc",
+  "rank": "B",
+  "group": "other",
+  "w": 0.189,
+  "tier": 1,
+  "doi": "10.1109/vetecs.2003.1207087",
+  "url": "https://adachifumiyuki.jp/publications-en/",
+  "authors": [
+   {
+    "name": "Shinsuke Takaoka",
+    "slug": ""
+   },
+   {
+    "name": "Fumiyuki Adachi",
+    "slug": "fumiyuki-adachi"
+   }
+  ],
+  "n": 2,
+  "credit": 0.5,
+  "listed": [
+   "fumiyuki-adachi"
   ],
   "honor_only": false,
   "insts": [
@@ -640495,6 +641735,40 @@
   "date": "2003-08-01"
  },
  {
+  "key": "homepage/fumiyuki-adachi/2003/transmit-power-efficiency-of-a-multi-hop-virtual-cellular-system",
+  "title": "Transmit power efficiency of a multi-hop virtual cellular system",
+  "year": 2003,
+  "kind": "conference",
+  "venue": "VTC",
+  "venue_slug": "conf-vtc",
+  "rank": "B",
+  "group": "other",
+  "w": 0.189,
+  "tier": 1,
+  "doi": "10.1109/vetecf.2003.1286156",
+  "url": "https://adachifumiyuki.jp/publications-en/",
+  "authors": [
+   {
+    "name": "Eisuke Kudoh",
+    "slug": ""
+   },
+   {
+    "name": "Fumiyuki Adachi",
+    "slug": "fumiyuki-adachi"
+   }
+  ],
+  "n": 2,
+  "credit": 0.5,
+  "listed": [
+   "fumiyuki-adachi"
+  ],
+  "honor_only": false,
+  "insts": [
+   "tohoku"
+  ],
+  "date": "2003-07-01"
+ },
+ {
   "key": "conf/pimrc/ZhangK03",
   "title": "Soft-spectrum adaptation in UWB impulse radio",
   "year": 2003,
@@ -640618,6 +641892,40 @@
   "honor_only": false,
   "insts": [
    "tut"
+  ],
+  "date": "2003-07-01"
+ },
+ {
+  "key": "homepage/fumiyuki-adachi/2003/rate-compatible-punctured-turbo-coded-hybrid-arq-for-ofdm-in-a-frequency-selective-fading-channel",
+  "title": "Rate compatible punctured turbo-coded hybrid ARQ for OFDM in a frequency selective fading channel",
+  "year": 2003,
+  "kind": "conference",
+  "venue": "VTC",
+  "venue_slug": "conf-vtc",
+  "rank": "B",
+  "group": "other",
+  "w": 0.189,
+  "tier": 1,
+  "doi": "",
+  "url": "https://adachifumiyuki.jp/publications-en/",
+  "authors": [
+   {
+    "name": "D. Garg",
+    "slug": ""
+   },
+   {
+    "name": "Fumiyuki Adachi",
+    "slug": "fumiyuki-adachi"
+   }
+  ],
+  "n": 2,
+  "credit": 0.5,
+  "listed": [
+   "fumiyuki-adachi"
+  ],
+  "honor_only": false,
+  "insts": [
+   "tohoku"
   ],
   "date": "2003-07-01"
  },
