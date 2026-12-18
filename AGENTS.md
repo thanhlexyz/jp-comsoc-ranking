@@ -312,7 +312,7 @@ results; NOMS/CNSM/NetSoft/IM count full papers only), several venues have only 
   `thanhlexyz <thanhlexyz@users.noreply.github.com>` (repo-local config) with a UTC date (`TZ=UTC git commit ...`),
   ending with the attribution trailer your harness gives. Publish only when the maintainer says so in the current
   request.
-- `make publish` builds with `frontend/publish.toml` (`local = false`: indexable, hides `to_confirm` and local notes,
+- `make publish` (its `git init` is pinned to `--object-format=sha1`: GitHub rejects SHA-256 repositories, and the global git default became sha256 by 2026-12-18) builds with `frontend/publish.toml` (`local = false`: indexable, hides `to_confirm` and local notes,
   base path `/jp-comsoc-ranking/`) and force-pushes the built site to the `gh-pages` branch (GitHub Pages, deploy from
   a branch), then asks Pages to build. It does not rebuild the data or push `main`: do both first. Embedded SVG charts
   go through `partials/svg.html`, which prefixes their root links with the base path.
