@@ -3,6 +3,7 @@ locale = 'en-us'
 defaultContentLanguage = 'en'
 defaultContentLanguageInSubdir = false
 title = 'JP ComSoc Ranking'
+staticDir = ['static', 'static-local']
 disableKinds = ['taxonomy', 'term', 'rss']
 
 [params]

@@ -7,6 +7,7 @@
 	<link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
 	<script>try { var t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}</script>
 	<link rel="stylesheet" type="text/css" href="{{ "style.css" | relURL }}?v={{ readFile "static/style.css" | md5 | truncate 10 "" }}">
+	{{- if templates.Exists "partials/local/head.html" }}{{ partial "local/head.html" . }}{{ end }}
 	<meta name="description" content="{{ site.Params.description }}">
 	<meta name="robots" content="{{ if site.Params.local }}noindex, nofollow{{ else }}index, follow{{ end }}">
 	{{- range .AllTranslations }}
@@ -25,6 +26,7 @@
 	{{- $current := cond (eq .Identifier "researchers") (or $.IsHome (eq $.Section "researchers")) (hasPrefix $.RelPermalink .URL) }}
 	<a href="{{ .URL }}"{{ if $current }} class="current"{{ end }}>{{ .Name }}</a>
 	{{- end }}
+	{{- if templates.Exists "partials/local/nav.html" }}{{ partial "local/nav.html" . }}{{ end }}
 	</span>
 </nav>
 <main{{ if or (eq .Layout "graph") (and (eq .Section "institutions") (not .IsSection)) }} class="wide"{{ end }}>

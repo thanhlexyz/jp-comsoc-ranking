@@ -1,4 +1,5 @@
 baseURL = 'https://thanhlexyz.github.io/jp-comsoc-ranking/'
+staticDir = ['static']
 
 [params]
   local = false
